@@ -4,18 +4,27 @@ import { lagosDate } from "./time";
 import { displayStreak } from "./streaks";
 import { FREE_DAILY_LIMIT, daysLeft, isPremium } from "./entitlements";
 import type { CurrentUser } from "./auth";
+import { DEFAULT_DAILY_GOAL } from "./parent-codes";
+
+/** The fields studentToday reads: works for the signed-in student and for a parent's view of a child. */
+export type StudentLike = Pick<CurrentUser, "id" | "subscription" | "lastActiveDate" | "currentStreak" | "longestStreak" | "dailyGoal">;
 
 /** Everything the dashboard header widgets need about the student's day. */
-export async function studentToday(user: CurrentUser, now = new Date()) {
+export async function studentToday(user: StudentLike, now = new Date()) {
   const today = lagosDate(now);
   const answeredToday = await db.attempt.count({ where: { userId: user.id, lagosDate: today } });
   const premium = isPremium(user.subscription, now);
+  // A parent's goal wins; on the free plan it can't be more than the daily limit.
+  const wanted = user.dailyGoal ?? DEFAULT_DAILY_GOAL;
+  const goal = premium ? wanted : Math.min(wanted, FREE_DAILY_LIMIT);
   return {
     today,
     premium,
     answeredToday,
     remaining: premium ? null : Math.max(0, FREE_DAILY_LIMIT - answeredToday),
     limit: FREE_DAILY_LIMIT,
+    goal,
+    goalFromParent: user.dailyGoal != null,
     streak: displayStreak(user, today),
     practisedToday: user.lastActiveDate?.getTime() === today.getTime(),
     daysLeft: daysLeft(user.subscription, now),

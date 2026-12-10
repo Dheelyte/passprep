@@ -42,6 +42,10 @@ Names in the diagrams match the code. `lib/x` means `src/lib/x.ts`, and `actions
    - 7.4 Review queue (second-teacher rule)
    - 7.5 Editing, unpublishing and flags
    - 7.6 Metrics dashboard
+7b. [Parents](#7b-parents)
+   - 7b.1 Inviting and linking (both directions)
+   - 7b.2 Parent dashboard and child page
+   - 7b.3 Parent actions: goal, encouragement, Premium, unlink
 8. [Public site, SEO and share cards](#8-public-site-seo-and-share-cards)
    - 8.1 Landing page
    - 8.2 Crawlers and link previews
@@ -95,7 +99,7 @@ flowchart LR
   S -. "video embed + thumbnail" .-> YTE
 ```
 
-**Main tables:** `User`, `UserSubject`, `Subject`, `Topic` (subtopics have a `parentId`), `Question`, `PracticeSession`, `Attempt`, `WeeklyScore`, `VideoUnlock`, `Subscription`, `Payment`, `PlanPrice`, `PayLink`, `Flag`, `ImportBatch`, `Event`.
+**Main tables:** `User`, `UserSubject`, `Subject`, `Topic` (subtopics have a `parentId`), `Question`, `PracticeSession`, `Attempt`, `WeeklyScore`, `VideoUnlock`, `Subscription`, `Payment`, `PlanPrice`, `PayLink`, `ParentLink`, `ParentInvite`, `ParentMessage`, `Flag`, `ImportBatch`, `Event`.
 
 **Time:** every day and week boundary uses Africa/Lagos time (UTC+1, no daylight saving), from `lib/time`. Calendar dates are stored as Postgres `DATE` values.
 
@@ -1124,6 +1128,145 @@ sequenceDiagram
 
 ---
 
+## 7b. Parents
+
+Parents and guardians have `role PARENT` and their own area at `/parent`. `requireUser` sends them away from student pages, and `requireRole("PARENT")` keeps students out of theirs. Every read or action on a child goes through `childOf()` / `linkedChild()` in `lib/parent`, which checks the `ParentLink` row.
+
+### 7b.1 Inviting and linking (both directions)
+
+```mermaid
+sequenceDiagram
+  autonumber
+  actor A as Sender (student or parent)
+  actor B as Receiver (the other side)
+  participant IS as InviteShare (client)
+  participant ACT as actions/parent
+  participant LP as lib/parent
+  participant DB as Postgres
+  participant JP as /join/[token] page
+
+  A->>IS: Invite a parent (Profile) or Invite your child (/parent)
+  IS->>ACT: createLinkInvite()
+  ACT->>LP: createInvite(user)
+  LP->>DB: reuse open invite with more than 1 day left, or create one<br/>(token, 6-character code, fromRole, parentId or studentId, 7 days)
+  ACT-->>IS: link, code ABC-D2F, days left
+  IS-->>B: WhatsApp or share sheet message with link + code
+
+  alt B opens the link
+    B->>JP: GET /join/token (public, noindex)
+    JP->>DB: invite + sender name
+    alt used or expired
+      JP-->>B: "This invite has expired" / "already been used"
+    else signed out
+      JP-->>B: what will be shared + sign-up form (as=parent if needed, invite token)<br/>+ Google + log in with next=/join/token
+      B->>ACT: signup(form) or Google sign-in carrying invite
+      ACT->>LP: redeemInvite(new user, token)
+    else signed in with the right role
+      JP-->>B: Accept (+ No thanks for a parent's invite)
+      B->>ACT: acceptInvite(token) or declineInvite(token)
+      ACT->>LP: redeemInvite(user, token)
+    else signed in with the wrong role
+      JP-->>B: "This invite is for a parent / for a student"
+    end
+  else B types the code
+    B->>ACT: redeemCode(code) (10 per hour per user, 30 per hour per IP)
+    ACT->>LP: redeemInvite(user, code)
+  end
+
+  LP->>DB: invite by token or normalised code
+  LP->>LP: unused, unexpired, receiver role is the opposite of fromRole
+  LP->>DB: limits: 10 children per parent, 4 parents per student
+  LP->>DB: transaction: mark invite used (only if still unused) + create ParentLink
+  LP--)DB: track("parent_linked")
+  ACT-->>B: parent goes to /parent/children/id, student to /account#parents
+```
+
+### 7b.2 Parent dashboard and child page
+
+```mermaid
+sequenceDiagram
+  autonumber
+  actor P as Parent
+  participant PX as proxy.ts
+  participant PG as /parent pages
+  participant LP as lib/parent
+  participant H as lib/student, gamify, leaderboard, progress
+  participant DB as Postgres
+
+  P->>PX: GET /parent (cookie required)
+  PX->>PG: continue
+  PG->>LP: requireParent() (students are sent to /dashboard)
+  PG->>LP: myChildren(parentId), pendingInvites(parentId)
+  LP->>DB: ParentLinks + each child's userSelect fields
+  LP->>H: studentToday(child) for each child
+  PG-->>P: child cards (streak, today against goal, last practised, plan)<br/>+ Invite your child + Have a code?
+
+  P->>PG: GET /parent/children/id
+  PG->>LP: childOf(parentId, id)
+  alt not linked
+    LP-->>P: 404
+  else linked
+    PG->>LP: childReport(parentId, child)
+    par
+      LP->>H: studentToday (goal, streak, plan)
+      LP->>H: activeDays (5-week calendar, last 7 days against goal)
+      LP->>H: mySubjects + subjectProgress (strong and weak topics)
+      LP->>H: weeklyRank (points, rank of players this week)
+      LP->>DB: this week's attempts and correct answers
+      LP->>DB: last 5 practice sets, last 5 messages sent
+    end
+    opt child has Premium
+      LP->>H: subjectDetail (most-missed topics)
+    end
+    PG-->>P: header stats, this week, calendar, subjects, recent practice,<br/>goal, encouragement, Premium, stop following
+  end
+```
+
+### 7b.3 Parent actions: goal, encouragement, Premium, unlink
+
+```mermaid
+sequenceDiagram
+  autonumber
+  actor P as Parent
+  actor S as Student
+  participant ACT as actions/parent
+  participant LP as lib/parent
+  participant BL as lib/billing
+  participant PS as Paystack
+  participant DB as Postgres
+
+  P->>ACT: setDailyGoal(childId, 5-100 or null)
+  ACT->>LP: linkedChild(parent, childId) (refuses if not linked)
+  ACT->>DB: user.dailyGoal
+  Note over S,DB: the student's dashboard shows "Goal from your parent"<br/>(capped at FREE_DAILY_LIMIT on the free plan)
+
+  P->>ACT: sendEncouragement(childId, preset or text up to 140 chars)
+  ACT->>LP: linkedChild, then up to 10 per child per day
+  ACT->>DB: parentMessage.create
+  S->>DB: dashboard loads unreadMessages
+  S->>ACT: Thanks! (markMessagesRead)
+  ACT->>DB: readAt = now (the parent sees "Seen")
+
+  P->>ACT: checkoutForChild(form with childId)
+  ACT->>LP: linkedChild(parent, form childId)
+  ACT->>BL: checkoutFromForm(userId child, paidById parent)
+  BL->>DB: recipient must be a STUDENT, payment PENDING with paid_by_id
+  BL->>PS: initialize transaction
+  ACT-->>P: redirect to Paystack, then 6.2<br/>(result page: "Back to child's progress")
+
+  P->>ACT: cancelChildRenewal(childId)
+  ACT->>BL: cancelRenewal(child) (same as 6.6)
+
+  alt parent stops following
+    P->>ACT: unlinkChild(childId)
+  else student removes parent (Profile)
+    S->>ACT: removeParent(parentId)
+  end
+  ACT->>LP: unlink() deletes the ParentLink
+```
+
+---
+
 ## 8. Public site, SEO and share cards
 
 ### 8.1 Landing page
@@ -1197,7 +1340,7 @@ sequenceDiagram
   SRC->>EV: track(type, userId, props)
   EV--)DB: event.create (not awaited)
   Note right of EV: on failure: console.error only
-  Note over SRC,DB: signup, login, onboarded, plan_edited, practice_started,<br/>question_answered, video_opened, video_unlocked, video_locked,<br/>paywall_shown, paylink_created, checkout_started,<br/>upgrade, renewal, cancel, flag
+  Note over SRC,DB: signup, login, onboarded, plan_edited, practice_started,<br/>question_answered, video_opened, video_unlocked, video_locked,<br/>paywall_shown, paylink_created, checkout_started,<br/>upgrade, renewal, cancel, flag,<br/>parent_invited, parent_linked, parent_unlinked, goal_set, parent_message
 ```
 
 ---

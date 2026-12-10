@@ -27,3 +27,8 @@ export async function cleanup(userIds: string[]) {
   await db.event.deleteMany({ where: { userId: { in: userIds } } });
   await db.user.deleteMany({ where: { id: { in: userIds } } });
 }
+
+export async function makeParent(name = "Integration Parent") {
+  const phone = `+23481${Math.floor(10_000_000 + Math.random() * 89_999_999)}`;
+  return db.user.create({ data: { phone, name, passwordHash: await bcrypt.hash("x", 4), role: "PARENT", onboarded: true } });
+}

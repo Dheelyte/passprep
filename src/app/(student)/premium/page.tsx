@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { Check, Minus } from "lucide-react";
 import { requireUser } from "@/lib/auth";
@@ -90,6 +91,9 @@ async function Plans() {
         <h2 className="text-xl font-extrabold">Ask a parent to pay</h2>
         <p className="text-sm">Send a secure link on WhatsApp. They can pay by bank transfer, USSD or card, and your Premium unlocks straight away.</p>
         <AskParent firstName={user.name.split(" ")[0]} />
+        <p className="text-sm">
+          Or <Link href="/account#parents" className="font-bold underline decoration-primary decoration-2 underline-offset-2">invite them to follow your progress</Link> with a free parent account, so they can pay from their own dashboard.
+        </p>
       </Card>
 
       <Card as="section">

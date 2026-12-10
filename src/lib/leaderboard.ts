@@ -51,3 +51,15 @@ export async function weeklyLeaderboard(userId: string, limit = 50, now = new Da
   }
   return { weekStart, rows, me };
 }
+
+/** A student's place on this week's board (by points), or null if they haven't scored this week. */
+export async function weeklyRank(userId: string, now = new Date()) {
+  const weekStart = lagosWeekStart(now);
+  const mine = await db.weeklyScore.findUnique({ where: { userId_weekStart: { userId, weekStart } } });
+  if (!mine || mine.points <= 0) return null;
+  const [ahead, players] = await Promise.all([
+    db.weeklyScore.count({ where: { weekStart, points: { gt: mine.points } } }),
+    db.weeklyScore.count({ where: { weekStart, points: { gt: 0 } } }),
+  ]);
+  return { rank: ahead + 1, of: players, points: mine.points, answered: mine.answered };
+}

@@ -18,7 +18,12 @@ export type EventType =
   | "upgrade"
   | "renewal"
   | "cancel"
-  | "flag";
+  | "flag"
+  | "parent_invited"
+  | "parent_linked"
+  | "parent_unlinked"
+  | "goal_set"
+  | "parent_message";
 
 /** Fire-and-forget analytics; never let tracking break a request. */
 export function track(type: EventType, userId: string | null, props?: Prisma.InputJsonValue) {

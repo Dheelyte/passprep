@@ -32,12 +32,15 @@ export function PlanPicker({
   action,
   defaultEmail,
   token,
+  childId,
   submitLabel = "Continue to payment",
 }: {
   plans: PlanView[];
   action: (s: CheckoutState, f: FormData) => Promise<CheckoutState>;
   defaultEmail?: string | null;
   token?: string;
+  /** Parent paying from their dashboard: the linked child (checked again on the server). */
+  childId?: string;
   submitLabel?: string;
 }) {
   const [state, formAction, pending] = useActionState(action, undefined);
@@ -50,6 +53,7 @@ export function PlanPicker({
   return (
     <form action={formAction} className="space-y-6">
       {token ? <input type="hidden" name="token" value={token} /> : null}
+      {childId ? <input type="hidden" name="childId" value={childId} /> : null}
       <FormError message={state?.error} />
 
       <fieldset>

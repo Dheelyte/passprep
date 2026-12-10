@@ -1,10 +1,12 @@
 import { buttonClass } from "./ds/button";
 
 /** Plain link (not a form) so it works before hydration on slow phones. */
-export function GoogleButton({ next, source, label = "Continue with Google" }: { next?: string; source?: string; label?: string }) {
+export function GoogleButton({ next, source, as, invite, label = "Continue with Google" }: { next?: string; source?: string; as?: "parent"; invite?: string; label?: string }) {
   const qs = new URLSearchParams();
   if (next) qs.set("next", next);
   if (source) qs.set("source", source);
+  if (as) qs.set("as", as);
+  if (invite) qs.set("invite", invite);
   const href = `/api/auth/google${qs.size ? `?${qs}` : ""}`;
   return (
     <>

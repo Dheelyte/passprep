@@ -9,6 +9,9 @@ import { createSession, destroySession, readSession } from "@/lib/session";
 import { parseIdentifier } from "@/lib/identity";
 import { rateLimit } from "@/lib/rate-limit";
 import { track } from "@/lib/events";
+import { homeFor } from "@/lib/auth";
+import { redeemInvite } from "@/lib/parent";
+import { isInviteToken } from "@/lib/parent-codes";
 
 // Real hash of a random string, compared against when the account doesn't exist (timing safety).
 const DUMMY_HASH = bcrypt.hashSync(crypto.randomUUID(), 10);
@@ -45,16 +48,22 @@ export async function signup(_: FormState, form: FormData): Promise<FormState> {
   const exists = await db.user.findFirst({ where: id, select: { id: true } });
   if (exists) return { error: "An account with this phone number or email already exists. Log in instead.", fields };
 
+  const parent = form.get("as") === "parent";
   const user = await db.user.create({
     data: {
       ...id,
       name: parsed.data.name,
       passwordHash: await bcrypt.hash(parsed.data.password, 10),
       signupSource: String(form.get("source") ?? "").slice(0, 80) || null,
+      ...(parent ? { role: "PARENT" as const, onboarded: true } : {}),
     },
   });
-  track("signup", user.id, { method: "email" in id ? "email" : "phone", source: user.signupSource });
+  track("signup", user.id, { method: "email" in id ? "email" : "phone", source: user.signupSource, role: user.role });
   await createSession(user.id);
+  // Signing up from an invite page accepts that invite (the page says what will be shared).
+  const invite = form.get("invite");
+  const linked = isInviteToken(invite) ? await redeemInvite(user, { token: invite }) : null;
+  if (parent) redirect(linked && !linked.ok ? "/parent?invite=failed" : "/parent");
   redirect("/onboarding");
 }
 
@@ -78,7 +87,7 @@ export async function login(_: FormState, form: FormData): Promise<FormState> {
   await createSession(user.id);
   track("login", user.id);
   const next = safeNext(form.get("next"));
-  if (user.role !== "STUDENT") redirect(next ?? "/admin");
+  if (user.role !== "STUDENT") redirect(next ?? homeFor(user.role));
   redirect(next ?? (user.onboarded ? "/dashboard" : "/onboarding"));
 }
 

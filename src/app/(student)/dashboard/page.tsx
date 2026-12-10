@@ -13,11 +13,10 @@ import { daysAgo } from "@/lib/time";
 import { subjectScope } from "@/lib/subjects";
 import { ButtonLink, Card, CardLink, Chip, EmptyState, Flame, ProgressBar, ProgressRing, SkeletonDashboard, Stamp } from "@/components/ds";
 import { SubjectIcon } from "@/components/subject-icon";
+import { ParentMessages } from "@/components/parent-messages";
+import { unreadMessages } from "@/lib/parent";
 
 export const metadata: Metadata = { title: "Home" };
-
-/** Visual daily target only (doesn't change limits). */
-const DAILY_GOAL = 10;
 
 export default function DashboardPage({ searchParams }: PageProps<"/dashboard">) {
   return (
@@ -37,7 +36,7 @@ function greeting(streak: number, practisedToday: boolean) {
 async function Dashboard({ searchParams }: { searchParams: PageProps<"/dashboard">["searchParams"] }) {
   const user = await requireUser();
   const welcome = (await searchParams).welcome === "1";
-  const [day, subjects, board, prevRank, open] = await Promise.all([
+  const [day, subjects, board, prevRank, open, notes] = await Promise.all([
     studentToday(user),
     mySubjects(user.id),
     weeklyLeaderboard(user.id, 3),
@@ -47,10 +46,12 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/dashboard
       orderBy: { startedAt: "desc" },
       include: { topic: { select: { name: true, subject: { select: { slug: true, name: true } } } } },
     }),
+    unreadMessages(user.id),
   ]);
   const progress = await Promise.all(subjects.map((s) => subjectProgress(user.id, s.id)));
   const firstName = user.name.split(" ")[0];
-  const goal = Math.min(DAILY_GOAL, day.premium ? DAILY_GOAL : day.limit);
+  // Visual daily target only (doesn't change limits). A parent can set it; see lib/student.
+  const goal = day.goal;
   const goalDone = day.answeredToday >= goal;
 
   return (
@@ -72,7 +73,7 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/dashboard
               <span className="num text-sm">{Math.min(day.answeredToday, 99)}/{goal}</span>
             </ProgressRing>
             <span className="min-w-0">
-              <span className="block font-display font-extrabold leading-tight">{goalDone ? "Goal smashed!" : "Today's goal"}</span>
+              <span className="block font-display font-extrabold leading-tight">{goalDone ? "Goal smashed!" : day.goalFromParent ? "Goal from your parent" : "Today's goal"}</span>
               <span className="block text-xs font-bold text-ink-2">{goalDone ? "Extra = bonus" : `${goal - day.answeredToday} to go`}</span>
             </span>
           </div>
@@ -81,6 +82,15 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/dashboard
           {day.premium ? <Chip tone="primary">Premium · unlimited</Chip> : <>{day.remaining} free left today</>}
         </p>
       </header>
+
+      <ParentMessages
+        notes={notes.map((n) => ({
+          id: n.id,
+          body: n.body,
+          from: n.parent.name.split(" ")[0],
+          when: n.createdAt.toLocaleDateString("en-NG", { day: "numeric", month: "short", timeZone: "Africa/Lagos" }),
+        }))}
+      />
 
       {welcome ? (
         <Card tone="grape" className="anim-rise relative overflow-hidden text-center">

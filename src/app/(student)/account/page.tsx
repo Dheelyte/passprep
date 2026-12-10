@@ -14,26 +14,33 @@ import { ThemeToggle } from "@/components/ds/theme-toggle";
 import { CancelRenewal } from "@/components/cancel-renewal";
 import { StreakCalendar } from "@/components/streak-calendar";
 import { SubjectIcon } from "@/components/subject-icon";
+import { InviteShare } from "@/components/invite-share";
+import { LinkCodeForm } from "@/components/link-code-form";
+import { inviteView, myParents } from "@/lib/parent";
+import { removeParent } from "@/app/actions/parent";
 
 export const metadata: Metadata = { title: "Profile" };
 
 const PLAN: Record<string, string> = { MONTHLY: "Monthly", TERMLY: "Per term", YEARLY: "Yearly", EXAM_PASS: "Exam season pass" };
 
-export default function AccountPage() {
+export default function AccountPage({ searchParams }: PageProps<"/account">) {
   return (
     <Suspense fallback={<SkeletonList rows={5} />}>
-      <Account />
+      <Account searchParams={searchParams} />
     </Suspense>
   );
 }
 
-async function Account() {
+async function Account({ searchParams }: { searchParams: PageProps<"/account">["searchParams"] }) {
   const user = await requireUser({ allowUnonboarded: true });
-  const [stats, cal, subjects] = await Promise.all([
+  const [stats, cal, subjects, family, sp] = await Promise.all([
     userStats(user.id),
     activeDays(user.id, 35),
     db.userSubject.findMany({ where: { userId: user.id }, include: { subject: true }, orderBy: { subject: { order: "asc" } } }),
+    myParents(user.id),
+    searchParams,
   ]);
+  const openInvite = family.invite ? await inviteView(family.invite) : null;
   const streak = displayStreak(user, cal.today);
   const badges = badgesFor(stats, { current: streak, longest: user.longestStreak });
   const earned = badges.filter((b) => b.earned).length;
@@ -126,6 +133,41 @@ async function Account() {
       </Card>
 
       </div>
+      {user.role === "STUDENT" ? (
+        <Card as="section" id="parents" aria-labelledby="parents-h" className="scroll-mt-20 space-y-4">
+          <div>
+            <h2 id="parents-h" className="text-lg font-extrabold">Parents and guardians</h2>
+            <p className="text-sm">A linked parent can see your practice, scores and topic progress, set a daily goal and pay for Premium. They can&apos;t see your password, phone number or email.</p>
+          </div>
+          {sp.linked === "1" ? <p role="status" className="rounded-[var(--r-md)] border-2 border-line bg-ok-soft px-3 py-2 text-sm font-bold">Linked! Your parent can now follow your progress.</p> : null}
+          {family.parents.length ? (
+            <ul className="divide-y-2 divide-dashed divide-rule">
+              {family.parents.map((p) => (
+                <li key={p.id} className="flex items-center justify-between gap-3 py-2">
+                  <span className="flex min-w-0 items-center gap-2">
+                    <Avatar name={p.name} size="sm" />
+                    <span className="truncate font-bold">{p.name}</span>
+                  </span>
+                  <form action={removeParent}>
+                    <input type="hidden" name="parentId" value={p.id} />
+                    <SubmitButton variant="ghost" size="sm">Remove</SubmitButton>
+                  </form>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
+            <div className="space-y-2">
+              <h3 className="font-extrabold">Invite a parent</h3>
+              <InviteShare from="STUDENT" firstName={user.name.split(" ")[0]} initial={openInvite} />
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-extrabold">Got a code from your parent?</h3>
+              <LinkCodeForm label="Parent's invite code" />
+            </div>
+          </div>
+        </Card>
+      ) : null}
       <Card as="section" aria-labelledby="settings-h" flat className="space-y-1">
         <h2 id="settings-h" className="mb-1 flex items-center gap-2 text-lg font-extrabold"><Settings aria-hidden className="size-5" /> Settings</h2>
         <div className="flex min-h-12 items-center justify-between border-b-2 border-dashed border-rule">

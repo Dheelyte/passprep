@@ -2,7 +2,7 @@ import { addDays } from "@/lib/time";
 import { cn } from "./ds/cn";
 
 /** 5-week grid (Mon–Sun) of practised days. Practised days show a filled square + tick for non-colour cue. */
-export function StreakCalendar({ from, today, active }: { from: Date; today: Date; active: Map<string, number> }) {
+export function StreakCalendar({ from, today, active, label = "Days you practised in the last five weeks" }: { from: Date; today: Date; active: Map<string, number>; label?: string }) {
   // align start to Monday
   const dow = (from.getUTCDay() + 6) % 7;
   const start = addDays(from, -dow);
@@ -13,7 +13,7 @@ export function StreakCalendar({ from, today, active }: { from: Date; today: Dat
       <div className="mb-1 grid grid-cols-7 gap-1.5 text-center text-[11px] font-bold text-ink-2" aria-hidden>
         {["M", "T", "W", "T", "F", "S", "S"].map((d, i) => <span key={i}>{d}</span>)}
       </div>
-      <ol className="grid grid-cols-7 gap-1.5" aria-label="Days you practised in the last five weeks">
+      <ol className="grid grid-cols-7 gap-1.5" aria-label={label}>
         {days.map((d) => {
           const key = d.toISOString().slice(0, 10);
           const n = active.get(key) ?? 0;

@@ -106,6 +106,7 @@ export async function submitAnswer(input: {
     return { status: "error", message: "This question is not part of your practice set." };
   if (!question || question.status !== "PUBLISHED" || !user)
     return { status: "error", message: "Question not available." };
+  if (user.role === "PARENT") return { status: "error", message: "Parent accounts can't answer questions." };
   if (!Number.isInteger(selectedIndex) || selectedIndex < 0 || selectedIndex >= question.options.length)
     return { status: "error", message: "Invalid option." };
 

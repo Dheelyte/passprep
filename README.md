@@ -112,6 +112,23 @@ How accounts match: a returning Google user is found by their Google id. Otherwi
 - Access unlocks immediately: the callback (`/api/paystack/verify`) verifies the payment with the Paystack API. The webhook repeats the same work, and both are safe to run together. A payment moves from pending to paid exactly once, the paid amount must cover the plan price, and webhook signatures are checked with HMAC-SHA512.
 - **Ask a parent**: students create a 14-day link (`/pay/<token>`) and share it on WhatsApp. The parent pays without an account.
 
+## Parent accounts
+
+- Parents and guardians sign up at `/signup/parent` (or from an invite link), with phone, email or Google. They have their own area at `/parent` and never see the student pages.
+- **Linking works both ways.** A student invites a parent (Profile → Parents and guardians), or a parent invites their child (`/parent`). Each invite is a `/join/<token>` link plus a 6-character code, works once and lasts 7 days. Nothing is shared until the other side accepts: a student must accept a parent's invite, by signing up from it or tapping Accept.
+- Limits: a parent can follow up to 10 students, and a student can have up to 4 parents. Code guessing is rate limited. Either side can remove the link at any time. All limits are in `src/lib/parent-codes.ts`.
+- **What parents see** (`/parent/children/<id>`):
+  - today against the daily goal, the streak, this week's questions, accuracy, points and rank
+  - a 5-week activity calendar
+  - strong and weak topics in each subject (plus most-missed topics when the child has Premium)
+  - recent practice sets and Premium status
+- **What parents can do:**
+  - set the child's daily goal (5–100; on the free plan it can't go above `FREE_DAILY_LIMIT`)
+  - send encouragement (up to 10 a day), which shows on the child's dashboard with a "Seen" tick
+  - pay for or renew Premium (the payment records who paid, in `paid_by_id`), and cancel automatic renewal
+  - stop following
+- Every parent read and action checks the parent–student link on the server (`childOf` / `linkedChild` in `src/lib/parent.ts`).
+
 ## Tests
 
 ```bash
@@ -124,7 +141,8 @@ npm run test:e2e            # Playwright browser journey (needs `npx playwright 
 ## Not built yet (from the plan's later phases)
 
 - Past questions and timed mock exams
-- Parent and school/teacher progress views
+- School/teacher progress views
+- Email/SMS summaries for parents (parents see everything in the app for now)
 - Email/SMS renewal reminders (the in-app banner exists)
 - In-app ratings
 - Shared rate limiting for more than one server instance (the current limiter is in memory)

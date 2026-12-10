@@ -62,7 +62,7 @@ await check("/progress/mathematics", { cookie: s, expect: ["Every topic", "See t
 await check("/premium", { cookie: s, expect: ["without limits", "Ask a parent to pay", "Per term", "Popular with parents"] });
 await check("/account", { cookie: s, expect: ["Tobi Adebayo", "+2348012345678", "Free plan", "Sticker collection", "Streak calendar"] });
 await check(`/pay/${link.token}`, { expect: ["Unlock Premium for Tobi A.", "Pay securely"] });
-await check("/pay/does-not-exist", { expect: [/don waka/] }); // streamed → 200 with not-found UI
+await check("/pay/does-not-exist", { expect: [/find this page/] }); // streamed → 200 with not-found UI
 await check("/admin", { cookie: s, status: 200, expect: [/NEXT_REDIRECT|\/dashboard/] }); // students bounced
 await check("/admin", { cookie: a, expect: ["Content overview", "Published", "Open admin menu"] });
 await check("/admin/import", { cookie: a, expect: ["Bulk import", "questions-template.csv"] });
@@ -82,6 +82,32 @@ const sig = createHmac("sha512", process.env.PAYSTACK_SECRET_KEY!).update(body).
 await check("/api/paystack/webhook", { method: "POST", body, headers: { "x-paystack-signature": sig }, expect: ['"ok":true'] });
 const v = await check("/api/paystack/verify?reference=pp_unknown_ref", { status: 307, expect: [] });
 console.log("  verify redirects to", v.res.headers.get("location"));
+
+// Parents: invite pages both ways, the parent dashboard, and role separation.
+const parent = await db.user.create({ data: { name: "Smoke Parent", phone: `+23481${Date.now() % 100_000_000}`.padEnd(14, "0"), role: "PARENT", onboarded: true } });
+const pc = await cookie(parent.id);
+const fromKid = await db.parentInvite.create({ data: { token: `smokeKid${Date.now()}xx`, code: "SMKAAA", fromRole: "STUDENT", studentId: tobi.id, expiresAt: new Date(Date.now() + 86_400_000) } });
+const fromParent = await db.parentInvite.create({ data: { token: `smokePar${Date.now()}xx`, code: "SMKBBB", fromRole: "PARENT", parentId: parent.id, expiresAt: new Date(Date.now() + 86_400_000) } });
+await check("/signup/parent", { expect: ["Follow your child", 'name="as" value="parent"', "Create parent account"] });
+await check(`/join/${fromKid.token}`, { expect: ["Tobi A. wants you to follow their progress", 'name="as" value="parent"', `name="invite" value="${fromKid.token}"`] });
+await check(`/join/${fromKid.token}`, { cookie: pc, expect: ["Follow Tobi A."] });
+await check(`/join/${fromKid.token}`, { cookie: s, expect: ["This invite is for a parent or guardian"] });
+await check(`/join/${fromParent.token}`, { cookie: s, expect: ["Smoke Parent wants to follow your practice", "What Smoke Parent will see", "Accept", "No thanks"] });
+await check(`/join/${fromParent.token}`, { expect: ["Create account and accept", `name="invite" value="${fromParent.token}"`] });
+await check("/join/doesNotExist0000000", { expect: [/find this page/] });
+await check("/parent", { status: 307, expect: [] }); // signed out → proxy redirect
+await check("/parent", { cookie: pc, expect: ["Hi Smoke", "Invite your child", "Have a code from your child?", "Waiting for your child to accept", "SMK-BBB"] });
+await check("/parent", { cookie: s, expect: [/NEXT_REDIRECT|\/dashboard/] }); // students bounced
+await check("/dashboard", { cookie: pc, expect: [/NEXT_REDIRECT|\/parent/] }); // parents bounced
+await check(`/parent/children/${tobi.id}`, { cookie: pc, expect: [/find this page/] }); // not linked yet
+const plink = await db.parentLink.create({ data: { parentId: parent.id, studentId: tobi.id } });
+await check("/parent", { cookie: pc, expect: ["Tobi Adebayo", "day streak"] });
+await check(`/parent/children/${tobi.id}`, { cookie: pc, expect: ["Tobi Adebayo", "This week", "Practice in the last five weeks", "Subjects", "Daily goal", "Send encouragement", "Premium for Tobi", "Stop following Tobi"] });
+await check("/parent/account", { cookie: pc, expect: ["Smoke Parent", "Parent / guardian account", "Log out"] });
+await check("/account", { cookie: s, expect: ["Parents and guardians", "Smoke Parent", "Invite a parent", "SMK-AAA"] });
+await db.parentLink.delete({ where: { id: plink.id } });
+await db.user.delete({ where: { id: parent.id } }); // cascades its invites
+await db.parentInvite.delete({ where: { id: fromKid.id } });
 
 await db.practiceSession.delete({ where: { id: session.id } });
 await db.payLink.delete({ where: { id: link.id } });

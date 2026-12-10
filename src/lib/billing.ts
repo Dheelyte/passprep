@@ -3,7 +3,10 @@ import { appUrl } from "./app-url";
 import { randomBytes } from "node:crypto";
 import type { BillingMode, PlanCode, Prisma } from "@prisma/client";
 import { db } from "./db";
-import { initializeTransaction, verifyTransaction, type PaystackTransaction } from "./paystack";
+import { disableSubscription, initializeTransaction, verifyTransaction, type PaystackTransaction } from "./paystack";
+import { z } from "zod";
+import { normalizeEmail } from "./identity";
+import { rateLimit } from "./rate-limit";
 import { track } from "./events";
 
 const DAY_MS = 86_400_000;
@@ -30,7 +33,11 @@ export async function startCheckout(opts: {
   mode: BillingMode;
   payerEmail: string;
   payLinkId?: string;
+  paidById?: string;
 }) {
+  // Premium is for students only (a parent's own account can't be upgraded by mistake).
+  const student = await db.user.findUnique({ where: { id: opts.userId }, select: { role: true } });
+  if (student?.role !== "STUDENT") throw new Error("checkout is only for student accounts");
   const price = await db.planPrice.findUnique({ where: { code: opts.plan } });
   if (!price || !price.isActive) throw new Error("Plan not available");
   const autoRenew = opts.mode === "AUTO_RENEW" && !!price.paystackPlan;
@@ -46,6 +53,7 @@ export async function startCheckout(opts: {
       amountKobo: price.amountKobo,
       payerEmail: opts.payerEmail,
       payLinkId: opts.payLinkId,
+      paidById: opts.paidById,
     },
   });
 
@@ -59,7 +67,7 @@ export async function startCheckout(opts: {
     channels: autoRenew ? ["card"] : ["card", "bank_transfer", "ussd", "bank"],
     metadata: { userId: opts.userId, plan: price.code, mode },
   });
-  track("checkout_started", opts.userId, { plan: price.code, mode, viaPayLink: !!opts.payLinkId });
+  track("checkout_started", opts.userId, { plan: price.code, mode, viaPayLink: !!opts.payLinkId, byParent: !!opts.paidById });
   return init.authorization_url;
 }
 
@@ -200,4 +208,51 @@ export async function createPayLink(studentId: string) {
   return db.payLink.create({
     data: { studentId, token: randomBytes(16).toString("base64url"), expiresAt: new Date(Date.now() + 14 * DAY_MS) },
   });
+}
+
+// ---- Checkout form (student, pay link, or parent account) ----
+
+const checkoutSchema = z.object({
+  plan: z.enum(["MONTHLY", "TERMLY", "YEARLY", "EXAM_PASS"], { message: "Choose a plan" }),
+  mode: z.enum(["AUTO_RENEW", "FIXED_PERIOD"]).default("FIXED_PERIOD"),
+  email: z.string().trim(),
+});
+
+/**
+ * Validates the plan form and starts a Paystack checkout for `userId` (always a student).
+ * Server-only: callers decide whose Premium it is from the session or a checked link, never from the form.
+ */
+export async function checkoutFromForm(
+  form: FormData,
+  ctx: { userId: string; rateKey: string; payLinkId?: string; paidById?: string },
+): Promise<{ error: string } | { url: string }> {
+  const parsed = checkoutSchema.safeParse({ plan: form.get("plan"), mode: form.get("mode") ?? undefined, email: form.get("email") ?? "" });
+  if (!parsed.success) return { error: parsed.error.issues[0].message };
+  const email = normalizeEmail(parsed.data.email);
+  if (!email) return { error: "Enter a valid email address for the payment receipt." };
+  if (!rateLimit(`checkout:${ctx.rateKey}`, 10, 10 * 60_000)) return { error: "Too many attempts. Please wait a few minutes." };
+  try {
+    const url = await startCheckout({ userId: ctx.userId, plan: parsed.data.plan, mode: parsed.data.mode, payerEmail: email, payLinkId: ctx.payLinkId, paidById: ctx.paidById });
+    return { url };
+  } catch (e) {
+    console.error("checkout failed", e);
+    return { error: "We couldn't reach the payment provider. Please try again." };
+  }
+}
+
+/** Stop a student's card subscription renewing. Premium stays until the paid period ends. */
+export async function cancelRenewal(userId: string, by: string): Promise<{ ok: boolean; message: string }> {
+  const sub = await db.subscription.findUnique({ where: { userId } });
+  if (!sub || sub.mode !== "AUTO_RENEW" || sub.status !== "ACTIVE") return { ok: false, message: "There's no automatic renewal to cancel." };
+  if (sub.paystackSubscriptionCode && sub.paystackEmailToken) {
+    try {
+      await disableSubscription(sub.paystackSubscriptionCode, sub.paystackEmailToken);
+    } catch (e) {
+      console.error("disable subscription failed", e);
+      return { ok: false, message: "We couldn't cancel right now. Please try again in a few minutes." };
+    }
+  }
+  await db.subscription.update({ where: { id: sub.id }, data: { status: "NON_RENEWING" } });
+  track("cancel", userId, { plan: sub.plan, by: by === userId ? "student" : "parent" });
+  return { ok: true, message: "Automatic renewal cancelled. Premium stays on until the end of the period already paid for." };
 }

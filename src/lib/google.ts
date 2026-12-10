@@ -26,10 +26,10 @@ export function redirectUri(origin: string) {
 const b64url = (bytes: Uint8Array) => Buffer.from(bytes).toString("base64url");
 const random = (n = 32) => b64url(crypto.getRandomValues(new Uint8Array(n)));
 
-export type OAuthState = { state: string; verifier: string; nonce: string; next?: string; source?: string };
+export type OAuthState = { state: string; verifier: string; nonce: string; next?: string; source?: string; as?: "parent"; invite?: string };
 
 /** Builds the Google consent URL plus the secrets to keep in a short-lived httpOnly cookie. */
-export async function startGoogleAuth(origin: string, opts: { next?: string; source?: string } = {}) {
+export async function startGoogleAuth(origin: string, opts: { next?: string; source?: string; as?: "parent"; invite?: string } = {}) {
   const st: OAuthState = { state: random(), verifier: random(48), nonce: random(), ...opts };
   const challenge = b64url(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(st.verifier))));
   const url = new URL(AUTH_URL);
@@ -99,7 +99,7 @@ export class GoogleSignInError extends Error {}
  * 2. an account with the same, Google-verified email → link it;
  * 3. otherwise → new student account (no password).
  */
-export async function signInWithGoogle(p: GoogleProfile, source?: string) {
+export async function signInWithGoogle(p: GoogleProfile, source?: string, as?: "parent") {
   const linked = await db.user.findUnique({ where: { googleId: p.sub } });
   if (linked) {
     track("login", linked.id, { method: "google" });
@@ -118,7 +118,9 @@ export async function signInWithGoogle(p: GoogleProfile, source?: string) {
   }
 
   const name = (p.name?.trim() || p.email.split("@")[0]).slice(0, 60);
-  const user = await db.user.create({ data: { email: p.email, googleId: p.sub, name, signupSource: source?.slice(0, 80) || null } });
-  track("signup", user.id, { method: "google", source: user.signupSource });
+  // New accounts only: an existing account keeps its role.
+  const role = as === "parent" ? { role: "PARENT" as const, onboarded: true } : {};
+  const user = await db.user.create({ data: { email: p.email, googleId: p.sub, name, signupSource: source?.slice(0, 80) || null, ...role } });
+  track("signup", user.id, { method: "google", source: user.signupSource, role: user.role });
   return { user, created: true };
 }

@@ -77,7 +77,8 @@ const faqs = [
   { q: "Will it use a lot of data?", a: "No app to download. It's a light website built for budget Android phones and slow networks. Videos only load when you tap play. Works on any phone with a browser." },
   { q: "Who writes the questions?", a: "Teachers write original questions in WAEC, NECO and JAMB style. A second teacher checks every question and its workings before it goes live, and you can report anything that looks off." },
   { q: "Which subjects are ready?", a: "Mathematics is ready now, and Physics is starting with its first topics. Chemistry, Biology and English are next." },
-  { q: "How do parents pay?", a: "Monthly, per term or yearly, by bank transfer, USSD or card through Paystack. You can send your parent a payment link on WhatsApp. Transfer plans never renew on their own." },
+  { q: "How do parents pay?", a: "Monthly, per term or yearly, by bank transfer, USSD or card through Paystack. You can send your parent a payment link on WhatsApp, or they can pay from their own free parent account. Transfer plans never renew on their own." },
+  { q: "Can parents see how their child is doing?", a: "Yes. A parent or guardian creates a free parent account and links it to their child with an invite code. Either can send the invite, and the child must accept. Parents see practice days, scores and topic progress, can set a daily goal and send encouragement. The child can remove a parent at any time." },
 ];
 
 
@@ -217,7 +218,8 @@ export default async function Home() {
               <p className="mt-4 font-semibold">Your child starts free. When they&apos;re ready for unlimited practice and every video solution, pick monthly, per term or yearly. Pay by transfer, USSD or card.</p>
               <ul className="mt-6 space-y-3 font-semibold">
                 {[
-                  "See their strong and weak topics at a glance",
+                  "A free parent account: see when they practise, their scores, and strong and weak topics",
+                  "Set a daily goal and send encouragement they see in the app",
                   "Pay by bank transfer, USSD or card, secured by Paystack",
                   "Your child can send you a payment link on WhatsApp. You don't need an account.",
                   "Transfer plans never renew on their own",
@@ -228,6 +230,7 @@ export default async function Home() {
                   </li>
                 ))}
               </ul>
+              <ButtonLink href="/signup/parent" variant="sun" className="mt-6" iconRight={<ArrowRight className="size-5" />}>Create a parent account</ButtonLink>
               <p className="mt-6 flex flex-wrap items-center gap-2 text-sm font-bold">
                 {[{ I: Landmark, t: "Transfer" }, { I: Smartphone, t: "USSD" }, { I: CreditCard, t: "Card" }].map(({ I, t }) => (
                   <span key={t} className="flex items-center gap-1.5 rounded-full border-2 border-line bg-card px-3 py-1 text-ink"><I aria-hidden className="size-4" /> {t}</span>

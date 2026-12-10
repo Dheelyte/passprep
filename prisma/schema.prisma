@@ -15,6 +15,7 @@ enum Role {
   STUDENT
   TEACHER
   ADMIN
+  PARENT
 }
 
 enum ClassLevel {
@@ -90,6 +91,7 @@ model User {
   longestStreak  Int         @default(0) @map("longest_streak")
   lastActiveDate DateTime?   @map("last_active_date") @db.Date
   totalPoints    Int         @default(0) @map("total_points")
+  dailyGoal      Int?        @map("daily_goal") // questions per day, set by a parent; null = app default
   signupSource   String?     @map("signup_source")
   createdAt      DateTime    @default(now()) @map("created_at")
   updatedAt      DateTime    @updatedAt @map("updated_at")
@@ -107,6 +109,13 @@ model User {
   reviewedQuestions Question[]        @relation("QuestionReviewer")
   importBatches     ImportBatch[]
   events            Event[]
+  childLinks        ParentLink[]      @relation("LinkParent")
+  parentLinks       ParentLink[]      @relation("LinkStudent")
+  invitesFromParent ParentInvite[]    @relation("InviteParent")
+  invitesFromChild  ParentInvite[]    @relation("InviteStudent")
+  messagesSent      ParentMessage[]   @relation("MessageParent")
+  messagesReceived  ParentMessage[]   @relation("MessageStudent")
+  paymentsMade      Payment[]         @relation("PaymentPayer")
 
   @@map("users")
 }
@@ -313,12 +322,14 @@ model Payment {
   channel    String?
   status     PaymentStatus @default(PENDING)
   payLinkId  String?       @map("pay_link_id")
+  paidById   String?       @map("paid_by_id") // parent account that paid for this student, if any
   paidAt     DateTime?     @map("paid_at")
   raw        Json?
   createdAt  DateTime      @default(now()) @map("created_at")
 
   user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
   payLink PayLink? @relation(fields: [payLinkId], references: [id], onDelete: SetNull)
+  paidBy  User?    @relation("PaymentPayer", fields: [paidById], references: [id], onDelete: SetNull)
 
   @@index([userId, createdAt])
   @@map("payments")
@@ -383,4 +394,59 @@ model Event {
   @@index([type, createdAt])
   @@index([userId, createdAt])
   @@map("events")
+}
+
+// ---------- Parents ----------
+
+/// A parent/guardian account following a student. Either side can delete it.
+model ParentLink {
+  id        String   @id @default(cuid())
+  parentId  String   @map("parent_id")
+  studentId String   @map("student_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  parent  User @relation("LinkParent", fields: [parentId], references: [id], onDelete: Cascade)
+  student User @relation("LinkStudent", fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@unique([parentId, studentId])
+  @@index([studentId])
+  @@map("parent_links")
+}
+
+/// Invite to link a parent and a student, sent by either side (exactly one of parentId/studentId is set).
+/// Nothing is shared until the other side redeems it.
+model ParentInvite {
+  id        String    @id @default(cuid())
+  token     String    @unique
+  code      String    @unique
+  fromRole  Role      @map("from_role")
+  parentId  String?   @map("parent_id")
+  studentId String?   @map("student_id")
+  expiresAt DateTime  @map("expires_at")
+  usedAt    DateTime? @map("used_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  parent  User? @relation("InviteParent", fields: [parentId], references: [id], onDelete: Cascade)
+  student User? @relation("InviteStudent", fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([parentId])
+  @@index([studentId])
+  @@map("parent_invites")
+}
+
+/// Short encouragement from a parent, shown on the student's dashboard.
+model ParentMessage {
+  id        String    @id @default(cuid())
+  parentId  String    @map("parent_id")
+  studentId String    @map("student_id")
+  body      String
+  readAt    DateTime? @map("read_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  parent  User @relation("MessageParent", fields: [parentId], references: [id], onDelete: Cascade)
+  student User @relation("MessageStudent", fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId, readAt])
+  @@index([parentId, studentId, createdAt])
+  @@map("parent_messages")
 }
