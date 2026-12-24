@@ -1,0 +1,186 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,Which of these sets is **not** well defined?,{months of the year with 31 days},{good footballers in Nigeria},{prime numbers less than 20},{states in Nigeria whose names begin with K},,B,"A set is **well defined** when everyone would agree on exactly which things belong to it.
+
+- Months with $31$ days: January, March, May, July, August, October, December. Everyone agrees.
+- Prime numbers less than $20$: $2, 3, 5, 7, 11, 13, 17, 19$. Everyone agrees.
+- States beginning with K: Kaduna, Kano, Katsina, Kebbi, Kogi, Kwara. Everyone agrees.
+- **Good footballers:** people will disagree about who is ""good"", so this set is not well defined.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,List the elements of $A =$ {prime numbers between 10 and 30}.,"$\lbrace 11, 13, 17, 19, 23 \rbrace$","$\lbrace 11, 13, 17, 19, 21, 23, 29 \rbrace$","$\lbrace 11, 13, 15, 17, 19, 21, 23, 25, 27, 29 \rbrace$","$\lbrace 11, 13, 17, 19, 23, 29 \rbrace$",,D,"A prime number has exactly two factors: $1$ and itself. Check the odd numbers from $11$ to $29$:
+
+- Prime: $11, 13, 17, 19, 23, 29$
+- Not prime: $15 = 3 \times 5$, $21 = 3 \times 7$, $25 = 5 \times 5$, $27 = 3 \times 9$
+
+$A = \lbrace 11, 13, 17, 19, 23, 29 \rbrace$
+
+Option $\lbrace 11, 13, 17, 19, 21, 23, 29 \rbrace$ includes $21$, which is $3 \times 7$. The longest option lists every odd number, but odd numbers such as $15$ are not prime.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"If $P =$ {whole numbers between 4 and 15}, find $n(P)$.",$10$,$11$,$12$,$9$,,A,"""Between $4$ and $15$"" does not include $4$ or $15$ themselves:
+
+$P = \lbrace 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 \rbrace$
+
+Counting the elements, $n(P) = 10$.
+
+Option $11$ subtracts, $15 - 4 = 11$, which counts one end. Option $12$ includes both $4$ and $15$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"If $L =$ {letters of the word OSOGBO}, find $n(L)$.",$6$,$5$,$4$,$3$,,C,"List each letter **once**; a repeated element is counted only once:
+
+$L = \lbrace o, s, g, b \rbrace$
+
+So $n(L) = 4$.
+
+Option $6$ counts every letter in the word, including the three O's.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"If $M =$ {multiples of 4 between 1 and 30}, which statement is true?",$14 \in M$,$20 \in M$,$30 \in M$,$8 \notin M$,,B,"$M = \lbrace 4, 8, 12, 16, 20, 24, 28 \rbrace$
+
+- $20 \in M$: $20 = 4 \times 5$, so $20$ **is** an element ✓
+- $14 \in M$ is false: $14 \div 4 = 3.5$
+- $30 \in M$ is false: $30 \div 4 = 7.5$
+- $8 \notin M$ is false: $8 = 4 \times 2$ is in $M$
+
+$\in$ means ""is an element of"" and $\notin$ means ""is not an element of"".",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,Which of these is an empty set?,$\lbrace 0 \rbrace$,{odd numbers between 6 and 8},{multiples of 7},{even numbers between 6 and 8},,D,"The only whole number between $6$ and $8$ is $7$, and $7$ is odd. So there is **no** even number between $6$ and $8$, and the set is empty: $\varnothing$.
+
+- $\lbrace 0 \rbrace$ is **not** empty. It has one element, the number $0$.
+- {odd numbers between 6 and 8} $= \lbrace 7 \rbrace$ has one element.
+- {multiples of 7} $= \lbrace 7, 14, 21, \ldots \rbrace$ is infinite.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"Write in symbols: ""7 is not an element of set E"".",$7 \notin E$,$7 \in E$,$7 \not\subset E$,$\lbrace 7 \rbrace \subset E$,,A,"- $\in$ means ""is an element of""
+- $\notin$ means ""is **not** an element of""
+
+So ""7 is not an element of E"" is $7 \notin E$.
+
+$\subset$ and $\not\subset$ compare a **set** with a set, not a single element with a set, so $7 \not\subset E$ is the wrong symbol here.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"If $A = \lbrace 2, 4, 6, 8, 10 \rbrace$ and $B = \lbrace 3, 6, 9 \rbrace$, find $A \cup B$.",$\lbrace 6 \rbrace$,"$\lbrace 2, 3, 4, 8, 9, 10 \rbrace$","$\lbrace 2, 3, 4, 6, 8, 9, 10 \rbrace$","$\lbrace 2, 4, 6, 8, 10 \rbrace$",,C,"The **union** $A \cup B$ contains every element that is in $A$, in $B$, or in both. Write each element once:
+
+$A \cup B = \lbrace 2, 3, 4, 6, 8, 9, 10 \rbrace$
+
+Option $\lbrace 6 \rbrace$ is the intersection $A \cap B$, the elements in **both** sets. Option $\lbrace 2, 3, 4, 8, 9, 10 \rbrace$ leaves out $6$ because it is in both sets, but elements in both sets belong to the union too.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,"If $P =$ {letters of the word LAGOS} and $Q =$ {letters of the word KANO}, find $P \cap Q$.","$\lbrace a, o \rbrace$","$\lbrace l, a, g, o, s, k, n \rbrace$",$\lbrace a \rbrace$,$\varnothing$,,A,"- $P = \lbrace l, a, g, o, s \rbrace$
+- $Q = \lbrace k, a, n, o \rbrace$
+
+The **intersection** $P \cap Q$ contains only the letters in **both** words:
+
+$P \cap Q = \lbrace a, o \rbrace$
+
+Option $\lbrace l, a, g, o, s, k, n \rbrace$ is the union $P \cup Q$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,Which of these sets is infinite?,{states in Nigeria},{factors of 360},{fractions between 0 and 1},{whole numbers less than 1000},,C,"An **infinite** set has a never-ending list of elements.
+
+Between $0$ and $1$ there are fractions such as $\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \ldots, \frac{1}{1000}, \ldots$, and the list never ends. So {fractions between 0 and 1} is infinite.
+
+The other sets are large but **finite**: Nigeria has $36$ states, $360$ has $24$ factors, and there are exactly $1000$ whole numbers less than $1000$ (from $0$ to $999$).",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"Which of these sets is equal to $\lbrace 1, 2, 3, 6 \rbrace$?",{first four counting numbers},{factors of 6},{even numbers less than 7},{multiples of 6 less than 10},,B,"Two sets are **equal** when they have exactly the same elements.
+
+- {factors of 6} $= \lbrace 1, 2, 3, 6 \rbrace$ ✓
+- {first four counting numbers} $= \lbrace 1, 2, 3, 4 \rbrace$: has $4$ instead of $6$
+- {even numbers less than 7} $= \lbrace 2, 4, 6 \rbrace$
+- {multiples of 6 less than 10} $= \lbrace 6 \rbrace$
+
+Having the same number of elements is not enough: $\lbrace 1, 2, 3, 4 \rbrace$ also has $4$ elements, but it is not equal to $\lbrace 1, 2, 3, 6 \rbrace$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,Which statement is true?,"$\lbrace 1, 2 \rbrace = \lbrace 0, 1, 2 \rbrace$",$\varnothing = \lbrace 0 \rbrace$,"$n(\lbrace 4, 4, 5 \rbrace) = 3$","$\lbrace 1, 2, 3 \rbrace = \lbrace 3, 2, 1, 1 \rbrace$",,D,"In a set, the **order** of the elements does not matter, and a repeated element is counted only **once**.
+
+- $\lbrace 3, 2, 1, 1 \rbrace$ has the elements $1, 2, 3$, so it equals $\lbrace 1, 2, 3 \rbrace$ ✓
+- $\lbrace 0, 1, 2 \rbrace$ has the extra element $0$, so it is not equal to $\lbrace 1, 2 \rbrace$.
+- $\varnothing$ has no elements, but $\lbrace 0 \rbrace$ has one element (the number $0$).
+- $\lbrace 4, 4, 5 \rbrace = \lbrace 4, 5 \rbrace$, so $n = 2$, not $3$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"How many subsets does $\lbrace p, q, r, s \rbrace$ have?",$16$,$8$,$15$,$4$,,A,"A set with $n$ elements has $2^n$ subsets, because each element is either in a subset or not ($2$ choices each).
+
+With $4$ elements: $2^4 = 16$ subsets. These include the empty set $\varnothing$ and the whole set $\lbrace p, q, r, s \rbrace$.
+
+Option $15$ is the number of **proper** subsets, which leaves out the whole set. Option $8$ is $2 \times 4$, not $2^4$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"Which of these is **not** a subset of $\lbrace 2, 4, 6, 8 \rbrace$?","$\lbrace 4, 8 \rbrace$",$\varnothing$,"$\lbrace 6, 10 \rbrace$","$\lbrace 2, 4, 6, 8 \rbrace$",,C,"$X$ is a subset of $Y$ when **every** element of $X$ is also in $Y$.
+
+- $\lbrace 6, 10 \rbrace$: $10$ is not in $\lbrace 2, 4, 6, 8 \rbrace$, so this is **not** a subset ✓
+- $\lbrace 4, 8 \rbrace$: both elements are in the set, so it is a subset.
+- $\varnothing$ is a subset of every set.
+- $\lbrace 2, 4, 6, 8 \rbrace$: every set is a subset of itself (but not a **proper** subset).",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"If $S = \lbrace 3, 5, 7 \rbrace$, which statement is correct?",$5 \subset S$,$\lbrace 5 \rbrace \subset S$,$\lbrace 5 \rbrace \in S$,$7 \notin S$,,B,"- $5$ is an **element** of $S$, so we write $5 \in S$.
+- $\lbrace 5 \rbrace$ is a **set** whose only element is in $S$, so it is a subset: $\lbrace 5 \rbrace \subset S$ ✓
+
+$5 \subset S$ is wrong because $5$ is a number, not a set. $\lbrace 5 \rbrace \in S$ is wrong because the elements of $S$ are the numbers $3, 5, 7$, not sets. $7 \notin S$ is false because $7$ is in $S$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,Which pair of sets is disjoint?,{even numbers} and {prime numbers},{multiples of 3} and {multiples of 5},{factors of 12} and {factors of 18},{odd numbers} and {multiples of 4},,D,"Two sets are **disjoint** when they have no elements in common, so their intersection is $\varnothing$.
+
+Every multiple of $4$ is even, so no multiple of $4$ can be odd: {odd numbers} $\cap$ {multiples of 4} $= \varnothing$ ✓
+
+The other pairs share elements:
+
+- $2$ is both even and prime.
+- $15, 30, 45, \ldots$ are multiples of both $3$ and $5$.
+- $1, 2, 3, 6$ are factors of both $12$ and $18$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"Given $U = \lbrace 1, 2, 3, \ldots, 12 \rbrace$, $A =$ {even numbers} and $B =$ {multiples of 3}, list $A \cap B$.","$\lbrace 6, 12 \rbrace$",$\lbrace 6 \rbrace$,"$\lbrace 2, 3, 4, 6, 8, 9, 10, 12 \rbrace$","$\lbrace 3, 6, 9, 12 \rbrace$",,A,"Both sets only use elements of the universal set $U$:
+
+- $A = \lbrace 2, 4, 6, 8, 10, 12 \rbrace$
+- $B = \lbrace 3, 6, 9, 12 \rbrace$
+
+The elements in **both** are $6$ and $12$:
+
+$A \cap B = \lbrace 6, 12 \rbrace$
+
+Option $\lbrace 6 \rbrace$ misses $12$, which is also even and a multiple of $3$. Option $\lbrace 2, 3, 4, 6, 8, 9, 10, 12 \rbrace$ is the union.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"If $A =$ {factors of 12} and $B =$ {factors of 18}, find $n(A \cup B)$.",$12$,$4$,$8$,$7$,,C,"- $A = \lbrace 1, 2, 3, 4, 6, 12 \rbrace$
+- $B = \lbrace 1, 2, 3, 6, 9, 18 \rbrace$
+
+$A \cup B = \lbrace 1, 2, 3, 4, 6, 9, 12, 18 \rbrace$, so $n(A \cup B) = 8$.
+
+Option $12$ adds $n(A) + n(B) = 6 + 6$, which counts the common elements $1, 2, 3, 6$ twice. Option $4$ is $n(A \cap B)$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"Given $U = \lbrace 1, 2, 3, \ldots, 15 \rbrace$, $E =$ {even numbers}, $T =$ {multiples of 3} and $G =$ {numbers greater than 7}. If $a \in E$, $a \in T$ and $a \in G$, find $a$.",$6$,$12$,$9$,$14$,,B,"$a$ must be in all three sets at once.
+
+- $E \cap T$: even multiples of $3$ in $U$ are $6$ and $12$.
+- Of these, only $12$ is greater than $7$.
+
+So $a = 12$.
+
+$6$ is not greater than $7$. $9$ is not even. $14$ is not a multiple of $3$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"If $X = \lbrace 1, 2, 3, 4, 5 \rbrace$, $Y = \lbrace 4, 5, 6, 7 \rbrace$ and $Z = \lbrace 1, 3, 5, 7, 9 \rbrace$, find $X \cap (Y \cup Z)$.","$\lbrace 1, 3, 4, 5, 7, 9 \rbrace$",$\lbrace 5 \rbrace$,"$\lbrace 1, 2, 3, 4, 5, 7 \rbrace$","$\lbrace 1, 3, 4, 5 \rbrace$",,D,"Work out the bracket first:
+
+$Y \cup Z = \lbrace 1, 3, 4, 5, 6, 7, 9 \rbrace$
+
+Then intersect with $X$, keeping only the elements also in $X = \lbrace 1, 2, 3, 4, 5 \rbrace$:
+
+$X \cap (Y \cup Z) = \lbrace 1, 3, 4, 5 \rbrace$
+
+Option $\lbrace 1, 3, 4, 5, 7, 9 \rbrace$ is $(X \cap Y) \cup Z$: it ignores the bracket. Option $\lbrace 5 \rbrace$ is $X \cap Y \cap Z$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"If $A = \lbrace 2, 3, 5 \rbrace$, $B = \lbrace 3, 4, 5, 6 \rbrace$ and $C = \lbrace 5, 6, 7 \rbrace$, find $(A \cup B) \cap C$.","$\lbrace 5, 6 \rbrace$","$\lbrace 2, 3, 5, 6 \rbrace$",$\lbrace 5 \rbrace$,"$\lbrace 2, 3, 4, 5, 6, 7 \rbrace$",,A,"Bracket first:
+
+$A \cup B = \lbrace 2, 3, 4, 5, 6 \rbrace$
+
+Now keep only the elements that are also in $C = \lbrace 5, 6, 7 \rbrace$:
+
+$(A \cup B) \cap C = \lbrace 5, 6 \rbrace$
+
+Option $\lbrace 2, 3, 5, 6 \rbrace$ is $A \cup (B \cap C)$: the brackets have moved, which changes the answer. Option $\lbrace 5 \rbrace$ is $A \cap B \cap C$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"Given $U = \lbrace 1, 2, 3, \ldots, 20 \rbrace$, $P =$ {prime numbers} and $Q =$ {odd numbers}, find $n(Q) - n(P \cap Q)$.",$2$,$7$,$3$,$10$,,C,"- $Q = \lbrace 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 \rbrace$, so $n(Q) = 10$.
+- $P \cap Q$ is the odd primes: $\lbrace 3, 5, 7, 11, 13, 17, 19 \rbrace$, so $n(P \cap Q) = 7$.
+
+$n(Q) - n(P \cap Q) = 10 - 7 = 3$
+
+These are the odd numbers that are not prime: $1, 9, 15$.
+
+Option $2$ counts $1$ as a prime number. It is not: a prime has exactly two factors, and $1$ has only one.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"If $M =$ {whole numbers $x$ such that $3 < 2x - 1 \le 15$}, find $n(M)$.",$7$,$6$,$5$,$8$,,B,"Solve each side for $x$:
+
+- $2x - 1 > 3$ gives $2x > 4$, so $x > 2$
+- $2x - 1 \le 15$ gives $2x \le 16$, so $x \le 8$
+
+So $M = \lbrace 3, 4, 5, 6, 7, 8 \rbrace$ and $n(M) = 6$.
+
+Option $7$ includes $x = 2$, but $2(2) - 1 = 3$, and $3 < 3$ is false. Option $5$ leaves out $x = 8$, but $2(8) - 1 = 15$ and $15 \le 15$ is true.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"How many subsets of $\lbrace a, b, c, d, e \rbrace$ contain the element $a$?",$32$,$31$,$5$,$16$,,D,"Every subset that contains $a$ is $a$ together with a subset of the other four elements $\lbrace b, c, d, e \rbrace$.
+
+$\lbrace b, c, d, e \rbrace$ has $2^4 = 16$ subsets, so there are $16$ subsets that contain $a$.
+
+(The set has $2^5 = 32$ subsets in all; half of them contain $a$ and half do not.)
+
+Option $32$ is the total number of subsets, and $31$ is the number of proper subsets.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,A set has $63$ proper subsets. How many elements does it have?,$6$,$5$,$7$,$8$,,A,"A set with $n$ elements has $2^n$ subsets. Every subset except the whole set is a **proper** subset, so there are $2^n - 1$ proper subsets.
+
+$2^n - 1 = 63$
+
+$2^n = 64 = 2^6$
+
+$n = 6$
+
+Option $5$ forgets the $-1$ and tries $2^n = 63$, then takes the nearest power below ($2^5 = 32$).",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,hard,"If $A \subset B$, $n(A) = 4$ and $n(B) = 9$, find $n(A \cup B)$ and $n(A \cap B)$.",$13$ and $4$,$9$ and $4$,$9$ and $0$,$13$ and $0$,,B,"$A \subset B$ means every element of $A$ is already in $B$.
+
+- **Union:** adding the elements of $A$ to $B$ brings nothing new, so $A \cup B = B$ and $n(A \cup B) = 9$.
+- **Intersection:** the elements in both sets are exactly the elements of $A$, so $A \cap B = A$ and $n(A \cap B) = 4$.
+
+**Example:** $A = \lbrace 1, 2, 3, 4 \rbrace$ and $B = \lbrace 1, 2, \ldots, 9 \rbrace$.
+
+Option $13$ adds $4 + 9$, which counts the $4$ shared elements twice.",,no

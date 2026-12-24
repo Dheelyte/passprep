@@ -1,0 +1,204 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,Express the ratio 45 cm to 1.2 m in its simplest form.,$3 : 8$,$8 : 3$,$75 : 2$,$3 : 5$,,A,"Both quantities must be in the **same unit** first: $1.2$ m $= 120$ cm.
+
+$45 : 120 = \dfrac{45}{15} : \dfrac{120}{15} = 3 : 8$
+
+Option $8 : 3$ is in the wrong order; 45 cm comes first in the question. Option $75 : 2$ compares $45$ with $1.2$ without changing the units. Option $3 : 5$ compares $45$ cm with the remaining $75$ cm, not with the whole $120$ cm.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"If $18 : x = 3 : 7$, find $x$.",$22$,$42$,$126$,$6$,,B,"Write the ratios as fractions:
+
+$\dfrac{18}{x} = \dfrac{3}{7}$
+
+$3x = 18 \times 7 = 126$, so $x = 42$
+
+**Check:** $18 : 42 = 3 : 7$ (divide both by $6$) ✓
+
+Option $22$ adds $4$ because $7$ is $4$ more than $3$; ratios are about multiplying, not adding. Option $126$ forgets to divide by $3$. Option $6$ is the multiplier $18 \div 3$, not $x$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"₦4,500 is shared between two sisters in the ratio $4 : 5$. How much is the larger share?","₦2,000",₦900,"₦2,500",₦500,,C,"$4 + 5 = 9$ equal parts.
+
+One part $=$ ₦4,500 $\div\ 9 =$ ₦500
+
+Larger share $= 5$ parts $=$ ₦2,500
+
+**Check:** ₦2,000 $+$ ₦2,500 $=$ ₦4,500 ✓
+
+Option ₦2,000 is the smaller share. Option ₦900 divides by $5$ instead of by the total number of parts. Option ₦500 is only one part.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"A painter is paid ₦8,400 for 6 hours of work. At the same rate, how much is the painter paid for 10 hours?","₦5,040","₦84,000","₦1,400","₦14,000",,D,"Find the rate for **one** hour first:
+
+₦8,400 $\div\ 6 =$ ₦1,400 per hour
+
+For $10$ hours: $10 \times$ ₦1,400 $=$ ₦14,000
+
+Option ₦5,040 multiplies by $\frac{6}{10}$ instead of $\frac{10}{6}$; more hours should give more pay. Option ₦84,000 multiplies the 6-hour pay by $10$. Option ₦1,400 is the pay for one hour.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,A generator uses 15 litres of petrol in 6 hours. How many litres will it use in 10 hours at the same rate?,$25$ litres,$9$ litres,$19$ litres,$2.5$ litres,,A,"In $1$ hour it uses $15 \div 6 = 2.5$ litres.
+
+In $10$ hours it uses $10 \times 2.5 = 25$ litres.
+
+Option $9$ litres uses $\frac{6}{10}$ instead of $\frac{10}{6}$. Option $19$ litres adds $4$ because the time is $4$ hours longer. Option $2.5$ litres is the amount for one hour only.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"A town has 54,000 people and an area of 45 km². What is its population density?","12,000 people per km²","1,200 people per km²","2,430,000 people per km²",120 people per km²,,B,"Population density is the number of people **per** square kilometre, so divide people by area:
+
+$\dfrac{54\,000}{45} = 1\,200$ people per km²
+
+**Check:** $1\,200 \times 45 = 54\,000$ ✓
+
+Option 12,000 has the decimal point one place out; it would need an area of $4.5$ km². Option 2,430,000 multiplies instead of dividing. Option 120 would need an area of $450$ km².",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"A trader increases the price of a chair in the ratio $5 : 4$. The old price was ₦6,400. What is the new price?","₦5,120","₦32,000","₦8,000","₦1,600",,C,"Increasing in the ratio $5 : 4$ means new price $:$ old price $= 5 : 4$.
+
+New price $= \dfrac{5}{4} \times$ ₦6,400 $= 5 \times$ ₦1,600 $=$ ₦8,000
+
+Option ₦5,120 multiplies by $\frac{4}{5}$, which is a **decrease**. Option ₦32,000 multiplies by $5$ and forgets to divide by $4$. Option ₦1,600 is only the amount of the increase.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"The scale of a map is $1 : 50\,000$. Two villages are 6 cm apart on the map. How far apart are they on the ground?",$30$ km,$0.3$ km,$300$ km,$3$ km,,D,"$1$ cm on the map is $50\,000$ cm on the ground, so $6$ cm is
+
+$6 \times 50\,000 = 300\,000$ cm
+
+$1$ km $= 1\,000$ m $= 100\,000$ cm, so the distance is $\dfrac{300\,000}{100\,000} = 3$ km
+
+The other options change cm to km wrongly. Option $30$ km divides by $10\,000$. Option $0.3$ km divides by $1\,000\,000$. Option $300$ km divides by $1\,000$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,Which of these ratios is the greatest?,$5 : 8$,$7 : 12$,$3 : 5$,$11 : 20$,,A,"Write each ratio as a fraction, then as a decimal (this is the form $n : 1$):
+
+- $5 : 8 = \frac{5}{8} = 0.625$
+- $7 : 12 = \frac{7}{12} \approx 0.583$
+- $3 : 5 = \frac{3}{5} = 0.6$
+- $11 : 20 = \frac{11}{20} = 0.55$
+
+The greatest is $5 : 8$.
+
+Option $11 : 20$ has the biggest numbers but is actually the smallest ratio. Option $7 : 12$ and option $3 : 5$ are both less than $0.625$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"On a plan, 4 cm represents 3 km. Write the scale in the form $1 : n$.",$1 : 750$,"$1 : 75\,000$","$1 : 300\,000$","$1 : 7\,500$",,B,"Put both lengths in cm: $3$ km $= 3 \times 100\,000 = 300\,000$ cm.
+
+$4 : 300\,000 = 1 : \dfrac{300\,000}{4} = 1 : 75\,000$
+
+Option $1 : 300\,000$ forgets to divide by $4$. Option $1 : 750$ takes $1$ km as $1\,000$ cm (it is $1\,000$ **metres**). Option $1 : 7\,500$ takes $1$ km as $10\,000$ cm.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,Express $\frac{2}{3} : \frac{5}{6} : \frac{1}{2}$ as a ratio of whole numbers in its simplest form.,$2 : 5 : 1$,$3 : 6 : 2$,$4 : 5 : 3$,$3 : 5 : 4$,,C,"Multiply every fraction by the LCM of the denominators. The LCM of $3$, $6$ and $2$ is $6$:
+
+$\dfrac{2}{3} \times 6 = 4, \quad \dfrac{5}{6} \times 6 = 5, \quad \dfrac{1}{2} \times 6 = 3$
+
+The ratio is $4 : 5 : 3$.
+
+Option $2 : 5 : 1$ uses the numerators only. Option $3 : 6 : 2$ uses the denominators only. Option $3 : 5 : 4$ has the parts in reverse order.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"If $a : b = 2 : 3$ and $b : c = 4 : 5$, find $a : c$.",$2 : 5$,$5 : 6$,$15 : 8$,$8 : 15$,,D,"Make $b$ the same in both ratios. The LCM of $3$ and $4$ is $12$:
+
+- $a : b = 2 : 3 = 8 : 12$
+- $b : c = 4 : 5 = 12 : 15$
+
+So $a : b : c = 8 : 12 : 15$ and $a : c = 8 : 15$.
+
+**Check:** $\dfrac{a}{c} = \dfrac{a}{b} \times \dfrac{b}{c} = \dfrac{2}{3} \times \dfrac{4}{5} = \dfrac{8}{15}$ ✓
+
+Option $2 : 5$ takes the first and last numbers, but $b$ is $3$ in one ratio and $4$ in the other. Option $5 : 6$ divides the fractions instead of multiplying: $\frac{2}{3} \div \frac{4}{5}$. Option $15 : 8$ is $c : a$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"8 workers can build a wall in 15 days. Working at the same rate, how many days will 12 workers take?",$10$ days,$22.5$ days,$11$ days,$120$ days,,A,"More workers take **less** time, so this is inverse proportion. The total work stays the same:
+
+$8 \times 15 = 120$ worker-days
+
+$12$ workers take $120 \div 12 = 10$ days.
+
+Option $22.5$ days treats it as direct proportion, $15 \times \frac{12}{8}$; more workers should not take longer. Option $11$ days takes off $4$ days for the $4$ extra workers. Option $120$ days is the time for one worker.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,A bus travels 54 km in 40 minutes. What is its average speed in km/h?,$36$ km/h,$81$ km/h,$135$ km/h,$94$ km/h,,B,"In $1$ minute the bus goes $\dfrac{54}{40}$ km, so in $60$ minutes it goes
+
+$\dfrac{54}{40} \times 60 = 81$ km
+
+Its speed is $81$ km/h.
+
+**Check:** $40$ minutes is $\frac{2}{3}$ of an hour, and $\frac{2}{3} \times 81 = 54$ ✓
+
+Option $36$ km/h multiplies by $\frac{40}{60}$ instead of dividing. Option $135$ km/h writes $40$ minutes as $0.4$ hours; it is $\frac{2}{3}$ of an hour. Option $94$ km/h adds the two numbers.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"₦72,000 is shared among Ada, Bisi and Chika in the ratio $2 : 3 : 4$. How much more does Chika get than Ada?","₦8,000","₦32,000","₦16,000","₦48,000",,C,"$2 + 3 + 4 = 9$ parts, so one part $=$ ₦72,000 $\div\ 9 =$ ₦8,000.
+
+Chika has $4 - 2 = 2$ parts more than Ada:
+
+$2 \times$ ₦8,000 $=$ ₦16,000
+
+**Check:** Chika gets ₦32,000 and Ada gets ₦16,000; the difference is ₦16,000 ✓
+
+Option ₦8,000 is one part. Option ₦32,000 is all of Chika's share. Option ₦48,000 adds Ada's and Chika's shares instead of subtracting.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,An alloy is made of copper and zinc in the ratio $7 : 3$ by mass. A piece of the alloy contains 84 g of copper. What is the mass of the whole piece?,$36$ g,$196$ g,$58.8$ g,$120$ g,,D,"Copper is $7$ parts out of $7 + 3 = 10$.
+
+$7$ parts $= 84$ g, so $1$ part $= 12$ g and $10$ parts $= 120$ g.
+
+**Check:** the zinc is $36$ g, and $84 : 36 = 7 : 3$ ✓
+
+Option $36$ g is the zinc only. Option $196$ g is $84 \times \frac{7}{3}$, which treats $84$ g as the zinc and finds the copper. Option $58.8$ g is $\frac{7}{10}$ of $84$, which treats $84$ g as the whole piece.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"In a sale, prices are reduced in the ratio $7 : 10$. A bag now costs ₦4,900. What was its price before the sale?","₦7,000","₦3,430","₦2,100","₦8,330",,A,"New price $:$ old price $= 7 : 10$, so ₦4,900 is $7$ parts.
+
+One part $=$ ₦4,900 $\div\ 7 =$ ₦700
+
+Old price $= 10$ parts $=$ ₦7,000
+
+Option ₦3,430 reduces ₦4,900 again; the old price must be **more** than the sale price. Option ₦2,100 is the amount taken off. Option ₦8,330 adds $\frac{7}{10}$ of ₦4,900 to it.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"In a town of 45,000 people, 936 babies were born in one year. Find the birth rate per 1,000 people.",$2.08$,$20.8$,$0.0208$,$208$,,B,"$45\,000$ people is $45$ groups of $1\,000$:
+
+$\dfrac{936}{45} = 20.8$ births per $1\,000$ people
+
+This is the same as $\dfrac{936}{45\,000} \times 1\,000$.
+
+Option $0.0208$ is the rate per **person**. Option $2.08$ is the rate per $100$ people. Option $208$ is the rate per $10\,000$ people.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,An athlete runs 100 m in 16 seconds. What is this speed in km/h?,$6.25$ km/h,$375$ km/h,$22.5$ km/h,"$22\,500$ km/h",,C,"Speed $= \dfrac{100}{16} = 6.25$ m/s
+
+There are $3\,600$ seconds in an hour, so in one hour the athlete would run
+
+$6.25 \times 3\,600 = 22\,500$ m $= 22.5$ km
+
+The speed is $22.5$ km/h.
+
+Option $6.25$ is the speed in m/s. Option $375$ is the speed in metres per **minute**. Option $22\,500$ is in metres per hour; it still has to be divided by $1\,000$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"X, Y and Z share ₦87,000. For every ₦2 that X gets, Y gets ₦5. For every ₦2 that Y gets, Z gets ₦3. How much does Y get?","₦12,000","₦45,000","₦43,500","₦30,000",,D,"$X : Y = 2 : 5$ and $Y : Z = 2 : 3$. Make Y the same in both; the LCM of $5$ and $2$ is $10$:
+
+- $X : Y = 4 : 10$
+- $Y : Z = 10 : 15$
+
+So $X : Y : Z = 4 : 10 : 15$, which is $29$ parts.
+
+One part $=$ ₦87,000 $\div\ 29 =$ ₦3,000, so Y gets $10 \times$ ₦3,000 $=$ ₦30,000.
+
+**Check:** ₦12,000 $+$ ₦30,000 $+$ ₦45,000 $=$ ₦87,000 ✓
+
+Option ₦12,000 is X's share and option ₦45,000 is Z's share. Option ₦43,500 uses the ratio $2 : 5 : 3$, but Y is $5$ parts in one ratio and $2$ parts in the other.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"Amina starts a business with ₦300,000. Six months later, Bola joins with ₦400,000. At the end of the first year the profit is ₦210,000, shared according to the money invested and the time it was invested. How much does Amina get?","₦126,000","₦90,000","₦84,000","₦140,000",,A,"Multiply each amount by the number of months it was invested (""naira-months""):
+
+- Amina: ₦300,000 for $12$ months gives $300\,000 \times 12 = 3\,600\,000$
+- Bola: ₦400,000 for $6$ months gives $400\,000 \times 6 = 2\,400\,000$
+
+Ratio $= 36 : 24 = 3 : 2$
+
+Amina gets $\dfrac{3}{5} \times$ ₦210,000 $=$ ₦126,000
+
+Option ₦90,000 ignores the time and shares in the ratio $3 : 4$. Option ₦84,000 is Bola's share. Option ₦140,000 ignores the amounts and shares by time only, $12 : 6$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"6 men can clear a field in 10 days. After 4 days, 3 more men join them. If all the men work at the same rate, how many **more** days will it take to finish?",$6$ days,$4$ days,$8$ days,$\frac{20}{3}$ days,,B,"The whole job is $6 \times 10 = 60$ man-days.
+
+In the first $4$ days, $6 \times 4 = 24$ man-days are done, so $60 - 24 = 36$ are left.
+
+Now there are $6 + 3 = 9$ men: $36 \div 9 = 4$ more days.
+
+Option $6$ days is the time left if nobody joins. Option $8$ days is the total time, including the first $4$ days. Option $\frac{20}{3}$ days is $60 \div 9$, the time for $9$ men to do the **whole** job.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"A driver goes from Town P to Town Q, 120 km away, at 60 km/h. She returns by the same road at 40 km/h. Find her average speed for the whole journey.",$50$ km/h,$100$ km/h,$48$ km/h,$24$ km/h,,C,"Average speed $= \dfrac{\text{total distance}}{\text{total time}}$
+
+- Going: $120 \div 60 = 2$ hours
+- Returning: $120 \div 40 = 3$ hours
+
+Average speed $= \dfrac{120 + 120}{2 + 3} = \dfrac{240}{5} = 48$ km/h
+
+Option $50$ km/h is the mean of $60$ and $40$. That is wrong because she spends more time at the slower speed. Option $100$ km/h adds the speeds. Option $24$ km/h uses the distance one way only, $120 \div 5$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"X and Y invest ₦200,000 and ₦300,000 in a business. X, the manager, first takes $10\%$ of the profit. The rest is shared in the ratio of their investments. If the profit is ₦250,000, how much does X get altogether?","₦90,000","₦100,000","₦125,000","₦115,000",,D,"**As manager:** $10\%$ of ₦250,000 $=$ ₦25,000
+
+**The rest:** ₦250,000 $-$ ₦25,000 $=$ ₦225,000, shared in the ratio $200\,000 : 300\,000 = 2 : 3$
+
+X's part of the rest $= \dfrac{2}{5} \times$ ₦225,000 $=$ ₦90,000
+
+**Altogether:** ₦25,000 $+$ ₦90,000 $=$ ₦115,000
+
+Option ₦90,000 leaves out the manager's $10\%$. Option ₦100,000 shares the whole profit in the ratio $2 : 3$ and ignores the $10\%$. Option ₦125,000 shares the whole profit and then adds ₦25,000, so the ₦25,000 is counted twice.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"In a class, the ratio of boys to girls is $5 : 3$. When 6 more girls join, the ratio becomes $5 : 4$. How many boys are in the class?",$30$,$18$,$24$,$48$,,A,"The number of boys does not change, and it is $5$ parts in both ratios. So the parts are the same size, and the girls go from $3$ parts to $4$ parts.
+
+$1$ part $= 6$ girls, so the number of boys is $5 \times 6 = 30$.
+
+**Check:** before, $30 : 18 = 5 : 3$; after, $30 : 24 = 5 : 4$ ✓
+
+Option $18$ is the number of girls before, and option $24$ is the number of girls after. Option $48$ is the size of the whole class before the $6$ girls joined.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"A map has a scale of $1 : 20\,000$. A farm covers 15 cm² on the map. What is the area of the farm on the ground?",$3$ km²,$0.6$ km²,$0.04$ km²,$75$ km²,,B,"$1$ cm on the map $= 20\,000$ cm $= 0.2$ km on the ground.
+
+For **area**, square the length scale:
+
+$1$ cm² $= 0.2 \times 0.2 = 0.04$ km²
+
+$15$ cm² $= 15 \times 0.04 = 0.6$ km²
+
+Option $3$ km² multiplies by $0.2$, which is the scale for lengths, not areas. Option $0.04$ km² is the area shown by $1$ cm² only. Option $75$ km² divides $15$ by $0.2$.",,no

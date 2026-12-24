@@ -1,0 +1,208 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Number and Numeration,Indices,easy,Simplify $a^4 \times a^7 \div a^3$.,$a^{14}$,$a^{8}$,$a^{25}$,$a^{6}$,,B,"When multiplying, **add** the indices. When dividing, **subtract** them.
+
+$a^4 \times a^7 \div a^3 = a^{4 + 7 - 3} = a^{8}$
+
+Option $a^{25}$ comes from multiplying $4 \times 7$ before subtracting $3$.",,no
+Mathematics,Number and Numeration,Indices,easy,Evaluate $7^0 + 7^{-1}$.,$\frac{1}{7}$,$0$,$\frac{8}{7}$,$-6$,,C,"- Any non-zero number to the power $0$ is $1$: $7^0 = 1$
+- A negative index means a reciprocal: $7^{-1} = \frac{1}{7}$
+
+$7^0 + 7^{-1} = 1 + \frac{1}{7} = \frac{8}{7}$
+
+Option $\frac{1}{7}$ treats $7^0$ as $0$.",,no
+Mathematics,Number and Numeration,Indices,easy,Evaluate $2^{-5}$.,$\frac{1}{32}$,$-32$,$-10$,$\frac{1}{10}$,,A,"A negative index means ""one over"" the positive power:
+
+$2^{-5} = \frac{1}{2^5} = \frac{1}{2 \times 2 \times 2 \times 2 \times 2} = \frac{1}{32}$
+
+A negative index does **not** make the answer negative, so $-32$ is wrong. And $2^5$ means $2$ multiplied by itself $5$ times, not $2 \times 5$.",,no
+Mathematics,Number and Numeration,Indices,easy,Simplify $(2p^3)^4$.,$8p^{12}$,$2p^{12}$,$16p^{7}$,$16p^{12}$,,D,"The power outside the bracket applies to **everything** inside:
+
+$(2p^3)^4 = 2^4 \times (p^3)^4 = 16 \times p^{3 \times 4} = 16p^{12}$
+
+Option $2p^{12}$ forgets to raise the $2$ to the power $4$, and $16p^{7}$ adds the indices instead of multiplying them.",,no
+Mathematics,Number and Numeration,Indices,easy,Express $0.00052$ in standard form.,$5.2 \times 10^{-3}$,$52 \times 10^{-5}$,$5.2 \times 10^{-4}$,$5.2 \times 10^{4}$,,C,"Standard form is $A \times 10^n$ where $1 \le A < 10$.
+
+Move the decimal point to get $A = 5.2$: it moves **4** places to the right.
+
+$0.00052 = 5.2 \times 0.0001 = 5.2 \times 10^{-4}$
+
+$52 \times 10^{-5}$ has the right value, but $52$ is not between $1$ and $10$, so it is not standard form.",,no
+Mathematics,Number and Numeration,Indices,easy,"Express $3\,080\,000$ in standard form.",$3.08 \times 10^{6}$,$3.08 \times 10^{5}$,$30.8 \times 10^{5}$,$3.8 \times 10^{6}$,,A,"Put the decimal point after the first digit to get $A = 3.08$, then count how many places it moved: **6**.
+
+$3\,080\,000 = 3.08 \times 1\,000\,000 = 3.08 \times 10^{6}$
+
+The zero between $3$ and $8$ must stay, so $3.8 \times 10^6$ is wrong.",,no
+Mathematics,Number and Numeration,Indices,medium,Evaluate $64^{\frac{2}{3}}$.,$4$,$32$,$16$,$4096$,,C,"$x^{\frac{a}{b}} = (\sqrt[b]{x})^a$: take the root first, then the power.
+
+$64^{\frac{2}{3}} = \left(\sqrt[3]{64}\right)^2 = 4^2 = 16$
+
+**Check:** $16^3 = 4096 = 64^2$ ✓
+
+Option $4$ stops after the cube root, and $4096$ squares without taking the root.",,no
+Mathematics,Number and Numeration,Indices,medium,Evaluate $\left(\frac{27}{8}\right)^{-\frac{1}{3}}$.,$\frac{3}{2}$,$\frac{2}{3}$,$-\frac{3}{2}$,$\frac{8}{27}$,,B,"**Step 1:** The negative index turns the fraction upside down.
+
+$\left(\frac{27}{8}\right)^{-\frac{1}{3}} = \left(\frac{8}{27}\right)^{\frac{1}{3}}$
+
+**Step 2:** The index $\frac{1}{3}$ means cube root.
+
+$\sqrt[3]{\frac{8}{27}} = \frac{\sqrt[3]{8}}{\sqrt[3]{27}} = \frac{2}{3}$
+
+Option $\frac{3}{2}$ forgets the negative sign in the index.",,no
+Mathematics,Number and Numeration,Indices,medium,Simplify $\dfrac{12x^5y^{-2}}{4x^{-1}y^{3}}$.,$3x^4y$,$\frac{3x^4}{y^5}$,$8x^6y^5$,$\frac{3x^6}{y^5}$,,D,"Deal with the numbers, then each letter separately:
+
+- Numbers: $12 \div 4 = 3$
+- $x$: $x^{5 - (-1)} = x^{6}$
+- $y$: $y^{-2 - 3} = y^{-5} = \frac{1}{y^5}$
+
+$\dfrac{12x^5y^{-2}}{4x^{-1}y^{3}} = 3x^6y^{-5} = \frac{3x^6}{y^5}$
+
+Option $\frac{3x^4}{y^5}$ comes from $5 - 1$ instead of $5 - (-1)$.",,no
+Mathematics,Number and Numeration,Indices,medium,Solve $9^x = 243$.,$\frac{5}{2}$,$27$,$\frac{2}{5}$,$3$,,A,"Write both sides as powers of the same number, $3$:
+
+- $9 = 3^2$, so $9^x = (3^2)^x = 3^{2x}$
+- $243 = 3^5$
+
+$3^{2x} = 3^5$
+
+Equate the indices: $2x = 5$, so $x = \frac{5}{2}$
+
+**Check:** $9^{\frac{5}{2}} = (\sqrt{9})^5 = 3^5 = 243$ ✓",,no
+Mathematics,Number and Numeration,Indices,medium,Solve $x^{-\frac{1}{3}} = \frac{1}{2}$.,$6$,$\frac{1}{8}$,$-8$,$8$,,D,"**Step 1:** Remove the negative index by taking reciprocals of both sides.
+
+$x^{\frac{1}{3}} = 2$, which means $\sqrt[3]{x} = 2$
+
+**Step 2:** Cube both sides.
+
+$x = 2^3 = 8$
+
+**Check:** $8^{-\frac{1}{3}} = \frac{1}{\sqrt[3]{8}} = \frac{1}{2}$ ✓",,no
+Mathematics,Number and Numeration,Indices,medium,"Evaluate $(3.2 \times 10^{5}) \times (4 \times 10^{-2})$, giving your answer in standard form.",$1.28 \times 10^{4}$,$12.8 \times 10^{3}$,$1.28 \times 10^{3}$,$1.28 \times 10^{-10}$,,A,"Multiply the numbers and add the powers of $10$:
+
+$3.2 \times 4 = 12.8$ and $10^{5} \times 10^{-2} = 10^{5 + (-2)} = 10^{3}$
+
+So the product is $12.8 \times 10^{3}$. This is **not** yet standard form, because $12.8$ is bigger than $10$:
+
+$12.8 \times 10^{3} = 1.28 \times 10^{1} \times 10^{3} = 1.28 \times 10^{4}$
+
+**Check:** $320\,000 \times 0.04 = 12\,800$ ✓",,no
+Mathematics,Number and Numeration,Indices,hard,Simplify $\dfrac{3^{n+2} - 3^{n}}{8 \times 3^{n}}$.,$3^{2}$,$3^{n}$,$1$,$\frac{1}{8}$,,C,"**Step 1:** Write $3^{n+2}$ as $3^n \times 3^2 = 9 \times 3^n$.
+
+**Step 2:** Take out the common factor $3^n$ in the numerator.
+
+$3^{n+2} - 3^{n} = 9 \times 3^n - 3^n = 3^n(9 - 1) = 8 \times 3^n$
+
+**Step 3:** Divide.
+
+$\dfrac{8 \times 3^{n}}{8 \times 3^{n}} = 1$
+
+**Check with $n = 1$:** $\dfrac{27 - 3}{8 \times 3} = \dfrac{24}{24} = 1$ ✓",,no
+Mathematics,Number and Numeration,Indices,hard,Solve $25^{x} \times 5^{x-1} = 125$.,$\frac{4}{3}$,$1$,$\frac{2}{3}$,$2$,,A,"Write everything as a power of $5$:
+
+- $25^x = (5^2)^x = 5^{2x}$
+- $125 = 5^3$
+
+$5^{2x} \times 5^{x - 1} = 5^{3}$
+
+Add the indices on the left: $5^{2x + x - 1} = 5^{3x - 1}$
+
+Equate the indices: $3x - 1 = 3$, so $3x = 4$ and $x = \frac{4}{3}$
+
+**Check:** $3 \times \frac{4}{3} - 1 = 3$ ✓",,no
+Mathematics,Number and Numeration,Indices,hard,Evaluate $\left(\frac{1}{32}\right)^{-\frac{3}{5}}$.,$\frac{1}{8}$,$8$,$-\frac{1}{8}$,$\frac{96}{5}$,,B,"**Step 1:** The negative index turns the fraction upside down.
+
+$\left(\frac{1}{32}\right)^{-\frac{3}{5}} = 32^{\frac{3}{5}}$
+
+**Step 2:** Take the fifth root, then cube.
+
+$32^{\frac{3}{5}} = \left(\sqrt[5]{32}\right)^3 = 2^3 = 8$
+
+**Check:** $2^5 = 32$, so $\sqrt[5]{32} = 2$ ✓
+
+Option $\frac{1}{8}$ forgets to turn the fraction upside down.",,no
+Mathematics,Number and Numeration,Indices,hard,"Evaluate $\dfrac{0.0036 \times 450}{0.09 \times 2\,000}$, giving your answer in standard form.",$9 \times 10^{-2}$,$9 \times 10^{-4}$,$9 \times 10^{3}$,$9 \times 10^{-3}$,,D,"Write each number in standard form:
+
+$\dfrac{(3.6 \times 10^{-3}) \times (4.5 \times 10^{2})}{(9 \times 10^{-2}) \times (2 \times 10^{3})}$
+
+**Numbers:** $\dfrac{3.6 \times 4.5}{9 \times 2} = \dfrac{16.2}{18} = 0.9$
+
+**Powers of 10:** $\dfrac{10^{-3 + 2}}{10^{-2 + 3}} = \dfrac{10^{-1}}{10^{1}} = 10^{-2}$
+
+Result: $0.9 \times 10^{-2} = 9 \times 10^{-1} \times 10^{-2} = 9 \times 10^{-3}$
+
+**Check:** $\dfrac{1.62}{180} = 0.009$ ✓",,no
+Mathematics,Number and Numeration,Logarithms,easy,"If $10^{x} = 10\,000$, what is the value of $x$?",$3$,$4$,$1000$,$5$,,B,"$10\,000 = 10 \times 10 \times 10 \times 10 = 10^4$
+
+So $x = 4$. In logarithm form: $\log 10\,000 = 4$.
+
+The logarithm of a number is the power to which $10$ must be raised to give that number. A quick way: count the zeros in $10\,000$. There are $4$.",,no
+Mathematics,Number and Numeration,Logarithms,easy,Which of the following is the same as $\log_2 64 = 6$?,$6^2 = 64$,$2^6 = 64$,$64^6 = 2$,$2^{64} = 6$,,B,"In general, if $y = n^x$, then $x = \log_n y$.
+
+So $\log_2 64 = 6$ means ""$2$ raised to the power $6$ gives $64$"":
+
+$2^6 = 64$
+
+**Check:** $2 \times 2 \times 2 \times 2 \times 2 \times 2 = 64$ ✓ ($6^2 = 36$, not $64$.)",,no
+Mathematics,Number and Numeration,Logarithms,easy,"What is the integer (whole-number) part of $\log 4\,830$?",$4$,$2$,$3$,$0$,,C,"Write the number in standard form:
+
+$4\,830 = 4.83 \times 10^{3}$
+
+The power of $10$ gives the integer part, so $\log 4\,830 = 3.\text{something}$.
+
+**Quick rule:** the integer part is one less than the number of digits before the decimal point. $4\,830$ has $4$ digits, so the integer part is $3$.",,no
+Mathematics,Number and Numeration,Logarithms,medium,"Given that $\log 5.24 = 0.7193$, find $\log 52\,400$.",$5.7193$,$4.7193$,$3.7193$,$0.7193$,,B,"Write $52\,400$ in standard form:
+
+$52\,400 = 5.24 \times 10^{4} = 10^{0.7193} \times 10^{4} = 10^{4.7193}$
+
+So $\log 52\,400 = 4.7193$.
+
+The decimal part ($0.7193$) stays the same, because the digits $5, 2, 4$ are the same. Only the integer part changes. $52\,400$ has $5$ digits, so the integer part is $4$, not $5$.",,no
+Mathematics,Number and Numeration,Logarithms,medium,"The logarithm of a number is $2.6128$. Given that $\log 4.1 = 0.6128$, what is the number?",$41$,$4.1$,"$4\,100$",$410$,,D,"The decimal part, $0.6128$, gives the digits: $\log 4.1 = 0.6128$, so the digits are $4, 1$.
+
+The integer part, $2$, places the decimal point. The number is $4.1 \times 10^{2}$:
+
+$10^{2.6128} = 10^{0.6128} \times 10^{2} = 4.1 \times 100 = 410$
+
+**Check:** $410$ has $3$ digits before the decimal point, and $3 - 1 = 2$ ✓",,no
+Mathematics,Number and Numeration,Logarithms,medium,"Given that $\log 2.5 = 0.3979$ and $\log 1.6 = 0.2041$, use logarithms to evaluate $25 \times 1.6$. You may use $\log 4 = 0.6021$.",$40$,$4$,$400$,"$4\,000$",,A,"To multiply numbers, **add** their logarithms.
+
+$$\begin{array}{l|l} \text{No.} & \text{Log} \\ \hline 25 & 1.3979 \\ \times\ 1.6 & +\ 0.2041 \\ \hline 40.0 & 1.6020 \end{array}$$
+
+($25 = 2.5 \times 10^1$, so $\log 25 = 1.3979$.)
+
+The antilog of $1.6020$: the decimal part is almost exactly $\log 4$, and the integer part $1$ means two digits before the point. So the answer is $40.0$.
+
+(The last digit differs slightly because 4-figure tables are rounded. They are only accurate to 3 significant figures.)
+
+**Rough check:** $25 \times 1.6 = 25 \times 2 - 25 \times 0.4 = 50 - 10 = 40$ ✓",,no
+Mathematics,Number and Numeration,Logarithms,medium,"Given that $\log 2 = 0.3010$, find $\log 8$.",$2.4080$,$0.6020$,$0.3010$,$0.9030$,,D,"$8 = 2^3$
+
+To raise a number to a power, **multiply** its logarithm by the power:
+
+$\log 8 = \log 2^3 = 3 \times 0.3010 = 0.9030$
+
+**Check:** $10^{0.9030} \approx 8$, and $\log 8$ must be between $0$ and $1$ because $8$ is between $1$ and $10$ ✓
+
+Option $2.4080$ multiplies by $8$ instead of by the power $3$.",,no
+Mathematics,Number and Numeration,Logarithms,medium,The integer part of $\log x$ is $5$. How many digits does $x$ have before its decimal point?,$5$,$6$,$4$,$10$,,B,"If the integer part of $\log x$ is $5$, then $x = A \times 10^{5}$, with $A$ between $1$ and $10$.
+
+So $x$ is between $100\,000$ and $999\,999.\ldots$, which have **$6$ digits** before the decimal point.
+
+**Rule:** the integer part is one less than the number of digits before the point, so the number of digits is $5 + 1 = 6$.",,no
+Mathematics,Number and Numeration,Logarithms,hard,"Given that $\log 6.4 = 0.8062$ and $\log 4 = 0.6021$, use logarithms to find $\sqrt[3]{64\,000}$.",$4$,$400$,$40$,"$21\,333$",,C,"To find a cube root, **divide** the logarithm by $3$.
+
+$64\,000 = 6.4 \times 10^{4}$, so $\log 64\,000 = 4.8062$
+
+$$\begin{array}{l|l} \text{No.} & \text{Log} \\ \hline 64\,000 & 4.8062 \\ \hline 64\,000^{\frac{1}{3}} & 4.8062 \div 3 = 1.6021 \\ \hline 40 & 1.6021 \end{array}$$
+
+The decimal part $0.6021$ is $\log 4$, and the integer part $1$ means two digits before the point: the answer is $40$.
+
+**Rough check:** $40^3 = 40 \times 40 \times 40 = 64\,000$ ✓",,no
+Mathematics,Number and Numeration,Logarithms,hard,"Given that $\log 7.2 = 0.8573$, $\log 2.4 = 0.3802$ and $\log 3 = 0.4771$, use logarithms to evaluate $7\,200 \div 2.4$.",$300$,"$3\,000$","$30\,000$",$3$,,B,"To divide, **subtract** the logarithms.
+
+$7\,200 = 7.2 \times 10^{3}$, so $\log 7\,200 = 3.8573$
+
+$$\begin{array}{l|l} \text{No.} & \text{Log} \\ \hline 7\,200 & 3.8573 \\ \div\ 2.4 & -\ 0.3802 \\ \hline 3\,000 & 3.4771 \end{array}$$
+
+The decimal part $0.4771$ is $\log 3$, and the integer part $3$ means four digits before the point: the answer is $3\,000$.
+
+**Rough check:** $7\,200 \div 2.4 = 72\,000 \div 24 = 3\,000$ ✓",,no

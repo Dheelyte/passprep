@@ -1,0 +1,188 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,An angle of $214^\circ$ is measured anticlockwise from the positive $x$-axis. In which quadrant does it lie?,3rd quadrant,2nd quadrant,4th quadrant,1st quadrant,,A,"Each quadrant covers $90^\circ$, going anticlockwise:
+
+- 1st: $0^\circ$ to $90^\circ$
+- 2nd: $90^\circ$ to $180^\circ$
+- 3rd: $180^\circ$ to $270^\circ$
+- 4th: $270^\circ$ to $360^\circ$
+
+$214^\circ$ is between $180^\circ$ and $270^\circ$, so it is in the 3rd quadrant.
+
+Option ""2nd quadrant"" holds the obtuse angles, up to $180^\circ$. Option ""4th quadrant"" is where you get to by measuring $34^\circ$ **below** the positive $x$-axis. Option ""1st quadrant"" holds only acute angles.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Which angle between $0^\circ$ and $360^\circ$ is equivalent to $430^\circ$?,$250^\circ$,$70^\circ$,$340^\circ$,$790^\circ$,,B,"A full turn ($360^\circ$) brings you back to the same position, so subtract $360^\circ$:
+
+$430^\circ - 360^\circ = 70^\circ$
+
+Option $250^\circ$ subtracts $180^\circ$, only half a turn. Option $340^\circ$ subtracts $90^\circ$, a quarter turn. Option $790^\circ$ adds $360^\circ$; it is equivalent, but it is not between $0^\circ$ and $360^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Express $-110^\circ$ as an angle between $0^\circ$ and $360^\circ$.,$110^\circ$,$70^\circ$,$250^\circ$,$470^\circ$,,C,"A negative angle is measured **clockwise**. Add a full turn to find the equivalent positive angle:
+
+$-110^\circ + 360^\circ = 250^\circ$
+
+Option $110^\circ$ just drops the minus sign, which turns the other way. Option $70^\circ$ adds $180^\circ$ instead of $360^\circ$. Option $470^\circ$ adds $110^\circ$ to $360^\circ$ instead of subtracting it.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Which trigonometric ratios are positive for angles in the 2nd quadrant ($90^\circ$ to $180^\circ$)?,Cosine only,Tangent only,"Sine, cosine and tangent",Sine only,,D,"In the 2nd quadrant a point has a negative $x$ and a positive $y$. Since $\sin\theta = \frac{y}{r}$, $\cos\theta = \frac{x}{r}$ and $\tan\theta = \frac{y}{x}$:
+
+- sine is positive
+- cosine and tangent are negative
+
+The word **ACTS**, going clockwise from the 1st quadrant, gives the ratios that are positive: **A**ll, **C**osine, **T**angent, **S**ine.
+
+Option ""Cosine only"" is the 4th quadrant. Option ""Tangent only"" is the 3rd quadrant. Option ""Sine, cosine and tangent"" is the 1st quadrant.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,For which value of $\theta$ from $0^\circ$ to $360^\circ$ does the graph of $\sin\theta$ reach its lowest point?,$270^\circ$,$90^\circ$,$180^\circ$,$360^\circ$,,A,"The graph of $\sin\theta$ starts at $0$, rises to $1$ at $90^\circ$, falls back to $0$ at $180^\circ$, and falls to $-1$ at $270^\circ$. Then it returns to $0$ at $360^\circ$.
+
+The lowest value, $-1$, is at $270^\circ$.
+
+Option $90^\circ$ is the **highest** point. Option $180^\circ$ is the lowest point of the **cosine** graph; $\sin 180^\circ = 0$. Option $360^\circ$ is where the sine graph is back at $0$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,What is the greatest possible value of $\cos\theta$?,$0$,$1$,$-1$,$360$,,B,"On a unit circle, $\cos\theta$ is the $x$-coordinate of a point on the circle. The radius is $1$, so $x$ is never more than $1$ or less than $-1$.
+
+$\cos\theta = 1$ when $\theta = 0^\circ$ or $360^\circ$.
+
+Option $0$ is the value at $90^\circ$ and $270^\circ$. Option $-1$ is the **least** value, at $180^\circ$. Option $360$ is the number of degrees in one full wave, not a value of $\cos\theta$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Find the value of $\cos 135^\circ$.,$\frac{1}{\sqrt{2}}$,$-\frac{1}{2}$,$-\frac{1}{\sqrt{2}}$,$-\frac{\sqrt{3}}{2}$,,C,"$135^\circ$ is in the 2nd quadrant, where cosine is **negative**.
+
+The related acute angle is $180^\circ - 135^\circ = 45^\circ$.
+
+$\cos 135^\circ = -\cos 45^\circ = -\dfrac{1}{\sqrt{2}}$
+
+Option $\frac{1}{\sqrt{2}}$ has the wrong sign. Option $-\frac{1}{2}$ is $\cos 120^\circ$. Option $-\frac{\sqrt{3}}{2}$ is $\cos 150^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Find the value of $\sin 150^\circ$.,$-\frac{1}{2}$,$\frac{\sqrt{3}}{2}$,$-\frac{\sqrt{3}}{2}$,$\frac{1}{2}$,,D,"$150^\circ$ is in the 2nd quadrant, where sine is **positive**.
+
+The related acute angle is $180^\circ - 150^\circ = 30^\circ$.
+
+$\sin 150^\circ = \sin 30^\circ = \dfrac{1}{2}$
+
+Option $-\frac{1}{2}$ has the wrong sign. Option $\frac{\sqrt{3}}{2}$ is $\sin 60^\circ$; the acute angle is measured from the $x$-axis, not the $y$-axis. Option $-\frac{\sqrt{3}}{2}$ is $\cos 150^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Which of these is equal to $\cos 140^\circ$?,$-\cos 40^\circ$,$\cos 40^\circ$,$\sin 40^\circ$,$-\cos 50^\circ$,,A,"$140^\circ$ is in the 2nd quadrant, so its cosine is negative. The related acute angle is $180^\circ - 140^\circ = 40^\circ$.
+
+$\cos 140^\circ = -\cos 40^\circ$
+
+Option $\cos 40^\circ$ forgets the minus sign. Option $\sin 40^\circ$ is equal to $\sin 140^\circ$, not $\cos 140^\circ$. Option $-\cos 50^\circ$ uses $140^\circ - 90^\circ$; measure the acute angle from the $x$-axis.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Find the value of $\tan 225^\circ$.,$-1$,$1$,$\sqrt{3}$,$\frac{1}{\sqrt{3}}$,,B,"$225^\circ$ is in the 3rd quadrant, where tangent is **positive** (both $x$ and $y$ are negative, so $\frac{y}{x}$ is positive).
+
+The related acute angle is $225^\circ - 180^\circ = 45^\circ$.
+
+$\tan 225^\circ = \tan 45^\circ = 1$
+
+Option $-1$ has the wrong sign; sine and cosine are negative in this quadrant, but tangent is not. Option $\sqrt{3}$ is $\tan 240^\circ$. Option $\frac{1}{\sqrt{3}}$ is $\tan 210^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Find the value of $\sin 300^\circ$.,$\frac{\sqrt{3}}{2}$,$\frac{1}{2}$,$-\frac{\sqrt{3}}{2}$,$-\frac{1}{2}$,,C,"$300^\circ$ is in the 4th quadrant, where sine is **negative**.
+
+The related acute angle is $360^\circ - 300^\circ = 60^\circ$.
+
+$\sin 300^\circ = -\sin 60^\circ = -\dfrac{\sqrt{3}}{2}$
+
+Option $\frac{\sqrt{3}}{2}$ has the wrong sign. Option $\frac{1}{2}$ is $\cos 300^\circ$. Option $-\frac{1}{2}$ uses $300^\circ - 270^\circ = 30^\circ$ as the acute angle, which is measured from the $y$-axis.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"Given that $\sin 35^\circ = 0.5736$ and $\cos 35^\circ = 0.8192$, find $\sin 215^\circ$.",$0.5736$,$-0.8192$,$0.8192$,$-0.5736$,,D,"$215^\circ$ is in the 3rd quadrant, where sine is negative. The related acute angle is $215^\circ - 180^\circ = 35^\circ$.
+
+$\sin 215^\circ = -\sin 35^\circ = -0.5736$
+
+Option $0.5736$ has the wrong sign. Option $-0.8192$ is $\cos 215^\circ$. Option $0.8192$ uses $\cos 35^\circ$ and also has the wrong sign.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Find the value of $\cos(-60^\circ)$.,$\frac{1}{2}$,$-\frac{1}{2}$,$-\frac{\sqrt{3}}{2}$,$\frac{\sqrt{3}}{2}$,,A,"Change to a positive angle: $-60^\circ + 360^\circ = 300^\circ$.
+
+$300^\circ$ is in the 4th quadrant, where cosine is **positive**. The related acute angle is $360^\circ - 300^\circ = 60^\circ$.
+
+$\cos(-60^\circ) = \cos 60^\circ = \dfrac{1}{2}$
+
+Option $-\frac{1}{2}$ assumes that a negative angle must have a negative cosine. Option $-\frac{\sqrt{3}}{2}$ is $\sin(-60^\circ)$. Option $\frac{\sqrt{3}}{2}$ is $\sin 60^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Solve $\sin\theta = \frac{1}{2}$ for $0^\circ \le \theta \le 360^\circ$.,$30^\circ$ and $330^\circ$,$30^\circ$ and $150^\circ$,$30^\circ$ and $210^\circ$,$210^\circ$ and $330^\circ$,,B,"$\sin 30^\circ = \frac{1}{2}$, so the related acute angle is $30^\circ$.
+
+Sine is positive in the 1st and 2nd quadrants:
+
+- 1st: $\theta = 30^\circ$
+- 2nd: $\theta = 180^\circ - 30^\circ = 150^\circ$
+
+Option ""$30^\circ$ and $330^\circ$"" uses the 1st and 4th quadrants, where **cosine** is positive. Option ""$30^\circ$ and $210^\circ$"" uses the 1st and 3rd, where **tangent** is positive. Option ""$210^\circ$ and $330^\circ$"" solves $\sin\theta = -\frac{1}{2}$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Solve $\cos\theta = -\frac{\sqrt{3}}{2}$ for $0^\circ \le \theta \le 360^\circ$.,$30^\circ$ and $330^\circ$,$120^\circ$ and $240^\circ$,$150^\circ$ and $210^\circ$,$210^\circ$ and $330^\circ$,,C,"$\cos 30^\circ = \frac{\sqrt{3}}{2}$, so the related acute angle is $30^\circ$.
+
+Cosine is negative in the 2nd and 3rd quadrants:
+
+- 2nd: $\theta = 180^\circ - 30^\circ = 150^\circ$
+- 3rd: $\theta = 180^\circ + 30^\circ = 210^\circ$
+
+Option ""$30^\circ$ and $330^\circ$"" ignores the minus sign. Option ""$120^\circ$ and $240^\circ$"" uses $60^\circ$ as the acute angle; these solve $\cos\theta = -\frac{1}{2}$. Option ""$210^\circ$ and $330^\circ$"" uses the quadrants where **sine** is negative.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"If $\sin\theta$ is negative and $\tan\theta$ is positive, in which quadrant is $\theta$?",1st quadrant,2nd quadrant,4th quadrant,3rd quadrant,,D,"- $\sin\theta$ is negative in the 3rd and 4th quadrants.
+- $\tan\theta$ is positive in the 1st and 3rd quadrants.
+
+Only the **3rd quadrant** is in both lists.
+
+In option ""1st quadrant"", sine and tangent are both positive. In option ""2nd quadrant"", sine is positive and tangent is negative. In option ""4th quadrant"", sine and tangent are both negative.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"P is the point $(-3, 4)$ and O is the origin. The angle between OP and the positive $x$-axis, measured anticlockwise, is $\theta$. Find $\cos\theta$.",$-\frac{3}{5}$,$\frac{3}{5}$,$\frac{4}{5}$,$-\frac{4}{3}$,,A,"$r = OP = \sqrt{(-3)^2 + 4^2} = \sqrt{25} = 5$
+
+$\cos\theta = \dfrac{x}{r} = \dfrac{-3}{5} = -\dfrac{3}{5}$
+
+P is in the 2nd quadrant, where cosine is negative ✓
+
+Option $\frac{3}{5}$ forgets that $x$ is negative. Option $\frac{4}{5}$ is $\sin\theta = \frac{y}{r}$. Option $-\frac{4}{3}$ is $\tan\theta = \frac{y}{x}$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,How many values of $\theta$ between $0^\circ$ and $360^\circ$ satisfy $\sin\theta = -0.4$?,$1$,$2$,$0$,$4$,,B,"Imagine the line $y = -0.4$ drawn on the graph of $\sin\theta$. The graph is below zero between $180^\circ$ and $360^\circ$. It passes $-0.4$ once on the way down to $-1$, and once on the way back up.
+
+So there are $2$ values, one in the 3rd quadrant and one in the 4th.
+
+Option $1$ is true only for the lowest value, $\sin\theta = -1$, or the highest, $\sin\theta = 1$. Option $0$ would be right for a number below $-1$, such as $-1.4$. Option $4$ is the number of values in **two** full turns, $0^\circ$ to $720^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"If $\tan\theta = -1$ and $\theta$ is obtuse, find $\theta$.",$45^\circ$,$315^\circ$,$135^\circ$,$225^\circ$,,C,"$\tan 45^\circ = 1$, so the related acute angle is $45^\circ$.
+
+An obtuse angle is in the 2nd quadrant, where tangent is negative:
+
+$\theta = 180^\circ - 45^\circ = 135^\circ$
+
+Option $45^\circ$ ignores the minus sign, and it is acute. Option $315^\circ$ also has a tangent of $-1$, but it is a **reflex** angle. Option $225^\circ$ adds $45^\circ$ to $180^\circ$; its tangent is $+1$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Solve $2\sin\theta + \sqrt{3} = 0$ for $0^\circ \le \theta \le 360^\circ$.,$60^\circ$ and $120^\circ$,$120^\circ$ and $240^\circ$,$210^\circ$ and $330^\circ$,$240^\circ$ and $300^\circ$,,D,"$2\sin\theta = -\sqrt{3}$, so $\sin\theta = -\dfrac{\sqrt{3}}{2}$
+
+$\sin 60^\circ = \dfrac{\sqrt{3}}{2}$, so the related acute angle is $60^\circ$. Sine is negative in the 3rd and 4th quadrants:
+
+- 3rd: $\theta = 180^\circ + 60^\circ = 240^\circ$
+- 4th: $\theta = 360^\circ - 60^\circ = 300^\circ$
+
+Option ""$60^\circ$ and $120^\circ$"" loses the minus sign and solves $\sin\theta = \frac{\sqrt{3}}{2}$. Option ""$120^\circ$ and $240^\circ$"" uses the quadrants where **cosine** is negative. Option ""$210^\circ$ and $330^\circ$"" uses $30^\circ$ as the acute angle; these solve $\sin\theta = -\frac{1}{2}$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,"If $\sin\theta = -\frac{5}{13}$ and $180^\circ < \theta < 270^\circ$, find $\tan\theta$.",$\frac{5}{12}$,$-\frac{5}{12}$,$\frac{12}{5}$,$-\frac{12}{13}$,,A,"Take $r = 13$ and $y = -5$. Then
+
+$x^2 = 13^2 - 5^2 = 144$
+
+$\theta$ is in the 3rd quadrant, where $x$ is negative, so $x = -12$.
+
+$\tan\theta = \dfrac{y}{x} = \dfrac{-5}{-12} = \dfrac{5}{12}$
+
+Tangent is positive in the 3rd quadrant ✓
+
+Option $-\frac{5}{12}$ would be right in the 4th quadrant. Option $\frac{12}{5}$ is upside down, $\frac{x}{y}$. Option $-\frac{12}{13}$ is $\cos\theta$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,"If $\cos\theta = \sin 200^\circ$ and $90^\circ < \theta < 180^\circ$, find $\theta$.",$160^\circ$,$110^\circ$,$70^\circ$,$250^\circ$,,B,"**Right side:** $200^\circ$ is in the 3rd quadrant, so $\sin 200^\circ = -\sin 20^\circ$.
+
+**Change sine to cosine:** $\sin 20^\circ = \cos(90^\circ - 20^\circ) = \cos 70^\circ$, so $\cos\theta = -\cos 70^\circ$.
+
+**2nd quadrant:** cosine is negative there, and $\theta = 180^\circ - 70^\circ = 110^\circ$.
+
+Option $160^\circ$ skips the change from sine to cosine and uses $180^\circ - 20^\circ$. Option $70^\circ$ is the related acute angle; its cosine is positive. Option $250^\circ$ has the right cosine, but it is not between $90^\circ$ and $180^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,"Without using tables, evaluate $\sin 120^\circ \times \cos 330^\circ + \tan 135^\circ$.",$\frac{7}{4}$,$-\frac{7}{4}$,$-\frac{1}{4}$,$\frac{3}{4}$,,C,"Work out each ratio from its related acute angle:
+
+- $\sin 120^\circ = +\sin 60^\circ = \dfrac{\sqrt{3}}{2}$ (2nd quadrant)
+- $\cos 330^\circ = +\cos 30^\circ = \dfrac{\sqrt{3}}{2}$ (4th quadrant)
+- $\tan 135^\circ = -\tan 45^\circ = -1$ (2nd quadrant)
+
+$\dfrac{\sqrt{3}}{2} \times \dfrac{\sqrt{3}}{2} + (-1) = \dfrac{3}{4} - 1 = -\dfrac{1}{4}$
+
+Option $\frac{7}{4}$ takes $\tan 135^\circ$ as $+1$. Option $-\frac{7}{4}$ takes $\cos 330^\circ$ as negative. Option $\frac{3}{4}$ is the product only, without $\tan 135^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,"$\theta$ is between $0^\circ$ and $360^\circ$. If $\sin\theta = -\frac{1}{2}$ and $\cos\theta = \frac{\sqrt{3}}{2}$, find $\theta$.",$30^\circ$,$150^\circ$,$210^\circ$,$330^\circ$,,D,"Sine is negative and cosine is positive, so $\theta$ is in the **4th quadrant**.
+
+$\sin 30^\circ = \frac{1}{2}$ and $\cos 30^\circ = \frac{\sqrt{3}}{2}$, so the related acute angle is $30^\circ$.
+
+$\theta = 360^\circ - 30^\circ = 330^\circ$
+
+Option $30^\circ$ has the right cosine, but its sine is $+\frac{1}{2}$. In option $150^\circ$ both signs are wrong: the sine is positive and the cosine is negative. Option $210^\circ$ has the right sine, but its cosine is negative.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Solve $4\cos\theta + 3 = 1$ for $0^\circ \le \theta \le 360^\circ$.,$120^\circ$ and $240^\circ$,$60^\circ$ and $300^\circ$,$150^\circ$ and $210^\circ$,$210^\circ$ and $330^\circ$,,A,"$4\cos\theta = 1 - 3 = -2$, so $\cos\theta = -\dfrac{1}{2}$
+
+$\cos 60^\circ = \dfrac{1}{2}$, so the related acute angle is $60^\circ$. Cosine is negative in the 2nd and 3rd quadrants:
+
+- 2nd: $\theta = 180^\circ - 60^\circ = 120^\circ$
+- 3rd: $\theta = 180^\circ + 60^\circ = 240^\circ$
+
+**Check:** $4 \times \left(-\frac{1}{2}\right) + 3 = 1$ ✓
+
+Option ""$60^\circ$ and $300^\circ$"" loses the minus sign. Option ""$150^\circ$ and $210^\circ$"" uses $30^\circ$ as the acute angle. Option ""$210^\circ$ and $330^\circ$"" solves $\sin\theta = -\frac{1}{2}$ instead of $\cos\theta = -\frac{1}{2}$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,The graphs of $\sin\theta$ and $\cos\theta$ are drawn on the same axes for $0^\circ \le \theta \le 360^\circ$. For which values of $\theta$ do the two graphs cross?,$45^\circ$ and $135^\circ$,$45^\circ$ and $225^\circ$,$45^\circ$ and $315^\circ$,$135^\circ$ and $315^\circ$,,B,"The graphs cross where $\sin\theta = \cos\theta$. Divide both sides by $\cos\theta$:
+
+$\dfrac{\sin\theta}{\cos\theta} = \tan\theta = 1$
+
+The related acute angle is $45^\circ$, and tangent is positive in the 1st and 3rd quadrants:
+
+$\theta = 45^\circ$ or $\theta = 180^\circ + 45^\circ = 225^\circ$
+
+**Check:** at $225^\circ$, sine and cosine are both $-\frac{1}{\sqrt{2}}$ ✓
+
+At option ""$45^\circ$ and $135^\circ$"" the two angles have the same **sine**, but $\cos 135^\circ$ is negative. At option ""$45^\circ$ and $315^\circ$"" they have the same **cosine**, but $\sin 315^\circ$ is negative. Option ""$135^\circ$ and $315^\circ$"" solves $\sin\theta = -\cos\theta$.",,no
