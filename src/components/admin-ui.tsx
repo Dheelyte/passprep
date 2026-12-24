@@ -14,3 +14,14 @@ export function PageHeader({ title, subtitle, action }: { title: string; subtitl
     </header>
   );
 }
+
+/** Result of a bulk approve, read from ?approved=n. */
+export function ApprovedNotice({ approved }: { approved?: string | string[] }) {
+  const n = Number(Array.isArray(approved) ? approved[0] : approved);
+  if (!Number.isInteger(n) || n < 0) return null;
+  return (
+    <p role="status" className="card text-sm">
+      {n === 0 ? "No questions were waiting, so nothing was published." : `Published ${n} question${n === 1 ? "" : "s"}.`}
+    </p>
+  );
+}

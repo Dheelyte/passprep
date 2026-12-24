@@ -2,26 +2,29 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { db } from "@/lib/db";
 import { requireRole } from "@/lib/auth";
-import { PageHeader, SkeletonList } from "@/components/admin-ui";
+import { ApprovedNotice, PageHeader, SkeletonList } from "@/components/admin-ui";
+import { ApproveAll } from "@/components/approve-all";
 
-export default function AdminHome() {
+export default function AdminHome({ searchParams }: PageProps<"/admin">) {
   return (
     <>
       <PageHeader title="Content overview" subtitle="Every question needs a second teacher's review before students see it." />
       <Suspense fallback={<SkeletonList rows={3} />}>
-        <Overview />
+        <Overview searchParams={searchParams} />
       </Suspense>
     </>
   );
 }
 
-async function Overview() {
+async function Overview({ searchParams }: { searchParams: PageProps<"/admin">["searchParams"] }) {
   const user = await requireRole("TEACHER", "ADMIN");
+  const { approved } = await searchParams;
+  const renderedAt = new Date().toISOString();
   const [byStatus, flags, subjects, waitingForMe, batches] = await Promise.all([
     db.question.groupBy({ by: ["status"], _count: true }),
     db.flag.count({ where: { status: "OPEN" } }),
     db.subject.findMany({ orderBy: { order: "asc" }, include: { topics: { select: { id: true, _count: { select: { questions: { where: { status: "PUBLISHED" } } } } } } } }),
-    db.question.count({ where: { status: "IN_REVIEW", NOT: { authorId: user.id } } }),
+    db.question.count({ where: { status: "IN_REVIEW", ...(user.role === "ADMIN" ? {} : { NOT: { authorId: user.id } }) } }),
     db.importBatch.findMany({ orderBy: { createdAt: "desc" }, take: 5, include: { uploader: { select: { name: true } } } }),
   ]);
   const count = (s: string) => byStatus.find((b) => b.status === s)?._count ?? 0;
@@ -33,6 +36,13 @@ async function Overview() {
   ];
   return (
     <div className="space-y-6">
+      <ApprovedNotice approved={approved} />
+      {user.role === "ADMIN" && waitingForMe > 0 ? (
+        <section className="card flex flex-wrap items-center justify-between gap-3">
+          <p className="text-sm">{waitingForMe} question{waitingForMe === 1 ? " is" : "s are"} waiting for review.</p>
+          <ApproveAll count={waitingForMe} before={renderedAt} from="/admin" />
+        </section>
+      ) : null}
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {tiles.map((t) => (
           <li key={t.label}>

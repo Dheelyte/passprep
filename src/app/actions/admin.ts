@@ -7,6 +7,7 @@ import { db } from "@/lib/db";
 import { getCurrentUser } from "@/lib/auth";
 import { QUESTION_COLUMNS, SYLLABUS_COLUMNS, missingColumns, parseUpload, stemHash } from "@/lib/import";
 import { importQuestions, importSyllabus, type ImportReport } from "@/lib/import-commit";
+import { approveAllWaiting } from "@/lib/review";
 import { youtubeId } from "@/lib/youtube";
 
 async function staff(...roles: ("TEACHER" | "ADMIN")[]) {
@@ -67,6 +68,18 @@ export async function reviewQuestion(form: FormData) {
   }
   revalidatePath("/admin/review");
   redirect("/admin/review");
+}
+
+/** Admin-only: publish every question that was waiting when the admin loaded the page. */
+export async function approveAllInReview(form: FormData) {
+  const user = await staff("ADMIN");
+  const from = form.get("from") === "/admin/review" ? "/admin/review" : "/admin";
+  const before = new Date(String(form.get("before") ?? ""));
+  if (Number.isNaN(before.getTime())) redirect(from);
+  const count = await approveAllWaiting(user.id, before);
+  revalidatePath("/admin");
+  revalidatePath("/admin/review");
+  redirect(`${from}?approved=${count}`);
 }
 
 const editSchema = z.object({

@@ -1063,6 +1063,12 @@ sequenceDiagram
     A->>DB: status REJECTED, reviewerId, reviewNote
   end
   A->>A: revalidatePath(/admin/review)
+  opt admin taps Approve all (on /admin or /admin/review) and confirms
+    R->>A: approveAllInReview(before = page render time)
+    A->>A: staff("ADMIN")
+    A->>DB: updateMany IN_REVIEW with updatedAt <= before → PUBLISHED, reviewerId, publishedAt
+    A-->>R: redirect ?approved=n
+  end
   A-->>R: redirect /admin/review
   Note over DB: only PUBLISHED questions are picked for practice sets (3.2)
 ```
