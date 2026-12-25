@@ -1,0 +1,219 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ is a tangent to a circle with centre $O$, touching it at $A$. If $\angle AOT = 63^\circ$, find $\angle ATO$.",$27^\circ$,$63^\circ$,$117^\circ$,$31.5^\circ$,,A,"A tangent is **perpendicular** to the radius at the point of contact, so $\angle OAT = 90^\circ$.
+
+In triangle $OAT$:
+
+$\angle ATO = 180^\circ - 90^\circ - 63^\circ = 27^\circ$
+
+Option $63^\circ$ takes $\angle ATO$ as equal to $\angle AOT$. Option $117^\circ$ is $180^\circ - 63^\circ$, which leaves out the right angle at $A$. Option $31.5^\circ$ is half of $63^\circ$, but $T$ is not on the circle.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ is a tangent to a circle with centre $O$ and radius $8$ cm, touching it at $A$. If $OT = 17$ cm, find $TA$.",$9$ cm,$15$ cm,$\sqrt{353}$ cm,$25$ cm,,B,"$\angle OAT = 90^\circ$, so $OT$ is the hypotenuse of triangle $OAT$:
+
+$TA^2 = OT^2 - OA^2 = 17^2 - 8^2 = 289 - 64 = 225$
+
+$TA = 15$ cm
+
+Option $9$ cm is $17 - 8$. Option $\sqrt{353}$ cm adds the squares, but $OT$ is the longest side. Option $25$ cm is $17 + 8$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ is a tangent to a circle at $A$, and $AB$ is a chord with $\angle TAB = 56^\circ$. $C$ is a point on the circle, on the opposite side of $AB$ from $T$. Find $\angle ACB$.",$34^\circ$,$112^\circ$,$56^\circ$,$124^\circ$,,C,"**Alternate segment theorem:** the angle between a tangent and a chord is equal to the angle in the alternate (opposite) segment.
+
+$\angle ACB = \angle TAB = 56^\circ$
+
+Option $34^\circ$ is $90^\circ - 56^\circ$, the angle between the chord and the radius at $A$. Option $112^\circ$ is the angle at the **centre**, $2 \times 56^\circ$. Option $124^\circ$ is $180^\circ - 56^\circ$, the angle at a point on the **same** side of $AB$ as $T$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ and $TB$ are tangents to a circle with centre $O$, touching it at $A$ and $B$. If $\angle ATB = 50^\circ$, find $\angle AOB$, the one that is less than $180^\circ$.",$50^\circ$,$100^\circ$,$65^\circ$,$130^\circ$,,D,"In the quadrilateral $OATB$, $\angle OAT = \angle OBT = 90^\circ$ (radius and tangent).
+
+The four angles add up to $360^\circ$:
+
+$\angle AOB = 360^\circ - 90^\circ - 90^\circ - 50^\circ = 130^\circ$
+
+Option $50^\circ$ takes the two angles as equal; they add up to $180^\circ$. Option $100^\circ$ is $2 \times 50^\circ$, but $T$ is not on the circle. Option $65^\circ$ is $\angle AOT$, half of $\angle AOB$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ and $TB$ are tangents to a circle, touching it at $A$ and $B$. If $\angle ATB = 48^\circ$, find $\angle TAB$.",$66^\circ$,$48^\circ$,$132^\circ$,$42^\circ$,,A,"Tangents from the same point are equal, so $TA = TB$ and triangle $TAB$ is isosceles:
+
+$\angle TAB = \dfrac{180^\circ - 48^\circ}{2} = 66^\circ$
+
+Option $48^\circ$ would need $TB = AB$. Option $132^\circ$ is the sum of the two equal angles; divide it by $2$. Option $42^\circ$ is $90^\circ - 48^\circ$, but the right angle is between $TA$ and the radius, not in triangle $TAB$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$TA$ and $TB$ are tangents to a circle from the point $T$. If $TA = (3x - 1)$ cm and $TB = (x + 9)$ cm, find $x$.",$4$,$5$,$2.5$,$14$,,B,"Tangents from the same point are equal:
+
+$3x - 1 = x + 9$
+
+$2x = 10$, so $x = 5$
+
+**Check:** $3 \times 5 - 1 = 14$ and $5 + 9 = 14$ ✓
+
+Option $4$ subtracts $1$ from $9$ instead of adding it: $2x = 8$. Option $2.5$ adds $x$ to $3x$ instead of subtracting it: $4x = 10$. Option $14$ is the length of each tangent in centimetres.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,A line is a tangent to a circle at the point $T$. Which statement is true of the line?,It passes through the centre of the circle,It cuts the circle at two points,It is perpendicular to the radius at $T$,It is parallel to the radius at $T$,,C,"A tangent touches the circle at one point only, and it makes an angle of $90^\circ$ with the radius drawn to that point. So it is perpendicular to the radius at $T$.
+
+Option ""It passes through the centre of the circle"" describes a diameter. Option ""It cuts the circle at two points"" describes a chord that is produced. Option ""It is parallel to the radius at $T$"" can't be true, because the line and the radius meet at $T$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$AB$ is a chord of a circle with centre $O$, and $AT$ is the tangent at $A$. If $\angle AOB = 84^\circ$, find the **acute** angle between $AB$ and $AT$.",$84^\circ$,$48^\circ$,$96^\circ$,$42^\circ$,,D,"$OA = OB$, so in triangle $OAB$:
+
+$\angle OAB = \dfrac{180^\circ - 84^\circ}{2} = 48^\circ$
+
+$\angle OAT = 90^\circ$, so $\angle BAT = 90^\circ - 48^\circ = 42^\circ$
+
+(The angle between a tangent and a chord is always half of the angle at the centre.)
+
+Option $84^\circ$ is the angle at the centre. Option $48^\circ$ is the angle between the chord and the radius. Option $96^\circ$ is $180^\circ - 84^\circ$, which is $\angle OAB + \angle OBA$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$TA$ and $TB$ are tangents to a circle, touching it at $A$ and $B$. $C$ is a point on the **major** arc $AB$. If $\angle ATB = 44^\circ$, find $\angle ACB$.",$68^\circ$,$136^\circ$,$112^\circ$,$44^\circ$,,A,"$TA = TB$, so $\angle TAB = \dfrac{180^\circ - 44^\circ}{2} = 68^\circ$
+
+By the alternate segment theorem, $\angle ACB = \angle TAB = 68^\circ$.
+
+Option $136^\circ$ is the angle at the centre, $180^\circ - 44^\circ$; halve it. Option $112^\circ$ is the angle for a point on the **minor** arc. Option $44^\circ$ takes $\angle ACB$ as equal to $\angle ATB$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$TA$ and $TB$ are tangents to a circle with centre $O$, touching it at $A$ and $B$. $C$ is a point on the **minor** arc $AB$. If $\angle ATB = 64^\circ$, find $\angle ACB$.",$58^\circ$,$122^\circ$,$116^\circ$,$64^\circ$,,B,"In the quadrilateral $OATB$: $\angle AOB = 180^\circ - 64^\circ = 116^\circ$
+
+For a point $D$ on the **major** arc, $\angle ADB = \dfrac{116^\circ}{2} = 58^\circ$
+
+$ACBD$ is a cyclic quadrilateral, so $\angle ACB = 180^\circ - 58^\circ = 122^\circ$
+
+Option $58^\circ$ is the angle for a point on the major arc. Option $116^\circ$ is the angle at the centre, $\angle AOB$. Option $64^\circ$ takes $\angle ACB$ as equal to $\angle ATB$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,Two circles have the same centre. Their radii are $10$ cm and $26$ cm. A chord of the larger circle is a tangent to the smaller circle. Find the length of the chord.,$24$ cm,$16$ cm,$48$ cm,$36$ cm,,C,"Let the chord $PQ$ touch the smaller circle at $M$. $OM = 10$ cm, $OP = 26$ cm and $\angle OMP = 90^\circ$:
+
+$PM^2 = 26^2 - 10^2 = 676 - 100 = 576$
+
+$PM = 24$ cm
+
+The perpendicular from the centre bisects the chord, so $PQ = 2 \times 24 = 48$ cm.
+
+Option $24$ cm is only half of the chord. Option $16$ cm is the difference between the radii. Option $36$ cm is the sum of the radii.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"A circle touches the three sides of triangle $ABC$. $AB = 9$ cm, $BC = 12$ cm and $CA = 11$ cm. The circle touches $AB$ at $P$. Find $AP$.",$5$ cm,$4.5$ cm,$7$ cm,$4$ cm,,D,"Tangents from the same point are equal. Let the lengths from $A$, $B$ and $C$ be $x$, $y$ and $z$:
+
+$x + y = 9$, $y + z = 12$ and $z + x = 11$
+
+Add the three equations: $2(x + y + z) = 32$, so $x + y + z = 16$
+
+$AP = x = 16 - (y + z) = 16 - 12 = 4$ cm
+
+Option $5$ cm is $BP$, the other part of $AB$. Option $4.5$ cm takes $P$ as the mid-point of $AB$. Option $7$ cm is the length of the tangents from $C$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"A circle touches all four sides of the quadrilateral $ABCD$. $AB = 8$ cm, $BC = 11$ cm and $CD = 9$ cm. Find $DA$.",$6$ cm,$10$ cm,$12$ cm,$28$ cm,,A,"Tangents from the same point are equal. Let the lengths from $A$, $B$, $C$ and $D$ be $a$, $b$, $c$ and $d$:
+
+$AB + CD = (a + b) + (c + d)$
+
+$BC + DA = (b + c) + (d + a)$
+
+These are the same, so the sums of **opposite** sides are equal:
+
+$8 + 9 = 11 + DA$, so $DA = 6$ cm
+
+Option $10$ cm uses the sums of adjacent sides, $8 + 11 = 9 + DA$. Option $12$ cm takes $AB$ as opposite $DA$: $11 + 9 = 8 + DA$. Option $28$ cm is the sum of the three given sides.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$ and $C$ are points on a circle, and $AT$ is the tangent at $A$. $B$ is on the same side of $AC$ as $T$. If $\angle TAB = 54^\circ$ and $\angle BAC = 61^\circ$, find $\angle ABC$.",$54^\circ$,$65^\circ$,$61^\circ$,$126^\circ$,,B,"By the alternate segment theorem:
+
+$\angle ACB = \angle TAB = 54^\circ$
+
+In triangle $ABC$:
+
+$\angle ABC = 180^\circ - 61^\circ - 54^\circ = 65^\circ$
+
+Option $54^\circ$ is $\angle ACB$, the angle in the alternate segment. Option $61^\circ$ takes $\angle ABC$ as equal to $\angle BAC$. Option $126^\circ$ is $180^\circ - 54^\circ$, which leaves out the angle at $A$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$TA$ and $TB$ are tangents to a circle with radius $6$ cm. If $\angle ATB = 60^\circ$, find $TA$. (Take $\tan 30^\circ = \frac{1}{\sqrt{3}}$.)",$2\sqrt{3}$ cm,$12$ cm,$6\sqrt{3}$ cm,$6$ cm,,C,"$OT$ bisects the angle between the tangents, so $\angle ATO = 30^\circ$. In triangle $OAT$, $\angle OAT = 90^\circ$:
+
+$\tan 30^\circ = \dfrac{OA}{TA}$
+
+$TA = \dfrac{6}{\tan 30^\circ} = 6\sqrt{3}$ cm
+
+Option $2\sqrt{3}$ cm multiplies by $\tan 30^\circ$ instead of dividing. Option $12$ cm is $OT$, $6 \div \sin 30^\circ$. Option $6$ cm takes $TA$ as equal to the radius, which is true only when $\angle ATB = 90^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$AB$ is a diameter of a circle, and $C$ is a point on the circle. $AC$ produced meets the tangent at $B$ at the point $T$. If $\angle BAC = 32^\circ$, find $\angle ATB$.",$32^\circ$,$64^\circ$,$90^\circ$,$58^\circ$,,D,"$AB$ is a diameter, so it passes through the centre. The tangent at $B$ is perpendicular to it: $\angle ABT = 90^\circ$.
+
+In triangle $ABT$:
+
+$\angle ATB = 180^\circ - 90^\circ - 32^\circ = 58^\circ$
+
+Option $32^\circ$ is $\angle CBT$, which equals $\angle BAC$ by the alternate segment theorem. Option $64^\circ$ is the angle at the centre, $\angle BOC$. Option $90^\circ$ is $\angle ACB$, the angle in the semicircle.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$ and $C$ are points on a circle. The tangent at $A$ is parallel to $BC$. If $\angle BAC = 40^\circ$, find the acute angle between $AB$ and the tangent.",$70^\circ$,$40^\circ$,$140^\circ$,$50^\circ$,,A,"Let the angle between $AB$ and the tangent be $x$.
+
+- Alternate angles (the tangent is parallel to $BC$): $\angle ABC = x$
+- Alternate segment theorem: $\angle ACB = x$
+
+In triangle $ABC$: $x + x + 40^\circ = 180^\circ$
+
+$2x = 140^\circ$, so $x = 70^\circ$
+
+Option $40^\circ$ takes the angle as equal to $\angle BAC$. Option $140^\circ$ is $2x$. Option $50^\circ$ is $90^\circ - 40^\circ$, but $AC$ is not perpendicular to the tangent.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$TA$ is a tangent to a circle at $A$. A straight line from $T$ cuts the circle at $B$ and then at $C$. If $\angle ATB = 30^\circ$ and $\angle TAB = 42^\circ$, find $\angle ABC$.",$108^\circ$,$72^\circ$,$42^\circ$,$66^\circ$,,B,"$TBC$ is a straight line, so $\angle ABC$ is an exterior angle of triangle $TAB$. It equals the sum of the two opposite interior angles:
+
+$\angle ABC = 30^\circ + 42^\circ = 72^\circ$
+
+Option $108^\circ$ is $\angle ABT$, the third angle of triangle $TAB$. Option $42^\circ$ is $\angle ACB$, by the alternate segment theorem. Option $66^\circ$ is $\angle BAC$, $180^\circ - 72^\circ - 42^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,A point $P$ is $8$ cm from the **nearest** point of a circle with radius $5$ cm. Find the length of a tangent from $P$ to the circle.,$\sqrt{39}$ cm,$\sqrt{89}$ cm,$12$ cm,$13$ cm,,C,"The nearest point of the circle is on the line from $P$ to the centre $O$, so
+
+$OP = 8 + 5 = 13$ cm
+
+The tangent, the radius and $OP$ make a right-angled triangle with $OP$ as the hypotenuse:
+
+tangent$^2 = 13^2 - 5^2 = 169 - 25 = 144$
+
+tangent $= 12$ cm
+
+Option $\sqrt{39}$ cm uses $8$ cm as the distance to the centre: $\sqrt{8^2 - 5^2}$. Option $\sqrt{89}$ cm is $\sqrt{8^2 + 5^2}$, which also uses $8$ cm. Option $13$ cm is the distance $OP$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"A circle touches the sides $BC$, $CA$ and $AB$ of triangle $ABC$ at $P$, $Q$ and $R$. If $\angle QPR = 62^\circ$, find $\angle BAC$.",$62^\circ$,$124^\circ$,$59^\circ$,$56^\circ$,,D,"$AQ$ and $AR$ are tangents from $A$. By the alternate segment theorem:
+
+$\angle AQR = \angle QPR = 62^\circ$
+
+$AQ = AR$, so $\angle ARQ = 62^\circ$ too.
+
+In triangle $AQR$: $\angle BAC = 180^\circ - 62^\circ - 62^\circ = 56^\circ$
+
+Option $62^\circ$ takes $\angle BAC$ as equal to $\angle QPR$. Option $124^\circ$ is the angle at the centre, $\angle QOR$. Option $59^\circ$ takes $PQ = PR$ and finds $\angle PQR$, which is a different angle.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$TA$ is a tangent to a circle at $A$. A straight line from $T$ cuts the circle at $B$ and then at $C$. If $TB = 4$ cm and $BC = 12$ cm, find $TA$.",$8$ cm,$4\sqrt{3}$ cm,$16$ cm,$8\sqrt{2}$ cm,,A,"$\angle TAB = \angle ACB$ (alternate segment), and $\angle ATB$ is shared by triangles $TAB$ and $TCA$. So the triangles are similar:
+
+$\dfrac{TA}{TC} = \dfrac{TB}{TA}$, which gives $TA^2 = TB \times TC$
+
+$TC = 4 + 12 = 16$ cm
+
+$TA^2 = 4 \times 16 = 64$, so $TA = 8$ cm
+
+Option $4\sqrt{3}$ cm uses $BC$ instead of $TC$: $\sqrt{4 \times 12}$. Option $16$ cm is the length of $TC$. Option $8\sqrt{2}$ cm is $\sqrt{12^2 - 4^2}$, but there is no right angle to use.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"Two circles with radii $9$ cm and $4$ cm touch each other externally. A straight line touches the first circle at $P$ and the second circle at $Q$, with both circles on the same side of the line. Find $PQ$.",$13$ cm,$12$ cm,$\sqrt{194}$ cm,$5$ cm,,B,"Let the centres be $A$ and $B$. $AB = 9 + 4 = 13$ cm.
+
+$AP$ and $BQ$ are both perpendicular to $PQ$. Draw a line through $B$ parallel to $PQ$, meeting $AP$ at $M$. Then $BM = PQ$, and $AM = 9 - 4 = 5$ cm.
+
+In the right-angled triangle $AMB$:
+
+$BM^2 = 13^2 - 5^2 = 144$, so $PQ = 12$ cm
+
+Option $13$ cm is the distance between the centres. Option $\sqrt{194}$ cm is $\sqrt{13^2 + 5^2}$; $AB$ is the hypotenuse, so subtract. Option $5$ cm is the difference between the radii.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$TA$ and $TB$ are tangents to a circle with centre $O$ and radius $5$ cm. If $OT = 13$ cm, find the length of the chord $AB$.",$\frac{60}{13}$ cm,$10$ cm,$\frac{120}{13}$ cm,$24$ cm,,C,"In triangle $OAT$, $\angle OAT = 90^\circ$, so $TA = \sqrt{13^2 - 5^2} = 12$ cm.
+
+Let $AB$ cut $OT$ at $M$. $OT$ is a line of symmetry, so $AM$ is perpendicular to $OT$ and $AB = 2 \times AM$.
+
+Find the area of triangle $OAT$ in two ways:
+
+$\dfrac{1}{2} \times 13 \times AM = \dfrac{1}{2} \times 5 \times 12$
+
+$AM = \dfrac{60}{13}$ cm, so $AB = \dfrac{120}{13}$ cm
+
+Option $\frac{60}{13}$ cm is only half of the chord. Option $10$ cm is the diameter, but $AB$ doesn't pass through $O$. Option $24$ cm is $TA + TB$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"A circle is drawn inside a right-angled triangle, touching all three sides. The sides of the triangle are $8$ cm, $15$ cm and $17$ cm. Find the radius of the circle.",$6$ cm,$8.5$ cm,$4$ cm,$3$ cm,,D,"Let the radius be $r$ cm. At the right-angled corner, the two radii and the two tangents make a **square**, so each tangent from that corner is $r$ cm long.
+
+- the rest of the $8$ cm side is $(8 - r)$ cm
+- the rest of the $15$ cm side is $(15 - r)$ cm
+
+Tangents from the same point are equal, so these two lengths make up the hypotenuse:
+
+$(8 - r) + (15 - r) = 17$
+
+$23 - 2r = 17$, so $r = 3$
+
+Option $6$ cm is $2r$, the diameter. Option $8.5$ cm is half of the hypotenuse, the radius of the circle through the three **corners**. Option $4$ cm is half of the shortest side.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$ABCD$ is a cyclic quadrilateral, and $SAT$ is the tangent at $A$. $\angle TAB = 40^\circ$, $\angle SAD = 62^\circ$ and $BC = CD$. Find $\angle CBD$.",$39^\circ$,$78^\circ$,$102^\circ$,$51^\circ$,,A,"$SAT$ is a straight line:
+
+$\angle BAD = 180^\circ - 40^\circ - 62^\circ = 78^\circ$
+
+Opposite angles of a cyclic quadrilateral add up to $180^\circ$:
+
+$\angle BCD = 180^\circ - 78^\circ = 102^\circ$
+
+$BC = CD$, so triangle $BCD$ is isosceles:
+
+$\angle CBD = \dfrac{180^\circ - 102^\circ}{2} = 39^\circ$
+
+Option $78^\circ$ is $\angle BAD$. Option $102^\circ$ is $\angle BCD$. Option $51^\circ$ is half of $\angle BCD$, which is an angle that $CA$ would make only if it bisected $\angle BCD$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$TA$ and $TB$ are tangents to a circle, touching it at $A$ and $B$. $C$ is a point on the **major** arc $AB$. $\angle ATB = (4x)^\circ$ and $\angle ACB = (x + 30)^\circ$. Find the size of $\angle ACB$.",$20^\circ$,$50^\circ$,$80^\circ$,$40^\circ$,,B,"$TA = TB$, and $\angle TAB = \angle ACB$ (alternate segment). So in triangle $TAB$:
+
+$\angle TAB = \angle TBA = (x + 30)^\circ$
+
+$4x + 2(x + 30) = 180$
+
+$6x + 60 = 180$, so $x = 20$
+
+$\angle ACB = 20^\circ + 30^\circ = 50^\circ$
+
+**Check:** $\angle ATB = 80^\circ$, and $80 + 50 + 50 = 180$ ✓
+
+Option $20^\circ$ is the value of $x$. Option $80^\circ$ is $\angle ATB$. Option $40^\circ$ takes $\angle ATB$ and $\angle ACB$ as equal: $4x = x + 30$.",,no

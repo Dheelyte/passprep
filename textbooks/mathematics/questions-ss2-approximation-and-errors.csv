@@ -1,0 +1,160 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,Round $47.386$ to $2$ decimal places.,$47.39$,$47.38$,$47.4$,$47$,,A,"Look at the third decimal place. It is $6$, so round up:
+
+$47.386 = 47.39$ to $2$ decimal places
+
+Option $47.38$ cuts off the $6$ without rounding up. Option $47.4$ is to $1$ decimal place. Option $47$ is to $2$ **significant figures**.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,Round $0.04073$ to $2$ significant figures.,$0.04$,$0.041$,$0.0407$,$41$,,B,"The first significant figure is the first digit that is not zero, which is $4$. The second is $0$.
+
+The next digit is $7$, so round up: $0.041$
+
+Option $0.04$ is to $2$ **decimal places**. Option $0.0407$ is to $3$ significant figures. Option $41$ leaves out the zero that keeps the digits in their places; a rounded number must stay close to the original.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,"Round ₦68,473 to the nearest thousand naira.","₦68,500","₦69,000","₦68,000","₦70,000",,C,"The thousands digit is $8$. The digit after it is $4$, so round down:
+
+₦68,473 is ₦68,000 to the nearest thousand.
+
+Option ₦68,500 is to the nearest hundred. Option ₦69,000 rounds up, but $473$ is less than half of $1\,000$. Option ₦70,000 is to the nearest ten thousand.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,Round $30.97$ to $1$ decimal place.,$30.9$,$30.1$,$30$,$31.0$,,D,"The second decimal place is $7$, so round up the $9$. That makes $10$ tenths, so carry $1$ to the units:
+
+$30.97 = 31.0$ to $1$ decimal place
+
+Keep the $.0$ to show that the answer is to $1$ decimal place.
+
+Option $30.9$ cuts off the $7$ without rounding up. Option $30.1$ turns the $9$ into $10$ but doesn't carry the $1$ to the units. Option $30$ drops the decimal part.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,How many significant figures does $0.05060$ have?,$4$,$3$,$5$,$6$,,A,"Start from the first digit that is not zero. The significant figures are $5$, $0$, $6$ and $0$, so there are $4$.
+
+Zeros **between** other digits count, and so does a zero written at the **end** of a decimal.
+
+Option $3$ leaves out the last zero. Option $5$ counts every digit after the decimal point; the zero before the $5$ only holds its place. Option $6$ counts every digit in the number.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,"The length of a room is $7$ m, to the nearest metre. In what range does the actual length lie?",$6$ m to $8$ m,$6.5$ m to $7.5$ m,$6.9$ m to $7.1$ m,$7$ m to $8$ m,,B,"A measurement to the nearest metre can be wrong by up to **half** a metre either way:
+
+$7 - 0.5 = 6.5$ m and $7 + 0.5 = 7.5$ m
+
+Option $6$ m to $8$ m uses a whole metre each way. Option $6.9$ m to $7.1$ m uses $0.1$ m each way. Option $7$ m to $8$ m allows only lengths that round down, but $6.6$ m also rounds to $7$ m.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,"By rounding each number to $1$ significant figure, estimate $78.4 \times 5.13$.",$350$,$480$,$400$,$40$,,C,"To $1$ significant figure, $78.4 \approx 80$ and $5.13 \approx 5$.
+
+$80 \times 5 = 400$
+
+(The exact answer is $402.192$, so the estimate is sensible.)
+
+Option $350$ rounds $78.4$ down to $70$. Option $480$ rounds $5.13$ up to $6$. Option $40$ uses $8$ for $78.4$ and loses a zero.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,The true length of a stick is $40$ cm. A pupil measures it as $42$ cm. Find the percentage error.,$2\%$,$4.8\%$,$105\%$,$5\%$,,D,"Error $= 42 - 40 = 2$ cm
+
+Percentage error $= \dfrac{\text{error}}{\text{true value}} \times 100\% = \dfrac{2}{40} \times 100\% = 5\%$
+
+Option $2\%$ gives the error in centimetres as if it were a percentage. Option $4.8\%$ divides by the measured length, $42$ cm. Option $105\%$ is the measured length as a percentage of the true length.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,Round $0.007965$ to $3$ significant figures.,$0.00797$,$0.00796$,$0.008$,$0.797$,,A,"The significant figures start at $7$, so the first three are $7$, $9$ and $6$.
+
+The next digit is $5$, so round up: $0.00797$
+
+Option $0.00796$ doesn't round up; $5$ rounds up. Option $0.008$ is to $3$ **decimal places**. Option $0.797$ leaves out the two zeros that keep the digits in their places.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"The mass of a bag is given as $2.4$ kg, to $1$ decimal place. Find the greatest possible percentage error, correct to $1$ decimal place.",$4.2\%$,$2.1\%$,$20.8\%$,$0.05\%$,,B,"The mass is to the nearest $0.1$ kg, so the greatest error is half of that, $0.05$ kg.
+
+Percentage error $= \dfrac{0.05}{2.4} \times 100\% = 2.08\ldots\% \approx 2.1\%$
+
+Option $4.2\%$ uses an error of $0.1$ kg instead of half of it. Option $20.8\%$ uses $0.5$ kg, which is the error for a mass to the nearest kilogram. Option $0.05\%$ is the error in kilograms, not a percentage.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"The population of a town is 240,000, to $2$ significant figures. What is the smallest number of people that could live in the town?","239,500","230,000","235,000","245,000",,C,"To $2$ significant figures means to the nearest $10\,000$ here, so the greatest error is $5\,000$:
+
+$240\,000 - 5\,000 = 235\,000$
+
+$235\,000$ rounds up to $240\,000$, and $234\,999$ rounds down to $230\,000$ ✓
+
+Option 239,500 treats the figure as correct to the nearest thousand. Option 230,000 takes away a whole $10\,000$ instead of half of it. Option 245,000 is the top end of the range.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,A shelf is exactly $1.60$ m long. A carpenter measures it as $1.56$ m. Find the size of the percentage error.,$2.6\%$,$4\%$,$0.025\%$,$2.5\%$,,D,"Error $= 1.60 - 1.56 = 0.04$ m
+
+Percentage error $= \dfrac{0.04}{1.60} \times 100\% = 2.5\%$
+
+Option $2.6\%$ divides by the measured length, $1.56$ m, instead of the true length. Option $4\%$ is the error in centimetres. Option $0.025\%$ forgets to multiply by $100$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"By rounding each number to $1$ significant figure, estimate $\dfrac{39.8 \times 6.21}{0.512}$.",$480$,$120$,$48$,$240$,,A,"To $1$ significant figure: $39.8 \approx 40$, $6.21 \approx 6$ and $0.512 \approx 0.5$.
+
+$\dfrac{40 \times 6}{0.5} = \dfrac{240}{0.5} = 480$
+
+Option $120$ multiplies by $0.5$ instead of dividing. Dividing by a number less than $1$ makes the answer bigger. Option $48$ uses $5$ for $0.512$. Option $240$ is only the top line.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,A square tile has sides of exactly $20$ cm. A student measures a side as $21$ cm and uses it to find the **area** of the tile. Find the percentage error in the area.,$5\%$,$10.25\%$,$9.3\%$,$41\%$,,B,"- True area: $20 \times 20 = 400$ cm²
+- Calculated area: $21 \times 21 = 441$ cm²
+
+Error $= 441 - 400 = 41$ cm²
+
+Percentage error $= \dfrac{41}{400} \times 100\% = 10.25\%$
+
+Option $5\%$ is the percentage error in the **side**. Option $9.3\%$ divides by the calculated area, $441$ cm². Option $41\%$ is the error in square centimetres.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,A faulty scale shows every mass as $4\%$ **less** than the true mass. It shows $48$ kg for a bag of cement. What is the true mass of the bag?,$49.92$ kg,$46.08$ kg,$50$ kg,$52$ kg,,C,"The scale shows $100\% - 4\% = 96\%$ of the true mass:
+
+$0.96 \times \text{true mass} = 48$
+
+true mass $= \dfrac{48}{0.96} = 50$ kg
+
+**Check:** $4\%$ of $50$ is $2$, and $50 - 2 = 48$ ✓
+
+Option $49.92$ kg adds $4\%$ of $48$; the error is $4\%$ of the **true** mass. Option $46.08$ kg takes off another $4\%$. Option $52$ kg adds $4$ kg instead of $4\%$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"The sides of a rectangle are measured as $6.4$ cm and $3.7$ cm. Find its area, to a suitable degree of accuracy.",$23.68$ cm²,$23.7$ cm²,$20$ cm²,$24$ cm²,,D,"$6.4 \times 3.7 = 23.68$
+
+The measurements have $2$ significant figures, so the answer should not have more than $2$:
+
+$23.68 \approx 24$ cm²
+
+Option $23.68$ cm² has $4$ significant figures, which claims more accuracy than the measurements have. Option $23.7$ cm² has $3$ significant figures, still too many. Option $20$ cm² is to $1$ significant figure, which throws away accuracy.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"The mass of a loaf of bread is $800$ g, to the nearest $50$ g. In what range does its actual mass lie?",$775$ g to $825$ g,$750$ g to $850$ g,$795$ g to $805$ g,$799.5$ g to $800.5$ g,,A,"The greatest error is **half** of $50$ g, which is $25$ g:
+
+$800 - 25 = 775$ g and $800 + 25 = 825$ g
+
+Option $750$ g to $850$ g uses the whole $50$ g each way. Option $795$ g to $805$ g is for a mass to the nearest $10$ g. Option $799.5$ g to $800.5$ g is for a mass to the nearest gram.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,"A food seller spends ₦1,870 on gas each day. By rounding each number to $1$ significant figure, estimate how much is spent on gas in $28$ days.","₦52,360","₦60,000","₦40,000","₦50,000",,B,"To $1$ significant figure, $1\,870 \approx 2\,000$ and $28 \approx 30$.
+
+$2\,000 \times 30 = 60\,000$, so the estimate is ₦60,000.
+
+Option ₦52,360 is the exact amount, not an estimate. Option ₦40,000 rounds $28$ down to $20$. Option ₦50,000 works out the exact answer first and then rounds it.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,A student writes $0.67$ instead of $\frac{2}{3}$. Find the percentage error.,$0.33\%$,$5\%$,$0.5\%$,$0.05\%$,,C,"Error $= 0.67 - \dfrac{2}{3} = \dfrac{67}{100} - \dfrac{2}{3} = \dfrac{201 - 200}{300} = \dfrac{1}{300}$
+
+Percentage error $= \dfrac{1}{300} \div \dfrac{2}{3} \times 100\%$
+
+$= \dfrac{1}{300} \times \dfrac{3}{2} \times 100\% = \dfrac{1}{2}\% = 0.5\%$
+
+Option $0.33\%$ is $\frac{1}{300} \times 100\%$; the error must first be divided by the true value, $\frac{2}{3}$. Option $5\%$ and option $0.05\%$ have the decimal point in the wrong place: $\frac{1}{200} = 0.005 = 0.5\%$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,"A rectangle is $12$ cm long and $8$ cm wide, each to the nearest centimetre. What is the greatest possible perimeter?",$40$ cm,$41$ cm,$44$ cm,$42$ cm,,D,"Each side can be up to $0.5$ cm longer than its rounded value:
+
+- greatest length: $12.5$ cm
+- greatest width: $8.5$ cm
+
+Greatest perimeter $= 2(12.5 + 8.5) = 2 \times 21 = 42$ cm
+
+Option $40$ cm uses the rounded values. Option $41$ cm adds $0.5$ cm only twice, but a rectangle has four sides. Option $44$ cm adds a whole centimetre to each side.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,"A rectangular card measures $10$ cm by $6$ cm, each to the nearest centimetre. Find the **least** possible area of the card.",$52.25$ cm²,$60$ cm²,$45$ cm²,$68.25$ cm²,,A,"Each side can be up to $0.5$ cm shorter than its rounded value:
+
+$9.5 \times 5.5 = 52.25$ cm²
+
+Option $60$ cm² uses the rounded values. Option $45$ cm² takes a whole centimetre off each side, $9 \times 5$. Option $68.25$ cm² is the **greatest** possible area, $10.5 \times 6.5$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,Each edge of a cube is measured $10\%$ too long. Find the percentage error in the volume that is calculated from this measurement.,$30\%$,$33.1\%$,$10\%$,$133.1\%$,,B,"Let the true edge be $1$ unit. The measured edge is $1.1$ units.
+
+- True volume: $1^3 = 1$
+- Calculated volume: $1.1^3 = 1.331$
+
+Error $= 1.331 - 1 = 0.331$, which is $33.1\%$ of the true volume.
+
+Option $30\%$ multiplies $10\%$ by $3$. Option $10\%$ is the error in one edge only. Option $133.1\%$ is the calculated volume as a percentage of the true volume.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,"A builder uses $3$ for $\pi$. Taking $3.142$ as the true value of $\pi$, find the size of the percentage error, correct to $1$ decimal place.",$14.2\%$,$4.7\%$,$4.5\%$,$95.5\%$,,C,"Error $= 3.142 - 3 = 0.142$
+
+Percentage error $= \dfrac{0.142}{3.142} \times 100\% = 4.519\ldots\% \approx 4.5\%$
+
+Option $14.2\%$ multiplies the error by $100$ without dividing by the true value. Option $4.7\%$ divides by $3$ instead of the true value. Option $95.5\%$ is $3$ as a percentage of $3.142$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,"A bus travels $150$ km, to the nearest $10$ km, in exactly $3$ hours. Find its greatest possible average speed, correct to $1$ decimal place.",$50.0$ km/h,$48.3$ km/h,$53.3$ km/h,$51.7$ km/h,,D,"The distance can be up to $5$ km more than $150$ km:
+
+greatest distance $= 155$ km
+
+greatest average speed $= \dfrac{155}{3} = 51.66\ldots \approx 51.7$ km/h
+
+Option $50.0$ km/h uses the rounded distance. Option $48.3$ km/h uses the least distance, $145$ km. Option $53.3$ km/h adds the whole $10$ km.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,A length is measured to the nearest centimetre. The greatest possible percentage error is $2.5\%$. What is the measured length?,$20$ cm,$40$ cm,$1.25$ cm,$0.2$ cm,,A,"The greatest error is $0.5$ cm. Let the length be $L$ cm:
+
+$\dfrac{0.5}{L} \times 100 = 2.5$
+
+$50 = 2.5L$
+
+$L = \dfrac{50}{2.5} = 20$ cm
+
+Option $40$ cm uses an error of $1$ cm instead of $0.5$ cm. Option $1.25$ cm multiplies $0.5$ by $2.5$. Option $0.2$ cm divides $0.5$ by $2.5$ and forgets the $100$.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",hard,"The mass of a tin of tomatoes is $0.4$ kg, to $1$ decimal place. What is the least possible total mass of $60$ of these tins?",$24$ kg,$21$ kg,$27$ kg,$23.95$ kg,,B,"The least mass of **one** tin is $0.4 - 0.05 = 0.35$ kg.
+
+For $60$ tins: $60 \times 0.35 = 21$ kg
+
+Option $24$ kg uses the rounded mass, $60 \times 0.4$. Option $27$ kg is the greatest total mass, $60 \times 0.45$. Option $23.95$ kg takes off $0.05$ kg only once, but every tin could be $0.05$ kg lighter.",,no

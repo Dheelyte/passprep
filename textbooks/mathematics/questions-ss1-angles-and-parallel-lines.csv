@@ -1,0 +1,221 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Plane Geometry,Angles and parallel lines,easy,Two angles are side by side on a straight line. One of them is $63^\circ$. Find the other.,$117^\circ$,$27^\circ$,$297^\circ$,$63^\circ$,,A,"Adjacent angles on a straight line add up to $180^\circ$:
+
+$180^\circ - 63^\circ = 117^\circ$
+
+Option $27^\circ$ uses $90^\circ$ as the total. Option $297^\circ$ uses $360^\circ$, which is the total at a **point**. Option $63^\circ$ takes the two angles as equal; that is true of vertically opposite angles.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,"Four angles meet at a point and fill the space around it. Three of them are $95^\circ$, $110^\circ$ and $80^\circ$. Find the fourth angle.",$285^\circ$,$75^\circ$,$155^\circ$,$95^\circ$,,B,"Angles at a point add up to $360^\circ$.
+
+$95^\circ + 110^\circ + 80^\circ = 285^\circ$
+
+$360^\circ - 285^\circ = 75^\circ$
+
+Option $285^\circ$ is the sum of the three given angles. Option $155^\circ$ leaves out the $80^\circ$ angle: $360^\circ - 95^\circ - 110^\circ$. Option $95^\circ$ is the average of the three given angles.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,"Two straight lines $AB$ and $CD$ cross at $O$. If $\angle AOC = 48^\circ$, find $\angle BOD$.",$132^\circ$,$42^\circ$,$48^\circ$,$312^\circ$,,C,"$\angle AOC$ and $\angle BOD$ are **vertically opposite** angles, so they are equal:
+
+$\angle BOD = 48^\circ$
+
+Option $132^\circ$ is $\angle BOC$ or $\angle AOD$, the angles next to $\angle AOC$ on a straight line. Option $42^\circ$ is $90^\circ - 48^\circ$. Option $312^\circ$ is $360^\circ - 48^\circ$, the sum of the other three angles.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,"A straight line cuts two parallel lines, but not at right angles. Which pair of angles adds up to $180^\circ$ and is **not** equal?",Corresponding angles,Alternate angles,Vertically opposite angles,Co-interior angles,,D,"Co-interior angles are between the parallel lines, on the **same side** of the line that cuts them. They add up to $180^\circ$.
+
+The other pairs are always equal here:
+
+- Option ""Corresponding angles"": equal; they are in the same position at each parallel line (an F shape).
+- Option ""Alternate angles"": equal; they are on opposite sides of the cutting line (a Z shape).
+- Option ""Vertically opposite angles"": equal; they are opposite each other where two lines cross (an X shape).",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,Find the complement of $37^\circ$.,$53^\circ$,$143^\circ$,$323^\circ$,$37^\circ$,,A,"**Complementary** angles add up to $90^\circ$:
+
+$90^\circ - 37^\circ = 53^\circ$
+
+Option $143^\circ$ is the **supplement**, because supplementary angles add up to $180^\circ$. Option $323^\circ$ subtracts from $360^\circ$. Option $37^\circ$ is the angle itself.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,A straight line cuts two parallel lines. One of the angles at the first parallel line is $72^\circ$. What is the size of the corresponding angle at the second parallel line?,$108^\circ$,$72^\circ$,$18^\circ$,$36^\circ$,,B,"Corresponding angles are in the same position at each parallel line. When the lines are parallel, corresponding angles are **equal**.
+
+So the angle is $72^\circ$.
+
+Option $108^\circ$ is the size of the **co-interior** angle or of the angle next to it on the line, $180^\circ - 72^\circ$. Option $18^\circ$ is $90^\circ - 72^\circ$. Option $36^\circ$ is half of $72^\circ$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,"$PQ$ and $RS$ are parallel lines cut by a straight line. Two co-interior angles are formed. If one of them is $115^\circ$, find the other.",$115^\circ$,$25^\circ$,$65^\circ$,$245^\circ$,,C,"Co-interior angles between parallel lines add up to $180^\circ$:
+
+$180^\circ - 115^\circ = 65^\circ$
+
+Option $115^\circ$ takes them as equal, which is true of corresponding and alternate angles. Option $25^\circ$ is $115^\circ - 90^\circ$. Option $245^\circ$ is $360^\circ - 115^\circ$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,easy,$\angle AOB = 130^\circ$. Find the size of the reflex angle $AOB$.,$50^\circ$,$310^\circ$,$130^\circ$,$230^\circ$,,D,"The angle and the reflex angle together make a full turn, $360^\circ$:
+
+$360^\circ - 130^\circ = 230^\circ$
+
+A reflex angle is between $180^\circ$ and $360^\circ$ ✓
+
+Option $50^\circ$ subtracts from $180^\circ$; it is acute, not reflex. Option $310^\circ$ adds $180^\circ$. Option $130^\circ$ is the obtuse angle that was given.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,Two adjacent angles on a straight line are $(3x)^\circ$ and $(2x + 30)^\circ$. Find $x$.,$30$,$66$,$12$,$42$,,A,"The two angles add up to $180^\circ$:
+
+$3x + 2x + 30 = 180$
+
+$5x = 150$, so $x = 30$
+
+**Check:** the angles are $90^\circ$ and $90^\circ$ ✓
+
+Option $66$ uses $360^\circ$ as the total. Option $12$ uses $90^\circ$ as the total. Option $42$ adds $30$ to $180$ instead of subtracting it.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,"Four angles at a point are $x^\circ$, $2x^\circ$, $3x^\circ$ and $4x^\circ$, and they make a full turn. Find the largest angle.",$36^\circ$,$144^\circ$,$72^\circ$,$108^\circ$,,B,"Angles at a point add up to $360^\circ$:
+
+$x + 2x + 3x + 4x = 360$
+
+$10x = 360$, so $x = 36$
+
+The largest angle is $4 \times 36^\circ = 144^\circ$.
+
+Option $36^\circ$ is the smallest angle, $x$. Option $72^\circ$ uses $180^\circ$ as the total, which gives $x = 18$. Option $108^\circ$ is $3x$, the second largest.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,A straight line cuts two parallel lines. Two **alternate** angles are $(4x - 15)^\circ$ and $(2x + 35)^\circ$. Find the size of each angle.,$25^\circ$,$95^\circ$,$85^\circ$,$50^\circ$,,C,"Alternate angles between parallel lines are equal:
+
+$4x - 15 = 2x + 35$
+
+$2x = 50$, so $x = 25$
+
+Each angle is $4 \times 25 - 15 = 85^\circ$.
+
+**Check:** $2 \times 25 + 35 = 85$ ✓
+
+Option $25^\circ$ is the value of $x$, not the angle. Option $95^\circ$ is the angle next to it on a straight line, $180^\circ - 85^\circ$. Option $50^\circ$ is the value of $2x$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,A straight line cuts two parallel lines. Two **co-interior** angles are $(2x + 25)^\circ$ and $(3x + 15)^\circ$. Find $x$.,$10$,$64$,$44$,$28$,,D,"Co-interior angles between parallel lines add up to $180^\circ$:
+
+$2x + 25 + 3x + 15 = 180$
+
+$5x + 40 = 180$
+
+$5x = 140$, so $x = 28$
+
+**Check:** the angles are $81^\circ$ and $99^\circ$, and $81 + 99 = 180$ ✓
+
+Option $10$ takes the two angles as equal. Option $64$ uses $360^\circ$ as the total. Option $44$ adds $40$ to $180$ instead of subtracting it.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,"$AB$ is parallel to $CD$. $E$ is a point between the two lines, and it is joined to $B$ and to $D$. $A$, $C$ and $E$ are all on the same side of the line $BD$. If $\angle ABE = 40^\circ$ and $\angle CDE = 35^\circ$, find $\angle BED$, the one that is less than $180^\circ$.",$75^\circ$,$105^\circ$,$5^\circ$,$285^\circ$,,A,"Draw a line through $E$ parallel to $AB$ and $CD$. It splits $\angle BED$ into two parts:
+
+- the upper part is alternate to $\angle ABE$, so it is $40^\circ$
+- the lower part is alternate to $\angle CDE$, so it is $35^\circ$
+
+$\angle BED = 40^\circ + 35^\circ = 75^\circ$
+
+Option $105^\circ$ is $180^\circ - 75^\circ$. Option $5^\circ$ subtracts the two angles instead of adding them. Option $285^\circ$ is the reflex angle at $E$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,Two angles are supplementary. One is $4$ times the other. Find the **smaller** angle.,$144^\circ$,$36^\circ$,$45^\circ$,$18^\circ$,,B,"Supplementary angles add up to $180^\circ$. Let the smaller angle be $x$:
+
+$x + 4x = 180^\circ$
+
+$5x = 180^\circ$, so $x = 36^\circ$
+
+**Check:** $4 \times 36^\circ = 144^\circ$, and $36^\circ + 144^\circ = 180^\circ$ ✓
+
+Option $144^\circ$ is the larger angle. Option $45^\circ$ divides $180^\circ$ by $4$ instead of $5$. Option $18^\circ$ uses $90^\circ$, which is for **complementary** angles.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,The supplement of an angle is $4$ times its complement. Find the angle.,$30^\circ$,$120^\circ$,$60^\circ$,$36^\circ$,,C,"Let the angle be $x$. Its supplement is $180^\circ - x$ and its complement is $90^\circ - x$.
+
+$180 - x = 4(90 - x)$
+
+$180 - x = 360 - 4x$
+
+$3x = 180$, so $x = 60^\circ$
+
+**Check:** the supplement is $120^\circ$, the complement is $30^\circ$, and $4 \times 30 = 120$ ✓
+
+Option $30^\circ$ is the complement of the angle. Option $120^\circ$ is the supplement. Option $36^\circ$ makes the supplement $4$ times the **angle**, instead of $4$ times the complement.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,"In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. If $\angle BAC = 62^\circ$ and $\angle ADE = 48^\circ$, find $\angle ACB$.",$48^\circ$,$62^\circ$,$110^\circ$,$70^\circ$,,D,"$DE$ is parallel to $BC$, so corresponding angles are equal:
+
+$\angle ABC = \angle ADE = 48^\circ$
+
+The angles of triangle $ABC$ add up to $180^\circ$:
+
+$\angle ACB = 180^\circ - 62^\circ - 48^\circ = 70^\circ$
+
+Option $48^\circ$ is $\angle ABC$. Option $62^\circ$ is $\angle BAC$. Option $110^\circ$ is $62^\circ + 48^\circ$, which still has to be taken from $180^\circ$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,"In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. If $AD = 6$ cm, $DB = 4$ cm and $AE = 9$ cm, find $EC$.",$6$ cm,$13.5$ cm,$7$ cm,$3.6$ cm,,A,"**Intercept theorem:** a line parallel to one side of a triangle divides the other two sides in the same ratio.
+
+$\dfrac{AD}{DB} = \dfrac{AE}{EC}$
+
+$\dfrac{6}{4} = \dfrac{9}{EC}$
+
+$EC = \dfrac{9 \times 4}{6} = 6$ cm
+
+Option $13.5$ cm uses the ratio upside down, $\frac{9 \times 6}{4}$. Option $7$ cm subtracts $2$ because $DB$ is $2$ cm shorter than $AD$; use ratios, not differences. Option $3.6$ cm uses $AB = 10$ cm in place of $AD$, $\frac{9 \times 4}{10}$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,Through what angle does the minute hand of a clock turn in 25 minutes?,$12.5^\circ$,$150^\circ$,$125^\circ$,$25^\circ$,,B,"The minute hand turns through $360^\circ$ in $60$ minutes, which is $6^\circ$ each minute.
+
+In $25$ minutes: $25 \times 6^\circ = 150^\circ$
+
+Option $12.5^\circ$ is the angle turned by the **hour** hand, $0.5^\circ$ each minute. Option $125^\circ$ uses $5^\circ$ for each minute. Option $25^\circ$ uses $1^\circ$ for each minute.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,medium,"Two straight lines $AB$ and $CD$ cross at $O$. $\angle AOC = 76^\circ$, and $OE$ bisects $\angle AOC$. Find $\angle EOB$, the one that is less than $180^\circ$.",$104^\circ$,$38^\circ$,$142^\circ$,$218^\circ$,,C,"$OE$ cuts $\angle AOC$ into two equal parts:
+
+$\angle AOE = 76^\circ \div 2 = 38^\circ$
+
+$AOB$ is a straight line, so
+
+$\angle EOB = 180^\circ - 38^\circ = 142^\circ$
+
+Option $104^\circ$ is $\angle COB$, which is $180^\circ - 76^\circ$. Option $38^\circ$ is $\angle AOE$. Option $218^\circ$ is $180^\circ + 38^\circ$, the reflex angle $EOB$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,"$AB$ is parallel to $CD$. $E$ is a point between the two lines, and it is joined to $B$ and to $D$. $A$ and $C$ are on one side of the line $BD$, and $E$ is on the other side. If $\angle ABE = 130^\circ$ and $\angle CDE = 120^\circ$, find $\angle BED$, the one that is less than $180^\circ$.",$250^\circ$,$10^\circ$,$70^\circ$,$110^\circ$,,D,"Draw a line through $E$ parallel to $AB$ and $CD$, going towards $A$ and $C$. It splits $\angle BED$ into two parts, and each part is **co-interior** with one of the given angles:
+
+- upper part: $180^\circ - 130^\circ = 50^\circ$
+- lower part: $180^\circ - 120^\circ = 60^\circ$
+
+$\angle BED = 50^\circ + 60^\circ = 110^\circ$
+
+**Check:** the three angles add up to $130 + 120 + 110 = 360^\circ$ ✓
+
+Option $250^\circ$ adds the two given angles, as if they were alternate angles. Option $10^\circ$ subtracts them. Option $70^\circ$ is $180^\circ - 110^\circ$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,Two parallel lines are cut by a straight line at $P$ and $Q$. The bisectors of a pair of co-interior angles at $P$ and $Q$ meet at $R$. Find $\angle PRQ$.,$90^\circ$,$45^\circ$,$180^\circ$,$60^\circ$,,A,"Let the co-interior angles be $2a$ and $2b$. They add up to $180^\circ$:
+
+$2a + 2b = 180^\circ$, so $a + b = 90^\circ$
+
+In triangle $PRQ$, the angles at $P$ and $Q$ are $a$ and $b$:
+
+$\angle PRQ = 180^\circ - (a + b) = 180^\circ - 90^\circ = 90^\circ$
+
+This is true for **any** line that cuts the parallel lines.
+
+Option $45^\circ$ halves the right angle again. Option $180^\circ$ is the sum of the two co-interior angles. Option $60^\circ$ takes triangle $PRQ$ as equilateral, but nothing says that its sides are equal.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,"A straight line cuts two parallel lines, and one of the angles between the parallel lines is $80^\circ$. The angle **alternate** to it is $(2x + y)^\circ$, and the angle **co-interior** with it is $(3x - y)^\circ$. Find $y$.",$36$,$8$,$16$,$152$,,B,"- Alternate angles are equal: $2x + y = 80$ … (1)
+- Co-interior angles add up to $180^\circ$: $3x - y = 180 - 80 = 100$ … (2)
+
+Add (1) and (2): $5x = 180$, so $x = 36$
+
+From (1): $y = 80 - 72 = 8$
+
+**Check:** $3 \times 36 - 8 = 100$ ✓
+
+Option $36$ is the value of $x$. Option $16$ takes the co-interior angles as equal, so that $3x - y = 80$. Option $152$ adds $72$ to $80$ instead of subtracting it.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,"A line $PAQ$ passes through the corner $A$ of triangle $ABC$ and is parallel to $BC$, with $P$ on the same side as $B$. $\angle PAB = 54^\circ$ and $\angle QAC = 66^\circ$. The bisector of $\angle BAC$ meets $BC$ at $D$. Find $\angle ADC$.",$96^\circ$,$60^\circ$,$84^\circ$,$30^\circ$,,C,"$PAQ$ is a straight line:
+
+$\angle BAC = 180^\circ - 54^\circ - 66^\circ = 60^\circ$
+
+The bisector makes $\angle DAC = 30^\circ$.
+
+$PQ$ is parallel to $BC$, so alternate angles are equal: $\angle ACB = \angle QAC = 66^\circ$
+
+In triangle $ADC$: $\angle ADC = 180^\circ - 30^\circ - 66^\circ = 84^\circ$
+
+Option $96^\circ$ is $\angle ADB$, the angle next to it on $BC$. Option $60^\circ$ is $\angle BAC$. Option $30^\circ$ is $\angle DAC$.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,What is the angle between the hour hand and the minute hand of a clock at 3:40? Give the angle that is less than $180^\circ$.,$150^\circ$,$230^\circ$,$110^\circ$,$130^\circ$,,D,"Measure each angle clockwise from $12$:
+
+- **Minute hand:** $40 \times 6^\circ = 240^\circ$
+- **Hour hand:** it turns $30^\circ$ each hour and $0.5^\circ$ each minute, so it is at $3 \times 30^\circ + 40 \times 0.5^\circ = 110^\circ$
+
+Angle between them $= 240^\circ - 110^\circ = 130^\circ$
+
+Option $150^\circ$ leaves the hour hand exactly at $3$, but it has moved on in the $40$ minutes. Option $230^\circ$ is the reflex angle, $360^\circ - 130^\circ$. Option $110^\circ$ is the position of the hour hand only.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,"In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. $AD = x$ cm, $DB = (x + 3)$ cm, $AE = 4$ cm and $EC = 6$ cm. Find the length of $AB$.",$15$ cm,$6$ cm,$9$ cm,$12$ cm,,A,"By the intercept theorem:
+
+$\dfrac{AD}{DB} = \dfrac{AE}{EC}$
+
+$\dfrac{x}{x + 3} = \dfrac{4}{6}$
+
+$6x = 4x + 12$, so $x = 6$
+
+$AD = 6$ cm and $DB = 9$ cm, so $AB = 6 + 9 = 15$ cm
+
+**Check:** $\frac{6}{9} = \frac{4}{6}$ ✓
+
+Option $6$ cm is $AD$ only. Option $9$ cm is $DB$ only. Option $12$ cm is $2x$, which leaves out the extra $3$ cm.",,no
+Mathematics,Plane Geometry,Angles and parallel lines,hard,"$AB$ and $CD$ are parallel lines. A straight line $EGHF$ cuts $AB$ at $G$ and $CD$ at $H$, with $B$ and $D$ on the same side of it. $\angle EGB = 70^\circ$. $K$ is a point on $HD$ such that $GH = GK$. Find $\angle HGK$.",$70^\circ$,$40^\circ$,$55^\circ$,$110^\circ$,,B,"$AB$ is parallel to $CD$, so corresponding angles are equal:
+
+$\angle GHK = \angle EGB = 70^\circ$
+
+$GH = GK$, so triangle $GHK$ is isosceles and its base angles are equal:
+
+$\angle GKH = \angle GHK = 70^\circ$
+
+$\angle HGK = 180^\circ - 70^\circ - 70^\circ = 40^\circ$
+
+Option $70^\circ$ is a base angle, not the angle at $G$. Option $55^\circ$ takes $70^\circ$ as the angle at $G$ and finds a base angle, $\frac{180^\circ - 70^\circ}{2}$. Option $110^\circ$ subtracts only one of the base angles.",,no

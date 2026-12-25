@@ -1,0 +1,226 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Plane Geometry,Circle theorems,easy,"$A$, $B$ and $P$ are points on a circle with centre $O$. $\angle APB = 38^\circ$. Find $\angle AOB$, the one that is less than $180^\circ$.",$76^\circ$,$19^\circ$,$38^\circ$,$142^\circ$,,A,"The angle that an arc makes at the **centre** is twice the angle it makes at the circumference:
+
+$\angle AOB = 2 \times \angle APB = 2 \times 38^\circ = 76^\circ$
+
+Option $19^\circ$ halves the angle instead of doubling it. Option $38^\circ$ takes the two angles as equal; that is true of two angles at the circumference. Option $142^\circ$ is $180^\circ - 38^\circ$, the rule for opposite angles of a cyclic quadrilateral.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$AB$ is a diameter of a circle and $C$ is another point on the circle. If $\angle BAC = 34^\circ$, find $\angle ABC$.",$34^\circ$,$56^\circ$,$146^\circ$,$90^\circ$,,B,"The angle in a semicircle is a right angle, so $\angle ACB = 90^\circ$.
+
+In triangle $ABC$:
+
+$\angle ABC = 180^\circ - 90^\circ - 34^\circ = 56^\circ$
+
+Option $34^\circ$ takes triangle $ABC$ as isosceles. Option $146^\circ$ is $180^\circ - 34^\circ$, which leaves out the right angle at $C$. Option $90^\circ$ is $\angle ACB$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$PQRS$ is a cyclic quadrilateral. If $\angle SPQ = 97^\circ$, find $\angle QRS$.",$97^\circ$,$263^\circ$,$83^\circ$,$7^\circ$,,C,"$\angle SPQ$ and $\angle QRS$ are **opposite** angles of a cyclic quadrilateral, so they add up to $180^\circ$:
+
+$\angle QRS = 180^\circ - 97^\circ = 83^\circ$
+
+Option $97^\circ$ takes opposite angles as equal, which is true of a parallelogram. Option $263^\circ$ is $360^\circ - 97^\circ$; $360^\circ$ is the sum of all four angles. Option $7^\circ$ is $97^\circ - 90^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$AB$ is a chord of a circle. $P$ and $Q$ are two points on the circle, on the **same side** of $AB$. If $\angle APB = 47^\circ$, find $\angle AQB$.",$94^\circ$,$133^\circ$,$43^\circ$,$47^\circ$,,D,"$\angle APB$ and $\angle AQB$ stand on the same chord $AB$ and are on the same side of it, so they are angles in the **same segment**. Angles in the same segment are equal:
+
+$\angle AQB = \angle APB = 47^\circ$
+
+Option $94^\circ$ is the angle that $AB$ makes at the centre, $2 \times 47^\circ$. Option $133^\circ$ is $180^\circ - 47^\circ$, which is correct when $P$ and $Q$ are on **opposite** sides of $AB$. Option $43^\circ$ is $90^\circ - 47^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,A chord of a circle is $8$ cm from the centre. The radius of the circle is $17$ cm. Find the length of the chord.,$30$ cm,$15$ cm,$18$ cm,$9$ cm,,A,"The line from the centre at right angles to the chord bisects it. Half the chord, the distance and the radius make a right-angled triangle:
+
+$(\text{half the chord})^2 = 17^2 - 8^2 = 289 - 64 = 225$
+
+Half the chord $= 15$ cm, so the chord is $2 \times 15 = 30$ cm.
+
+Option $15$ cm is only half the chord. Option $18$ cm is $2 \times (17 - 8)$; use Pythagoras' rule, not subtraction. Option $9$ cm is $17 - 8$.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,A chord $14$ cm long is $24$ cm from the centre of a circle. Find the radius of the circle.,$31$ cm,$25$ cm,$38$ cm,$50$ cm,,B,"The perpendicular from the centre bisects the chord, so half the chord is $7$ cm.
+
+By Pythagoras' rule:
+
+$r^2 = 7^2 + 24^2 = 49 + 576 = 625$
+
+$r = 25$ cm
+
+Option $31$ cm is $7 + 24$, without squaring. Option $38$ cm is $14 + 24$. Option $50$ cm is the diameter.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,Which statement is true of **every** cyclic quadrilateral?,Its opposite angles are equal,Its diagonals are equal,Its opposite angles add up to $180^\circ$,Its four sides are equal,,C,"The four vertices of a cyclic quadrilateral are on a circle. Its opposite angles are in opposite segments, so they always add up to $180^\circ$.
+
+The other statements are true only for some of them:
+
+- Option ""Its opposite angles are equal"": this is true only when each of those angles is $90^\circ$.
+- Option ""Its diagonals are equal"": this is true for a rectangle, but not for every cyclic quadrilateral.
+- Option ""Its four sides are equal"": a square is cyclic, but four points anywhere on a circle need not be equally spaced.",,no
+Mathematics,Plane Geometry,Circle theorems,easy,"$ABCD$ is a cyclic quadrilateral. The side $AB$ is produced to $E$, and $\angle CBE = 74^\circ$. Find $\angle ADC$.",$106^\circ$,$148^\circ$,$16^\circ$,$74^\circ$,,D,"$\angle CBE$ is an **exterior** angle of the cyclic quadrilateral. It is equal to the interior opposite angle, which is $\angle ADC$:
+
+$\angle ADC = 74^\circ$
+
+**Why:** $\angle ABC = 180^\circ - 74^\circ = 106^\circ$, and $\angle ADC = 180^\circ - 106^\circ = 74^\circ$.
+
+Option $106^\circ$ is $\angle ABC$. Option $148^\circ$ is $2 \times 74^\circ$, the rule for the angle at the centre. Option $16^\circ$ is $90^\circ - 74^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$ and $C$ are points on a circle with centre $O$, and $C$ is on the major arc $AB$. If $\angle OAB = 28^\circ$, find $\angle ACB$.",$62^\circ$,$124^\circ$,$56^\circ$,$28^\circ$,,A,"$OA = OB$ (radii), so triangle $OAB$ is isosceles and $\angle OBA = 28^\circ$.
+
+$\angle AOB = 180^\circ - 28^\circ - 28^\circ = 124^\circ$
+
+The angle at the centre is twice the angle at the circumference:
+
+$\angle ACB = 124^\circ \div 2 = 62^\circ$
+
+Option $124^\circ$ is $\angle AOB$, which still has to be halved. Option $56^\circ$ is $2 \times 28^\circ$, but $\angle OAB$ is not an angle at the circumference standing on arc $AB$. Option $28^\circ$ is the base angle of triangle $OAB$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$ and $C$ are points on a circle with centre $O$. $B$ is on the **minor** arc $AC$, and $\angle AOC = 134^\circ$. Find $\angle ABC$.",$67^\circ$,$113^\circ$,$46^\circ$,$226^\circ$,,B,"$B$ is on the minor arc, so $\angle ABC$ stands on the **major** arc $AC$. Use the reflex angle at the centre:
+
+reflex $\angle AOC = 360^\circ - 134^\circ = 226^\circ$
+
+$\angle ABC = 226^\circ \div 2 = 113^\circ$
+
+Option $67^\circ$ is $134^\circ \div 2$, which is the angle at a point on the major arc. Option $46^\circ$ is $180^\circ - 134^\circ$. Option $226^\circ$ is the reflex angle at the centre, which still has to be halved.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"In the cyclic quadrilateral $ABCD$, $\angle A = (3x + 10)^\circ$ and $\angle C = (2x + 20)^\circ$. Find $x$.",$10$,$66$,$30$,$42$,,C,"$\angle A$ and $\angle C$ are opposite angles of a cyclic quadrilateral, so they add up to $180^\circ$:
+
+$3x + 10 + 2x + 20 = 180$
+
+$5x + 30 = 180$
+
+$5x = 150$, so $x = 30$
+
+**Check:** the angles are $100^\circ$ and $80^\circ$, and $100 + 80 = 180$ ✓
+
+Option $10$ takes the two angles as equal. Option $66$ uses $360^\circ$ as the total. Option $42$ adds $30$ to $180$ instead of subtracting it.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,A circle has radius $25$ cm. How far from the centre is a chord that is $40$ cm long?,$5$ cm,$20$ cm,$30$ cm,$15$ cm,,D,"The line from the centre to the mid-point of the chord is at right angles to the chord. Half the chord is $20$ cm.
+
+By Pythagoras' rule:
+
+$d^2 = 25^2 - 20^2 = 625 - 400 = 225$
+
+$d = 15$ cm
+
+Option $5$ cm is $25 - 20$, without squaring. Option $20$ cm is half the chord. Option $30$ cm doubles the distance; only the half-chord is ever doubled.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,$ABCD$ is a cyclic quadrilateral. $\angle BAC = 35^\circ$ and $\angle CAD = 48^\circ$. Find $\angle BCD$.,$97^\circ$,$83^\circ$,$132^\circ$,$145^\circ$,,A,"The diagonal $AC$ splits $\angle BAD$ into two parts:
+
+$\angle BAD = 35^\circ + 48^\circ = 83^\circ$
+
+$\angle BAD$ and $\angle BCD$ are opposite angles of a cyclic quadrilateral:
+
+$\angle BCD = 180^\circ - 83^\circ = 97^\circ$
+
+Option $83^\circ$ is $\angle BAD$. Option $132^\circ$ subtracts only the $48^\circ$. Option $145^\circ$ subtracts only the $35^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$AB$ is a diameter of a circle. $C$ and $D$ are points on the circle on **opposite** sides of $AB$. If $\angle BAC = 32^\circ$, find $\angle ADC$.",$32^\circ$,$58^\circ$,$122^\circ$,$90^\circ$,,B,"$\angle ACB = 90^\circ$ (angle in a semicircle), so in triangle $ABC$:
+
+$\angle ABC = 180^\circ - 90^\circ - 32^\circ = 58^\circ$
+
+$\angle ADC$ and $\angle ABC$ stand on the same chord $AC$, and $B$ and $D$ are on the same side of $AC$. They are angles in the same segment, so
+
+$\angle ADC = \angle ABC = 58^\circ$
+
+Option $32^\circ$ is $\angle BDC$, which stands on arc $BC$ like $\angle BAC$. Option $122^\circ$ is $180^\circ - 58^\circ$, which would need $B$ and $D$ on opposite sides of $AC$. Option $90^\circ$ is $\angle ADB$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$ABCD$ is a cyclic quadrilateral with $AB = AD$. If $\angle BCD = 110^\circ$, find $\angle ABD$.",$70^\circ$,$35^\circ$,$55^\circ$,$110^\circ$,,C,"Opposite angles of a cyclic quadrilateral add up to $180^\circ$:
+
+$\angle BAD = 180^\circ - 110^\circ = 70^\circ$
+
+$AB = AD$, so triangle $ABD$ is isosceles and $\angle ABD = \angle ADB$:
+
+$\angle ABD = \dfrac{180^\circ - 70^\circ}{2} = 55^\circ$
+
+Option $70^\circ$ is $\angle BAD$. Option $35^\circ$ is half of $70^\circ$; the $70^\circ$ must first be taken from $180^\circ$. Option $110^\circ$ is $\angle ABD + \angle ADB$, which still has to be halved.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$, $C$ and $D$ are points on a circle, in that order. The chords $AC$ and $BD$ cross at $X$. If $\angle BAC = 42^\circ$ and $\angle ACD = 65^\circ$, find $\angle AXB$.",$107^\circ$,$23^\circ$,$115^\circ$,$73^\circ$,,D,"$\angle ABD$ and $\angle ACD$ stand on the same arc $AD$, so they are equal:
+
+$\angle ABD = 65^\circ$
+
+In triangle $ABX$, the angles at $A$ and $B$ are $42^\circ$ and $65^\circ$:
+
+$\angle AXB = 180^\circ - 42^\circ - 65^\circ = 73^\circ$
+
+Option $107^\circ$ is $\angle BXC$, the angle next to it on the line $AC$. Option $23^\circ$ is $65^\circ - 42^\circ$. Option $115^\circ$ leaves out the $42^\circ$: $180^\circ - 65^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$A$, $B$ and $C$ are points on a circle with centre $O$, and $C$ is on the major arc $AB$. $\angle AOB = (5x)^\circ$ and $\angle ACB = (2x + 9)^\circ$. Find the size of $\angle ACB$.",$45^\circ$,$18^\circ$,$90^\circ$,$15^\circ$,,A,"The angle at the centre is twice the angle at the circumference:
+
+$5x = 2(2x + 9)$
+
+$5x = 4x + 18$, so $x = 18$
+
+$\angle ACB = 2 \times 18 + 9 = 45^\circ$
+
+**Check:** $\angle AOB = 5 \times 18 = 90^\circ$, which is $2 \times 45^\circ$ ✓
+
+Option $18^\circ$ is the value of $x$. Option $90^\circ$ is $\angle AOB$. Option $15^\circ$ takes the two angles as equal, which gives $x = 3$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,"$P$, $Q$ and $R$ are points on a circle, and $PR$ is a diameter. $PQ = 10$ cm and $QR = 24$ cm. Find the **radius** of the circle.",$26$ cm,$13$ cm,$17$ cm,$34$ cm,,B,"$PR$ is a diameter, so $\angle PQR = 90^\circ$ (angle in a semicircle).
+
+By Pythagoras' rule:
+
+$PR^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $PR = 26$ cm
+
+The radius is half the diameter: $26 \div 2 = 13$ cm
+
+Option $26$ cm is the diameter. Option $17$ cm is half of $10 + 24$. Option $34$ cm is $10 + 24$.",,no
+Mathematics,Plane Geometry,Circle theorems,medium,$ABCD$ is a cyclic quadrilateral. The side $BC$ is produced to $E$. $\angle BAD = (3y)^\circ$ and $\angle DCE = (y + 44)^\circ$. Find the size of $\angle DCE$.,$22^\circ$,$114^\circ$,$66^\circ$,$78^\circ$,,C,"$\angle DCE$ is an exterior angle of the cyclic quadrilateral, so it is equal to the interior opposite angle, $\angle BAD$:
+
+$y + 44 = 3y$
+
+$2y = 44$, so $y = 22$
+
+$\angle DCE = 22 + 44 = 66^\circ$
+
+**Check:** $\angle BAD = 3 \times 22 = 66^\circ$ ✓
+
+Option $22^\circ$ is the value of $y$. Option $114^\circ$ is $\angle BCD$, the angle next to it. Option $78^\circ$ makes the two angles add up to $180^\circ$, which gives $y = 34$; that rule is for two **interior** opposite angles.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"Two parallel chords of a circle are $30$ cm and $48$ cm long. They are on the **same side** of the centre, and the radius of the circle is $25$ cm. Find the distance between the chords.",$27$ cm,$9$ cm,$18$ cm,$13$ cm,,D,"Find the distance of each chord from the centre, using half of each chord:
+
+- $30$ cm chord: $\sqrt{25^2 - 15^2} = \sqrt{400} = 20$ cm
+- $48$ cm chord: $\sqrt{25^2 - 24^2} = \sqrt{49} = 7$ cm
+
+They are on the same side of the centre, so **subtract**:
+
+$20 - 7 = 13$ cm
+
+Option $27$ cm adds the distances, which is correct for chords on opposite sides of the centre. Option $9$ cm is $24 - 15$, the difference of the half-chords. Option $18$ cm is $48 - 30$, the difference of the chords.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$ABCD$ is a cyclic quadrilateral. $AB$ produced and $DC$ produced meet at $E$. If $\angle BEC = 36^\circ$ and $\angle ABC = 98^\circ$, find $\angle BAD$.",$62^\circ$,$82^\circ$,$118^\circ$,$46^\circ$,,A,"$ABE$ is a straight line:
+
+$\angle CBE = 180^\circ - 98^\circ = 82^\circ$
+
+In triangle $BCE$:
+
+$\angle BCE = 180^\circ - 82^\circ - 36^\circ = 62^\circ$
+
+$\angle BCE$ is an exterior angle of the cyclic quadrilateral, so it is equal to the interior opposite angle:
+
+$\angle BAD = 62^\circ$
+
+Option $82^\circ$ is $\angle CBE$, which is equal to $\angle ADC$. Option $118^\circ$ is $\angle BCD$. Option $46^\circ$ uses $98^\circ$ as an angle of triangle $BCE$, $180^\circ - 98^\circ - 36^\circ$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,A regular pentagon $ABCDE$ has all its vertices on a circle. Find $\angle ACB$.,$72^\circ$,$36^\circ$,$54^\circ$,$108^\circ$,,B,"Let $O$ be the centre. The five equal sides make five equal angles at the centre:
+
+$\angle AOB = 360^\circ \div 5 = 72^\circ$
+
+$\angle ACB$ stands on the same arc $AB$, at the circumference:
+
+$\angle ACB = 72^\circ \div 2 = 36^\circ$
+
+Option $72^\circ$ is the angle at the centre. Option $54^\circ$ is half an interior angle of the pentagon. Option $108^\circ$ is a whole interior angle, such as $\angle ABC$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$AB$ is a chord of a circle, and its length is equal to the radius. $C$ is a point on the **minor** arc $AB$. Find $\angle ACB$.",$30^\circ$,$60^\circ$,$150^\circ$,$120^\circ$,,C,"Let $O$ be the centre. $OA = OB = AB$, so triangle $OAB$ is equilateral and $\angle AOB = 60^\circ$.
+
+$C$ is on the minor arc, so $\angle ACB$ stands on the major arc. Use the reflex angle:
+
+reflex $\angle AOB = 360^\circ - 60^\circ = 300^\circ$
+
+$\angle ACB = 300^\circ \div 2 = 150^\circ$
+
+Option $30^\circ$ is the angle at a point on the **major** arc. Option $60^\circ$ is $\angle AOB$. Option $120^\circ$ is $180^\circ - 60^\circ$; take the angle at the circumference, $30^\circ$, from $180^\circ$ instead.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,An equilateral triangle has its three vertices on a circle of radius $6$ cm. Find the length of a side of the triangle.,$3\sqrt{3}$ cm,$6\sqrt{2}$ cm,$12$ cm,$6\sqrt{3}$ cm,,D,"Let $O$ be the centre and $AB$ a side. The three equal sides make equal angles at the centre, so $\angle AOB = 360^\circ \div 3 = 120^\circ$.
+
+The perpendicular from $O$ bisects $AB$ at $M$ and also bisects $\angle AOB$, so $\angle AOM = 60^\circ$:
+
+$AM = 6 \sin 60^\circ = 6 \times \dfrac{\sqrt{3}}{2} = 3\sqrt{3}$ cm
+
+$AB = 2 \times 3\sqrt{3} = 6\sqrt{3}$ cm
+
+Option $3\sqrt{3}$ cm is only half the side. Option $6\sqrt{2}$ cm is the side of a **square** in this circle, where the angle at the centre is $90^\circ$. Option $12$ cm is the diameter, which is longer than any other chord.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"The arch of a bridge is an arc of a circle. The chord across the bottom of the arch is $24$ m long, and the highest point of the arch is $8$ m above the middle of the chord. Find the radius of the circle.",$13$ m,$12$ m,$16$ m,$10$ m,,A,"Let the radius be $r$ metres. The centre is $(r - 8)$ m from the chord, and half the chord is $12$ m.
+
+By Pythagoras' rule:
+
+$r^2 = 12^2 + (r - 8)^2$
+
+$r^2 = 144 + r^2 - 16r + 64$
+
+$16r = 208$, so $r = 13$ m
+
+**Check:** $12^2 + 5^2 = 169 = 13^2$ ✓
+
+Option $12$ m is half the chord. That would be the radius only if the arch were a semicircle, $12$ m high. Option $16$ m is $24 - 8$. Option $10$ m is the average of $12$ and $8$.",,no
+Mathematics,Plane Geometry,Circle theorems,hard,"$ABCD$ is a cyclic quadrilateral. $AD$ is a diameter of the circle, and $AB = BC$. If $\angle ADC = 50^\circ$, find $\angle BAD$.",$25^\circ$,$65^\circ$,$40^\circ$,$115^\circ$,,B,"**Triangle $ACD$:** $\angle ACD = 90^\circ$ (angle in a semicircle), so $\angle CAD = 180^\circ - 90^\circ - 50^\circ = 40^\circ$.
+
+**Triangle $ABC$:** $\angle ABC = 180^\circ - 50^\circ = 130^\circ$ (opposite angles of a cyclic quadrilateral). $AB = BC$, so $\angle BAC = \dfrac{180^\circ - 130^\circ}{2} = 25^\circ$.
+
+$\angle BAD = 25^\circ + 40^\circ = 65^\circ$
+
+Option $25^\circ$ is $\angle BAC$ only. Option $40^\circ$ is $\angle CAD$ only. Option $115^\circ$ is $\angle BCD$, the angle opposite $\angle BAD$.",,no

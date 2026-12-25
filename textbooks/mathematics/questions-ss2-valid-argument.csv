@@ -1,0 +1,155 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"In an argument, what are the **premises**?",The statements that the argument starts from,The statement that the argument tries to prove,An argument that is not valid,A rule for joining two implications,,A,"An argument starts from statements that are taken as true. These are the **premises**. The statement that is drawn from them is the **conclusion**.
+
+Option ""The statement that the argument tries to prove"" is the conclusion. Option ""An argument that is not valid"" is a fallacy. Option ""A rule for joining two implications"" is the chain rule.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,$p \Rightarrow q$ and $q \Rightarrow r$ are both true. Which conclusion follows?,$r \Rightarrow p$,$p \Rightarrow r$,$q \Rightarrow p$,$\sim p \Rightarrow \sim r$,,B,"This is the **chain rule**. The arrows point the same way, so follow them:
+
+$p \Rightarrow q \Rightarrow r$, so $p \Rightarrow r$
+
+Option $r \Rightarrow p$ goes against the arrows; it is the converse of the conclusion. Option $q \Rightarrow p$ is the converse of the first premise. Option $\sim p \Rightarrow \sim r$ doesn't follow, because $r$ may be true for another reason.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"**Premises:** All goats are animals. All animals need water.
+
+Which conclusion follows?",All animals are goats.,Everything that needs water is an animal.,All goats need water.,Only goats need water.,,C,"Use the chain rule:
+
+goat $\Rightarrow$ animal $\Rightarrow$ needs water
+
+So all goats need water.
+
+Option ""All animals are goats."" is the converse of the first premise. Option ""Everything that needs water is an animal."" is the converse of the second premise; plants need water too. Option ""Only goats need water."" doesn't follow, because the other animals also need water.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,What is a **fallacy**?,A statement that is false,A premise that is false,The negation of a conclusion,An argument that is not valid,,D,"In a valid argument, the conclusion must be true whenever all the premises are true. An argument that fails this test is a **fallacy**.
+
+Option ""A statement that is false"" and option ""A premise that is false"" are about single statements, not arguments. A valid argument can even have a false premise. Option ""The negation of a conclusion"" is just the opposite of the conclusion.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"**Premises:** No fish has legs. Tunde's pet has legs.
+
+Which conclusion follows?",Tunde's pet is not a fish.,Tunde's pet is a fish.,Everything without legs is a fish.,Everything that is not a fish has legs.,,A,"On a Venn diagram, {fish} and {things with legs} do not overlap. Tunde's pet is in {things with legs}, so it is outside {fish}.
+
+Option ""Tunde's pet is a fish."" goes against the premises. Option ""Everything without legs is a fish."" doesn't follow; a snake has no legs. Option ""Everything that is not a fish has legs."" doesn't follow; a stone is not a fish, and it has no legs.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"$p \Rightarrow q$ is true, but $q$ is false. What follows?",$p$ is true,$p$ is false,$p$ and $q$ are both true,At least one of $p$ and $q$ is true,,B,"If $p$ were true, then $q$ would also be true. But $q$ is false, so $p$ must be false.
+
+(This is the rule: if $p \Rightarrow q$, then $\sim q \Rightarrow \sim p$.)
+
+Option ""$p$ is true"" would make $q$ true. Option ""$p$ and $q$ are both true"" and option ""At least one of $p$ and $q$ is true"" can't be right, because $q$ is false and so is $p$.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"A truth table is drawn for three statements $p$, $q$ and $r$. How many rows does it need, to show every combination of true and false?",$3$,$6$,$8$,$9$,,C,"Each statement can be true or false, which is $2$ ways:
+
+$2 \times 2 \times 2 = 2^3 = 8$ rows
+
+Option $3$ is the number of statements. Option $6$ adds, $2 + 2 + 2$, instead of multiplying. Option $9$ uses $3^2$ instead of $2^3$.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,easy,"$N$ is the statement ""The number is even"" and $H$ is the statement ""The number is divisible by 2"". Which is the symbol form of ""The number is even **if and only if** it is divisible by 2""?",$N \Rightarrow H$,$H \Rightarrow N$,$N \land H$,$N \Leftrightarrow H$,,D,"""If and only if"" means that each statement implies the other: $N \Rightarrow H$ and $H \Rightarrow N$. The two statements are **equivalent**, which is written $N \Leftrightarrow H$.
+
+Option $N \Rightarrow H$ is only ""If the number is even, then it is divisible by 2"". Option $H \Rightarrow N$ is only the converse of this. Option $N \land H$ means ""The number is even **and** it is divisible by 2"".",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Premises:** All nurses are trained. Some people in Kano are nurses.
+
+Which conclusion **must** follow?",Some people in Kano are trained.,All people in Kano are trained.,All trained people are nurses.,Some people in Kano are not trained.,,A,"{nurses} is inside {trained people}. The people in Kano who are nurses are therefore trained, so some people in Kano are trained.
+
+Option ""All people in Kano are trained."" says too much; the premises are only about **some** of the people. Option ""All trained people are nurses."" is the converse of the first premise. Option ""Some people in Kano are not trained."" may be true in real life, but the premises don't say anything about the people who are not nurses.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"Which of these arguments is a **fallacy**?
+
+- Argument 1: All cats are animals. Tom is a cat. So Tom is an animal.
+- Argument 2: All cats are animals. Rex is an animal. So Rex is a cat.
+- Argument 3: All cats are animals. A stone is not an animal. So a stone is not a cat.
+- Argument 4: No cat is a bird. Tom is a cat. So Tom is not a bird.",Argument 1,Argument 2,Argument 3,Argument 4,,B,"{cats} is inside {animals}. Rex is somewhere in {animals}, but Rex may be outside {cats}; Rex could be a dog. The conclusion doesn't have to be true, so Argument 2 is a fallacy.
+
+Option ""Argument 1"" is valid: Tom is in {cats}, so Tom is in {animals}. Option ""Argument 3"" is valid: a stone is outside {animals}, so it is outside {cats}. Option ""Argument 4"" is valid: {cats} and {birds} do not overlap.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,$p \Rightarrow q$ and $q \Rightarrow \sim r$ are both true. Which conclusion follows?,$p \Rightarrow r$,$\sim r \Rightarrow p$,$p \Rightarrow \sim r$,$\sim p \Rightarrow r$,,C,"Follow the arrows:
+
+$p \Rightarrow q \Rightarrow \sim r$, so $p \Rightarrow \sim r$
+
+Option $p \Rightarrow r$ loses the $\sim$ sign. Option $\sim r \Rightarrow p$ goes against the arrows; it is the converse of the conclusion. Option $\sim p \Rightarrow r$ negates both sides; the premises don't say what happens when $p$ is false.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Premises:** Everyone who finished the course got a certificate. Bola did not get a certificate.
+
+Which conclusion follows?",Bola finished the course.,Everyone who got a certificate finished the course.,Some people finished the course but did not get a certificate.,Bola did not finish the course.,,D,"If Bola had finished the course, Bola would have a certificate. Bola has no certificate, so Bola did not finish the course.
+
+Option ""Bola finished the course."" goes against the premises. Option ""Everyone who got a certificate finished the course."" is the converse of the first premise. Option ""Some people finished the course but did not get a certificate."" says that the first premise is false.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Argument:** All squares have four sides. All rectangles have four sides. Therefore all rectangles are squares.
+
+Which statement about this argument is correct?","It is not valid, because other shapes also have four sides.","It is valid, because both premises are true.","It is valid, because every square is a rectangle.","It is not valid, because the first premise is false.",,A,"{squares} and {rectangles} are both inside {shapes with four sides}, but that doesn't put {rectangles} inside {squares}. The conclusion doesn't follow, so the argument is not valid.
+
+Option ""It is valid, because both premises are true."" forgets that true premises are not enough; the conclusion must **follow** from them. Option ""It is valid, because every square is a rectangle."" gives a true fact, but the conclusion is the converse of it. Option ""It is not valid, because the first premise is false."" is wrong, because all squares do have four sides.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Argument:** All birds live in water. All eagles are birds. Therefore all eagles live in water.
+
+Which statement about this argument is correct?","The argument is a fallacy, because its conclusion is false.","The argument is valid, but its first premise is false.","The argument is valid, so its conclusion must be true.","The argument is not valid, because its first premise is false.",,B,"If both premises were true, the conclusion would have to be true: eagle $\Rightarrow$ bird $\Rightarrow$ lives in water. So the argument is **valid**. The conclusion is untrue only because the first premise is untrue.
+
+Option ""The argument is a fallacy, because its conclusion is false."" and option ""The argument is not valid, because its first premise is false."" mix up truth and validity. Validity is only about whether the conclusion follows. Option ""The argument is valid, so its conclusion must be true."" would need all the premises to be true as well.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"$p \Rightarrow q$, $r \Rightarrow s$ and $q \Rightarrow r$ are all true. Which conclusion follows?",$s \Rightarrow p$,$r \Rightarrow q$,$p \Rightarrow s$,$\sim p \Rightarrow \sim s$,,C,"Put the implications in order, so that each one starts where the one before it ends:
+
+$p \Rightarrow q$, $q \Rightarrow r$, $r \Rightarrow s$
+
+By the chain rule, $p \Rightarrow s$.
+
+Option $s \Rightarrow p$ goes against all the arrows. Option $r \Rightarrow q$ is the converse of one of the premises. Option $\sim p \Rightarrow \sim s$ doesn't follow, because $s$ may be true even when $p$ is false.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Premises:** No snake has feathers. All birds have feathers.
+
+Which conclusion follows from these premises?",Every animal without feathers is a snake.,Every animal with feathers is a bird.,Some snakes are birds.,No snake is a bird.,,D,"{birds} is inside {animals with feathers}, and {snakes} is completely outside it. So {snakes} and {birds} do not overlap: no snake is a bird.
+
+Option ""Every animal without feathers is a snake."" is not in the premises; a goat has no feathers either. Option ""Every animal with feathers is a bird."" is the converse of the second premise. It may be true in real life, but it doesn't follow from these premises. Option ""Some snakes are birds."" goes against the premises.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"**Premises:**
+
+- $n$ is divisible by $12 \Rightarrow n$ is divisible by $6$
+- $n$ is divisible by $6 \Rightarrow n$ is divisible by $3$
+
+Which conclusion follows?",$n$ is divisible by $12 \Rightarrow n$ is divisible by $3$,$n$ is divisible by $3 \Rightarrow n$ is divisible by $12$,$n$ is divisible by $3 \Rightarrow n$ is divisible by $6$,$n$ is not divisible by $12 \Rightarrow n$ is not divisible by $3$,,A,"By the chain rule: divisible by $12 \Rightarrow$ divisible by $6 \Rightarrow$ divisible by $3$.
+
+The number $9$ shows that the others are not true. It is divisible by $3$, but not by $6$ or $12$:
+
+- Option ""$n$ is divisible by $3 \Rightarrow n$ is divisible by $12$"" is the converse of the conclusion.
+- Option ""$n$ is divisible by $3 \Rightarrow n$ is divisible by $6$"" is the converse of the second premise.
+- Option ""$n$ is not divisible by $12 \Rightarrow n$ is not divisible by $3$"" negates both sides of the conclusion.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"In a truth table, the rows for $(p, q)$ are (T, T), (T, F), (F, T) and (F, F), in that order. Which column gives the truth values of $p \Rightarrow q$?","$\text{T}, \text{F}, \text{F}, \text{T}$","$\text{T}, \text{F}, \text{T}, \text{T}$","$\text{T}, \text{F}, \text{F}, \text{F}$","$\text{T}, \text{T}, \text{T}, \text{F}$",,B,"An implication $p \Rightarrow q$ is false only when $p$ is true and $q$ is false. That is the **second** row, so the column is $\text{T}, \text{F}, \text{T}, \text{T}$.
+
+When $p$ is false, the implication is not broken, so it counts as true.
+
+Option $\text{T}, \text{F}, \text{F}, \text{T}$ is the column for $p \Leftrightarrow q$. Option $\text{T}, \text{F}, \text{F}, \text{F}$ is the column for $p \land q$. Option $\text{T}, \text{T}, \text{T}, \text{F}$ is the column for $p \lor q$.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,medium,"$P$, $Q$ and $R$ are non-empty sets with $P \subset Q$ and $Q \cap R = \varnothing$. Which conclusion follows?",$P \cup R = Q$,$R \subset P$,$P \cap R = \varnothing$,$Q \subset P$,,C,"On a Venn diagram, circle $P$ is inside circle $Q$, and circle $R$ is completely outside circle $Q$. So $P$ and $R$ can't overlap:
+
+$P \cap R = \varnothing$
+
+Option $P \cup R = Q$ can't be right, because $R$ is outside $Q$. Option $R \subset P$ would put $R$ inside $Q$. Option $Q \subset P$ is the converse of the first statement.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"**Premises:** No farmer in the village owns a car. Some traders in the village are farmers.
+
+Which conclusion **must** follow?",No trader owns a car.,Some traders own a car.,Every trader who is not a farmer owns a car.,Some traders do not own a car.,,D,"Some traders are in {farmers}, and {farmers} does not overlap {car owners}. Those traders do not own a car.
+
+The premises say nothing about the traders who are **not** farmers. They may or may not own cars, so:
+
+- Option ""No trader owns a car."" says too much.
+- Option ""Some traders own a car."" may be false.
+- Option ""Every trader who is not a farmer owns a car."" may also be false.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,$p \Rightarrow q$ and $r \Rightarrow \sim q$ are both true. Which conclusion follows?,$p \Rightarrow \sim r$,$p \Rightarrow r$,$\sim p \Rightarrow r$,$\sim r \Rightarrow p$,,A,"The second implication ends in $\sim q$, so it doesn't join on to the first one yet. Rewrite it with the rule ""if $x \Rightarrow y$, then $\sim y \Rightarrow \sim x$"":
+
+$r \Rightarrow \sim q$ is equivalent to $q \Rightarrow \sim r$
+
+Now use the chain rule: $p \Rightarrow q \Rightarrow \sim r$, so $p \Rightarrow \sim r$.
+
+Option $p \Rightarrow r$ loses the $\sim$ sign; $p$ and $r$ can't both be true. Option $\sim p \Rightarrow r$ and option $\sim r \Rightarrow p$ both fail when $p$ and $r$ are false, which the premises allow.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"There are $40$ adults at a meeting. $25$ of them are graduates, $12$ are teachers and $9$ are farmers. All the teachers are graduates, and no graduate is a farmer. How many of the adults are neither graduates nor farmers?",$15$,$6$,$31$,$19$,,B,"On a Venn diagram, {teachers} is **inside** {graduates}, and {farmers} is separate from {graduates}. The $12$ teachers are already counted in the $25$ graduates.
+
+Graduates or farmers: $25 + 9 = 34$
+
+Neither: $40 - 34 = 6$
+
+Option $15$ takes away only the graduates. Option $31$ takes away only the farmers. Option $19$ takes away the teachers and the farmers, and forgets the graduates who are not teachers.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"**Premises:** Every member of the chess club offers Physics. Some SS2 students do not offer Physics.
+
+Which conclusion **must** follow?",No SS2 student is in the chess club.,Some members of the chess club are not in SS2.,Some SS2 students are not in the chess club.,Every SS2 student who offers Physics is in the chess club.,,C,"{chess club} is inside {students who offer Physics}. The SS2 students who do not offer Physics are outside this set, so they are outside {chess club}.
+
+Option ""No SS2 student is in the chess club."" says too much; the SS2 students who do offer Physics may be in the club. Option ""Some members of the chess club are not in SS2."" doesn't follow; all the members may be in SS2. Option ""Every SS2 student who offers Physics is in the chess club."" doesn't follow; offering Physics doesn't make a student a member.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"**Argument:** All dentists are graduates. ______ Therefore Ngozi is a graduate.
+
+Which premise fills the gap so that the argument is valid?",All graduates are dentists.,Ngozi is not a dentist.,Some graduates are dentists.,Ngozi is a dentist.,,D,"With this premise, Ngozi is in {dentists}, which is inside {graduates}. So Ngozi must be a graduate.
+
+Option ""All graduates are dentists."" and option ""Some graduates are dentists."" don't say anything about Ngozi. Option ""Ngozi is not a dentist."" doesn't help; a person who is not a dentist may or may not be a graduate.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"$p \lor q$, $p \Rightarrow r$ and $q \Rightarrow r$ are all true. Which conclusion **must** follow?",$r$ is true,$p$ is true,$q$ is true,$p$ and $q$ are both true,,A,"$p \lor q$ is true, so at least one of $p$ and $q$ is true.
+
+- If $p$ is true, then $r$ is true, because $p \Rightarrow r$.
+- If $q$ is true, then $r$ is true, because $q \Rightarrow r$.
+
+In every case, $r$ is true.
+
+Option ""$p$ is true"" fails when only $q$ is true. Option ""$q$ is true"" fails when only $p$ is true. Option ""$p$ and $q$ are both true"" fails in both of these cases; $p \lor q$ needs only one of them.",,no
+Mathematics,Sets and Venn Diagrams,Logical reasoning,hard,"**Premises:** If it is Monday, then the market is closed. If the market is closed, then Amaka stays at home. Today Amaka is not at home.
+
+Which conclusion follows?","The market is open, but it is Monday.","The market is open, and it is not Monday.","The market is closed, but it is not Monday.",We can't tell whether it is Monday.,,B,"Work backwards with the rule ""if $p \Rightarrow q$, then $\sim q \Rightarrow \sim p$"":
+
+- Amaka is not at home, so the market is not closed: it is open.
+- The market is not closed, so it is not Monday.
+
+Option ""The market is open, but it is Monday."" goes against the first premise. Option ""The market is closed, but it is not Monday."" goes against the second premise, because Amaka would be at home. Option ""We can't tell whether it is Monday."" stops too early; the second step settles it.",,no

@@ -53,5 +53,27 @@ The SS1 textbook (see `new-general-maths-ss1-chapters.md`) says it follows the 2
 | `questions-ss1-angles-0-to-360.csv` | Angles from 0° to 360° and trigonometric graphs | 26 | New General Mathematics SS1, Chapter 17 |
 | `questions-ss1-variation.csv` | Variation | 26 | New General Mathematics SS1, Chapter 18 |
 | `questions-ss1-tax-and-exchange.csv` | Financial arithmetic | 26 | New General Mathematics SS1, Chapter 19 |
+| `questions-ss1-simultaneous-equations.csv` | Simultaneous equations | 26 | WAEC and JAMB syllabuses (no chapter in the SS1 book) |
+| `questions-ss1-angles-and-parallel-lines.csv` | Angles and parallel lines | 26 | WAEC syllabus (no chapter in the SS1 book) |
+| `questions-ss2-logarithms.csv` | Logarithms | 26 | New General Mathematics SS2, Chapter 1 |
+| `questions-ss2-circle-theorems.csv` | Circle theorems | 26 | New General Mathematics SS2, Chapter 2 |
+| `questions-ss2-quadratic-equations.csv` | Quadratic equations | 26 | New General Mathematics SS2, Chapter 3 |
+| `questions-ss2-approximation-and-errors.csv` | Fractions, decimals and approximations | 26 | New General Mathematics SS2, Chapter 4 |
+| `questions-ss2-sine-rule.csv` | Sine and cosine rules (14), Bearings (8), Angles of elevation and depression (4) | 26 | New General Mathematics SS2, Chapter 5 |
+| `questions-ss2-geometrical-ratios.csv` | Triangles and polygons | 26 | New General Mathematics SS2, Chapter 6 |
+| `questions-ss2-linear-and-quadratic-simultaneous.csv` | Simultaneous equations (22), Graphs of linear and quadratic functions (4) | 26 | New General Mathematics SS2, Chapter 7 |
+| `questions-ss2-central-tendency.csv` | Mean, median and mode | 26 | New General Mathematics SS2, Chapter 8 |
+| `questions-ss2-cosine-rule.csv` | Sine and cosine rules (19), Bearings (7) | 26 | New General Mathematics SS2, Chapter 9 |
+| `questions-ss2-linear-inequalities.csv` | Linear inequalities | 26 | New General Mathematics SS2, Chapter 10 |
+| `questions-ss2-probability.csv` | Experimental and theoretical probability (8), Addition and multiplication of probabilities (18) | 26 | New General Mathematics SS2, Chapter 11 |
+| `questions-ss2-tangents.csv` | Circle theorems | 26 | New General Mathematics SS2, Chapter 12 |
+| `questions-ss2-vectors.csv` | Vectors in a plane | 26 | New General Mathematics SS2, Chapter 13 |
+| `questions-ss2-grouped-data.csv` | Cumulative frequency and quartiles (14), Mean, median and mode (9), Frequency distribution and charts (3) | 26 | New General Mathematics SS2, Chapter 14 |
+| `questions-ss2-transformations.csv` | Transformations in the Cartesian plane | 26 | New General Mathematics SS2, Chapter 15 |
+| `questions-ss2-gradients.csv` | Midpoint, distance and gradient (12), Equation of a straight line (14) | 26 | New General Mathematics SS2, Chapter 16 |
+| `questions-ss2-algebraic-fractions.csv` | Algebraic fractions | 26 | New General Mathematics SS2, Chapter 17 |
+| `questions-ss2-sequences-and-series.csv` | Sequence and series | 26 | New General Mathematics SS2, Chapter 18 |
+| `questions-ss2-measures-of-dispersion.csv` | Measures of dispersion | 26 | New General Mathematics SS2, Chapter 19 |
+| `questions-ss2-valid-argument.csv` | Logical reasoning | 26 | New General Mathematics SS2, Chapter 20 |
 
-Each one has a matching script in `answer-checks/` that checks every answer key and writes the CSV: `python3 answer-checks/<file>.py <out.csv>`.
+Each one has a matching script in `answer-checks/` that checks every answer key and writes the CSV: `python3 answer-checks/<file>.py <out.csv>`. The SS2 chapters are mapped in `new-general-maths-ss2-chapters.md`.

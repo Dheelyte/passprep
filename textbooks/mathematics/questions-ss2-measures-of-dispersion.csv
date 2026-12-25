@@ -1,0 +1,168 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Statistics,Measures of dispersion,easy,"Find the range of the numbers $14, 9, 23, 17, 6, 20$.",$17$,$23$,$6$,$29$,,A,"Range $=$ largest number $-$ smallest number
+
+$= 23 - 6 = 17$
+
+Option $23$ is only the largest number. Option $6$ subtracts the first number in the list from the last, $20 - 14$. Option $29$ adds the largest and the smallest numbers.",,no
+Mathematics,Statistics,Measures of dispersion,easy,The variance of a set of marks is $49$. Find the standard deviation.,"$2\,401$",$7$,$24.5$,$49$,,B,"Standard deviation $= \sqrt{\text{variance}} = \sqrt{49} = 7$
+
+Option $2\,401$ squares the variance instead of finding its square root. Option $24.5$ takes half of it. Option $49$ is the variance itself.",,no
+Mathematics,Statistics,Measures of dispersion,easy,The mean of five numbers is $8$. What is the sum of the deviations of the five numbers from the mean?,$40$,$8$,$0$,$1.6$,,C,"The deviations above the mean are positive, and those below it are negative. They always balance, so their sum is $0$.
+
+For example, $2, 5, 8, 11, 14$ have a mean of $8$, and their deviations are $-6, -3, 0, 3, 6$.
+
+Option $40$ is the sum of the five **numbers**, $5 \times 8$. Option $8$ is the mean. Option $1.6$ is $8 \div 5$.",,no
+Mathematics,Statistics,Measures of dispersion,easy,"Find the deviation of $13$ from the mean of the numbers $13, 17, 21, 25$.",$6$,$19$,$-4$,$-6$,,D,"Mean $= \dfrac{13 + 17 + 21 + 25}{4} = \dfrac{76}{4} = 19$
+
+Deviation $=$ number $-$ mean $= 13 - 19 = -6$
+
+Option $6$ loses the minus sign; $13$ is **below** the mean. Option $19$ is the mean. Option $-4$ is the difference between $13$ and the next number, $17$.",,no
+Mathematics,Statistics,Measures of dispersion,easy,The standard deviation of the masses of some eggs is $3.5$ g. Find the variance.,$12.25$,$7$,$1.87$,$1.75$,,A,"The standard deviation is the square root of the variance, so
+
+variance $= 3.5^2 = 3.5 \times 3.5 = 12.25$
+
+Option $7$ doubles $3.5$ instead of squaring it. Option $1.87$ is the square root of $3.5$, which goes the wrong way. Option $1.75$ takes half of $3.5$.",,no
+Mathematics,Statistics,Measures of dispersion,easy,The marks of Class X and Class Y in a test have the same mean. The standard deviation is $4$ for Class X and $9$ for Class Y. Which statement is true?,The marks in Class X are more spread out.,The marks in Class Y are more spread out.,Class Y did better than Class X.,Class X has more students than Class Y.,,B,"The standard deviation measures **spread**. Class Y has the larger one, so its marks are further from the mean: some are much higher and some are much lower.
+
+Option ""The marks in Class X are more spread out."" is the wrong way round. Option ""Class Y did better than Class X."" can't be right, because the means are the same. Option ""Class X has more students than Class Y."" doesn't follow; the standard deviation says nothing about the number of students.",,no
+Mathematics,Statistics,Measures of dispersion,easy,The range of a set of ages is $18$ years. The youngest person is $27$ years old. How old is the oldest?,$9$ years,$22.5$ years,$45$ years,$36$ years,,C,"Range $=$ largest $-$ smallest:
+
+$18 = \text{largest} - 27$
+
+Largest $= 27 + 18 = 45$ years
+
+Option $9$ years subtracts the range from the smallest age. Option $22.5$ years is halfway between $18$ and $27$. Option $36$ years adds only half of the range.",,no
+Mathematics,Statistics,Measures of dispersion,easy,Five students all scored $7$ marks in a quiz. Find the standard deviation of their marks.,$7$,$1$,$35$,$0$,,D,"The mean is $7$, and every mark is equal to the mean. All the deviations are $0$, so the variance is $0$ and the standard deviation is $0$.
+
+The marks don't vary at all.
+
+Option $7$ is the mean. Option $1$ is the number of different marks. Option $35$ is the total of the marks.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"Find the variance of the numbers $3, 7, 8, 10, 12$.",$9.2$,$46$,$3.0$,$2.4$,,A,"Mean $= \dfrac{40}{5} = 8$
+
+- deviations: $-5, -1, 0, 2, 4$
+- squares: $25, 1, 0, 4, 16$, with a sum of $46$
+
+Variance $= \dfrac{46}{5} = 9.2$
+
+Option $46$ forgets to divide by the number of values. Option $3.0$ is the standard deviation, $\sqrt{9.2}$. Option $2.4$ ignores the signs of the deviations instead of squaring them: $\frac{12}{5}$.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"Find the standard deviation of the numbers $3, 5, 5, 11$.",$9$,$3$,$6$,$2.5$,,B,"Mean $= \dfrac{24}{4} = 6$
+
+- deviations: $-3, -1, -1, 5$
+- squares: $9, 1, 1, 25$, with a sum of $36$
+
+Variance $= \dfrac{36}{4} = 9$
+
+Standard deviation $= \sqrt{9} = 3$
+
+Option $9$ is the variance; find its square root. Option $6$ is $\sqrt{36}$, which forgets to divide by $4$ (it is also the mean). Option $2.5$ ignores the signs of the deviations instead of squaring them: $\frac{10}{4}$.",,no
+Mathematics,Statistics,Measures of dispersion,medium,The squares of the deviations of $8$ numbers from their mean add up to $50$. Find the standard deviation of the numbers.,$6.25$,$7.07$,$2.5$,$0.88$,,C,"Variance $= \dfrac{50}{8} = 6.25$
+
+Standard deviation $= \sqrt{6.25} = 2.5$
+
+Option $6.25$ is the variance. Option $7.07$ is $\sqrt{50}$, which forgets to divide by $8$. Option $0.88$ finds the square root first and then divides, $\sqrt{50} \div 8$.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"The mean of five numbers is $20$. The deviations of four of them from the mean are $-3$, $5$, $-1$ and $4$. Find the fifth number.",$25$,$-5$,$20$,$15$,,D,"The deviations from the mean add up to $0$:
+
+$-3 + 5 - 1 + 4 = 5$, so the fifth deviation is $-5$.
+
+The fifth number is $20 - 5 = 15$.
+
+**Check:** the numbers are $17, 25, 19, 24, 15$, and $\frac{100}{5} = 20$ ✓
+
+Option $25$ uses a deviation of $+5$. Option $-5$ is the deviation, not the number. Option $20$ is the mean.",,no
+Mathematics,Statistics,Measures of dispersion,medium,The standard deviation of the marks in a test is $6$. The teacher adds $5$ marks to **every** student's mark. What is the new standard deviation?,$6$,$11$,$1$,$30$,,A,"Every mark goes up by $5$, so the mean also goes up by $5$. The **deviations** from the mean don't change, so the standard deviation is still $6$.
+
+Option $11$ adds the $5$ to the standard deviation; only the mean increases like that. Option $1$ subtracts it. Option $30$ multiplies by $5$, which would be right if every mark were multiplied by $5$.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"The table shows the number of goals scored by $10$ players. Find the variance.
+
+$\begin{array}{l|ccc} \text{Goals} & 2 & 4 & 6 \\ \hline \text{Players} & 3 & 4 & 3 \end{array}$",$24$,$2.4$,$2.7$,$8$,,B,"Mean $= \dfrac{3 \times 2 + 4 \times 4 + 3 \times 6}{10} = \dfrac{40}{10} = 4$
+
+The deviations are $-2$, $0$ and $2$. Multiply each **square** by its frequency:
+
+$3 \times 4 + 4 \times 0 + 3 \times 4 = 24$
+
+Variance $= \dfrac{24}{10} = 2.4$
+
+Option $24$ forgets to divide by the number of players. Option $2.7$ ignores the frequencies: $\frac{4 + 0 + 4}{3}$. Option $8$ divides $24$ by the number of columns, $3$, instead of the number of players.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"The temperatures in a cold room on five days were $-4^\circ$C, $3^\circ$C, $-7^\circ$C, $5^\circ$C and $1^\circ$C. Find the range.",$-2^\circ$C,$5^\circ$C,$12^\circ$C,$8^\circ$C,,C,"The highest temperature is $5^\circ$C and the lowest is $-7^\circ$C:
+
+Range $= 5 - (-7) = 5 + 7 = 12^\circ$C
+
+Option $-2^\circ$C uses $5 - 7$, which loses a minus sign; a range is never negative. Option $5^\circ$C subtracts the first temperature from the last, $1 - (-4)$. Option $8^\circ$C subtracts the lowest from the last, $1 - (-7)$.",,no
+Mathematics,Statistics,Measures of dispersion,medium,The variance of a set of numbers is $5$. Each number is multiplied by $2$. Find the variance of the new set.,$10$,$5$,$7$,$20$,,D,"Every deviation from the mean is multiplied by $2$, so every **squared** deviation is multiplied by $2^2 = 4$:
+
+new variance $= 4 \times 5 = 20$
+
+For example, $1, 3, 5, 7$ has a variance of $5$, and $2, 6, 10, 14$ has a variance of $20$.
+
+Option $10$ multiplies the variance by $2$; it is the standard deviation that is doubled. Option $5$ would be right if the same number were **added** each time. Option $7$ adds $2$ to the variance.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"The range of the numbers $8, 15, x, 11, 20$ is $16$, and $x$ is the largest number. Find $x$.",$24$,$36$,$4$,$31$,,A,"$x$ is the largest number and $8$ is the smallest:
+
+$x - 8 = 16$, so $x = 24$
+
+Option $36$ adds the range to $20$, the largest of the other numbers, instead of the smallest. Option $4$ is the value of $x$ if it were the **smallest** number, $20 - 16$. Option $31$ adds the range to $15$, the number before $x$ in the list.",,no
+Mathematics,Statistics,Measures of dispersion,medium,"Find the standard deviation of the five consecutive whole numbers $11, 12, 13, 14, 15$.",$2$,$\sqrt{2}$,$\sqrt{10}$,$\frac{6}{5}$,,B,"The mean is the middle number, $13$.
+
+- deviations: $-2, -1, 0, 1, 2$
+- squares: $4, 1, 0, 1, 4$, with a sum of $10$
+
+Variance $= \dfrac{10}{5} = 2$, so the standard deviation is $\sqrt{2}$.
+
+Option $2$ is the variance. Option $\sqrt{10}$ forgets to divide by $5$. Option $\frac{6}{5}$ ignores the signs of the deviations instead of squaring them.",,no
+Mathematics,Statistics,Measures of dispersion,medium,The lowest mark in a class is $32$ and the highest is $71$. A new student joins the class and scores $25$. Find the new range.,$39$,$7$,$46$,$96$,,C,"$25$ is lower than $32$, so it is the new lowest mark. The highest is still $71$:
+
+new range $= 71 - 25 = 46$
+
+Option $39$ is the old range, $71 - 32$. Option $7$ is how much lower the new mark is, $32 - 25$. Option $96$ adds $71$ and $25$.",,no
+Mathematics,Statistics,Measures of dispersion,hard,"The mean of the numbers $2, 5, x, 9$ is $6$. Find the variance.",$8$,$30$,$2.5$,$7.5$,,D,"First find $x$. The sum is $4 \times 6 = 24$, so
+
+$x = 24 - (2 + 5 + 9) = 8$
+
+- deviations: $-4, -1, 2, 3$
+- squares: $16, 1, 4, 9$, with a sum of $30$
+
+Variance $= \dfrac{30}{4} = 7.5$
+
+Option $8$ is the value of $x$. Option $30$ forgets to divide by $4$. Option $2.5$ ignores the signs of the deviations instead of squaring them: $\frac{10}{4}$.",,no
+Mathematics,Statistics,Measures of dispersion,hard,"Find the standard deviation of the three numbers $x - 3$, $x$ and $x + 3$.",$\sqrt{6}$,$6$,$3$,$2$,,A,"Mean $= \dfrac{(x - 3) + x + (x + 3)}{3} = \dfrac{3x}{3} = x$
+
+The deviations are $-3$, $0$ and $3$, whatever the value of $x$ is.
+
+Variance $= \dfrac{9 + 0 + 9}{3} = 6$, so the standard deviation is $\sqrt{6}$.
+
+Option $6$ is the variance. Option $3$ is the difference between one number and the next. Option $2$ ignores the signs of the deviations instead of squaring them: $\frac{3 + 0 + 3}{3}$.",,no
+Mathematics,Statistics,Measures of dispersion,hard,Two numbers have a mean of $12$ and a standard deviation of $5$. Find the larger number.,$22$,$17$,$7$,$37$,,B,"The mean is halfway between the two numbers. Let them be $12 - k$ and $12 + k$:
+
+Variance $= \dfrac{(-k)^2 + k^2}{2} = k^2$, so the standard deviation is $k$.
+
+$k = 5$, and the numbers are $7$ and $17$. The larger is $17$.
+
+Option $22$ adds $5$ twice. Option $7$ is the smaller number. Option $37$ adds the variance, $25$, instead of the standard deviation.",,no
+Mathematics,Statistics,Measures of dispersion,hard,"The standard deviation of the numbers $4, 4, p, p$ is $3$, and $p$ is greater than $4$. Find $p$.",$7$,$22$,$10$,$13$,,C,"The mean is halfway between $4$ and $p$, so all four numbers are the **same distance** from it. That distance is the standard deviation, $3$.
+
+The mean is $4 + 3 = 7$, and $p = 7 + 3 = 10$.
+
+**Check:** the deviations are $-3, -3, 3, 3$, the variance is $\frac{36}{4} = 9$, and $\sqrt{9} = 3$ ✓
+
+Option $7$ is the mean. Option $22$ uses the variance, $9$, as the distance: $4 + 9 + 9$. Option $13$ adds the variance once: $4 + 9$.",,no
+Mathematics,Statistics,Measures of dispersion,hard,"Five numbers have a mean of $8$ and a variance of $10$. One of the numbers is $8$. If this number is removed, find the variance of the other four.",$10$,$8$,$2$,$12.5$,,D,"The number removed is equal to the mean, so the mean of the other four is still $8$.
+
+The sum of the squared deviations is $5 \times 10 = 50$. The deviation of the number removed is $0$, so the sum is still $50$:
+
+new variance $= \dfrac{50}{4} = 12.5$
+
+Option $10$ takes the variance as unchanged, but the $50$ is now shared by $4$ numbers, not $5$. Option $8$ multiplies by $\frac{4}{5}$ instead of $\frac{5}{4}$. Option $2$ subtracts the number from the variance.",,no
+Mathematics,Statistics,Measures of dispersion,hard,"How many of the numbers $6, 9, 12, 13, 15$ are within one standard deviation of the mean?",$3$,$5$,$2$,$1$,,A,"Mean $= \dfrac{55}{5} = 11$
+
+The deviations are $-5, -2, 1, 2, 4$, and their squares add up to $25 + 4 + 1 + 4 + 16 = 50$.
+
+Variance $= \dfrac{50}{5} = 10$, and the standard deviation is $\sqrt{10} \approx 3.16$.
+
+The deviations smaller than $3.16$ are $-2$, $1$ and $2$, so the numbers are $9$, $12$ and $13$: **three** numbers.
+
+Option $5$ uses the variance, $10$, instead of the standard deviation. Option $2$ counts the numbers that are **outside**, $6$ and $15$. Option $1$ counts only the number within $1$ unit of the mean, $12$.",,no
+Mathematics,Statistics,Measures of dispersion,hard,The standard deviation of some temperatures is $5^\circ$C. They are changed to degrees Fahrenheit with the rule $F = 1.8C + 32$. Find the standard deviation in degrees Fahrenheit.,$41$,$9$,$37$,$5$,,B,"- Adding $32$ to every temperature does not change the deviations from the mean.
+- Multiplying by $1.8$ multiplies every deviation by $1.8$.
+
+New standard deviation $= 1.8 \times 5 = 9$
+
+Option $41$ uses the whole rule, $1.8 \times 5 + 32$; that changes a **temperature**, not a spread. Option $37$ only adds the $32$. Option $5$ takes the standard deviation as unchanged.",,no
