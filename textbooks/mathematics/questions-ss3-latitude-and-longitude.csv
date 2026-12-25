@@ -1,0 +1,157 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Mensuration,Longitude and latitude,easy,"Town P is on longitude 20°E, and town Q is on longitude 65°E. What is the difference between their longitudes?",$45^\circ$,$85^\circ$,$20^\circ$,$42.5^\circ$,,A,"Both towns are **east** of the Greenwich Meridian, so subtract:
+
+$65^\circ - 20^\circ = 45^\circ$
+
+Option $85^\circ$ adds the longitudes; do that only when one is east and the other is west. Option $20^\circ$ is the longitude of P. Option $42.5^\circ$ is half-way between the two longitudes.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,What is the difference in longitude between a place on longitude 35°E and a place on longitude 50°W?,$15^\circ$,$85^\circ$,$275^\circ$,$95^\circ$,,B,"The places are on **opposite** sides of the Greenwich Meridian ($0^\circ$), so add:
+
+$35^\circ + 50^\circ = 85^\circ$
+
+Option $15^\circ$ subtracts, which is right only when both are east or both are west. Option $275^\circ$ is the long way round, $360^\circ - 85^\circ$. Option $95^\circ$ is $180^\circ - 85^\circ$.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,"The radius of the Earth is $6\,400$ km. Find the radius of the parallel of latitude 60°N.",$6400$ km,$5543$ km,$3200$ km,$12800$ km,,C,"The radius of a parallel of latitude $\theta$ is $r = R\cos\theta$:
+
+$r = 6\,400 \times \cos 60^\circ = 6\,400 \times \dfrac{1}{2} = 3\,200$ km
+
+Option $6400$ km is the radius of the equator. Option $5543$ km uses $\sin 60^\circ$. Option $12800$ km divides by $\cos 60^\circ$ instead of multiplying.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,"Two towns are on the same longitude. Their latitudes are 9°N and 54°N. Find the distance between them along the meridian. (Take the circumference of the Earth as $40\,000$ km.)",$7000$ km,$2500$ km,$6000$ km,$5000$ km,,D,"Both towns are north of the equator, so the angle between them at the centre of the Earth is $54^\circ - 9^\circ = 45^\circ$.
+
+Distance $= \dfrac{45}{360} \times 40\,000 = 5\,000$ km
+
+Option $7000$ km adds the latitudes, which gives $63^\circ$. Option $2500$ km uses only half of the circumference. Option $6000$ km is the distance of the northern town from the equator.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,"X and Y are at opposite ends of a diameter of the Earth. X is at (35°N, 40°E). What is the position of Y?","(35°S, 140°W)","(35°S, 40°W)","(55°S, 140°W)","(35°N, 140°W)",,A,"- **Latitude:** the same number of degrees on the other side of the equator, 35°S.
+- **Longitude:** half-way round the Earth, $180^\circ$ from 40°E. Going west, $180^\circ - 40^\circ = 140^\circ$, so 140°W.
+
+Y is at (35°S, 140°W).
+
+Option (35°S, 40°W) only changes east to west, but 40°E and 40°W are just $80^\circ$ apart. Option (55°S, 140°W) uses $90^\circ - 35^\circ$ for the latitude. Option (35°N, 140°W) stays on the same side of the equator.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,Which of these is a **great circle** of the Earth?,Latitude 45°N,The equator,Latitude 60°S,The Tropic of Cancer,,B,"A great circle has the same centre and the same radius as the Earth. The equator is the only line of latitude that is a great circle.
+
+All the other lines of latitude are **small circles**: option ""Latitude 45°N"", option ""Latitude 60°S"" and option ""The Tropic of Cancer"" (about 23.5°N). They get smaller towards the poles.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,"How far is a place on the equator from the North Pole, along a meridian? (Take the circumference of the Earth as $40\,000$ km.)",$20000$ km,$40000$ km,$10000$ km,$6400$ km,,C,"The angle between the equator and the North Pole at the centre of the Earth is $90^\circ$:
+
+$\dfrac{90}{360} \times 40\,000 = 10\,000$ km
+
+Option $20000$ km is the distance from the North Pole to the South Pole. Option $40000$ km is all the way round. Option $6400$ km is the radius of the Earth.",,no
+Mathematics,Mensuration,Longitude and latitude,easy,"The Earth turns round once in $24$ hours. Find the speed of a point on the equator, to the nearest km/h. (Take the circumference of the Earth as $40\,000$ km.)",$833$ km/h,$111$ km/h,$267$ km/h,$1667$ km/h,,D,"In $24$ hours a point on the equator travels all the way round, $40\,000$ km:
+
+speed $= \dfrac{40\,000}{24} = 1\,667$ km/h, to the nearest km/h
+
+Option $833$ km/h uses half of the circumference. Option $111$ km/h divides by $360$ instead of $24$. Option $267$ km/h divides the radius, $6\,400$ km, by $24$.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"Two places on the equator have longitudes 45°E and 9°W. Find the shortest distance between them along the equator. (Take the circumference of the Earth as $40\,000$ km.)",$6000$ km,$4000$ km,$34000$ km,$3000$ km,,A,"One place is east and the other is west, so add the longitudes: $45^\circ + 9^\circ = 54^\circ$
+
+Distance $= \dfrac{54}{360} \times 40\,000 = 6\,000$ km
+
+Option $4000$ km subtracts the longitudes, which gives $36^\circ$. Option $34000$ km goes the long way round. Option $3000$ km uses only half of the circumference.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"P and Q are on the equator. Their longitudes are 171°E and 144°W. Find the **shortest** distance between them. (Take the circumference of the Earth as $40\,000$ km.)",$35000$ km,$5000$ km,$3000$ km,$2500$ km,,B,"Adding the longitudes gives $171^\circ + 144^\circ = 315^\circ$. This is more than $180^\circ$, so it is the long way round. The short way is
+
+$360^\circ - 315^\circ = 45^\circ$
+
+Distance $= \dfrac{45}{360} \times 40\,000 = 5\,000$ km
+
+Option $35000$ km goes the long way round. Option $3000$ km subtracts the longitudes, which gives $27^\circ$. Option $2500$ km uses only half of the circumference.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"A plane leaves a town on latitude 15°N and flies $5\,000$ km due north. On what latitude does it land? (Take the circumference of the Earth as $40\,000$ km.)",30°S,45°N,60°N,75°N,,C,"Find the angle for $5\,000$ km:
+
+$\dfrac{5\,000}{40\,000} \times 360^\circ = 45^\circ$
+
+Flying north **increases** a north latitude: $15^\circ + 45^\circ = 60^\circ$, so the plane lands on 60°N.
+
+Option 30°S flies south instead of north. Option 45°N forgets the starting latitude. Option 75°N adds $15^\circ$ twice.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"Two towns are on latitude 60°N. Their longitudes are 45°E and 27°W. Find the distance between them **along the parallel of latitude**. (Take the circumference of the Earth as $40\,000$ km.)",$8000$ km,$6928$ km,$1000$ km,$4000$ km,,D,"- Difference in longitude: $45^\circ + 27^\circ = 72^\circ$
+- Length of the parallel: $40\,000 \times \cos 60^\circ = 20\,000$ km
+
+Distance $= \dfrac{72}{360} \times 20\,000 = 4\,000$ km
+
+Option $8000$ km uses the equator and forgets $\cos 60^\circ$. Option $6928$ km uses $\sin 60^\circ$. Option $1000$ km subtracts the longitudes, which gives $18^\circ$.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"Take the radius of the Earth as $6\,400$ km, $\sin 35^\circ = 0.5736$ and $\cos 35^\circ = 0.8192$. Find the radius of the parallel of latitude 35°S, to the nearest km.",$5243$ km,$3671$ km,$7813$ km,$2240$ km,,A,"$r = R\cos\theta = 6\,400 \times 0.8192 = 5\,243$ km, to the nearest km
+
+(It makes no difference that the latitude is south.)
+
+Option $3671$ km uses $\sin 35^\circ$. Option $7813$ km divides by $\cos 35^\circ$; a parallel of latitude can't have a larger radius than the Earth. Option $2240$ km takes $35\%$ of $6\,400$.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"A parallel of latitude in the northern hemisphere has a radius of $5\,120$ km. Take the radius of the Earth as $6\,400$ km and $\sin 36.9^\circ = 0.6$. Find the latitude.",53.1°N,36.9°N,72°N,80°N,,B,"$r = R\cos\theta$
+
+$\cos\theta = \dfrac{5\,120}{6\,400} = 0.8$
+
+If $\cos\theta = 0.8$, then $\sin\theta = 0.6$ (from the $3$, $4$, $5$ triangle). So $\theta = 36.9^\circ$, and the latitude is 36.9°N.
+
+Option 53.1°N uses $\sin\theta = 0.8$. Option 72°N takes $0.8$ of $90^\circ$. Option 80°N reads $0.8$ as $80$.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"Find the speed, due to the Earth's rotation, of a point on latitude 60°S, to the nearest km/h. (Take the circumference of the Earth as $40\,000$ km.)",$1667$ km/h,$1443$ km/h,$833$ km/h,$417$ km/h,,C,"In $24$ hours the point goes once round its parallel of latitude:
+
+$40\,000 \times \cos 60^\circ = 20\,000$ km
+
+Speed $= \dfrac{20\,000}{24} = 833$ km/h, to the nearest km/h
+
+Option $1667$ km/h is the speed on the equator. Option $1443$ km/h uses $\sin 60^\circ$. Option $417$ km/h divides by $2$ twice.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"A plane flies due north from latitude 10°S to latitude 35°N in $8$ hours. Find its average speed. (Take the circumference of the Earth as $40\,000$ km.)",$347$ km/h,$313$ km/h,$5000$ km/h,$625$ km/h,,D,"The plane crosses the equator, so add the latitudes: $10^\circ + 35^\circ = 45^\circ$
+
+Distance $= \dfrac{45}{360} \times 40\,000 = 5\,000$ km
+
+Speed $= \dfrac{5\,000}{8} = 625$ km/h
+
+Option $347$ km/h subtracts the latitudes, which gives $25^\circ$. Option $313$ km/h uses only half of the circumference. Option $5000$ km/h is the distance; it hasn't been divided by the time.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"P is at (28°N, 15°E) and Q is at (35°S, 15°E). Find the distance PQ along the meridian. (Take the radius of the Earth as $6\,400$ km and $\pi = \frac{22}{7}$.)",$7040$ km,$782$ km,$3520$ km,$14080$ km,,A,"P and Q are on opposite sides of the equator, so the angle at the centre is $28^\circ + 35^\circ = 63^\circ$.
+
+Distance $= \dfrac{63}{360} \times 2 \times \dfrac{22}{7} \times 6\,400 = 7\,040$ km
+
+Option $782$ km subtracts the latitudes, which gives $7^\circ$. Option $3520$ km uses $\pi r$ instead of $2\pi r$. Option $14080$ km uses the diameter instead of the radius.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"A solid ball of radius $13$ cm is cut by a plane that is $5$ cm from its centre. Find the area of the circle that is formed, in terms of $\pi$.",$64\pi$ cm²,$144\pi$ cm²,$194\pi$ cm²,$169\pi$ cm²,,B,"The radius of the ball, the distance to the plane and the radius of the small circle make a right-angled triangle:
+
+$r^2 = 13^2 - 5^2 = 169 - 25 = 144$
+
+Area $= \pi r^2 = 144\pi$ cm²
+
+Option $64\pi$ cm² uses $13 - 5 = 8$ for the radius. Option $194\pi$ cm² adds the squares. Option $169\pi$ cm² is the area of a great circle.",,no
+Mathematics,Mensuration,Longitude and latitude,medium,"A ship on the equator, at longitude 25°E, sails $6\,000$ km due **west** along the equator. What is its new longitude? (Take the circumference of the Earth as $40\,000$ km.)",79°E,54°W,29°W,29°E,,C,"Find the angle for $6\,000$ km:
+
+$\dfrac{6\,000}{40\,000} \times 360^\circ = 54^\circ$
+
+Going west from 25°E, the first $25^\circ$ brings the ship to the Greenwich Meridian. It then goes $54^\circ - 25^\circ = 29^\circ$ further, to 29°W.
+
+Option 79°E sails east instead of west. Option 54°W starts from the Greenwich Meridian. Option 29°E has the right number on the wrong side.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"A plane leaves the point (60°N, 10°E) and flies $3\,000$ km due east along the parallel of latitude. What is its new longitude? (Take the circumference of the Earth as $40\,000$ km.)",37°E,44°W,54°E,64°E,,D,"The parallel of latitude 60°N is $40\,000 \times \cos 60^\circ = 20\,000$ km long.
+
+Angle turned: $\dfrac{3\,000}{20\,000} \times 360^\circ = 54^\circ$
+
+Flying east from 10°E: $10^\circ + 54^\circ = 64^\circ$, so 64°E
+
+Option 37°E uses the length of the equator, which gives $27^\circ$. Option 44°W flies west. Option 54°E forgets the starting longitude.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"A is at (50°N, 20°E) and B is at (58°N, 160°W). Find the **shortest** distance between A and B on the Earth's surface. (Take the circumference of the Earth as $40\,000$ km.)",$8000$ km,$12000$ km,$889$ km,$20000$ km,,A,"The longitudes differ by $20^\circ + 160^\circ = 180^\circ$, so A and B are on the same great circle through the North Pole. The shortest way is over the Pole:
+
+- A to the Pole: $90^\circ - 50^\circ = 40^\circ$
+- the Pole to B: $90^\circ - 58^\circ = 32^\circ$
+
+Total: $72^\circ$
+
+Distance $= \dfrac{72}{360} \times 40\,000 = 8\,000$ km
+
+Option $12000$ km adds the latitudes, $108^\circ$, instead of the angles from the Pole. Option $889$ km subtracts the latitudes, as if both places were on the same side of the Pole. Option $20000$ km is half-way round the Earth.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"P is at (60°N, 40°E) and Q is at (60°N, 140°W). How much shorter is the great-circle route over the North Pole than the route along the parallel of latitude? Give your answer to the nearest km. (Take the circumference of the Earth as $40\,000$ km.)",$6667$ km,$3333$ km,$10000$ km,$13333$ km,,B,"The longitudes differ by $40^\circ + 140^\circ = 180^\circ$.
+
+- **Along the parallel:** half of $40\,000 \cos 60^\circ = \dfrac{1}{2} \times 20\,000 = 10\,000$ km
+- **Over the Pole:** the angle is $30^\circ + 30^\circ = 60^\circ$, so the distance is $\dfrac{60}{360} \times 40\,000 = 6\,667$ km
+
+Difference: $10\,000 - 6\,667 = 3\,333$ km
+
+Option $6667$ km is the great-circle route. Option $10000$ km is the route along the parallel. Option $13333$ km forgets $\cos 60^\circ$: $20\,000 - 6\,667$.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"A journey of $1\,000$ km along a parallel of latitude changes the longitude by $18^\circ$. Find the latitude, north or south. (Take the circumference of the Earth as $40\,000$ km.)",$30^\circ$,$45^\circ$,$60^\circ$,$18^\circ$,,C,"On the equator, $18^\circ$ would be $\dfrac{18}{360} \times 40\,000 = 2\,000$ km. On latitude $\theta$ it is $2\,000\cos\theta$:
+
+$2\,000\cos\theta = 1\,000$
+
+$\cos\theta = \dfrac{1}{2}$, so $\theta = 60^\circ$
+
+Option $30^\circ$ uses $\sin\theta = \frac{1}{2}$. Option $45^\circ$ takes half of $90^\circ$, but the length doesn't fall evenly with the latitude. Option $18^\circ$ is the change in longitude.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,The Earth's rotation carries a point on latitude 45°N at a certain speed. What fraction is this of the speed of a point on the equator?,$\frac{1}{2}$,$\frac{\sqrt{3}}{2}$,$\sqrt{2}$,$\frac{\sqrt{2}}{2}$,,D,"Both points go round once in $24$ hours, so their speeds are in the ratio of the radii of their circles:
+
+$\dfrac{R\cos 45^\circ}{R} = \cos 45^\circ = \dfrac{\sqrt{2}}{2}$
+
+Option $\frac{1}{2}$ is for latitude $60^\circ$ ($45^\circ$ is half of $90^\circ$, but its cosine is not a half). Option $\frac{\sqrt{3}}{2}$ is for latitude $30^\circ$. Option $\sqrt{2}$ is upside down; no point moves faster than the equator.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"Two places on the equator differ in longitude by $60^\circ$. The radius of the Earth is $6\,400$ km. Find the length of a **straight** tunnel through the Earth from one place to the other.",$6400$ km,$6702$ km,$3200$ km,$11085$ km,,A,"The tunnel is a **chord** of the equator. The two radii are equal and the angle between them is $60^\circ$, so the triangle is equilateral, and the chord is as long as the radius: $6\,400$ km
+
+(Or: chord $= 2R\sin 30^\circ = 2 \times 6\,400 \times \dfrac{1}{2} = 6\,400$ km.)
+
+Option $6702$ km is the distance along the surface, $\frac{60}{360} \times 2\pi R$. Option $3200$ km is only half of the chord. Option $11085$ km uses $2R\sin 60^\circ$.",,no
+Mathematics,Mensuration,Longitude and latitude,hard,"A planet is a sphere of radius $3\,500$ km. Find the length of its parallel of latitude 60°N. (Take $\pi = \frac{22}{7}$.)",$22000$ km,$11000$ km,$19053$ km,$5500$ km,,B,"Radius of the parallel: $r = 3\,500 \times \cos 60^\circ = 1\,750$ km
+
+Length: $2\pi r = 2 \times \dfrac{22}{7} \times 1\,750 = 11\,000$ km
+
+Option $22000$ km is the length of the planet's equator. Option $19053$ km uses $\sin 60^\circ$. Option $5500$ km uses $\pi r$ instead of $2\pi r$.",,no

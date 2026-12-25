@@ -1,0 +1,181 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Algebra,Algebraic expressions,easy,Simplify $5(2a - b) - 3(a - 4b)$.,$7a + 7b$,$7a - 17b$,$7a - 9b$,$13a + 7b$,,A,"$10a - 5b - 3a + 12b$
+
+$= 7a + 7b$
+
+Remember that $-3 \times (-4b) = +12b$.
+
+Option $7a - 17b$ writes $-12b$ instead of $+12b$. Option $7a - 9b$ doesn't multiply $4b$ by $3$ and also loses the sign. Option $13a + 7b$ adds $3a$ instead of subtracting it.",,no
+Mathematics,Algebra,Polynomials,easy,Subtract $x^2 + 6x - 8$ from $3x^2 - 2x + 5$.,$2x^2 + 4x - 3$,$2x^2 - 8x + 13$,$2x^2 - 8x - 3$,$-2x^2 + 8x - 13$,,B,"Change **every** sign in the polynomial that is subtracted:
+
+$3x^2 - 2x + 5 - x^2 - 6x + 8$
+
+$= 2x^2 - 8x + 13$
+
+Option $2x^2 + 4x - 3$ changes only the first sign. Option $2x^2 - 8x - 3$ forgets to change the sign of $-8$. Option $-2x^2 + 8x - 13$ subtracts in the wrong order.",,no
+Mathematics,Algebra,Algebraic fractions,easy,Simplify $\dfrac{6ab^2}{9a^2b}$.,$\frac{2a}{3b}$,$\frac{2ab}{3}$,$\frac{2b}{3a}$,$\frac{b}{3a}$,,C,"Divide the top and the bottom by the common factor $3ab$:
+
+$\dfrac{6ab^2}{9a^2b} = \dfrac{2b}{3a}$
+
+Option $\frac{2a}{3b}$ has $a$ and $b$ the wrong way round. Option $\frac{2ab}{3}$ puts both letters on the top. Option $\frac{b}{3a}$ divides $6$ by $6$ but $9$ by $3$.",,no
+Mathematics,Algebra,Variation,easy,"$y \propto x^2$, and $y = 12$ when $x = 2$. Find $y$ when $x = 5$.",$30$,$300$,$15$,$75$,,D,"$y = kx^2$
+
+$12 = k \times 4$, so $k = 3$
+
+When $x = 5$: $y = 3 \times 25 = 75$
+
+Option $30$ takes $y \propto x$. Option $300$ forgets to find $k$: $12 \times 25$. Option $15$ forgets to square: $3 \times 5$.",,no
+Mathematics,Algebra,Algebraic expressions,easy,Evaluate $2p^2 - 3q$ when $p = -3$ and $q = 4$.,$6$,$-30$,$24$,$30$,,A,"$2 \times (-3)^2 - 3 \times 4 = 2 \times 9 - 12 = 18 - 12 = 6$
+
+Option $-30$ takes $(-3)^2$ as $-9$. Option $24$ squares $2 \times (-3)$ instead of squaring only $-3$. Option $30$ adds $12$ instead of subtracting it.",,no
+Mathematics,Calculus,Differentiation,easy,Differentiate $4x^3 - 7x + 2$ with respect to $x$.,$12x^2 - 5$,$12x^2 - 7$,$4x^2 - 7$,$12x^2 - 7x$,,B,"- $4x^3$ gives $12x^2$
+- $-7x$ gives $-7$
+- the constant, $2$, gives $0$
+
+Option $12x^2 - 5$ keeps the $2$: $-7 + 2$. Option $4x^2 - 7$ forgets to multiply by the power, $3$. Option $12x^2 - 7x$ doesn't differentiate $-7x$.",,no
+Mathematics,Algebra,Algebraic expressions,easy,Factorise $2ax + 6a - bx - 3b$.,$(x + 3)(2a + b)$,$(x - 3)(2a - b)$,$(x + 3)(2a - b)$,$(x - 3)(2a + b)$,,C,"Group the terms in pairs:
+
+$2a(x + 3) - b(x + 3)$
+
+$= (x + 3)(2a - b)$
+
+Option $(x + 3)(2a + b)$ has the wrong sign for $b$; it gives $+bx + 3b$. Option $(x - 3)(2a - b)$ gives $-6a$. Option $(x - 3)(2a + b)$ gives $-6a$ and $+bx$.",,no
+Mathematics,Algebra,Polynomials,easy,Find the coefficient of $x^2$ in the expansion of $(x + 3)(x^2 - 4x + 1)$.,$-4$,$3$,$-12$,$-1$,,D,"Two products give $x^2$:
+
+- $x \times (-4x) = -4x^2$
+- $3 \times x^2 = 3x^2$
+
+$-4 + 3 = -1$
+
+Option $-4$ counts only the first product. Option $3$ counts only the second. Option $-12$ multiplies them.",,no
+Mathematics,Algebra,Algebraic fractions,medium,Express $\dfrac{2x + 1}{3} - \dfrac{x - 2}{4}$ as a single fraction.,$\frac{5x + 10}{12}$,$\frac{5x - 2}{12}$,$\frac{x + 3}{12}$,$\frac{11x - 2}{12}$,,A,"The common denominator is $12$:
+
+$\dfrac{4(2x + 1) - 3(x - 2)}{12} = \dfrac{8x + 4 - 3x + 6}{12} = \dfrac{5x + 10}{12}$
+
+Option $\frac{5x - 2}{12}$ writes $-3 \times (-2)$ as $-6$. Option $\frac{x + 3}{12}$ subtracts the tops without multiplying them. Option $\frac{11x - 2}{12}$ adds the fractions.",,no
+Mathematics,Algebra,Variation,medium,$z$ varies directly as $x$ and inversely as the **square** of $y$. $z = 6$ when $x = 4$ and $y = 2$. Find $z$ when $x = 12$ and $y = 6$.,$6$,$2$,$72$,$162$,,B,"$z = \dfrac{kx}{y^2}$
+
+$6 = \dfrac{k \times 4}{4}$, so $k = 6$
+
+$z = \dfrac{6 \times 12}{6^2} = \dfrac{72}{36} = 2$
+
+Option $6$ forgets to square $y$. Option $72$ forgets to divide by $y^2$. Option $162$ takes $z$ as varying **directly** as the square of $y$.",,no
+Mathematics,Algebra,Algebraic expressions,medium,Factorise $12x^2 - 7x - 10$.,$(4x + 5)(3x - 2)$,$(4x - 5)(3x - 2)$,$(4x - 5)(3x + 2)$,$(6x - 5)(2x + 2)$,,C,"Find two numbers that multiply to $12 \times (-10) = -120$ and add up to $-7$. They are $-15$ and $8$.
+
+$12x^2 - 15x + 8x - 10$
+
+$= 3x(4x - 5) + 2(4x - 5)$
+
+$= (4x - 5)(3x + 2)$
+
+Option $(4x + 5)(3x - 2)$ gives $+7x$. Option $(4x - 5)(3x - 2)$ gives $+10$ at the end. Option $(6x - 5)(2x + 2)$ gives $+2x$ in the middle.",,no
+Mathematics,Algebra,Polynomials,medium,"If $(x - 2)(x^2 + 3x - 4) = x^3 + ax^2 + bx + 8$, find $b$.",$-4$,$1$,$2$,$-10$,,D,"$x(x^2 + 3x - 4) - 2(x^2 + 3x - 4)$
+
+$= x^3 + 3x^2 - 4x - 2x^2 - 6x + 8$
+
+$= x^3 + x^2 - 10x + 8$
+
+So $b = -10$.
+
+Option $-4$ leaves out $-2 \times 3x$. Option $1$ is the value of $a$. Option $2$ adds $6x$ instead of subtracting it: $-4 + 6$.",,no
+Mathematics,Algebra,Algebraic fractions,medium,Simplify $\dfrac{x^2 - 9}{x^2 + 5x + 6}$.,$\frac{x - 3}{x + 2}$,$\frac{x + 3}{x + 2}$,$-\frac{9}{5x + 6}$,$\frac{x - 3}{x + 3}$,,A,"Factorise the top and the bottom:
+
+$\dfrac{(x - 3)(x + 3)}{(x + 2)(x + 3)} = \dfrac{x - 3}{x + 2}$
+
+Option $\frac{x + 3}{x + 2}$ cancels the wrong factor. Option $-\frac{9}{5x + 6}$ cancels $x^2$, but $x^2$ is a term, not a factor. Option $\frac{x - 3}{x + 3}$ cancels $x + 2$, which is not on the top.",,no
+Mathematics,Algebra,Variation,medium,"The cost of printing a magazine is partly constant and partly varies as the number of copies. $100$ copies cost ₦9,000 and $250$ copies cost ₦16,500. Find the cost of $400$ copies.","₦36,000","₦24,000","₦20,000","₦25,500",,B,"Let the cost be $C = a + kn$ for $n$ copies:
+
+- $a + 100k = 9\,000$
+- $a + 250k = 16\,500$
+
+Subtract: $150k = 7\,500$, so $k = 50$ and $a = 4\,000$.
+
+For $400$ copies: $4\,000 + 400 \times 50 = 24\,000$
+
+Option ₦36,000 multiplies the cost of $100$ copies by $4$. Option ₦20,000 leaves out the constant part. Option ₦25,500 adds the two given costs, so it counts the constant part twice.",,no
+Mathematics,Calculus,Applications of differentiation,medium,Find the **minimum** value of $y$ at a turning point of the curve $y = 2x^3 - 6x + 1$.,$1$,$5$,$-3$,$-4$,,C,"$\dfrac{dy}{dx} = 6x^2 - 6 = 0$, so $x^2 = 1$ and $x = 1$ or $x = -1$
+
+- When $x = 1$: $y = 2 - 6 + 1 = -3$
+- When $x = -1$: $y = -2 + 6 + 1 = 5$
+
+Near $x = 1$ the gradient changes from negative to positive, so $-3$ is the minimum value.
+
+Option $1$ is the value of $x$. Option $5$ is the maximum value. Option $-4$ leaves out the $1$ in the equation.",,no
+Mathematics,Calculus,Integration,medium,"Evaluate $\displaystyle\int_0^2 (3x^2 + 2x - 1)\,dx$.",$15$,$11$,$14$,$10$,,D,"$\Big[x^3 + x^2 - x\Big]_0^2 = 8 + 4 - 2 = 10$
+
+Option $15$ puts $x = 2$ into $3x^2 + 2x - 1$ without integrating. Option $11$ doesn't integrate the $-1$: $8 + 4 - 1$. Option $14$ adds the last $2$ instead of subtracting it.",,no
+Mathematics,Algebra,Algebraic expressions,medium,"Without using a calculator, evaluate $87.5^2 - 12.5^2$.","$7\,500$","$5\,625$","$10\,000$",$75$,,A,"Use the difference of two squares:
+
+$(87.5 + 12.5)(87.5 - 12.5) = 100 \times 75 = 7\,500$
+
+Option $5\,625$ subtracts first and then squares: $75^2$. Option $10\,000$ adds first and then squares: $100^2$. Option $75$ is only the difference of the two numbers.",,no
+Mathematics,Algebra,Algebraic fractions,medium,Simplify $\dfrac{x^2 - 4}{3x} \div \dfrac{x + 2}{6x^2}$.,$2(x - 2)$,$2x(x - 2)$,$2x(x + 2)$,$\frac{(x - 2)(x + 2)^2}{18x^3}$,,B,"Turn the second fraction upside down and multiply. Factorise $x^2 - 4$ as well:
+
+$\dfrac{(x - 2)(x + 2)}{3x} \times \dfrac{6x^2}{x + 2}$
+
+Cancel $x + 2$ and $3x$:
+
+$= 2x(x - 2)$
+
+Option $2(x - 2)$ cancels $x^2$ with $x$ and leaves nothing. Option $2x(x + 2)$ cancels the wrong factor. Option $\frac{(x - 2)(x + 2)^2}{18x^3}$ multiplies without turning the second fraction upside down.",,no
+Mathematics,Calculus,Differentiation,medium,Find the gradient of the curve $y = 3x + \dfrac{12}{x}$ at the point where $x = 2$.,$6$,$12$,$0$,$3$,,C,"$\dfrac{12}{x} = 12x^{-1}$, which gives $-\dfrac{12}{x^2}$:
+
+$\dfrac{dy}{dx} = 3 - \dfrac{12}{x^2}$
+
+When $x = 2$: $3 - \dfrac{12}{4} = 3 - 3 = 0$
+
+Option $6$ loses the minus sign: $3 + 3$. Option $12$ is the value of $y$. Option $3$ leaves out the second term.",,no
+Mathematics,Algebra,Variation,hard,$P \propto Q^2$ and $Q \propto \dfrac{1}{\sqrt{R}}$. How does $P$ vary with $R$?,$P \propto R$,$P \propto \frac{1}{R^2}$,$P \propto \frac{1}{\sqrt{R}}$,$P \propto \frac{1}{R}$,,D,"Let $Q = \dfrac{k}{\sqrt{R}}$. Then $Q^2 = \dfrac{k^2}{R}$.
+
+$P \propto Q^2$, so $P \propto \dfrac{1}{R}$.
+
+Option $P \propto R$ loses the ""inversely"". Option $P \propto \frac{1}{R^2}$ squares $R$ but forgets the square root. Option $P \propto \frac{1}{\sqrt{R}}$ forgets to square $Q$.",,no
+Mathematics,Algebra,Algebraic fractions,hard,Simplify $\dfrac{\frac{1}{x} - \frac{1}{y}}{x - y}$.,$-\frac{1}{xy}$,$\frac{1}{xy}$,$-\frac{(x - y)^2}{xy}$,$\frac{1}{(x - y)^2}$,,A,"Top: $\dfrac{1}{x} - \dfrac{1}{y} = \dfrac{y - x}{xy}$
+
+Divide by $x - y$:
+
+$\dfrac{y - x}{xy(x - y)}$
+
+$y - x = -(x - y)$, so the answer is $-\dfrac{1}{xy}$.
+
+Option $\frac{1}{xy}$ takes $y - x$ as the same as $x - y$. Option $-\frac{(x - y)^2}{xy}$ multiplies by $x - y$ instead of dividing. Option $\frac{1}{(x - y)^2}$ takes $\frac{1}{x} - \frac{1}{y}$ as $\frac{1}{x - y}$.",,no
+Mathematics,Algebra,Polynomials,hard,"$x^2 + kx + 9$ is a perfect square, and $k$ is **negative**. Find $k$.",$6$,$-6$,$-3$,$-18$,,B,"$9 = 3^2$, so the square is $(x + 3)^2$ or $(x - 3)^2$:
+
+- $(x + 3)^2 = x^2 + 6x + 9$
+- $(x - 3)^2 = x^2 - 6x + 9$
+
+$k$ is negative, so $k = -6$.
+
+Option $6$ is the positive value. Option $-3$ forgets to double: the middle term is $2 \times x \times (-3)$. Option $-18$ doubles $9$ instead of $3$.",,no
+Mathematics,Calculus,Applications of differentiation,hard,Equal squares are cut from the corners of a square sheet of card with sides of $18$ cm. The sides are then folded up to make an open box. Find the **greatest** possible volume of the box.,$3$ cm³,$144$ cm³,$432$ cm³,$972$ cm³,,C,"Let the side of each square be $x$ cm. The base of the box is $18 - 2x$ cm by $18 - 2x$ cm, and its height is $x$ cm:
+
+$V = x(18 - 2x)^2 = 324x - 72x^2 + 4x^3$
+
+$\dfrac{dV}{dx} = 324 - 144x + 12x^2 = 12(x - 3)(x - 9) = 0$
+
+$x = 3$ or $x = 9$. When $x = 9$ there is no card left, so $x = 3$.
+
+$V = 3 \times 12^2 = 432$ cm³
+
+Option $3$ cm³ is the value of $x$. Option $144$ cm³ is the size of the area of the base. Option $972$ cm³ doesn't make the base smaller: $3 \times 18^2$.",,no
+Mathematics,Calculus,Integration,hard,The velocity of a particle after $t$ seconds is $(3t^2 - 6t + 4)$ m/s. How far does it travel in the **third** second?,$12$ m,$4$ m,$13$ m,$8$ m,,D,"The third second is from $t = 2$ to $t = 3$:
+
+$\displaystyle\int_2^3 (3t^2 - 6t + 4)\,dt = \Big[t^3 - 3t^2 + 4t\Big]_2^3$
+
+$= (27 - 27 + 12) - (8 - 12 + 8) = 12 - 4 = 8$ m
+
+Option $12$ m is the distance in the first $3$ seconds. Option $4$ m is the distance in the first $2$ seconds. Option $13$ m is the size of the velocity after $3$ seconds.",,no
+Mathematics,Algebra,Algebraic expressions,hard,"If $a + b = 7$ and $ab = 10$, find the value of $a^2 + b^2$.",$29$,$49$,$69$,$39$,,A,"$(a + b)^2 = a^2 + 2ab + b^2$
+
+$49 = a^2 + b^2 + 20$
+
+$a^2 + b^2 = 29$
+
+**Check:** $a = 5$ and $b = 2$ fit, and $25 + 4 = 29$ ✓
+
+Option $49$ takes $(a + b)^2$ as $a^2 + b^2$. Option $69$ adds $20$ instead of subtracting it. Option $39$ subtracts $ab$ only once.",,no
+Mathematics,Algebra,Variation,hard,$y$ varies as the square of $x$. By what percentage does $y$ increase when $x$ increases by $20\%$?,$20\%$,$44\%$,$40\%$,$144\%$,,B,"$x$ is multiplied by $1.2$, so $y$ is multiplied by $1.2^2 = 1.44$.
+
+The new $y$ is $144\%$ of the old one, so the increase is $44\%$.
+
+Option $20\%$ takes $y$ as varying directly as $x$. Option $40\%$ doubles $20\%$. Option $144\%$ is the new value, not the **increase**.",,no

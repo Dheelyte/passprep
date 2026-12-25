@@ -12,7 +12,7 @@ Source: `New General Mathematics Ss2.pdf` (Pearson/Longman, fourth edition, 2011
 | 3 | Quadratic equations | 35–41 | 45–51 | Quadratic equations | 26 (completing the square, formula, sum and product of roots, word problems; adds to the 26 from SS1) |
 | 4 | Approximation and errors | 42–47 | 52–57 | Fractions, decimals and approximations | 26 (`ss2-approximation-and-errors`) |
 | 5 | Trigonometry (1): the sine rule | 48–55 | 58–65 | Sine and cosine rules; Bearings | 26 (`ss2-sine-rule`) |
-| 6 | Geometrical ratios | 56–66 | 66–76 | Triangles and polygons (SS1 only in the syllabus) | 26 (`ss2-geometrical-ratios`) |
+| 6 | Geometrical ratios | 56–66 | 66–76 | Triangles and polygons | 26 (`ss2-geometrical-ratios`) |
 | | Revision exercises, Chapters 1–6 | 67–72 | 77–82 | | |
 | 7 | Simultaneous linear and quadratic equations | 73–81 | 83–91 | Simultaneous equations; Graphs of linear and quadratic functions | 26 (`ss2-linear-and-quadratic-simultaneous`) |
 | 8 | Measures of central tendency | 82–89 | 92–99 | Mean, median and mode | 26 (`ss2-central-tendency`) |
@@ -23,16 +23,16 @@ Source: `New General Mathematics Ss2.pdf` (Pearson/Longman, fourth edition, 2011
 | 13 | Vectors | 134–147 | 144–157 | Vectors in a plane | 26 (`ss2-vectors`) |
 | | Revision exercises, Chapters 7–13 | 148–154 | 158–164 | | |
 | 14 | Grouped data | 155–165 | 165–175 | Frequency distribution and charts; Mean, median and mode; Cumulative frequency and quartiles | 26 (`ss2-grouped-data`) |
-| 15 | Transformation geometry | 166–183 | 176–193 | Transformations in the Cartesian plane (SS3 only in the syllabus) | 26 (`ss2-transformations`) |
+| 15 | Transformation geometry | 166–183 | 176–193 | Transformations in the Cartesian plane | 26 (`ss2-transformations`) |
 | 16 | Gradients of straight lines and curves | 184–192 | 194–202 | Midpoint, distance and gradient; Equation of a straight line | 26 (`ss2-gradients`) |
 | 17 | Algebraic fractions | 193–201 | 203–211 | Algebraic fractions | 26 (`ss2-algebraic-fractions`) |
 | 18 | Sequences and series | 202–213 | 212–223 | Sequence and series | 26 (`ss2-sequences-and-series`) |
-| 19 | Measures of dispersion | 214–217 | 224–227 | Measures of dispersion (SS3 only in the syllabus) | 26 (`ss2-measures-of-dispersion`) |
-| 20 | Logical reasoning: valid argument | 218–223 | 228–233 | Logical reasoning (SS1 only in the syllabus) | 26 (`ss2-valid-argument`) |
+| 19 | Measures of dispersion | 214–217 | 224–227 | Measures of dispersion | 26 (`ss2-measures-of-dispersion`) |
+| 20 | Logical reasoning: valid argument | 218–223 | 228–233 | Logical reasoning | 26 (`ss2-valid-argument`) |
 | | Revision exercises, Chapters 14–20 | 224–231 | 234–241 | | |
 | | Answers | 248–274 | 246–272 | | |
 
-SS2 subtopics with no chapter in this book: Surds, Functions and relations, Binary operations. They can be written from the WAEC and JAMB syllabuses, as was done for two SS1 topics.
+SS2 subtopics with no chapter in this book: Surds, Functions and relations, Binary operations. Surds and Functions and relations are covered by SS3 files, and Binary operations by `ss2-binary-operations`, written from the JAMB syllabus.
 
 ## Notes
 

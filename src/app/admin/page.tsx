@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { db } from "@/lib/db";
 import { requireRole } from "@/lib/auth";
+import { topicsWithoutQuestions } from "@/lib/topic-coverage";
 import { ApprovedNotice, PageHeader, SkeletonList } from "@/components/admin-ui";
 import { ApproveAll } from "@/components/approve-all";
 
@@ -23,7 +24,7 @@ async function Overview({ searchParams }: { searchParams: PageProps<"/admin">["s
   const [byStatus, flags, subjects, waitingForMe, batches] = await Promise.all([
     db.question.groupBy({ by: ["status"], _count: true }),
     db.flag.count({ where: { status: "OPEN" } }),
-    db.subject.findMany({ orderBy: { order: "asc" }, include: { topics: { select: { id: true, _count: { select: { questions: { where: { status: "PUBLISHED" } } } } } } } }),
+    db.subject.findMany({ orderBy: { order: "asc" }, include: { topics: { select: { id: true, parentId: true, _count: { select: { questions: { where: { status: "PUBLISHED" } } } } } } } }),
     db.question.count({ where: { status: "IN_REVIEW", ...(user.role === "ADMIN" ? {} : { NOT: { authorId: user.id } }) } }),
     db.importBatch.findMany({ orderBy: { createdAt: "desc" }, take: 5, include: { uploader: { select: { name: true } } } }),
   ]);
@@ -60,7 +61,7 @@ async function Overview({ searchParams }: { searchParams: PageProps<"/admin">["s
           <tbody>
             {subjects.map((s) => {
               const n = s.topics.reduce((a, t) => a + t._count.questions, 0);
-              const empty = s.topics.filter((t) => t._count.questions === 0).length;
+              const empty = topicsWithoutQuestions(s.topics.map((t) => ({ id: t.id, parentId: t.parentId, questions: t._count.questions }))).length;
               return (
                 <tr key={s.id} className="border-t border-rule">
                   <td className="py-2 font-medium">{s.name}</td><td>{s.topics.length}</td><td>{empty}</td><td className="font-semibold">{n}</td>

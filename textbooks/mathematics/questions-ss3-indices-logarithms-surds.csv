@@ -1,0 +1,182 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Number and Numeration,Indices,easy,Evaluate $3^{-2} \times 3^5$.,$27$,"$2\,187$",$\frac{1}{27}$,$729$,,A,"Add the powers:
+
+$3^{-2 + 5} = 3^3 = 27$
+
+Option $2\,187$ adds $2$ and $5$ and loses the minus sign: $3^7$. Option $\frac{1}{27}$ gets $-3$ for the power. Option $729$ multiplies the two $3$s as well: $9^3$.",,no
+Mathematics,Number and Numeration,Indices,easy,Evaluate $16^{\frac{3}{4}}$.,$12$,$8$,$64$,$2$,,B,"The bottom of the power is the root, and the top is the power:
+
+$16^{\frac{3}{4}} = \left(\sqrt[4]{16}\right)^3 = 2^3 = 8$
+
+Option $12$ multiplies $16$ by $\frac{3}{4}$. Option $64$ uses the square root instead of the fourth root: $4^3$. Option $2$ is only the fourth root.",,no
+Mathematics,Number and Numeration,Surds,easy,Simplify $\sqrt{98} + \sqrt{8}$.,$\sqrt{106}$,$5\sqrt{2}$,$9\sqrt{2}$,$14\sqrt{2}$,,C,"$\sqrt{98} = \sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{8} = \sqrt{4 \times 2} = 2\sqrt{2}$
+
+$7\sqrt{2} + 2\sqrt{2} = 9\sqrt{2}$
+
+Option $\sqrt{106}$ adds the numbers under the root signs. Option $5\sqrt{2}$ subtracts. Option $14\sqrt{2}$ multiplies $7$ by $2$.",,no
+Mathematics,Number and Numeration,Logarithms,easy,Evaluate $\log_4 2 + \log_4 32$.,$34$,$64$,$16$,$3$,,D,"Adding logarithms means multiplying the numbers:
+
+$\log_4 (2 \times 32) = \log_4 64 = 3$, because $4^3 = 64$
+
+Option $34$ adds the numbers. Option $64$ stops at $2 \times 32$. Option $16$ divides $64$ by $4$ instead of finding the power of $4$.",,no
+Mathematics,Number and Numeration,Indices,easy,Simplify $(3a^2b)^3$.,$27a^6b^3$,$9a^6b^3$,$27a^5b^3$,$3a^6b^3$,,A,"Raise **every** part inside the bracket to the power $3$:
+
+$3^3 \times (a^2)^3 \times b^3 = 27a^6b^3$
+
+Option $9a^6b^3$ works out $3 \times 3$ instead of $3^3$. Option $27a^5b^3$ adds the powers $2$ and $3$ instead of multiplying them. Option $3a^6b^3$ doesn't cube the $3$.",,no
+Mathematics,Number and Numeration,Logarithms,easy,"If $\log_{10} x = -2$, find $x$.",$-20$,$0.01$,$-100$,$100$,,B,"$\log_{10} x = -2$ means $x = 10^{-2}$:
+
+$x = \dfrac{1}{10^2} = \dfrac{1}{100} = 0.01$
+
+Option $-20$ multiplies $10$ by $-2$. Option $-100$ takes $10^{-2}$ as $-10^2$. Option $100$ loses the minus sign.",,no
+Mathematics,Number and Numeration,Indices,easy,Solve $2^x = \dfrac{1}{8}$.,$x = 3$,$x = \frac{1}{3}$,$x = -3$,$x = \frac{1}{16}$,,C,"$\dfrac{1}{8} = \dfrac{1}{2^3} = 2^{-3}$
+
+$2^x = 2^{-3}$, so $x = -3$
+
+Option $x = 3$ gives $8$. Option $x = \frac{1}{3}$ gives the cube root of $2$. Option $x = \frac{1}{16}$ divides $\frac{1}{8}$ by $2$.",,no
+Mathematics,Number and Numeration,Surds,easy,Express $\dfrac{10}{\sqrt{5}}$ with a rational denominator.,$2$,$\sqrt{2}$,$10\sqrt{5}$,$2\sqrt{5}$,,D,"Multiply the top and the bottom by $\sqrt{5}$:
+
+$\dfrac{10}{\sqrt{5}} \times \dfrac{\sqrt{5}}{\sqrt{5}} = \dfrac{10\sqrt{5}}{5} = 2\sqrt{5}$
+
+Option $2$ divides $10$ by $5$ and ignores the root sign. Option $\sqrt{2}$ puts the $10$ under the root sign as well. Option $10\sqrt{5}$ forgets to divide by $5$.",,no
+Mathematics,Number and Numeration,Indices,medium,Evaluate $6 \times \left(\dfrac{9}{16}\right)^{-\frac{1}{2}}$.,$8$,$\frac{9}{2}$,$-\frac{9}{2}$,$\frac{32}{3}$,,A,"The minus sign turns the fraction upside down, and the power $\dfrac{1}{2}$ means the square root:
+
+$\left(\dfrac{9}{16}\right)^{-\frac{1}{2}} = \left(\dfrac{16}{9}\right)^{\frac{1}{2}} = \dfrac{4}{3}$
+
+$6 \times \dfrac{4}{3} = 8$
+
+Option $\frac{9}{2}$ ignores the minus sign: $6 \times \frac{3}{4}$. Option $-\frac{9}{2}$ makes the **answer** negative instead. Option $\frac{32}{3}$ forgets the square root: $6 \times \frac{16}{9}$.",,no
+Mathematics,Number and Numeration,Indices,medium,Solve $4^{x+1} = 8^{x-1}$.,$x = 2$,$x = 5$,$x = 3$,$x = -5$,,B,"Write both sides as powers of $2$:
+
+$2^{2(x+1)} = 2^{3(x-1)}$
+
+$2x + 2 = 3x - 3$
+
+$x = 5$
+
+**Check:** $4^6 = 4\,096$ and $8^4 = 4\,096$ ✓
+
+Option $x = 2$ doesn't multiply the second term in either bracket: $2x + 1 = 3x - 1$. Option $x = 3$ makes this mistake only on the right: $2x + 2 = 3x - 1$. Option $x = -5$ has a sign mistake at the end.",,no
+Mathematics,Number and Numeration,Logarithms,medium,"Given that $\log 2 = 0.3010$ and $\log 3 = 0.4771$, find $\log 5.4$.",$1.7323$,$0.2552$,$0.7323$,$1.3343$,,C,"$5.4 = \dfrac{54}{10} = \dfrac{2 \times 3^3}{10}$, so
+
+$\log 5.4 = \log 2 + 3\log 3 - \log 10 = 0.3010 + 1.4313 - 1 = 0.7323$
+
+Option $1.7323$ is $\log 54$; it forgets to divide by $10$. Option $0.2552$ is $\log 1.8$; it uses $3^2$ instead of $3^3$. Option $1.3343$ multiplies $\log 2$ by $3$ as well.",,no
+Mathematics,Number and Numeration,Surds,medium,Expand and simplify $(2\sqrt{3} - 1)(\sqrt{3} + 4)$.,$2 + 9\sqrt{3}$,$10 + 7\sqrt{3}$,$9\sqrt{3}$,$2 + 7\sqrt{3}$,,D,"$2\sqrt{3} \times \sqrt{3} + 4 \times 2\sqrt{3} - \sqrt{3} - 4$
+
+$= 6 + 8\sqrt{3} - \sqrt{3} - 4$
+
+$= 2 + 7\sqrt{3}$
+
+Option $2 + 9\sqrt{3}$ adds $\sqrt{3}$ instead of subtracting it. Option $10 + 7\sqrt{3}$ adds $4$ instead of subtracting it. Option $9\sqrt{3}$ adds $2$ and $7\sqrt{3}$, which are not like terms.",,no
+Mathematics,Number and Numeration,Indices,medium,Simplify $\dfrac{x^{\frac{3}{2}} \times x^{\frac{1}{2}}}{x^{-1}}$.,$x^3$,$x$,$x^{\frac{7}{4}}$,$x^2$,,A,"Top: $x^{\frac{3}{2} + \frac{1}{2}} = x^2$
+
+Dividing means subtracting the powers: $x^{2 - (-1)} = x^3$
+
+Option $x$ works out $2 - 1$ and loses a minus sign. Option $x^{\frac{7}{4}}$ multiplies the powers on the top: $\frac{3}{4} + 1$. Option $x^2$ ignores the bottom.",,no
+Mathematics,Number and Numeration,Indices,medium,"If $x^{\frac{2}{3}} = 16$ and $x$ is positive, find $x$.",$\frac{32}{3}$,$64$,$24$,$4$,,B,"Raise both sides to the power $\dfrac{3}{2}$:
+
+$x = 16^{\frac{3}{2}} = \left(\sqrt{16}\right)^3 = 4^3 = 64$
+
+**Check:** $64^{\frac{2}{3}} = 4^2 = 16$ ✓
+
+Option $\frac{32}{3}$ multiplies $16$ by $\frac{2}{3}$. Option $24$ multiplies $16$ by $\frac{3}{2}$. Option $4$ is only the square root of $16$.",,no
+Mathematics,Number and Numeration,Logarithms,medium,Solve $\log_2 x + \log_2 (x - 2) = 3$.,$x = 5$,$x = -2$,$x = 4$,$x = 8$,,C,"Adding logarithms means multiplying the numbers:
+
+$\log_2 x(x - 2) = 3$, so $x(x - 2) = 2^3 = 8$
+
+$x^2 - 2x - 8 = 0$
+
+$(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$
+
+A negative number has no logarithm, so $x = 4$.
+
+Option $x = 5$ adds the numbers instead of multiplying: $x + x - 2 = 8$. Option $x = -2$ is the root that must be rejected. Option $x = 8$ is the value of $x(x - 2)$.",,no
+Mathematics,Number and Numeration,Surds,medium,Express $\dfrac{4}{3 - \sqrt{5}}$ with a rational denominator.,$3 - \sqrt{5}$,$12 + 4\sqrt{5}$,$\frac{6 + 2\sqrt{5}}{7}$,$3 + \sqrt{5}$,,D,"Multiply the top and the bottom by $3 + \sqrt{5}$:
+
+$\dfrac{4(3 + \sqrt{5})}{(3 - \sqrt{5})(3 + \sqrt{5})} = \dfrac{4(3 + \sqrt{5})}{9 - 5} = 3 + \sqrt{5}$
+
+Option $3 - \sqrt{5}$ doesn't change the sign on the top. Option $12 + 4\sqrt{5}$ forgets to divide by $4$. Option $\frac{6 + 2\sqrt{5}}{7}$ works out the bottom as $9 + 5 = 14$.",,no
+Mathematics,Number and Numeration,Indices,medium,"Without using tables, evaluate $\sqrt{\dfrac{1.28 \times 10^{-3}}{2 \times 10^{1}}}$ in standard form.",$8 \times 10^{-3}$,$3.2 \times 10^{-5}$,$8 \times 10^{-2}$,$6.4 \times 10^{-5}$,,A,"Divide first:
+
+$\dfrac{1.28}{2} \times 10^{-3 - 1} = 0.64 \times 10^{-4}$
+
+The power of $10$ is even, so take the square root of each part:
+
+$\sqrt{0.64} \times \sqrt{10^{-4}} = 0.8 \times 10^{-2} = 8 \times 10^{-3}$
+
+Option $3.2 \times 10^{-5}$ halves the number instead of finding its square root. Option $8 \times 10^{-2}$ writes $0.8$ as $8$ without changing the power. Option $6.4 \times 10^{-5}$ forgets the square root.",,no
+Mathematics,Number and Numeration,Logarithms,medium,Evaluate $2\log 5 + \log 12 - \log 3$. (All the logarithms are to base $10$.),$100$,$2$,$19$,$\log 40$,,B,"$2\log 5 = \log 5^2 = \log 25$
+
+$\log 25 + \log 12 - \log 3 = \log \dfrac{25 \times 12}{3} = \log 100 = 2$
+
+Option $100$ forgets to take the logarithm. Option $19$ works with the numbers themselves: $10 + 12 - 3$. Option $\log 40$ takes $2\log 5$ as $\log 10$.",,no
+Mathematics,Number and Numeration,Surds,medium,Simplify $\dfrac{\sqrt{50} \times \sqrt{6}}{\sqrt{3}}$.,$100$,$\sqrt{53}$,$10$,$10\sqrt{3}$,,C,"Put everything under one root sign:
+
+$\sqrt{\dfrac{50 \times 6}{3}} = \sqrt{100} = 10$
+
+Option $100$ forgets the square root. Option $\sqrt{53}$ adds and subtracts the numbers: $50 + 6 - 3$. Option $10\sqrt{3}$ forgets to divide by $\sqrt{3}$: $\sqrt{300} = 10\sqrt{3}$.",,no
+Mathematics,Number and Numeration,Indices,hard,Solve $4^x - 2^{x+1} - 8 = 0$.,$x = 4$,$x = 1$,$x = -1$,$x = 2$,,D,"Let $y = 2^x$. Then $4^x = (2^x)^2 = y^2$ and $2^{x+1} = 2 \times 2^x = 2y$:
+
+$y^2 - 2y - 8 = 0$
+
+$(y - 4)(y + 2) = 0$, so $y = 4$ or $y = -2$
+
+$2^x$ can't be negative, so $2^x = 4$ and $x = 2$.
+
+**Check:** $4^2 - 2^3 - 8 = 16 - 8 - 8 = 0$ ✓
+
+Option $x = 4$ stops at the value of $2^x$. Option $x = 1$ factorises wrongly, as $(y + 4)(y - 2)$. Option $x = -1$ tries to use $y = -2$, but $2^{-1} = \frac{1}{2}$.",,no
+Mathematics,Number and Numeration,Logarithms,hard,"If $\log_{10} 2 = a$, express $\log_{10} 25$ in terms of $a$.",$2 - 2a$,$2 - a$,$1 - 2a$,$(1 - a)^2$,,A,"$5 = \dfrac{10}{2}$, so $\log_{10} 5 = \log_{10} 10 - \log_{10} 2 = 1 - a$
+
+$\log_{10} 25 = \log_{10} 5^2 = 2(1 - a) = 2 - 2a$
+
+Option $2 - a$ is $\log_{10} 50$. Option $1 - 2a$ is $\log_{10} 2.5$. Option $(1 - a)^2$ squares the logarithm instead of doubling it.",,no
+Mathematics,Number and Numeration,Surds,hard,"If $x = \sqrt{5} + 2$, find the value of $x - \dfrac{1}{x}$.",$2\sqrt{5}$,$4$,$18$,$20$,,B,"$\dfrac{1}{x} = \dfrac{1}{\sqrt{5} + 2} \times \dfrac{\sqrt{5} - 2}{\sqrt{5} - 2} = \dfrac{\sqrt{5} - 2}{5 - 4} = \sqrt{5} - 2$
+
+$x - \dfrac{1}{x} = \sqrt{5} + 2 - (\sqrt{5} - 2) = 4$
+
+Option $2\sqrt{5}$ is $x + \frac{1}{x}$. Option $18$ is $x^2 + \frac{1}{x^2}$. Option $20$ is $\left(x + \frac{1}{x}\right)^2$.",,no
+Mathematics,Number and Numeration,Indices,hard,"If $2^x = 3^y = 6^z$, express $z$ in terms of $x$ and $y$.",$x + y$,$xy$,$\frac{xy}{x + y}$,$\frac{x + y}{xy}$,,C,"Let each of them equal $k$. Then $2 = k^{\frac{1}{x}}$, $3 = k^{\frac{1}{y}}$ and $6 = k^{\frac{1}{z}}$.
+
+$2 \times 3 = 6$, so $k^{\frac{1}{x}} \times k^{\frac{1}{y}} = k^{\frac{1}{z}}$
+
+$\dfrac{1}{z} = \dfrac{1}{x} + \dfrac{1}{y} = \dfrac{x + y}{xy}$
+
+$z = \dfrac{xy}{x + y}$
+
+Option $x + y$ adds the powers although the bases are different. Option $xy$ multiplies the powers. Option $\frac{x + y}{xy}$ is $\frac{1}{z}$, not $z$.",,no
+Mathematics,Number and Numeration,Logarithms,hard,Solve $\log_3 (2x + 1) - \log_3 (x - 1) = 1$.,$x = 1$,$x = -2$,$x = 2$,$x = 4$,,D,"Subtracting logarithms means dividing the numbers:
+
+$\log_3 \dfrac{2x + 1}{x - 1} = 1$, so $\dfrac{2x + 1}{x - 1} = 3^1 = 3$
+
+$2x + 1 = 3x - 3$
+
+$x = 4$
+
+**Check:** $\log_3 9 - \log_3 3 = 2 - 1 = 1$ ✓
+
+Option $x = 1$ subtracts the numbers instead of dividing: $2x + 1 - (x - 1) = 3$. Option $x = -2$ makes the fraction equal to $1$ instead of $3$. Option $x = 2$ doesn't multiply the $-1$ by $3$: $2x + 1 = 3x - 1$.",,no
+Mathematics,Number and Numeration,Surds,hard,Solve $\sqrt{x + 7} = x - 5$.,$x = 9$,$x = 2$,$x = 2$ or $x = 9$,$x = 18$,,A,"Square both sides:
+
+$x + 7 = x^2 - 10x + 25$
+
+$x^2 - 11x + 18 = 0$
+
+$(x - 9)(x - 2) = 0$, so $x = 9$ or $x = 2$
+
+Always check in the **first** equation:
+
+- $x = 9$: $\sqrt{16} = 4$ and $9 - 5 = 4$ ✓
+- $x = 2$: $\sqrt{9} = 3$ but $2 - 5 = -3$ ✗
+
+Only $x = 9$ is a solution.
+
+Option $x = 2$ keeps the wrong root. Option $x = 2$ or $x = 9$ doesn't check the roots. Option $x = 18$ is the product of the roots.",,no
+Mathematics,Number and Numeration,Indices,hard,"The number of bacteria in a dish doubles every $3$ hours. There are $500$ bacteria at the start. After how many hours will there be $32\,000$?",$6$ hours,$18$ hours,$64$ hours,$192$ hours,,B,"$32\,000 \div 500 = 64 = 2^6$
+
+The number must double $6$ times, and each time takes $3$ hours:
+
+$6 \times 3 = 18$ hours
+
+Option $6$ hours is the number of times it doubles. Option $64$ hours is how many times as many bacteria there are. Option $192$ hours multiplies $64$ by $3$.",,no

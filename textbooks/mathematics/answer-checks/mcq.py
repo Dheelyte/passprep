@@ -1,6 +1,6 @@
 r"""Shared builder and checker for number-answer questions (used from Chapter 13 on).
 
-`Paper(subject, topic).q(...)` records a question; `.write(path)` checks everything, then writes
+`Paper(subject, topic).q(...)` records a question (a subtopic from another main topic is written "Topic / Subtopic"); `.write(path)` checks everything, then writes
 the import CSV. For each question:
 - `truth` is the answer worked out from the question's data; only the keyed option may show it;
 - `wrong` lists the value each distractor's stated mistake gives, in the same order as the
@@ -12,7 +12,7 @@ such as "1,200 people", a ratio such as $3 : 4$ (equivalent ratios count as equa
 a pair such as $x = 4, y = 2$, a bar logarithm such as $\bar{2}.5682$ (meaning $-2 + 0.5682$), the roots of an
 equation such as $x = 5$ or $x = -1$, or $x = 3 \pm \sqrt{7}$, a quadratic equation such as $x^2 - 3x + 1 = 0$
 (a multiple of an equation counts as equal), inequalities in x and y such as $-3 < x \le 2$,
-a column vector, an expression in letters, or words.
+a column vector, a 2 x 2 matrix, a whole number in another base such as $1022_5$, an expression in letters, or words.
 Values are compared exactly unless the question passes `rounded=True`. A question about words or
 methods, with nothing to compute, passes `hand=True`; those are listed when the file is written.
 """
@@ -32,6 +32,9 @@ class Ratio(tuple):
 
 class Formula(tuple):
     """A formula such as $C = 9n$ or $y \\propto z$: its left side, its sign, and its value at LETTERS."""
+    def __new__(cls, parts):
+        left, sign, v = parts
+        return super().__new__(cls, (left, sign, float(f"{v:.10g}") if isinstance(v, float) else v))
 
 # A fixed, different value for every letter, so that two different formulas give different values.
 LETTERS = {c: F(p) for c, p in zip("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ",
@@ -58,6 +61,12 @@ class Column(tuple):
     """A column vector such as $\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}$: Column((3, -2))."""
     def __new__(cls, parts):
         return super().__new__(cls, (round(float(p), 9) for p in parts))
+
+class Matrix(tuple):
+    """A 2 x 2 matrix such as $\\begin{pmatrix} 3 & 1 \\\\ 2 & 4 \\end{pmatrix}$, with or without a number in front: Matrix((3, 1, 2, 4))."""
+    def __new__(cls, parts):
+        parts = tuple(F(p) for p in parts); assert len(parts) == 4
+        return super().__new__(cls, parts)
 
 class Region(tuple):
     """The points that satisfy an inequality: region(lambda x: x > 3) or region(lambda x, y: x + y < 5)."""
@@ -104,8 +113,12 @@ def shown(opt):
     m = re.match(r"^\$[a-z] = ([^$]*\\pm[^$]*)\$$", opt)
     if m:
         return Roots(*_roots(m.group(1)))
+    m = re.match(r"^\$(.*)\\begin\{pmatrix\} (.+) & (.+) \\\\ (.+) & (.+) \\end\{pmatrix\}\$$", opt)
+    if m and opt.count("pmatrix") == 2:
+        k = ev(f"${m.group(1)}$", {}) if m.group(1) else 1
+        return Matrix(k * ev(f"${p}$", LETTERS) for p in m.groups()[1:])
     m = re.match(r"^\$\\begin\{pmatrix\} (.+) \\\\ (.+) \\end\{pmatrix\}\$$", opt)
-    if m:
+    if m and opt.count("pmatrix") == 2:
         return Column(ev(f"${p}$", {}) for p in m.groups())
     m = re.match(r"^\$\\bar\{(\d+)\}(\.\d+)?\$$", opt)
     if m:
@@ -124,15 +137,21 @@ def shown(opt):
         return opt
     body = m.group(1).replace(r"^\circ", "").replace(r"\%", "").replace(r"\,", "")
     body = re.sub(r"\\mathbf\{(.)\}", r"\1", body)
+    m = re.match(r"^(\d+)_(\d)$", body)
+    if m:  # a whole number written in another base, such as 1022_5
+        return F(int(m.group(1), int(m.group(2))))
     m = re.match(r"^(-?)\\(sin|cos|tan) (\d+)$", body)
     if m:
         return (-1 if m.group(1) else 1) * getattr(math, m.group(2))(math.radians(int(m.group(3))))
+    m = re.match(r"^(-?\d*)\\log ([^=]+)$", body)
+    if m:  # a logarithm to base 10, such as 2\log 3
+        return float(m.group(1) + "1" if m.group(1) in ("", "-") else m.group(1)) * math.log10(ev(f"${m.group(2)}$", {}))
     m = re.match(r"^x = ([^,=]+), y = ([^,=]+)$", body)
     if m:
         return Pair(ev(f"${v}$", {}) for v in m.groups())
     m = re.match(r"^([A-Za-z]) (=|\\propto) (.+)$", body)
     if m:
-        return Formula((m.group(1), m.group(2), ev(f"${m.group(3)}$", LETTERS)))
+        return Formula((m.group(1), m.group(2), ev(f"${m.group(3)}$", {**LETTERS, "π": math.pi})))
     if " : " in body:
         return Ratio(*[ev(f"${p}$", {}) for p in body.split(" : ")])
     if any(t in body for t in (",", "=", "\\over", "\\L", "\\R", "\\land", "\\lor", "\\sim", "\\subset", "\\text", "\\sin", "\\cos", "\\tan")):
@@ -164,7 +183,8 @@ class Paper:
     def q(self, diff, sub, stem, answer, distractors, letter, expl, truth, wrong, rounded=False, hand=False):
         opts = list(distractors)
         opts.insert("ABCD".index(letter), answer)
-        self.items.append(dict(diff=diff, sub=sub, stem=stem, answer=answer, distractors=distractors, letter=letter,
+        topic, sub = sub.split(" / ") if " / " in sub else (self.topic, sub)
+        self.items.append(dict(diff=diff, topic=topic, sub=sub, stem=stem, answer=answer, distractors=distractors, letter=letter,
                                expl=expl.strip(), truth=truth, wrong=wrong, rounded=rounded, hand=hand, opts=opts))
 
     def problems(self, it):
@@ -196,7 +216,7 @@ class Paper:
             w = csv.writer(f, lineterminator="\n")
             w.writerow(HEADER)
             for it in self.items:
-                w.writerow([self.subject, self.topic, it["sub"], it["diff"], it["stem"], *it["opts"], "", it["letter"], it["expl"], "", "no"])
+                w.writerow([self.subject, it["topic"], it["sub"], it["diff"], it["stem"], *it["opts"], "", it["letter"], it["expl"], "", "no"])
         print(f"{len(self.items)} questions written to {path}")
         for name, key in [("difficulty", "diff"), ("subtopics", "sub"), ("answers", "letter")]:
             print(f"{name}:", dict(sorted(Counter(it[key] for it in self.items).items())))

@@ -1,0 +1,168 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,What is the **greatest** value of $3\sin\theta$?,$3$,$1$,$-3$,$\frac{1}{3}$,,A,"The greatest value of $\sin\theta$ is $1$, when $\theta = 90^\circ$.
+
+So the greatest value of $3\sin\theta$ is $3 \times 1 = 3$.
+
+Option $1$ is the greatest value of $\sin\theta$. Option $-3$ is the least value of $3\sin\theta$. Option $\frac{1}{3}$ divides by $3$ instead of multiplying.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,What is the **least** value of $1 + \cos\theta$?,$-1$,$0$,$1$,$2$,,B,"The least value of $\cos\theta$ is $-1$, when $\theta = 180^\circ$.
+
+$1 + (-1) = 0$
+
+Option $-1$ is the least value of $\cos\theta$. Option $1$ is the value when $\cos\theta = 0$. Option $2$ is the greatest value.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,What is the value of $\cos 180^\circ$?,$0$,$1$,$-1$,$-\frac{1}{2}$,,C,"The graph of $\cos\theta$ starts at $1$ when $\theta = 0^\circ$, crosses the axis at $90^\circ$, and reaches its lowest point, $-1$, at $180^\circ$.
+
+Option $0$ is $\cos 90^\circ$. Option $1$ is $\cos 0^\circ$. Option $-\frac{1}{2}$ is $\cos 120^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,For which of these values of $\theta$ is $\tan\theta$ **not defined**?,$0^\circ$,$180^\circ$,$360^\circ$,$270^\circ$,,D,"$\tan\theta = \dfrac{\sin\theta}{\cos\theta}$, so it is not defined when $\cos\theta = 0$. This happens at $90^\circ$ and $270^\circ$.
+
+Option $0^\circ$, option $180^\circ$ and option $360^\circ$ are all places where $\tan\theta = 0$, because $\sin\theta = 0$ there.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,How many complete waves does the graph of $\sin 4\theta$ have from $\theta = 0^\circ$ to $\theta = 360^\circ$?,$4$,$1$,$2$,$8$,,A,"$\sin\theta$ makes $1$ complete wave from $0^\circ$ to $360^\circ$. When $\theta$ goes from $0^\circ$ to $360^\circ$, $4\theta$ goes from $0^\circ$ to $1440^\circ$, which is $4 \times 360^\circ$. So there are $4$ waves.
+
+Option $1$ is for $\sin\theta$. Option $2$ is the number of waves from $0^\circ$ to $180^\circ$. Option $8$ counts high points and low points separately.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,Which of these is equal to $\sin 200^\circ$?,$\sin 20^\circ$,$-\sin 20^\circ$,$\cos 20^\circ$,$-\cos 20^\circ$,,B,"$200^\circ$ is in the 3rd quadrant, where sine is negative. The acute angle is $200^\circ - 180^\circ = 20^\circ$:
+
+$\sin 200^\circ = -\sin 20^\circ$
+
+Option $\sin 20^\circ$ has the wrong sign. Option $\cos 20^\circ$ changes sine to cosine and also has the wrong sign. Option $-\cos 20^\circ$ is $\cos 200^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,"The graph of $y = \sin\theta$ is drawn from $\theta = 0^\circ$ to $\theta = 360^\circ$. How many points of the graph are on the $\theta$-axis, counting both ends?",$1$,$2$,$3$,$4$,,C,"The graph is on the $\theta$-axis where $\sin\theta = 0$. This happens at $0^\circ$, $180^\circ$ and $360^\circ$: $3$ points.
+
+Option $1$ counts only the middle point, $180^\circ$. Option $2$ leaves out one of the ends; it is also the answer for $\cos\theta$. Option $4$ counts one point for each quadrant.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,easy,How is the graph of $y = \cos\theta + 3$ obtained from the graph of $y = \cos\theta$?,Move it down by $3$ units,Move it $3$ units to the right,Make it $3$ times as tall,Move it up by $3$ units,,D,"Every value of $\cos\theta$ is increased by $3$, so every point moves **up** by $3$ units. The new graph goes from $2$ up to $4$.
+
+Option ""Move it down by $3$ units"" gives $\cos\theta - 3$. Option ""Move it $3$ units to the right"" changes $\theta$, not $y$. Option ""Make it $3$ times as tall"" gives $3\cos\theta$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"Given that $\sin 40^\circ = 0.6428$, solve $\sin\theta = -0.6428$ for $0^\circ \le \theta \le 360^\circ$.",$220^\circ$ or $320^\circ$,$40^\circ$ or $140^\circ$,$140^\circ$ or $220^\circ$,$40^\circ$ or $320^\circ$,,A,"The acute angle is $40^\circ$. Sine is negative in the 3rd and 4th quadrants:
+
+- 3rd quadrant: $180^\circ + 40^\circ = 220^\circ$
+- 4th quadrant: $360^\circ - 40^\circ = 320^\circ$
+
+Option $40^\circ$ or $140^\circ$ solves $\sin\theta = +0.6428$. Option $140^\circ$ or $220^\circ$ uses the quadrants where **cosine** is negative. Option $40^\circ$ or $320^\circ$ uses the quadrants where cosine is positive.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Find the **greatest** value of $5 - 2\sin\theta$.,$3$,$7$,$5$,$10$,,B,"Because $2\sin\theta$ is **subtracted**, the greatest value comes from the least value of $\sin\theta$, which is $-1$:
+
+$5 - 2(-1) = 5 + 2 = 7$
+
+This happens at $\theta = 270^\circ$.
+
+Option $3$ uses $\sin\theta = 1$, which gives the least value. Option $5$ uses $\sin\theta = 0$. Option $10$ multiplies $5$ by $2$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Solve $1 + 2\cos\theta = 0$ for $0^\circ \le \theta \le 360^\circ$.,$60^\circ$ or $300^\circ$,$210^\circ$ or $330^\circ$,$120^\circ$ or $240^\circ$,$120^\circ$ or $300^\circ$,,C,"$2\cos\theta = -1$, so $\cos\theta = -\dfrac{1}{2}$
+
+$\cos 60^\circ = \dfrac{1}{2}$, and cosine is negative in the 2nd and 3rd quadrants:
+
+- $180^\circ - 60^\circ = 120^\circ$
+- $180^\circ + 60^\circ = 240^\circ$
+
+Option $60^\circ$ or $300^\circ$ solves $\cos\theta = +\frac{1}{2}$. Option $210^\circ$ or $330^\circ$ solves $\sin\theta = -\frac{1}{2}$. Option $120^\circ$ or $300^\circ$ uses the quadrants where **tangent** is negative.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Find the **smallest** positive value of $\theta$ for which $\sin 2\theta = 1$.,$90^\circ$,$180^\circ$,$135^\circ$,$45^\circ$,,D,"$\sin 90^\circ = 1$, so
+
+$2\theta = 90^\circ$
+
+$\theta = 45^\circ$
+
+Option $90^\circ$ is the value of $2\theta$, not $\theta$. Option $180^\circ$ multiplies $90^\circ$ by $2$ instead of dividing. Option $135^\circ$ comes from $2\theta = 270^\circ$, where the sine is $-1$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,A table of values is made for $y = 2\sin\theta - 1$. What is $y$ when $\theta = 210^\circ$?,$-2$,$0$,$-3$,$-\frac{3}{2}$,,A,"$\sin 210^\circ = -\sin 30^\circ = -\dfrac{1}{2}$
+
+$y = 2 \times \left(-\dfrac{1}{2}\right) - 1 = -1 - 1 = -2$
+
+Option $0$ uses $\sin 210^\circ = +\frac{1}{2}$. Option $-3$ is the value at $270^\circ$. Option $-\frac{3}{2}$ forgets to multiply by $2$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,How many values of $\theta$ from $0^\circ$ to $360^\circ$ satisfy $\cos 2\theta = \frac{1}{2}$?,$2$,$4$,$1$,$8$,,B,"When $\theta$ goes from $0^\circ$ to $360^\circ$, $2\theta$ goes from $0^\circ$ to $720^\circ$, which is two complete waves.
+
+$2\theta = 60^\circ, 300^\circ, 420^\circ, 660^\circ$
+
+$\theta = 30^\circ, 150^\circ, 210^\circ, 330^\circ$
+
+There are $4$ values.
+
+Option $2$ is the number of values for $\cos\theta = \frac{1}{2}$. Option $1$ counts only the acute angle. Option $8$ doubles $4$ again.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,For which value of $\theta$ from $0^\circ$ to $360^\circ$ does the graph of $\sin\frac{1}{2}\theta$ reach its highest point?,$90^\circ$,$45^\circ$,$180^\circ$,$360^\circ$,,C,"$\sin 90^\circ = 1$ is the greatest value of sine, so
+
+$\dfrac{1}{2}\theta = 90^\circ$
+
+$\theta = 180^\circ$
+
+Option $90^\circ$ is the highest point of $\sin\theta$. Option $45^\circ$ halves $90^\circ$ instead of doubling it; it is for $\sin 2\theta$. Option $360^\circ$ is where the graph comes back to the axis.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,Solve $\tan\theta = -\sqrt{3}$ for $0^\circ \le \theta \le 360^\circ$.,$60^\circ$ or $240^\circ$,$120^\circ$ or $240^\circ$,$150^\circ$ or $330^\circ$,$120^\circ$ or $300^\circ$,,D,"$\tan 60^\circ = \sqrt{3}$, and tangent is negative in the 2nd and 4th quadrants:
+
+- $180^\circ - 60^\circ = 120^\circ$
+- $360^\circ - 60^\circ = 300^\circ$
+
+Option $60^\circ$ or $240^\circ$ solves $\tan\theta = +\sqrt{3}$. Option $120^\circ$ or $240^\circ$ uses the quadrants where **cosine** is negative. Option $150^\circ$ or $330^\circ$ solves $\tan\theta = -\frac{1}{\sqrt{3}}$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"A graph starts at $-1$ when $\theta = 0^\circ$, rises to $1$ at $\theta = 180^\circ$, and falls back to $-1$ at $\theta = 360^\circ$. Which function is it?",$-\cos\theta$,$\cos\theta$,$\sin\theta$,$-\sin\theta$,,A,"$\cos\theta$ is $1$, $-1$ and $1$ at $0^\circ$, $180^\circ$ and $360^\circ$. This graph has the opposite signs, so it is $-\cos\theta$, the reflection of $\cos\theta$ in the $\theta$-axis.
+
+Option $\cos\theta$ starts at $1$, not $-1$. Options $\sin\theta$ and $-\sin\theta$ both start at $0$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"For the graph of $y = a + b\sin\theta$, $y = 2$ when $\theta = 0^\circ$, and $y = 5$ when $\theta = 90^\circ$. Find $y$ when $\theta = 270^\circ$.",$5$,$-1$,$-3$,$2$,,B,"- At $0^\circ$: $a + b \times 0 = 2$, so $a = 2$
+- At $90^\circ$: $2 + b \times 1 = 5$, so $b = 3$
+
+At $270^\circ$, $\sin\theta = -1$:
+
+$y = 2 + 3 \times (-1) = -1$
+
+Option $5$ is the value at $90^\circ$. Option $-3$ leaves out the $2$. Option $2$ is the value at $0^\circ$ and $180^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,medium,"Given that $\cos 72^\circ = 0.3090$, find the value of $\theta$ between $180^\circ$ and $270^\circ$ for which $\cos\theta = -0.3090$.",$108^\circ$,$288^\circ$,$252^\circ$,$198^\circ$,,C,"The acute angle is $72^\circ$, and $\theta$ is in the 3rd quadrant:
+
+$\theta = 180^\circ + 72^\circ = 252^\circ$
+
+Option $108^\circ$ also has the cosine $-0.3090$, but it is in the 2nd quadrant. Option $288^\circ$ is $360^\circ - 72^\circ$, where the cosine is **positive**. Option $198^\circ$ adds $90^\circ - 72^\circ = 18^\circ$ instead of $72^\circ$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,How many values of $\theta$ from $0^\circ$ to $360^\circ$ satisfy $2\cos^2\theta = \cos\theta$?,$2$,$3$,$1$,$4$,,D,"Don't divide by $\cos\theta$, because it may be $0$. Factorise:
+
+$2\cos^2\theta - \cos\theta = 0$
+
+$\cos\theta(2\cos\theta - 1) = 0$
+
+- $\cos\theta = 0$ gives $\theta = 90^\circ, 270^\circ$
+- $\cos\theta = \dfrac{1}{2}$ gives $\theta = 60^\circ, 300^\circ$
+
+There are $4$ values.
+
+Option $2$ divides by $\cos\theta$ and loses $90^\circ$ and $270^\circ$. Option $3$ misses one value, such as $300^\circ$. Option $1$ gives only the acute angle.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Solve $3\sin\theta = \sqrt{3}\cos\theta$ for $0^\circ \le \theta \le 360^\circ$.,$30^\circ$ or $210^\circ$,$60^\circ$ or $240^\circ$,$30^\circ$ or $150^\circ$,$30^\circ$ or $330^\circ$,,A,"Divide both sides by $3\cos\theta$:
+
+$\tan\theta = \dfrac{\sqrt{3}}{3} = \dfrac{1}{\sqrt{3}}$
+
+$\tan 30^\circ = \dfrac{1}{\sqrt{3}}$, and tangent is positive in the 1st and 3rd quadrants:
+
+$\theta = 30^\circ$ or $\theta = 180^\circ + 30^\circ = 210^\circ$
+
+Option $60^\circ$ or $240^\circ$ solves $\tan\theta = \sqrt{3}$, which is upside down. Option $30^\circ$ or $150^\circ$ uses the quadrants where **sine** is positive. Option $30^\circ$ or $330^\circ$ uses the quadrants where cosine is positive.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Solve $1 - \sin 2\theta = 0$ for $0^\circ \le \theta \le 360^\circ$.,$90^\circ$ or $270^\circ$,$45^\circ$ or $225^\circ$,$45^\circ$ or $135^\circ$,$135^\circ$ or $315^\circ$,,B,"$\sin 2\theta = 1$
+
+$2\theta$ goes from $0^\circ$ to $720^\circ$, and the sine is $1$ at $90^\circ$ and at $90^\circ + 360^\circ = 450^\circ$:
+
+$2\theta = 90^\circ$ or $450^\circ$
+
+$\theta = 45^\circ$ or $225^\circ$
+
+Option $90^\circ$ or $270^\circ$ gives $\sin 2\theta = 0$. Option $45^\circ$ or $135^\circ$ is wrong because $\sin 270^\circ = -1$. Option $135^\circ$ or $315^\circ$ solves $\sin 2\theta = -1$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Find the smallest positive value of $\theta$ for which $4 + 3\cos 2\theta$ has its **least** value.,$180^\circ$,$45^\circ$,$90^\circ$,$270^\circ$,,C,"The least value comes when $\cos 2\theta = -1$. The smallest positive angle whose cosine is $-1$ is $180^\circ$:
+
+$2\theta = 180^\circ$
+
+$\theta = 90^\circ$
+
+(The least value is $4 - 3 = 1$.)
+
+Option $180^\circ$ is the value of $2\theta$. Option $45^\circ$ makes $\cos 2\theta = 0$. Option $270^\circ$ also gives the least value, but it is not the smallest angle.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,"If $\tan\theta = -\frac{5}{12}$ and $270^\circ < \theta < 360^\circ$, find the value of $\sin\theta + \cos\theta$.",$\frac{17}{13}$,$-\frac{7}{13}$,$-\frac{17}{13}$,$\frac{7}{13}$,,D,"In a right-angled triangle with shorter sides $5$ and $12$, the hypotenuse is $\sqrt{25 + 144} = 13$.
+
+In the 4th quadrant, sine is negative and cosine is positive:
+
+$\sin\theta = -\dfrac{5}{13}$ and $\cos\theta = \dfrac{12}{13}$
+
+$\sin\theta + \cos\theta = \dfrac{12 - 5}{13} = \dfrac{7}{13}$
+
+Option $\frac{17}{13}$ takes both ratios as positive. Option $-\frac{7}{13}$ is for the 2nd quadrant. Option $-\frac{17}{13}$ takes both as negative.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,The graphs of $y = \sin\theta$ and $y = \cos\frac{1}{2}\theta$ are drawn for $0^\circ \le \theta \le 360^\circ$. Find the smallest value of $\theta$ at which they meet.,$60^\circ$,$90^\circ$,$30^\circ$,$45^\circ$,,A,"$\sin\theta = \cos(90^\circ - \theta)$, so the graphs first meet when
+
+$90^\circ - \theta = \dfrac{1}{2}\theta$
+
+$90^\circ = \dfrac{3}{2}\theta$
+
+$\theta = 60^\circ$
+
+**Check:** $\sin 60^\circ = \dfrac{\sqrt{3}}{2}$ and $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$ ✓
+
+Option $90^\circ$ gives $\sin 90^\circ = 1$ but $\cos 45^\circ = 0.71$. Option $30^\circ$ is the value of $\frac{1}{2}\theta$. Option $45^\circ$ is where $\sin\theta$ meets $\cos\theta$, not $\cos\frac{1}{2}\theta$.",,no
+Mathematics,Trigonometry,Angles from 0° to 360° and trigonometric graphs,hard,Find the **greatest** value of $\dfrac{8}{3 + \cos\theta}$.,$2$,$4$,$\frac{8}{3}$,$8$,,B,"A fraction is greatest when its denominator is **least**. The least value of $3 + \cos\theta$ is $3 - 1 = 2$:
+
+$\dfrac{8}{2} = 4$
+
+This happens at $\theta = 180^\circ$.
+
+Option $2$ uses the greatest denominator, $3 + 1 = 4$, which gives the least value. Option $\frac{8}{3}$ uses $\cos\theta = 0$. Option $8$ would need a denominator of $1$, but $\cos\theta$ is never $-2$.",,no

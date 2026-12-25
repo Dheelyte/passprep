@@ -1,0 +1,190 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",easy,Simplify $2\frac{1}{2} - \frac{3}{4} \times \frac{2}{3}$.,$2$,$\frac{7}{6}$,$\frac{1}{2}$,$3$,,A,"Multiply before you subtract:
+
+$\dfrac{3}{4} \times \dfrac{2}{3} = \dfrac{1}{2}$
+
+$2\dfrac{1}{2} - \dfrac{1}{2} = 2$
+
+Option $\frac{7}{6}$ subtracts first. Option $\frac{1}{2}$ takes $2\frac{1}{2}$ as $2 \times \frac{1}{2} = 1$. Option $3$ adds $\frac{1}{2}$ instead of subtracting it.",,no
+Mathematics,Number and Numeration,Percentages,easy,What percentage of $80$ is $28$?,$28\%$,$35\%$,$52\%$,$22.4\%$,,B,"$\dfrac{28}{80} \times 100\% = 35\%$
+
+Option $28\%$ uses the number $28$ as the percentage. Option $52\%$ subtracts: $80 - 28$. Option $22.4\%$ finds $28\%$ **of** $80$.",,no
+Mathematics,Number and Numeration,Number bases,easy,"What is the greatest number, in base ten, that can be written with **three** digits in base six?",$555$,$216$,$215$,$125$,,C,"The greatest digit in base six is $5$, so the number is $555_6$:
+
+$5 \times 36 + 5 \times 6 + 5 = 180 + 30 + 5 = 215$
+
+(This is one less than $1000_6 = 6^3 = 216$.)
+
+Option $555$ is the number still in base six. Option $216$ is $1000_6$, which has four digits. Option $125$ is $5^3$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",easy,"$6$ books cost ₦4,200. How many of these books can be bought for ₦9,800?",$8$,$20$,$700$,$14$,,D,"One book costs ₦$4\,200 \div 6 =$ ₦$700$.
+
+$9\,800 \div 700 = 14$ books
+
+Option $8$ counts only the **extra** books that the extra ₦5,600 can buy. Option $20$ adds $6$ to the answer. Option $700$ is the price of one book.",,no
+Mathematics,Number and Numeration,Modular arithmetic,easy,It is now May. Which month will it be in $40$ months' time?,September,August,October,April,,A,"The months repeat every $12$, so work in modulo $12$:
+
+$40 = 3 \times 12 + 4$
+
+$40$ months is $3$ whole years and $4$ months. Four months after May is **September**.
+
+Option ""August"" counts May as the first of the $4$ months. Option ""October"" counts one month too many. Option ""April"" takes the remainder, $4$, as the $4$th month of the year.",,no
+Mathematics,Number and Numeration,Sequence and series,easy,"Find the 15th term of the arithmetic progression $40, 37, 34, \dots$",$-5$,$-2$,$82$,$2$,,B,"$a = 40$ and $d = 37 - 40 = -3$
+
+15th term $= a + 14d = 40 + 14 \times (-3) = 40 - 42 = -2$
+
+Option $-5$ uses $15d$ instead of $14d$. Option $82$ uses $d = +3$. Option $2$ loses the minus sign.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,easy,$P =$ {multiples of $3$ less than $30$} and $Q =$ {odd numbers less than $30$}. All the numbers are positive. Find $n(P \cap Q)$.,$9$,$15$,$5$,$19$,,C,"$P = \lbrace 3, 6, 9, 12, 15, 18, 21, 24, 27 \rbrace$
+
+The odd numbers in $P$ are $3, 9, 15, 21, 27$, so $n(P \cap Q) = 5$.
+
+Option $9$ is $n(P)$. Option $15$ is $n(Q)$. Option $19$ is $n(P \cup Q) = 9 + 15 - 5$.",,no
+Mathematics,Number and Numeration,Percentages,easy,$7\%$ of a number is $42$. Find the number.,$2.94$,$294$,$49$,$600$,,D,"$1\%$ of the number is $42 \div 7 = 6$
+
+$100\%$ of the number is $6 \times 100 = 600$
+
+Option $2.94$ finds $7\%$ of $42$. Option $294$ multiplies $42$ by $7$. Option $49$ adds $7$ to $42$.",,no
+Mathematics,Number and Numeration,Financial arithmetic,medium,"In a certain country, the first ₦200,000 of a yearly income is free of tax. The next ₦300,000 is taxed at $7\%$, and the rest is taxed at $11\%$. How much tax is paid on a yearly income of ₦600,000?","₦32,000","₦42,000","₦28,000","₦44,000",,A,"Taxable income: ₦600,000 $-$ ₦200,000 $=$ ₦400,000
+
+- $7\%$ of ₦300,000 $=$ ₦21,000
+- $11\%$ of the other ₦100,000 $=$ ₦11,000
+
+Total tax: ₦21,000 $+$ ₦11,000 $=$ ₦32,000
+
+Option ₦42,000 is $7\%$ of the whole income. Option ₦28,000 taxes all ₦400,000 at $7\%$. Option ₦44,000 taxes all ₦400,000 at $11\%$.",,no
+Mathematics,Number and Numeration,Number bases,medium,"Evaluate $324_5 + 143_5$, giving your answer in base five.",$1012_5$,$1022_5$,$422_5$,$1122_5$,,B,"Add from the right. Carry $1$ for every group of $5$:
+
+- $4 + 3 = 7 = 1 \times 5 + 2$: write $2$, carry $1$
+- $2 + 4 + 1 = 7 = 1 \times 5 + 2$: write $2$, carry $1$
+- $3 + 1 + 1 = 5 = 1 \times 5 + 0$: write $0$, carry $1$
+
+The answer is $1022_5$.
+
+Option $1012_5$ forgets the first carry. Option $422_5$ forgets the second carry. Option $1122_5$ carries $2$ instead of $1$ from the second column.",,no
+Mathematics,Number and Numeration,Modular arithmetic,medium,Solve $5x \oplus 2 = 3 \pmod{6}$.,$x = \frac{1}{5}$,$x = 1$,$x = 5$,$x = 3$,,C,"Subtract $2$ from both sides: $5x = 1 \pmod{6}$
+
+Try $x = 0, 1, 2, 3, 4, 5$ in $5x$. In modulo $6$, this gives $0, 5, 4, 3, 2, 1$.
+
+So $5x = 1$ when $x = 5$.
+
+**Check:** $5 \times 5 + 2 = 27 = 4 \times 6 + 3$ ✓
+
+Option $x = \frac{1}{5}$ solves it as an ordinary equation, but modulo $6$ uses only whole numbers. Option $x = 1$ adds $2$ instead of subtracting it: $5x = 5$. Option $x = 3$ ignores the $2$: $5x = 3$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,"In what ratio must rice costing ₦1,500 per kg be mixed with rice costing ₦2,000 per kg, so that the mixture costs ₦1,800 per kg?",$3 : 2$,$3 : 4$,$1 : 1$,$2 : 3$,,D,"Mix $x$ kg of the first rice with $y$ kg of the second:
+
+$1\,500x + 2\,000y = 1\,800(x + y)$
+
+$200y = 300x$
+
+$\dfrac{x}{y} = \dfrac{200}{300}$, so $x : y = 2 : 3$
+
+**Check:** $2$ kg and $3$ kg cost $3\,000 + 6\,000 = 9\,000$, and $9\,000 \div 5 = 1\,800$ ✓
+
+Option $3 : 2$ is the wrong way round; there must be more of the dearer rice. Option $3 : 4$ is the ratio of the prices. Option $1 : 1$ gives a mixture that costs ₦1,750 per kg.",,no
+Mathematics,Number and Numeration,Percentages,medium,"By selling a bag for ₦6,650, a trader makes a loss of $5\%$. At what price should the trader sell it to make a **profit** of $5\%$?","₦7,350","₦7,000","₦6,982.50","₦7,315",,A,"₦6,650 is $95\%$ of the cost price, so the cost price is
+
+$6\,650 \times \dfrac{100}{95} = 7\,000$
+
+For a profit of $5\%$: $105\%$ of $7\,000 = 7\,350$
+
+Option ₦7,000 is only the cost price. Option ₦6,982.50 adds $5\%$ to the first selling price. Option ₦7,315 adds $10\%$ to the first selling price.",,no
+Mathematics,Number and Numeration,Sequence and series,medium,The sum of the first $9$ terms of an arithmetic progression is $171$. Find the 5th term.,$38$,$19$,$34.2$,$85.5$,,B,"The 5th term is the middle one of the $9$ terms. In an arithmetic progression, the middle term is the mean of all the terms:
+
+$171 \div 9 = 19$
+
+(With the formula: $\frac{9}{2}(2a + 8d) = 171$, so $a + 4d = 19$, and $a + 4d$ is the 5th term.)
+
+Option $38$ is the first term plus the last term. Option $34.2$ divides by $5$. Option $85.5$ halves the sum.",,no
+Mathematics,Sets and Venn Diagrams,Venn diagrams,medium,Each of $80$ people reads at least one of two newspapers. $45$ people read the first newspaper and $38$ read the second. How many people read **exactly one** newspaper?,$3$,$83$,$77$,$74$,,C,"$45 + 38 = 83$, which is $3$ more than $80$. So $3$ people read both and were counted twice.
+
+Exactly one: $80 - 3 = 77$
+
+**Check:** $(45 - 3) + (38 - 3) = 42 + 35 = 77$ ✓
+
+Option $3$ is the number who read both. Option $83$ adds the two groups. Option $74$ subtracts $3$ twice.",,no
+Mathematics,Number and Numeration,"Fractions, decimals and approximations",medium,A car travels $12.5$ km on $1$ litre of petrol. How many litres does it need for a journey of $340$ km?,"$4\,250$ litres",$2.72$ litres,$272$ litres,$27.2$ litres,,D,"$340 \div 12.5 = \dfrac{3\,400}{125} = 27.2$ litres
+
+**Rough check:** $340 \div 10 = 34$, so the answer should be a little less than $34$.
+
+Option $4\,250$ litres multiplies instead of dividing. Option $2.72$ litres and option $272$ litres have the decimal point in the wrong place.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",medium,$5$ machines fill $300$ bottles in $4$ hours. How long will $8$ of these machines take to fill $720$ bottles?,$6$ hours,$9.6$ hours,$2.5$ hours,$15.36$ hours,,A,"In $1$ hour, $1$ machine fills $300 \div (5 \times 4) = 15$ bottles.
+
+In $1$ hour, $8$ machines fill $8 \times 15 = 120$ bottles.
+
+Time: $720 \div 120 = 6$ hours
+
+Option $9.6$ hours forgets that there are more machines. Option $2.5$ hours forgets that there are more bottles. Option $15.36$ hours takes more machines as needing **more** time: $4 \times \frac{720}{300} \times \frac{8}{5}$.",,no
+Mathematics,Number and Numeration,Number bases,medium,Find the base two number that gives $11110_2$ when it is multiplied by $101_2$.,$11001_2$,$110_2$,$111_2$,$100_2$,,B,"Change to base ten: $11110_2 = 16 + 8 + 4 + 2 = 30$ and $101_2 = 4 + 1 = 5$
+
+$30 \div 5 = 6 = 110_2$
+
+Option $11001_2$ subtracts $101_2$ instead of dividing by it. Option $111_2$ is $7$, and $7 \times 5 = 35$. Option $100_2$ is $4$, and $4 \times 5 = 20$.",,no
+Mathematics,Sets and Venn Diagrams,Types of sets and set notation,medium,"$U =$ {whole numbers from $1$ to $20$}, $A = \lbrace x : x < 8 \rbrace$ and $B =$ {prime numbers}. Find $n(A' \cap B')$.",$13$,$12$,$9$,$11$,,C,"$A' \cap B'$ contains the numbers from $8$ to $20$ that are **not** prime.
+
+There are $13$ numbers from $8$ to $20$. Four of them are prime: $11, 13, 17, 19$.
+
+$13 - 4 = 9$
+
+Option $13$ is $n(A')$. Option $12$ is $n(B')$. Option $11$ is $n(A \cup B)$.",,no
+Mathematics,Number and Numeration,Financial arithmetic,hard,"An investor buys $5\,000$ shares at ₦12 each, and later sells them all at ₦15 each. A broker charges $2\%$ of the value of the shares each time, when they are bought and when they are sold. Find the investor's profit.","₦15,000","₦13,800","₦13,500","₦12,300",,D,"- Buying: $5\,000 \times 12 = 60\,000$. The broker charges $2\%$, which is $1\,200$, so the investor pays $61\,200$.
+- Selling: $5\,000 \times 15 = 75\,000$. The broker charges $2\%$, which is $1\,500$, so the investor receives $73\,500$.
+
+Profit: $73\,500 - 61\,200 = 12\,300$
+
+Option ₦15,000 leaves out the broker's charges. Option ₦13,800 leaves out the charge on the sale. Option ₦13,500 leaves out the charge on the purchase.",,no
+Mathematics,Number and Numeration,Sequence and series,hard,A ball is dropped from a height of $20$ m. After each bounce it rises to $\frac{3}{5}$ of the height it fell from. Find the **total** distance that it travels before it comes to rest.,$80$ m,$50$ m,$100$ m,$30$ m,,A,"The ball falls $20$ m. Then it goes up and down $12$ m, up and down $7.2$ m, and so on.
+
+The heights after the bounces, $12 + 7.2 + \dots$, form a geometric series with $a = 12$ and $r = \dfrac{3}{5}$:
+
+$S_\infty = \dfrac{12}{1 - \frac{3}{5}} = 12 \div \dfrac{2}{5} = 30$ m
+
+Each of these heights is travelled twice: $20 + 2 \times 30 = 80$ m
+
+Option $50$ m counts only the distances **down**: $20 + 30$. Option $100$ m also counts the first $20$ m twice. Option $30$ m counts only the distances **up**.",,no
+Mathematics,Sets and Venn Diagrams,Venn diagrams,hard,"If $n(U) = 50$, $n(A) = 30$ and $n(B) = 28$, find the **greatest** possible value of $n\big((A \cup B)'\big)$.",$0$,$20$,$8$,$22$,,B,"$(A \cup B)'$ is greatest when $A \cup B$ is as small as possible. This happens when the smaller set is completely inside the larger one, so that $A \cup B = A$:
+
+$n(A \cup B) = 30$
+
+$n\big((A \cup B)'\big) = 50 - 30 = 20$
+
+Option $0$ is the **least** possible value. Option $8$ is the least possible value of $n(A \cap B)$: $30 + 28 - 50$. Option $22$ uses the smaller set: $50 - 28$.",,no
+Mathematics,Number and Numeration,"Ratio, proportion and rates",hard,"The ages of a parent and a child are in the ratio $7 : 2$. In $10$ years' time, the ratio will be $9 : 4$. How old is the child now?",$35$ years,$5$ years,$10$ years,$20$ years,,C,"Let the ages be $7k$ and $2k$. In $10$ years:
+
+$\dfrac{7k + 10}{2k + 10} = \dfrac{9}{4}$
+
+$28k + 40 = 18k + 90$
+
+$10k = 50$, so $k = 5$
+
+The child is $2 \times 5 = 10$ years old.
+
+**Check:** the ages are $35$ and $10$. In $10$ years they will be $45$ and $20$, and $45 : 20 = 9 : 4$ ✓
+
+Option $35$ years is the age of the parent. Option $5$ years is the value of $k$. Option $20$ years is the child's age in $10$ years' time.",,no
+Mathematics,Number and Numeration,Percentages,hard,The price of a kettle goes up by $25\%$. By what percentage must the **new** price be reduced to bring it back to the old price?,$25\%$,$75\%$,$80\%$,$20\%$,,D,"Take the old price as $100$. The new price is $125$.
+
+It must come down by $25$, but this is now a percentage of $125$:
+
+$\dfrac{25}{125} \times 100\% = 20\%$
+
+Option $25\%$ would reduce $125$ to $93.75$, which is too low. Option $75\%$ is $100\% - 25\%$. Option $80\%$ is the old price as a percentage of the new price.",,no
+Mathematics,Number and Numeration,Number bases,hard,Find the base $n$ in which $23_n \times 3_n = 113_n$.,$6$,$5$,$7$,$4$,,A,"Write each number in base ten:
+
+$3(2n + 3) = n^2 + n + 3$
+
+$6n + 9 = n^2 + n + 3$
+
+$n^2 - 5n - 6 = 0$
+
+$(n - 6)(n + 1) = 0$, so $n = 6$ (a base can't be negative)
+
+**Check:** $23_6 = 15$, $15 \times 3 = 45$ and $113_6 = 36 + 6 + 3 = 45$ ✓
+
+Option $5$ gives $13 \times 3 = 39$, but $113_5 = 33$. Option $7$ gives $17 \times 3 = 51$, but $113_7 = 59$. Option $4$ gives $11 \times 3 = 33$, but $113_4 = 23$.",,no
+Mathematics,Number and Numeration,Sequence and series,hard,The sum of the first $10$ terms of an arithmetic progression is $145$. The sum of the first $20$ terms is $590$. Find the common difference.,$1$,$3$,$6$,$44.5$,,B,"Use $S = \dfrac{n}{2}\big(2a + (n - 1)d\big)$:
+
+- $5(2a + 9d) = 145$, so $2a + 9d = 29$
+- $10(2a + 19d) = 590$, so $2a + 19d = 59$
+
+Subtract: $10d = 30$, so $d = 3$
+
+Option $1$ is the first term: $2a = 29 - 27 = 2$. Option $6$ divides $30$ by $5$. Option $44.5$ divides the difference between the sums by $10$.",,no

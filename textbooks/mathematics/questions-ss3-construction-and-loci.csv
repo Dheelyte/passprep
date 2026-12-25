@@ -1,0 +1,138 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Plane Geometry,Construction,easy,Which angle must you construct and then **bisect** to get an angle of $67\frac{1}{2}^\circ$?,$135^\circ$,$112.5^\circ$,$157.5^\circ$,$33.75^\circ$,,A,"Bisecting cuts an angle into two equal halves, so the angle must be twice as big:
+
+$2 \times 67\dfrac{1}{2}^\circ = 135^\circ$
+
+(To construct $135^\circ$, add $45^\circ$ to a right angle.)
+
+Option $112.5^\circ$ is $180^\circ - 67.5^\circ$. Option $157.5^\circ$ adds $90^\circ$. Option $33.75^\circ$ halves the angle instead of doubling it.",,no
+Mathematics,Plane Geometry,Loci,easy,"What is the locus of the tip of the minute hand of a clock, as the hand moves for one hour?",a straight line,a circle,a semicircle,a point,,B,"The tip is always the same distance from the centre of the clock, and in one hour the hand makes a full turn. So the locus is **a circle**.
+
+Option ""a straight line"" is wrong because the tip turns round the centre. Option ""a semicircle"" is the locus for **half** an hour. Option ""a point"" is the locus of the **centre** of the clock, which doesn't move.",,no
+Mathematics,Plane Geometry,Construction,easy,"To divide a line $AB$ into $5$ equal parts, you draw another line $AX$ and mark $5$ equal steps on it with your compasses, starting from $A$. What should you do next?",Join the first mark to B.,Join the third mark to B.,Join the fifth mark to B.,Bisect the angle between AB and AX.,,C,"Join the **last** mark, the fifth one, to $B$. Then draw lines through the other marks parallel to this line. Equal steps on $AX$ give equal steps on $AB$, so $AB$ is cut into $5$ equal parts.
+
+Option ""Join the first mark to B."" would make the other parallel lines miss $AB$. Option ""Join the third mark to B."" would divide $AB$ into $3$ equal parts. Option ""Bisect the angle between AB and AX."" doesn't divide the line at all.",,no
+Mathematics,Plane Geometry,Loci,easy,Two parallel lines are $8$ cm apart. What is the locus of points on the same flat surface that are equidistant from the two lines?,"one line parallel to them, 8 cm from each",a circle of radius 4 cm,one line at right angles to them,"one line parallel to them, 4 cm from each",,D,"A point halfway between the lines is $8 \div 2 = 4$ cm from each. All such points form **one line parallel to them, 4 cm from each**.
+
+Option ""one line parallel to them, 8 cm from each"" is not possible, because the lines are only $8$ cm apart. Option ""a circle of radius 4 cm"" has only two points that are equidistant from the lines. Option ""one line at right angles to them"" has only one such point.",,no
+Mathematics,Plane Geometry,Construction,easy,You construct the perpendicular bisector of a chord of a circle. Which point does it **always** pass through?,the centre of the circle,one end of the chord,the mid-point of a radius,a point outside the circle only,,A,"The centre is the same distance from both ends of the chord, because both distances are radii. So **the centre of the circle** is on the perpendicular bisector.
+
+This is how to find the centre of a circle: draw two chords, and construct their perpendicular bisectors.
+
+Option ""one end of the chord"" is wrong because the bisector goes through the **middle** of the chord. Option ""the mid-point of a radius"" is true only for some radii. Option ""a point outside the circle only"" is wrong because the bisector goes through the inside of the circle.",,no
+Mathematics,Plane Geometry,Loci,easy,$O$ is a fixed point. What is the locus of all the points **in space** that are $4$ cm from $O$?,a circle of radius 4 cm,a sphere of radius 4 cm,a sphere of radius 8 cm,a cylinder of radius 4 cm,,B,"On a flat surface, the points $4$ cm from $O$ form a circle. In space, they can be in any direction from $O$, so they form **a sphere of radius 4 cm**.
+
+Option ""a circle of radius 4 cm"" is the locus on a flat surface only. Option ""a sphere of radius 8 cm"" uses $8$ cm, which is the diameter. Option ""a cylinder of radius 4 cm"" is the locus of points $4$ cm from a **line** in space.",,no
+Mathematics,Plane Geometry,Construction,easy,Which of these sets of lengths **cannot** be used to construct a triangle?,"$5$ cm, $6$ cm, $10$ cm","$6$ cm, $6$ cm, $6$ cm","$4$ cm, $7$ cm, $12$ cm","$3$ cm, $8$ cm, $9$ cm",,C,"The two shorter sides together must be longer than the longest side.
+
+$4 + 7 = 11$, which is less than $12$. The arcs would not meet, so there is no triangle.
+
+- Option $5$ cm, $6$ cm, $10$ cm: $5 + 6 = 11 > 10$ ✓
+- Option $6$ cm, $6$ cm, $6$ cm: $6 + 6 = 12 > 6$ ✓
+- Option $3$ cm, $8$ cm, $9$ cm: $3 + 8 = 11 > 9$ ✓",,no
+Mathematics,Plane Geometry,Loci,easy,$A$ and $B$ are fixed points on a flat surface. $P$ moves so that $\angle APB$ is always $90^\circ$. What is the locus of $P$?,the perpendicular bisector of AB,the circle with centre A and radius AB,a line parallel to AB,the circle with AB as diameter,,D,"The angle in a semicircle is a right angle. So $P$ is on **the circle with AB as diameter** (but not at $A$ or $B$).
+
+Option ""the perpendicular bisector of AB"" is the locus of points equidistant from $A$ and $B$. Option ""the circle with centre A and radius AB"" is the locus of points whose distance from $A$ is equal to $AB$. Option ""a line parallel to AB"" is part of the locus of points at a fixed distance from $AB$.",,no
+Mathematics,Plane Geometry,Construction,medium,You want to construct the circle that touches all three sides of a triangle from the **inside**. Which lines must you construct to find its centre?,the bisectors of the angles,the perpendicular bisectors of the sides,the lines from each corner to the mid-point of the opposite side,the perpendiculars from each corner to the opposite side,,A,"The centre must be the same distance from all three sides. The points equidistant from two sides are on the bisector of the angle between them. So construct **the bisectors of the angles**; two of them are enough.
+
+Option ""the perpendicular bisectors of the sides"" gives the centre of the circle through the three **corners**. Option ""the lines from each corner to the mid-point of the opposite side"" gives the centre of gravity of the triangle. Option ""the perpendiculars from each corner to the opposite side"" gives the point where the three heights meet.",,no
+Mathematics,Plane Geometry,Loci,medium,$O$ is a point on a long straight line. How many points on the same flat surface are $5$ cm from $O$ **and** $3$ cm from the line?,$2$,$4$,$8$,$1$,,B,"- The points $5$ cm from $O$ form a circle of radius $5$ cm.
+- The points $3$ cm from the line form **two** lines parallel to it, one on each side.
+
+$3 < 5$, so each of these lines cuts the circle at $2$ points: $2 \times 2 = 4$ points
+
+Option $2$ counts only one side of the line. Option $8$ doubles the number once too often. Option $1$ takes the lines as just touching the circle on one side.",,no
+Mathematics,Plane Geometry,Construction,medium,$T$ is a point $10$ cm from the centre $O$ of a circle of radius $6$ cm. A tangent is constructed from $T$ to touch the circle at $P$. Find the length of $TP$.,$4$ cm,$16$ cm,$8$ cm,$2\sqrt{34}$ cm,,C,"The radius $OP$ meets the tangent at a right angle, so $OT$ is the hypotenuse of triangle $OPT$:
+
+$TP = \sqrt{10^2 - 6^2} = \sqrt{64} = 8$ cm
+
+(To construct it, draw the circle with $OT$ as diameter. It cuts the first circle at $P$.)
+
+Option $4$ cm subtracts $6$ from $10$. Option $16$ cm adds them. Option $2\sqrt{34}$ cm takes $TP$ as the hypotenuse: $\sqrt{100 + 36}$.",,no
+Mathematics,Plane Geometry,Loci,medium,$A$ and $B$ are two points $10$ cm apart on a sheet of paper. How many points on the paper are $4$ cm from $A$ **and** $6$ cm from $B$?,$0$,$2$,$4$,$1$,,D,"Draw a circle of radius $4$ cm with centre $A$, and a circle of radius $6$ cm with centre $B$.
+
+$4 + 6 = 10$, which is exactly the distance $AB$. So the circles just touch, at **one** point on the line $AB$.
+
+Option $0$ would be right if $A$ and $B$ were more than $10$ cm apart. Option $2$ would be right if they were a little less than $10$ cm apart. Option $4$ is not possible, because two circles can't cross at more than $2$ points.",,no
+Mathematics,Plane Geometry,Construction,medium,"$AB$ is $12$ cm long. $P$ is a point on the perpendicular bisector of $AB$, $8$ cm from $AB$. Find $PA + PB$.",$20$ cm,$10$ cm,$28$ cm,$16$ cm,,A,"The bisector meets $AB$ at its mid-point $M$, so $AM = 6$ cm. In the right-angled triangle $AMP$:
+
+$PA = \sqrt{6^2 + 8^2} = \sqrt{100} = 10$ cm
+
+$PB$ is equal to $PA$, so $PA + PB = 20$ cm
+
+Option $10$ cm is only $PA$. Option $28$ cm adds $6 + 8$ and doubles the result. Option $16$ cm doubles the distance from $P$ to $AB$.",,no
+Mathematics,Plane Geometry,Loci,medium,"A rail $8$ m long is fixed along the bottom of a very long straight wall. A dog is tied by a $5$ m rope to a ring that can slide from one end of the rail to the other. Find the area of ground that the dog can reach, in terms of $\pi$.",$40 + 25\pi$ m²,$40 + \frac{25\pi}{2}$ m²,$40$ m²,$40 + 5\pi$ m²,,B,"The dog can go on only one side of the wall. The area is made of
+
+- a rectangle along the rail: $8 \times 5 = 40$ m²
+- a **quarter** of a circle of radius $5$ m at each end of the rail. Together they make half a circle: $\dfrac{1}{2} \times \pi \times 5^2 = \dfrac{25\pi}{2}$ m²
+
+Total: $40 + \dfrac{25\pi}{2}$ m²
+
+Option $40 + 25\pi$ m² uses half a circle at each end, but the wall is in the way. Option $40$ m² leaves out the two ends. Option $40 + 5\pi$ m² uses the length of the arcs instead of the area.",,no
+Mathematics,Plane Geometry,Construction,medium,A scale drawing uses $1$ cm to represent $20$ m. Two trees are $7.5$ cm apart on the drawing. What is the real distance between them?,$15$ m,$27.5$ m,$150$ m,"$1\,500$ m",,C,"$7.5 \times 20 = 150$ m
+
+Option $15$ m multiplies by $2$ instead of $20$. Option $27.5$ m adds $20$ instead of multiplying. Option $1\,500$ m multiplies by $200$.",,no
+Mathematics,Plane Geometry,Loci,medium,$ABCD$ is a square. What is the locus of points **inside** the square that are equidistant from the sides $AB$ and $BC$?,the diagonal AC,the side CD,the perpendicular bisector of AB,the diagonal BD,,D,"$AB$ and $BC$ meet at $B$. The points equidistant from them are on the bisector of $\angle ABC$, and in a square this is **the diagonal BD**.
+
+Option ""the diagonal AC"" is the bisector of the angles at $A$ and $C$. Its points are equidistant from $AB$ and $AD$. Option ""the side CD"" is always the same distance from $AB$, but not from $BC$. Option ""the perpendicular bisector of AB"" is the locus of points equidistant from the **points** $A$ and $B$.",,no
+Mathematics,Plane Geometry,Construction,medium,"To copy $\angle ABC$ at a point $Q$ on a line $QP$, you draw an arc with centre $B$ that cuts $BA$ at $M$ and $BC$ at $N$. With the same radius and centre $Q$, you draw an arc that cuts $QP$ at $X$. Then you draw a second arc with centre $X$. What radius must it have?",the length MN,the length BM,half of the length MN,any radius,,A,"The new triangle must be congruent to triangle $BMN$. Two of its sides are already equal to $BM$ and $BN$, so the third side must be equal to **the length MN**.
+
+Option ""the length BM"" would always give an angle of $60^\circ$. Option ""half of the length MN"" makes the angle too small. Option ""any radius"" would give any angle, not a copy.",,no
+Mathematics,Plane Geometry,Loci,medium,$A$ and $B$ are two towns on a flat map. Which region contains all the places that are **nearer** to $A$ than to $B$?,the circle with centre A and radius AB,the side of the perpendicular bisector of AB that contains A,the circle with AB as diameter,the side of the line AB that is above A,,B,"Every point on the perpendicular bisector of $AB$ is equidistant from $A$ and $B$. So all the points nearer to $A$ are on **the side of the perpendicular bisector of AB that contains A**.
+
+Option ""the circle with centre A and radius AB"" contains some places that are nearer to $B$. Option ""the circle with AB as diameter"" has one half nearer to $A$ and the other half nearer to $B$. Option ""the side of the line AB that is above A"" contains places near to both towns.",,no
+Mathematics,Plane Geometry,Construction,medium,"$AB$ is $8$ cm long. Angles of $60^\circ$ are constructed at $A$ and at $B$, on the same side of $AB$, and their arms meet at $C$. Find the perimeter of triangle $ABC$.",$16$ cm,$64$ cm,$24$ cm,$32$ cm,,C,"The third angle is $180^\circ - 60^\circ - 60^\circ = 60^\circ$. All the angles are equal, so the triangle is equilateral:
+
+$3 \times 8 = 24$ cm
+
+Option $16$ cm counts only two sides. Option $64$ cm squares the side. Option $32$ cm is for a figure with four sides.",,no
+Mathematics,Plane Geometry,Loci,hard,"$A$ and $B$ are $10$ cm apart. $P$ is equidistant from $A$ and $B$, and it is $5$ cm from the line $AB$. How far is $P$ from $A$?",$5$ cm,$10$ cm,$5\sqrt{3}$ cm,$5\sqrt{2}$ cm,,D,"$P$ is on the perpendicular bisector of $AB$, which meets $AB$ at its mid-point $M$.
+
+$AM = 5$ cm and $MP = 5$ cm, with a right angle at $M$:
+
+$PA = \sqrt{5^2 + 5^2} = \sqrt{50} = 5\sqrt{2}$ cm
+
+Option $5$ cm is the distance of $P$ from the **line**. Option $10$ cm adds $AM$ and $MP$. Option $5\sqrt{3}$ cm takes $10$ cm as the hypotenuse: $\sqrt{100 - 25}$.",,no
+Mathematics,Plane Geometry,Construction,hard,"You want to construct triangle $ABC$ with $AB = 7$ cm, $\angle BAC = 30^\circ$ and $BC = 4$ cm. How many **different** triangles can you construct?",$2$,$1$,$0$,$4$,,A,"Draw $AB$, and construct the arm of the $30^\circ$ angle at $A$. $C$ is on this arm. Then draw an arc with centre $B$ and radius $4$ cm.
+
+The shortest distance from $B$ to the arm is $7\sin 30^\circ = 3.5$ cm. The radius, $4$ cm, is **more** than $3.5$ cm but **less** than $AB$. So the arc cuts the arm at $2$ points, and there are $2$ different triangles.
+
+Option $1$ would be right for a radius of exactly $3.5$ cm, or of $7$ cm or more. Option $0$ would be right for a radius of less than $3.5$ cm. Option $4$ is not possible, because an arc can't cut a straight line at more than $2$ points.",,no
+Mathematics,Plane Geometry,Loci,hard,The three sides of a triangle are produced to form three long straight lines. How many points on the same flat surface are equidistant from all **three lines**?,$1$,$4$,$3$,$6$,,B,"The points equidistant from two lines are on the two bisectors of the angles between them.
+
+- **Inside** the triangle, the bisectors of the three angles meet at $1$ point.
+- **Outside** the triangle, beyond each side, there is another point that is equidistant from the three lines. That gives $3$ more points.
+
+Total: $1 + 3 = 4$ points
+
+Option $1$ counts only the point inside the triangle. Option $3$ counts only the points outside it. Option $6$ is the number of angle bisectors, not the number of points.",,no
+Mathematics,Plane Geometry,Construction,hard,"In triangle $ABC$, $\angle BAC = 50^\circ$ and all the angles are acute. The perpendicular bisectors of the three sides meet at $O$. Find $\angle BOC$.",$50^\circ$,$130^\circ$,$100^\circ$,$115^\circ$,,C,"$O$ is equidistant from $A$, $B$ and $C$, so it is the centre of the circle through the three corners.
+
+$\angle BOC$ is the angle at the centre, and $\angle BAC$ is the angle at the circumference on the same arc:
+
+$\angle BOC = 2 \times 50^\circ = 100^\circ$
+
+Option $50^\circ$ takes the two angles as equal. Option $130^\circ$ is $180^\circ - 50^\circ$. Option $115^\circ$ is for the bisectors of the **angles**: $90^\circ + 25^\circ$.",,no
+Mathematics,Plane Geometry,Loci,hard,"A ladder $10$ m long leans against a vertical wall. Its foot slides away from the wall along level ground until the ladder lies flat. As it slides, the **mid-point** of the ladder is always the same distance from the bottom of the wall. Find this distance.",$10$ m,$2.5$ m,$5\sqrt{2}$ m,$5$ m,,D,"The wall and the ground meet at a right angle, so the ladder is always the hypotenuse of a right-angled triangle.
+
+The angle in a semicircle is a right angle. So the corner is always on the circle with the ladder as diameter, and the centre of this circle is the mid-point of the ladder. The distance is the radius: $10 \div 2 = 5$ m
+
+So the locus of the mid-point is a quarter of a circle of radius $5$ m.
+
+Option $10$ m is the length of the ladder. Option $2.5$ m halves it twice. Option $5\sqrt{2}$ m is the height of the top of the ladder when it makes an angle of $45^\circ$ with the ground.",,no
+Mathematics,Plane Geometry,Construction,hard,"$AB$ is $14$ cm long. $P$ is constructed on $AB$ so that $AP : PB = 2 : 5$, and $M$ is the mid-point of $AB$. Find the length of $PM$.",$3$ cm,$4$ cm,$7$ cm,$10$ cm,,A,"There are $2 + 5 = 7$ equal parts, and each is $14 \div 7 = 2$ cm.
+
+- $AP = 2 \times 2 = 4$ cm
+- $AM = 14 \div 2 = 7$ cm
+
+$PM = 7 - 4 = 3$ cm
+
+Option $4$ cm is $AP$. Option $7$ cm is $AM$. Option $10$ cm is $PB$.",,no
+Mathematics,Plane Geometry,Loci,hard,"$A$ is the point $(1, 0)$ and $B$ is the point $(5, 4)$. $P$ moves so that $PA = PB$. Find the equation of the locus of $P$.",$y = x - 1$,$y = 5 - x$,$y = 1 - x$,$y = x + 5$,,B,"The locus is the perpendicular bisector of $AB$.
+
+- Mid-point of $AB$: $\left(\dfrac{1 + 5}{2}, \dfrac{0 + 4}{2}\right) = (3, 2)$
+- Gradient of $AB$: $\dfrac{4 - 0}{5 - 1} = 1$, so the gradient of the bisector is $-1$
+
+$y - 2 = -1(x - 3)$, which gives $y = 5 - x$
+
+Option $y = x - 1$ is the line $AB$ itself. Option $y = 1 - x$ is perpendicular to $AB$, but it goes through $A$ instead of the mid-point. Option $y = x + 5$ has the wrong sign for the gradient.",,no

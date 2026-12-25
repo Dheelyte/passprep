@@ -1,0 +1,208 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Mathematics,Algebra,Functions and relations,easy,"If $f(x) = 3x^2 - 4$, find $f(-2)$.",$8$,$-16$,$32$,$-10$,,A,"Put $-2$ in the place of $x$:
+
+$f(-2) = 3 \times (-2)^2 - 4 = 3 \times 4 - 4 = 8$
+
+Option $-16$ takes $(-2)^2$ as $-4$. Option $32$ squares $3 \times (-2)$ instead of squaring only $-2$. Option $-10$ forgets to square: $3 \times (-2) - 4$.",,no
+Mathematics,Algebra,Functions and relations,easy,"The function $f : x \to 2x - 1$ has the domain $\lbrace 0, 1, 2, 3 \rbrace$. Find its range.","$\lbrace 0, 1, 2, 3 \rbrace$","$\lbrace -1, 1, 3, 5 \rbrace$","$\lbrace 1, 3, 5 \rbrace$","$\lbrace 1, 3, 5, 7 \rbrace$",,B,"The range is the set of images. Work out $2x - 1$ for each $x$ in the domain:
+
+- $x = 0$ gives $-1$
+- $x = 1$ gives $1$
+- $x = 2$ gives $3$
+- $x = 3$ gives $5$
+
+The range is $\lbrace -1, 1, 3, 5 \rbrace$.
+
+Option $\lbrace 0, 1, 2, 3 \rbrace$ is the domain. Option $\lbrace 1, 3, 5 \rbrace$ leaves out the image of $0$. Option $\lbrace 1, 3, 5, 7 \rbrace$ uses $2x + 1$.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,easy,Where does the curve $y = (x - 3)(x + 5)$ cut the $y$-axis?,$y = 15$,$y = 2$,$y = -15$,$y = 3$,,C,"On the $y$-axis, $x = 0$:
+
+$y = (0 - 3)(0 + 5) = -3 \times 5 = -15$
+
+Option $y = 15$ loses the minus sign. Option $y = 2$ adds $-3$ and $5$ instead of multiplying them. Option $y = 3$ is one of the values of $x$ where the curve cuts the **$x$-axis**.",,no
+Mathematics,Algebra,Functions and relations,easy,Which of these relations is **not** a function?,"$\lbrace (1, 4), (2, 4), (3, 4) \rbrace$","$\lbrace (1, 2), (2, 3), (3, 1) \rbrace$","$\lbrace (0, 0), (1, 1), (-1, 1) \rbrace$","$\lbrace (1, 2), (1, 3), (2, 4) \rbrace$",,D,"In a function, every element of the domain has **exactly one** image.
+
+In $\lbrace (1, 2), (1, 3), (2, 4) \rbrace$, the element $1$ has two images, $2$ and $3$. So it is not a function.
+
+- Option $\lbrace (1, 4), (2, 4), (3, 4) \rbrace$ is a function. Different elements may have the same image.
+- Option $\lbrace (1, 2), (2, 3), (3, 1) \rbrace$ is a function. Each element has one image.
+- Option $\lbrace (0, 0), (1, 1), (-1, 1) \rbrace$ is a function. It is part of $y = x^2$.",,no
+Mathematics,Algebra,Functions and relations,easy,"$A = \lbrace -2, -1, 1, 2 \rbrace$ and $B = \lbrace 1, 4 \rbrace$. The relation from $A$ to $B$ is $x \to x^2$. What kind of relation is it?",many-to-one,one-to-one,one-to-many,many-to-many,,A,"- $-2$ and $2$ both go to $4$
+- $-1$ and $1$ both go to $1$
+
+Many elements of $A$ can have the same image, but each element has only one image. So the relation is **many-to-one**.
+
+Option ""one-to-one"" needs a different image for each element. Option ""one-to-many"" needs an element of $A$ with more than one image. Option ""many-to-many"" needs both.",,no
+Mathematics,Algebra,Linear inequalities,easy,"On a number line, a thick line joins an **open** circle at $-2$ to a **solid** dot at $4$. Which inequality does this show?",$-2 \le x < 4$,$-2 < x \le 4$,$-2 < x < 4$,$-2 \le x \le 4$,,B,"- An open circle means that the number is **not** included, so $x > -2$.
+- A solid dot means that the number **is** included, so $x \le 4$.
+
+Together: $-2 < x \le 4$
+
+Option $-2 \le x < 4$ has the two ends the wrong way round. Option $-2 < x < 4$ leaves out $4$. Option $-2 \le x \le 4$ includes $-2$.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,easy,A curve is shaped like an upside-down U ($\cap$). It cuts the $x$-axis at $x = -1$ and $x = 4$. Which of these could be its equation?,$y = x^2 - 3x - 4$,$y = 4 - 3x - x^2$,$y = 4 + 3x - x^2$,$y = 4 + 3x + x^2$,,C,"The roots are $-1$ and $4$, so the factors are $(x + 1)$ and $(x - 4)$:
+
+$(x + 1)(x - 4) = x^2 - 3x - 4$
+
+The curve is $\cap$-shaped, so the $x^2$ term must be negative. Change all the signs:
+
+$y = 4 + 3x - x^2$
+
+Option $y = x^2 - 3x - 4$ has the right roots, but it is U-shaped. Option $y = 4 - 3x - x^2$ has the roots $-4$ and $1$. Option $y = 4 + 3x + x^2$ is U-shaped and never cuts the $x$-axis.",,no
+Mathematics,Algebra,Functions and relations,easy,For which value of $x$ is the function $f(x) = \dfrac{5}{2x - 6}$ **not** defined?,$x = 0$,$x = 6$,$x = -3$,$x = 3$,,D,"A fraction is not defined when its denominator is $0$:
+
+$2x - 6 = 0$, so $x = 3$
+
+Option $x = 0$ gives $-\frac{5}{6}$, which is a proper value. Option $x = 6$ forgets to divide by $2$. Option $x = -3$ has the wrong sign; it gives $-\frac{5}{12}$.",,no
+Mathematics,Algebra,Functions and relations,medium,"If $f(x) = 2x + 5$ and $f(k) = 17$, find $k$.",$6$,$39$,$11$,$12$,,A,"$f(k) = 2k + 5$, so
+
+$2k + 5 = 17$
+
+$2k = 12$, and $k = 6$
+
+Option $39$ finds $f(17)$. Option $11$ adds $5$ to $17$ instead of subtracting it: $22 \div 2$. Option $12$ is the value of $2k$.",,no
+Mathematics,Algebra,Quadratic inequalities,medium,For what range of values of $x$ is the curve $y = x^2 + x - 6$ **below** the $x$-axis?,$-2 < x < 3$,$-3 < x < 2$,$x < -3$ or $x > 2$,$x < 2$,,B,"The curve cuts the $x$-axis where $(x + 3)(x - 2) = 0$, at $x = -3$ and $x = 2$.
+
+It is U-shaped, so it is below the $x$-axis between these points:
+
+$-3 < x < 2$
+
+Option $-2 < x < 3$ has the signs of the roots wrong. Option $x < -3$ or $x > 2$ is where the curve is **above** the $x$-axis. Option $x < 2$ includes values such as $x = -5$, where $y = 14$.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,medium,"A quadratic curve cuts the $x$-axis at $(-1, 0)$ and $(3, 0)$, and the $y$-axis at $(0, 6)$. Find its equation.",$y = 3 + 2x - x^2$,$y = 6 - 4x - 2x^2$,$y = 6 + 4x - 2x^2$,$y = 2x^2 - 4x - 6$,,C,"The roots are $-1$ and $3$, so $y = a(x + 1)(x - 3)$.
+
+At $(0, 6)$: $6 = a \times 1 \times (-3)$, so $a = -2$
+
+$y = -2(x^2 - 2x - 3) = 6 + 4x - 2x^2$
+
+Option $y = 3 + 2x - x^2$ has the right roots, but it cuts the $y$-axis at $3$. Option $y = 6 - 4x - 2x^2$ has the roots $-3$ and $1$. Option $y = 2x^2 - 4x - 6$ cuts the $y$-axis at $-6$.",,no
+Mathematics,Algebra,Functions and relations,medium,"A mapping takes $1 \to 5$, $2 \to 8$, $3 \to 11$ and $4 \to 14$. Find the image of $x$.",$x + 4$,$5x$,$2x + 3$,$3x + 2$,,D,"When $x$ goes up by $1$, the image goes up by $3$. So the rule starts with $3x$.
+
+$x = 1$ gives $3$, but the image is $5$, so add $2$:
+
+$x \to 3x + 2$
+
+**Check:** $x = 4$ gives $12 + 2 = 14$ ✓
+
+Option $x + 4$ is right only for $x = 1$. Option $5x$ is also right only for $x = 1$. Option $2x + 3$ mixes up the $3$ and the $2$.",,no
+Mathematics,Algebra,Functions and relations,medium,"$f(x) = ax + b$, where $a$ and $b$ are constants. If $f(2) = 1$ and $f(5) = 10$, find $f(-1)$.",$-8$,$-2$,$8$,$-5$,,A,"- $2a + b = 1$
+- $5a + b = 10$
+
+Subtract: $3a = 9$, so $a = 3$ and $b = 1 - 6 = -5$
+
+$f(x) = 3x - 5$, so $f(-1) = -3 - 5 = -8$
+
+Option $-2$ uses $x = 1$ instead of $x = -1$. Option $8$ loses the minus sign. Option $-5$ is the value of $b$, which is $f(0)$.",,no
+Mathematics,Algebra,Linear inequalities,medium,Which of these points is in the region where $y < 2x + 1$ **and** $x + y \ge 4$?,"$(0, 5)$","$(2, 4)$","$(1, 3)$","$(3, 0)$",,B,"Test each point in both inequalities.
+
+$(2, 4)$: $4 < 5$ ✓ and $6 \ge 4$ ✓
+
+- Option $(0, 5)$: $5 < 1$ is false.
+- Option $(1, 3)$: $3 < 3$ is false. The point is on the line $y = 2x + 1$, which is not in the region.
+- Option $(3, 0)$: $0 < 7$ is true, but $3 \ge 4$ is false.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,medium,What is the equation of the line of symmetry of the curve $y = x^2 - 6x + 2$?,$x = -3$,$x = 6$,$x = 3$,$y = 3$,,C,"The line of symmetry goes through the lowest point of the curve. Complete the square:
+
+$y = (x - 3)^2 - 7$
+
+$y$ is least when $x = 3$, so the line of symmetry is $x = 3$.
+
+**Check:** $x = 2$ and $x = 4$ are the same distance from the line, and both give $y = -6$ ✓
+
+Option $x = -3$ has the wrong sign. Option $x = 6$ forgets to halve the $6$. Option $y = 3$ is a horizontal line, but the line of symmetry is vertical.",,no
+Mathematics,Algebra,Linear inequalities,medium,"A trader has ₦60,000 to spend on goods. A bag of maize costs ₦4,000 and a bag of beans costs ₦6,000. The trader buys $x$ bags of maize and $y$ bags of beans. Which inequality must be true?",$3x + 2y \le 30$,$2x + 3y \ge 30$,$x + y \le 30$,$2x + 3y \le 30$,,D,"The total cost can't be more than ₦60,000:
+
+$4\,000x + 6\,000y \le 60\,000$
+
+Divide every term by $2\,000$:
+
+$2x + 3y \le 30$
+
+Option $3x + 2y \le 30$ mixes up the two prices. Option $2x + 3y \ge 30$ means spending ₦60,000 **or more**. Option $x + y \le 30$ ignores the prices.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,medium,The curve $y = x^2 - 3x - 4$ and the line $y = x + 1$ are drawn on the same axes. What are the values of $x$ where they meet?,$x = -1$ or $x = 5$,$x = 1$ or $x = -5$,$x = -1$ or $x = 4$,$x = 0$ or $x = 4$,,A,"At the points where they meet, the values of $y$ are equal:
+
+$x^2 - 3x - 4 = x + 1$
+
+$x^2 - 4x - 5 = 0$
+
+$(x + 1)(x - 5) = 0$, so $x = -1$ or $x = 5$
+
+Option $x = 1$ or $x = -5$ has the wrong signs. Option $x = -1$ or $x = 4$ is where the curve cuts the $x$-axis. Option $x = 0$ or $x = 4$ loses the numbers $-4$ and $1$: $x^2 - 4x = 0$.",,no
+Mathematics,Algebra,Functions and relations,medium,"A relation $x \to y$ is given by $x + 2y = 10$. Its domain is $\lbrace 2, 4, 6 \rbrace$. Find its range.","$\lbrace -2, 2, 6 \rbrace$","$\lbrace 2, 3, 4 \rbrace$","$\lbrace 2, 4, 6 \rbrace$","$\lbrace 4, 6, 8 \rbrace$",,B,"Make $y$ the subject: $y = \dfrac{10 - x}{2}$
+
+- $x = 2$ gives $y = 4$
+- $x = 4$ gives $y = 3$
+- $x = 6$ gives $y = 2$
+
+The range is $\lbrace 2, 3, 4 \rbrace$.
+
+Option $\lbrace -2, 2, 6 \rbrace$ uses $y = 10 - 2x$. Option $\lbrace 2, 4, 6 \rbrace$ is the domain. Option $\lbrace 4, 6, 8 \rbrace$ forgets to divide by $2$.",,no
+Mathematics,Algebra,Quadratic inequalities,medium,How many whole numbers $n$ satisfy $n^2 - 7n + 6 < 0$?,$6$,$5$,$4$,$2$,,C,"$n^2 - 7n + 6 = (n - 1)(n - 6)$
+
+This is negative when $1 < n < 6$. The whole numbers are $2, 3, 4, 5$, so there are $4$.
+
+Option $6$ includes $1$ and $6$, but these make the expression equal to $0$. Option $5$ is $6 - 1$. Option $2$ is the number of roots.",,no
+Mathematics,Algebra,Linear inequalities,hard,A tailor uses $2$ m of cloth for a shirt and $3$ m for a gown. The tailor has $24$ m of cloth and can sew at most $10$ items. The profit is ₦500 on a shirt and ₦600 on a gown. Find the greatest possible profit.,"₦5,000","₦4,800","₦6,000","₦5,400",,D,"Let there be $x$ shirts and $y$ gowns:
+
+- cloth: $2x + 3y \le 24$
+- items: $x + y \le 10$
+
+The greatest profit is at a corner of the region. The two lines meet where $2x + 3y = 24$ and $x + y = 10$, which gives $y = 4$ and $x = 6$.
+
+- $(10, 0)$: $10 \times 500 = 5\,000$
+- $(0, 8)$: $8 \times 600 = 4\,800$
+- $(6, 4)$: $6 \times 500 + 4 \times 600 = 3\,000 + 2\,400 = 5\,400$
+
+Option ₦5,000 makes only shirts. Option ₦4,800 makes only gowns. Option ₦6,000 needs $10$ gowns, but they would use $30$ m of cloth.",,no
+Mathematics,Algebra,Quadratic inequalities,hard,A rectangle is $x$ m wide and $(x + 3)$ m long. Its area is **less than** $40$ m². Find the range of values of $x$.,$0 < x < 5$,$-8 < x < 5$,$0 < x < 8$,$x > 5$,,A,"$x(x + 3) < 40$
+
+$x^2 + 3x - 40 < 0$
+
+$(x - 5)(x + 8) < 0$, so $-8 < x < 5$
+
+A width must be positive, so $0 < x < 5$.
+
+Option $-8 < x < 5$ includes negative widths. Option $0 < x < 8$ has the signs of the roots wrong. Option $x > 5$ makes the area **more** than $40$ m².",,no
+Mathematics,Algebra,Functions and relations,hard,"$f(x) = x^2 + px + q$, where $p$ and $q$ are constants. If $f(0) = 6$ and $f(2) = 0$, find $f(5)$.",$56$,$6$,$0$,$31$,,B,"- $f(0) = q$, so $q = 6$
+- $f(2) = 4 + 2p + 6 = 0$, so $2p = -10$ and $p = -5$
+
+$f(x) = x^2 - 5x + 6$
+
+$f(5) = 25 - 25 + 6 = 6$
+
+Option $56$ uses $p = +5$. Option $0$ leaves out $q$: $25 - 25$. Option $31$ leaves out $px$: $25 + 6$.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,hard,"A quadratic curve cuts the $x$-axis at $x = 1$ and $x = 5$, and the $y$-axis at $y = 10$. Find the least value of $y$.",$-4$,$3$,$-8$,$8$,,C,"$y = a(x - 1)(x - 5)$
+
+When $x = 0$: $10 = a \times (-1) \times (-5) = 5a$, so $a = 2$
+
+The least value is halfway between the roots, at $x = 3$:
+
+$y = 2 \times (3 - 1) \times (3 - 5) = 2 \times 2 \times (-2) = -8$
+
+Option $-4$ takes $a$ as $1$. Option $3$ is the value of $x$. Option $8$ loses the minus sign.",,no
+Mathematics,Algebra,Linear inequalities,hard,"$x$ and $y$ are whole numbers such that $x \ge 1$, $y \ge 2$ and $x + y < 6$. How many points $(x, y)$ satisfy all three inequalities?",$10$,$3$,$1$,$6$,,D,"$x + y < 6$ means that $x + y$ is $5$ or less. List the points for each $y$:
+
+- $y = 2$: $x = 1, 2, 3$
+- $y = 3$: $x = 1, 2$
+- $y = 4$: $x = 1$
+
+Total: $3 + 2 + 1 = 6$ points
+
+Option $10$ uses $x + y \le 6$. Option $3$ leaves out the points where $y = 2$. Option $1$ leaves out the points where $x = 1$ as well.",,no
+Mathematics,Algebra,Graphs of linear and quadratic functions,hard,"The lowest point of the curve $y = x^2 + bx + c$ is $(3, -4)$. Find $c$.",$5$,$-4$,$9$,$13$,,A,"The lowest point is $(3, -4)$, so
+
+$y = (x - 3)^2 - 4$
+
+$= x^2 - 6x + 9 - 4$
+
+$= x^2 - 6x + 5$
+
+So $c = 5$. (It is the value of $y$ when $x = 0$.)
+
+Option $-4$ is the least value of $y$. Option $9$ forgets to subtract the $4$. Option $13$ adds the $4$ instead of subtracting it.",,no
+Mathematics,Algebra,Functions and relations,hard,"$A = \lbrace 2, 3, 4, 6 \rbrace$ and $B = \lbrace 6, 8, 12 \rbrace$. An arrow diagram shows the relation ""is a factor of"" from $A$ to $B$. How many arrows does it have?",$12$,$9$,$4$,$7$,,B,"Draw one arrow for each pair where the first number divides the second:
+
+- $2 \to 6, 8, 12$: $3$ arrows
+- $3 \to 6, 12$: $2$ arrows
+- $4 \to 8, 12$: $2$ arrows
+- $6 \to 6, 12$: $2$ arrows
+
+Total: $3 + 2 + 2 + 2 = 9$
+
+Option $12$ joins every element of $A$ to every element of $B$: $4 \times 3$. Option $4$ gives each element of $A$ only one arrow. Option $7$ adds the numbers of elements in the two sets.",,no
