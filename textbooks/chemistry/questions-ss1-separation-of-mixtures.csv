@@ -1,0 +1,89 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Matter and Separation Techniques,Physical and chemical changes,easy,Which of these is a **chemical** change?,Milk turning sour,Ice melting,Sugar dissolving in tea,A glass cup breaking,,A,"When milk turns sour, bacteria turn its sugar into an acid. A **new substance** is formed, and the change can't easily be reversed.
+
+Option Ice melting only changes the state of the water. Option Sugar dissolving in tea gives no new substance, and the sugar can be got back. Option A glass cup breaking changes the shape, but it is still glass.",,no
+Chemistry,Matter and Separation Techniques,"Elements, compounds and mixtures",easy,Which of these is an **element**?,Brass,Copper,Water,Air,,B,"An element can't be split into simpler substances by chemical means. **Copper** contains only copper atoms.
+
+Option Brass is a mixture (alloy) of copper and zinc. Option Water is a compound of hydrogen and oxygen. Option Air is a mixture of gases.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,easy,Which method is best for getting clear water from **muddy** water?,Chromatography,Sublimation,Filtration,Magnetic separation,,C,"Mud does not dissolve in water. The filter paper holds back the solid (the **residue**), and clear water (the **filtrate**) passes through.
+
+Option Chromatography separates small amounts of dissolved substances, such as dyes. Option Sublimation is for solids that change straight to gas when heated. Option Magnetic separation works only when one substance is attracted by a magnet.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,easy,"Salt makers on the coast want the **salt** in sea water, not the water. Which method is the simplest?",Filtration,Decantation,Use of a separating funnel,Evaporation,,D,"In **evaporation**, the water turns to vapour and escapes, and the salt is left behind.
+
+Option Filtration does not work because dissolved salt passes through filter paper. Option Decantation pours a liquid off a solid that has settled, but dissolved salt does not settle. Option Use of a separating funnel is for two liquids that don't mix.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,easy,What is the easiest way to separate **iron filings** from dry sand?,Use a magnet,Add water and filter,Heat the mixture,Use a separating funnel,,A,"Iron is attracted by a **magnet**, but sand is not.
+
+Option Add water and filter does not help because neither iron nor sand dissolves in water. Option Heat the mixture does not help because neither of them melts or sublimes easily. Option Use a separating funnel is for liquids that don't mix.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,easy,Black ink is a mixture of dyes. Which method can **separate** the dyes?,Filtration,Paper chromatography,Evaporation,Decantation,,B,"The dyes move up the paper at **different speeds** as the solvent rises, so they separate into spots of different colours.
+
+Option Filtration does not work because all the dyes are dissolved and pass through together. Option Evaporation would leave all the dyes mixed together. Option Decantation is for a solid that has settled at the bottom of a liquid.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,easy,Which of these solids **sublimes** when it is heated gently?,Sodium chloride,Sugar,Iodine,Copper,,C,"A solid that sublimes changes straight into a gas. **Iodine** gives a purple vapour, which turns back to solid on a cool surface.
+
+Option Sodium chloride melts at about 800 °C and does not sublime. Option Sugar melts and then chars. Option Copper is a metal and melts at about 1,085 °C.",,no
+Chemistry,Matter and Separation Techniques,Pure and impure substances,easy,"At normal atmospheric pressure, which result shows that a liquid is **pure water**?",It is colourless,It has no smell,It freezes at -2 °C,It boils at exactly 100 °C,,D,"A pure substance has a **fixed boiling point**. For water at normal pressure, it is 100 °C.
+
+Option It is colourless is not enough, because salt solution is colourless too. Option It has no smell is also true of sugar solution. Option It freezes at -2 °C shows that something is dissolved in it, because pure water freezes at 0 °C.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,Groundnut oil and water have been shaken together and left to stand. Which piece of apparatus is best for separating them?,A separating funnel,A filter funnel and paper,A fractionating column,An evaporating dish,,A,"Oil and water **don't mix**, and oil is less dense, so it floats. The water is run off through the tap at the bottom.
+
+Option A filter funnel and paper does not work because both liquids can pass through the paper. Option A fractionating column is for liquids that mix and boil at different temperatures. Option An evaporating dish would lose the water and need a lot of heat.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,"In a chromatography test, the solvent rose 8 cm above the starting line and a blue dye rose 6 cm. What fraction of the solvent's distance did the dye travel?",1.33,0.75,2,0.43,,B,"$\dfrac{\text{distance moved by the dye}}{\text{distance moved by the solvent}} = \dfrac{6}{8} = 0.75$
+
+This number is called the $R_f$ value. It helps to identify the dye.
+
+Option 1.33 is the fraction upside down. A dye can't travel farther than the solvent. Option 2 subtracts the distances. Option 0.43 divides 6 by the total, 14.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,"A beaker contains **sand** mixed with **common salt**. Which steps give you both of them, dry?",Heat the mixture until the salt melts away,"Add water, stir, then evaporate to dryness","Add water, stir, filter, then dry the sand and evaporate the filtrate","Use a magnet, then filter",,C,"Salt dissolves in water and sand does not. **Filtering** keeps the sand on the paper. **Evaporating** the filtrate gives the salt.
+
+Option Heat the mixture until the salt melts away is wrong because salt melts only at about 800 °C, and it would still be mixed with the sand. Option Add water, stir, then evaporate to dryness brings back the same mixture. Option Use a magnet, then filter is wrong because neither sand nor salt is magnetic.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,A mixture of ethanol (boiling point 78 °C) and water (boiling point 100 °C) is distilled through a **fractionating column**. Which liquid is collected first?,"Water, because it has the higher boiling point","Water, because it is denser","Both together, because they mix","Ethanol, because it has the lower boiling point",,D,"The liquid with the **lower boiling point** turns to vapour more easily and reaches the top of the column first. That is ethanol.
+
+Option Water, because it has the higher boiling point is wrong because a higher boiling point means that it comes over later. Water vapour condenses in the column and runs back. Option Water, because it is denser is wrong because distillation depends on boiling points, not densities. Option Both together, because they mix is wrong because the column separates them.",,no
+Chemistry,Matter and Separation Techniques,"Elements, compounds and mixtures",medium,Iron filings and sulphur are **mixed**. Another sample is **heated** until they react to form iron (II) sulphide. Which test shows the difference?,A magnet picks out iron from the mixture but not from the compound,The mixture is solid but the compound is a gas,Only the compound contains iron,The compound can be separated by filtration,,A,"In a mixture, each substance **keeps its own properties**, so the iron is still magnetic. In iron (II) sulphide, the iron is combined with sulphur and has lost that property.
+
+Option The mixture is solid but the compound is a gas is wrong because both are solids. Option Only the compound contains iron is wrong because both contain iron. Option The compound can be separated by filtration is wrong because a compound can only be split by a chemical change.",,no
+Chemistry,Matter and Separation Techniques,Pure and impure substances,medium,How does an **impurity** usually affect the melting point of a solid?,It raises it,It lowers it and spreads it over a range,It does not change it,It makes the solid melt at exactly 0 °C,,B,"A pure solid melts sharply at one temperature. An impure solid starts to melt at a **lower** temperature and goes on melting over a **range**.
+
+Option It raises it is what happens to the **boiling** point of a liquid with a solid dissolved in it. Option It does not change it is wrong, and this is why melting points are used to test purity. Option It makes the solid melt at exactly 0 °C is true only of pure ice.",,no
+Chemistry,Matter and Separation Techniques,"Elements, compounds and mixtures",medium,Which of these mixtures is **homogeneous** (the same all through)?,Granite,Garden soil,Brass,Chalk powder in water,,C,"A homogeneous mixture has only one phase. **Brass** is a solid solution of zinc in copper, so every part of it is alike.
+
+Option Granite shows crystals of different colours. Option Garden soil contains sand, clay and dead leaves that can be seen. Option Chalk powder in water is a suspension, and the chalk settles at the bottom.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,"Why are crystals of $\mathrm{CuSO_4 \cdot 5H_2O}$ made by cooling a hot, concentrated solution, and **not** by heating the solution to dryness?",The salt does not dissolve in hot water,The salt would turn into copper metal,Heating would make the solution freeze,Strong heating would drive off the water of crystallisation,,D,"The blue crystals contain water. If they are heated strongly, they lose it and turn to a **white powder**:
+
+$\mathrm{CuSO_4 \cdot 5H_2O(s) \rightarrow CuSO_4(s) \,+\, 5H_2O(g)}$
+
+Option The salt does not dissolve in hot water is wrong because it dissolves better in hot water. Option The salt would turn into copper metal is wrong because gentle heating does not remove the rest of the salt from the copper. Option Heating would make the solution freeze is wrong because freezing needs cooling.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,medium,A mixture of **ammonium chloride** and **sodium chloride** is heated gently in a dish covered with an upside-down funnel. What is left in the dish?,Sodium chloride,Ammonium chloride,Both salts,Neither salt,,A,"Ammonium chloride goes straight from solid to gas and turns back to a solid on the cool funnel. **Sodium chloride** does not, so it stays in the dish.
+
+Option Ammonium chloride is the one that collects on the funnel. Option Both salts would mean that nothing had been separated. Option Neither salt is wrong because sodium chloride needs about 800 °C even to melt.",,no
+Chemistry,Matter and Separation Techniques,Physical and chemical changes,medium,A strip of magnesium burns with a bright flame and leaves a white ash. Which fact best shows that this is a **chemical** change?,The magnesium became hot,The white ash is a new substance,The magnesium is a metal,The flame gave out light,,B,"A chemical change always makes a **new substance**. Here it is magnesium oxide:
+
+$\mathrm{2Mg(s) \,+\, O_2(g) \rightarrow 2MgO(s)}$
+
+Option The magnesium became hot is not enough, because metals also get hot without changing. Option The magnesium is a metal is true before and after a physical change too. Option The flame gave out light is not proof, because a glowing bulb also gives out light with no chemical change.",,no
+Chemistry,Matter and Separation Techniques,Pure and impure substances,medium,A 25 g sample of rock salt is dissolved in water and filtered. The dry residue has a mass of 4 g. What is the percentage of **salt** in the sample?,$16\%$,$19\%$,$84\%$,$96\%$,,C,"Mass of salt $= 25 - 4 = 21$ g
+
+Percentage of salt $= \dfrac{21}{25} \times 100 = 84\%$
+
+Option $16\%$ is the percentage of the residue. Option $19\%$ divides the residue by the salt. Option $96\%$ takes 4 away from 100 without finding a percentage.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,hard,"A dry mixture contains **iodine**, **sodium chloride** and **sand**. In which order should these steps be done to separate all three?","Filter, add water, heat gently, evaporate the filtrate","Evaporate, filter, add water, heat gently","Heat strongly to dryness, then filter","Heat gently, add water, filter, evaporate the filtrate",,D,"Gentle heat makes the **iodine** sublime. Water then dissolves the **salt**. Filtering keeps back the **sand**, and evaporating the filtrate gives the salt.
+
+Option Filter, add water, heat gently, evaporate the filtrate starts by filtering a dry solid, which does nothing. Option Evaporate, filter, add water, heat gently starts with an evaporation, but there is no liquid yet. Option Heat strongly to dryness, then filter never separates the salt from the sand, because no water is added.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,hard,"Liquid air is warmed slowly. The boiling points are nitrogen -196 °C, argon -186 °C and oxygen -183 °C. In which order do the gases boil off?","Nitrogen, argon, oxygen","Oxygen, argon, nitrogen","Argon, oxygen, nitrogen","Oxygen, nitrogen, argon",,A,"The liquid with the **lowest** boiling point boils off first. With negative temperatures, the biggest number after the minus sign is the coldest, so -196 °C comes first, then -186 °C, then -183 °C.
+
+Option Oxygen, argon, nitrogen reads -183 °C as the lowest temperature. Option Argon, oxygen, nitrogen puts the lowest boiling point last. Option Oxygen, nitrogen, argon starts with the gas that has the highest boiling point.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,hard,"At 60 °C, 100 g of water can dissolve 110 g of potassium trioxonitrate (V). At 20 °C, it can dissolve only 32 g. A solution that is saturated at 60 °C, with 100 g of water, is cooled to 20 °C. What mass of crystals forms?",32 g,78 g,142 g,110 g,,B,"The solution holds 110 g at 60 °C, but only 32 g can stay dissolved at 20 °C. The rest comes out as crystals:
+
+$110 - 32 = 78$ g
+
+Option 32 g is the mass that **stays** in the solution. Option 142 g adds the two masses. Option 110 g would mean that nothing stays dissolved at 20 °C.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,hard,"In paper chromatography, the starting line is drawn in **pencil**, not in ink. Why?",Pencil makes the solvent rise faster,Ink makes the paper waterproof,Ink would dissolve in the solvent and spread up the paper,Pencil marks move with the solvent,,C,"Ink is itself a mixture of dyes. It would **dissolve and separate**, and its spots would be confused with those of the sample. Pencil lead is graphite, which does not dissolve.
+
+Option Pencil makes the solvent rise faster is wrong because a pencil line has no effect on the solvent. Option Ink makes the paper waterproof is wrong because the paper still soaks up the solvent. Option Pencil marks move with the solvent is wrong because they stay where they are, and that is why pencil is used.",,no
+Chemistry,Matter and Separation Techniques,Separation techniques,hard,"In distillation, the bulb of the thermometer is placed level with the **side arm** of the flask, not in the boiling liquid. Why?",To stop the thermometer from getting wet,To make the liquid boil at a lower temperature,To help the vapour to condense in the flask,To measure the temperature of the vapour that is being collected,,D,"The temperature at the side arm is that of the **vapour going into the condenser**. It tells you which liquid is being collected. The boiling mixture itself can be hotter.
+
+Option To stop the thermometer from getting wet is not the reason, because vapour condenses on it anyway. Option To make the liquid boil at a lower temperature is wrong because a thermometer does not change the boiling point. Option To help the vapour to condense in the flask is wrong because the vapour should condense in the condenser.",,no
+Chemistry,Matter and Separation Techniques,Pure and impure substances,hard,"A clear, colourless liquid boils at **103 °C** at normal pressure. When it is evaporated completely, a white solid is left. What is the liquid most likely to be?",Water with a solid dissolved in it,Pure water,Pure ethanol,Water with ethanol dissolved in it,,A,"A dissolved solid **raises** the boiling point above 100 °C, and it is left behind when the water evaporates. Both facts fit a solution of a solid in water.
+
+Option Pure water boils at 100 °C and leaves nothing. Option Pure ethanol boils at 78 °C. Option Water with ethanol dissolved in it starts to boil below 100 °C and leaves no solid.",,no
+Chemistry,Matter and Separation Techniques,"Elements, compounds and mixtures",hard,"When 5.6 g of iron and 3.2 g of sulphur are heated together, 8.8 g of a black solid forms. A magnet attracts none of it. When 6.6 g of iron and 3.2 g of sulphur are used, 1 g of iron is left over. What does this show about the black solid?",It is a mixture of iron and sulphur,It is a compound with a fixed composition,It is a new element,It is an alloy of iron,,B,"Iron and sulphur always combine in the **same ratio by mass**, 5.6 to 3.2, and any extra iron is left over. A fixed composition and new properties are the marks of a **compound**.
+
+Option It is a mixture of iron and sulphur is wrong because a mixture can have any composition, and its iron would still be magnetic. Option It is a new element is wrong because it is made from two elements. Option It is an alloy of iron is wrong because alloys are mixtures, and their composition can vary.",,no

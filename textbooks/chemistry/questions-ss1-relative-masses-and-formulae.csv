@@ -1,0 +1,119 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Chemical Formulae and Equations,Chemical symbols and formulae,easy,What is the chemical symbol for **potassium**?,K,P,Po,Ca,,A,"The symbol comes from the Latin name, *kalium*, so it is **K**.
+
+Option P is phosphorus. Option Po is polonium. Option Ca is calcium.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,easy,"What is the relative molecular mass of carbon (IV) oxide, $\mathrm{CO_2}$? (C = 12, O = 16)",28,44,56,22,,B,"$12 + (2 \times 16) = 12 + 32 = 44$
+
+Option 28 counts only one oxygen atom, so it is carbon (II) oxide. Option 56 doubles the carbon as well as the oxygen. Option 22 is half of the right answer, which is the vapour density.",,no
+Chemistry,Chemical Formulae and Equations,Chemical symbols and formulae,easy,Aluminium has a valency of 3 and oxygen has a valency of 2. What is the formula of aluminium oxide?,$\mathrm{AlO}$,$\mathrm{Al_3O_2}$,$\mathrm{Al_2O_3}$,$\mathrm{AlO_3}$,,C,"Exchange the valencies: aluminium takes the 2 and oxygen takes the 3, giving $\mathrm{Al_2O_3}$.
+
+Check with the charges: $2 \times (+3) + 3 \times (-2) = 0$.
+
+Option $\mathrm{AlO}$ does not balance the charges, because +3 and −2 do not add up to zero. Option $\mathrm{Al_3O_2}$ writes each valency next to its own element. Option $\mathrm{AlO_3}$ leaves out the 2 for aluminium.",,no
+Chemistry,Chemical Formulae and Equations,Chemical symbols and formulae,easy,How many atoms are shown in the formula $\mathrm{Mg(OH)_2}$?,3,4,6,5,,D,"The 2 outside the bracket multiplies **everything** inside it: 1 magnesium, 2 oxygen and 2 hydrogen atoms.
+
+$1 + 2 + 2 = 5$
+
+Option 3 counts the kinds of atom, not the atoms. Option 4 applies the 2 to the hydrogen only. Option 6 applies the 2 to the magnesium too.",,no
+Chemistry,Chemical Formulae and Equations,Naming inorganic compounds,easy,What is the name of $\mathrm{FeCl_3}$?,Iron (III) chloride,Iron (II) chloride,Iron (I) chloride,Iron (III) trioxochlorate (V),,A,"Each chloride ion has a charge of −1. Three of them need iron with an oxidation number of **+3**.
+
+Option Iron (II) chloride is $\mathrm{FeCl_2}$. Option Iron (I) chloride would be FeCl, but iron does not usually have an oxidation number of +1. Option Iron (III) trioxochlorate (V) contains oxygen, and there is none in $\mathrm{FeCl_3}$.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,easy,"What is the oxidation number of oxygen in **oxygen gas**, $\mathrm{O_2}$?",-2,0,+2,-1,,B,"An element that is not combined with another element always has an oxidation number of **0**.
+
+Option -2 is the oxidation number of oxygen in most of its compounds. Option +2 has the wrong sign as well. Option -1 is the oxidation number of oxygen in peroxides, such as $\mathrm{H_2O_2}$.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,easy,The molecular formula of glucose is $\mathrm{C_6H_{12}O_6}$. What is its **empirical** formula?,$\mathrm{C_6H_{12}O_6}$,$\mathrm{C_3H_6O_3}$,$\mathrm{CH_2O}$,$\mathrm{CHO}$,,C,"The empirical formula shows the simplest whole-number ratio. Divide 6, 12 and 6 by 6 to get 1 : 2 : 1.
+
+Option $\mathrm{C_6H_{12}O_6}$ is the molecular formula. Option $\mathrm{C_3H_6O_3}$ can still be divided by 3. Option $\mathrm{CHO}$ loses the 2 for hydrogen.",,no
+Chemistry,Chemical Formulae and Equations,Naming inorganic compounds,easy,Which is the **tetraoxosulphate (VI)** ion?,$\mathrm{SO_3^{2-}}$,$\mathrm{SO_4^-}$,$\mathrm{S^{2-}}$,$\mathrm{SO_4^{2-}}$,,D,"""Tetraoxo"" means four oxygen atoms. The ion is $\mathrm{SO_4^{2-}}$, in which sulphur has an oxidation number of +6.
+
+Option $\mathrm{SO_3^{2-}}$ has only three oxygen atoms and is the trioxosulphate (IV) ion. Option $\mathrm{SO_4^-}$ has the wrong charge. Option $\mathrm{S^{2-}}$ has no oxygen and is the sulphide ion.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,medium,"Bones contain calcium tetraoxophosphate (V), $\mathrm{Ca_3(PO_4)_2}$. What is the percentage by mass of **phosphorus** in it? (O = 16, P = 31, Ca = 40)",$20.0\%$,$10.0\%$,$14.4\%$,$38.7\%$,,A,"Relative formula mass $= (3 \times 40) + (2 \times 31) + (8 \times 16) = 310$
+
+$\dfrac{2 \times 31}{310} \times 100 = 20.0\%$
+
+Option $10.0\%$ counts only one phosphorus atom. Option $14.4\%$ leaves out the 2 outside the bracket altogether. Option $38.7\%$ is the percentage of calcium.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,medium,"What is the oxidation number of chromium in potassium heptaoxodichromate (VI), $\mathrm{K_2Cr_2O_7}$?",+12,+6,+7,-6,,B,"Let the oxidation number of chromium be $x$. The total must be 0.
+
+$2(+1) + 2x + 7(-2) = 0$
+
+$2x = 12$, so $x = +6$
+
+Option +12 is the total for both chromium atoms. Option +7 leaves out the potassium. Option -6 has the wrong sign.",,no
+Chemistry,Chemical Formulae and Equations,Naming inorganic compounds,medium,What is the systematic name of $\mathrm{KClO_3}$?,Potassium trioxochlorate (VI),Potassium chloride,Potassium trioxochlorate (V),Potassium oxochlorate (I),,C,"There are three oxygen atoms, so it is a **trioxo**chlorate. The oxidation number of chlorine is given by $+1 + x - 6 = 0$, so $x = +5$.
+
+Option Potassium trioxochlorate (VI) leaves out the +1 of potassium. Option Potassium chloride is KCl, which has no oxygen. Option Potassium oxochlorate (I) is KClO, with only one oxygen atom.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,medium,"A compound contains 52.2% carbon, 13.0% hydrogen and 34.8% oxygen by mass. What is its empirical formula? (H = 1, C = 12, O = 16)",$\mathrm{CH_3O}$,$\mathrm{C_4HO_3}$,$\mathrm{C_2H_6O_2}$,$\mathrm{C_2H_6O}$,,D,"Divide each percentage by the relative atomic mass:
+
+C: $\dfrac{52.2}{12} = 4.35$, H: $\dfrac{13.0}{1} = 13.0$, O: $\dfrac{34.8}{16} = 2.175$
+
+Divide by the smallest, 2.175, to get 2 : 6 : 1.
+
+Option $\mathrm{CH_3O}$ halves the carbon and the hydrogen but not the oxygen. Option $\mathrm{C_4HO_3}$ uses the percentages themselves as the ratio. Option $\mathrm{C_2H_6O_2}$ divides the oxygen by 8 instead of 16.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,medium,"A hydrocarbon has the empirical formula $\mathrm{CH_2}$ and a relative molecular mass of 70. What is its molecular formula? (H = 1, C = 12)",$\mathrm{C_5H_{10}}$,$\mathrm{CH_2}$,$\mathrm{C_5H_{12}}$,$\mathrm{C_{10}H_{20}}$,,A,"The mass of one $\mathrm{CH_2}$ unit is $12 + 2 = 14$.
+
+$\dfrac{70}{14} = 5$ units, so the molecule is $\mathrm{C_5H_{10}}$.
+
+Option $\mathrm{CH_2}$ is the empirical formula, with a mass of only 14. Option $\mathrm{C_5H_{12}}$ has a mass of 72, and its atoms are not in the ratio 1 : 2. Option $\mathrm{C_{10}H_{20}}$ has a mass of 140, which treats 70 as the vapour density.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,medium,"What is the oxidation number of nitrogen in the ammonium ion, $\mathrm{NH_4^+}$?",+3,-3,-4,-5,,B,"In an ion, the oxidation numbers add up to the **charge**, which is +1 here.
+
+$x + 4(+1) = +1$, so $x = -3$
+
+Option +3 has the wrong sign. Option -4 makes the total 0, but this is an ion and not a neutral molecule. Option -5 uses a charge of −1.",,no
+Chemistry,Chemical Formulae and Equations,Chemical symbols and formulae,medium,What is the formula of iron (III) tetraoxosulphate (VI)?,$\mathrm{Fe_3(SO_4)_2}$,$\mathrm{FeSO_4}$,$\mathrm{Fe_2(SO_4)_3}$,$\mathrm{Fe(SO_4)_3}$,,C,"Iron (III) is $\mathrm{Fe^{3+}}$ and the tetraoxosulphate (VI) ion is $\mathrm{SO_4^{2-}}$. Two $\mathrm{Fe^{3+}}$ ions (+6) balance three $\mathrm{SO_4^{2-}}$ ions (−6).
+
+Option $\mathrm{Fe_3(SO_4)_2}$ gives a total charge of $+9 - 4$, which is not zero. Option $\mathrm{FeSO_4}$ is iron (**II**) tetraoxosulphate (VI). Option $\mathrm{Fe(SO_4)_3}$ gives a total charge of $+3 - 6$.",,no
+Chemistry,Chemical Formulae and Equations,Chemical symbols and formulae,medium,The formula of the chloride of a metal M is $\mathrm{MCl_3}$. What is the formula of its **oxide**?,$\mathrm{MO_3}$,$\mathrm{M_3O_2}$,$\mathrm{MO}$,$\mathrm{M_2O_3}$,,D,"Chlorine has a valency of 1, so M has a valency of **3**. Oxygen has a valency of 2. Exchange them to get $\mathrm{M_2O_3}$.
+
+Option $\mathrm{MO_3}$ only puts O in place of Cl, but one oxygen does the work of two chlorines. Option $\mathrm{M_3O_2}$ writes each valency beside its own element. Option $\mathrm{MO}$ is right only for a metal with a valency of 2.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,medium,"What percentage by mass of washing soda, $\mathrm{Na_2CO_3 \cdot 10H_2O}$, is **water**? (H = 1, C = 12, O = 16, Na = 23)",$62.9\%$,$6.3\%$,$37.1\%$,$10\%$,,A,"Mass of water $= 10 \times 18 = 180$
+
+Total mass $= 106 + 180 = 286$
+
+$\dfrac{180}{286} \times 100 = 62.9\%$
+
+Option $6.3\%$ counts only one water molecule. Option $37.1\%$ is the percentage of the salt without its water. Option $10\%$ reads the number 10 in the formula as a percentage.",,no
+Chemistry,Chemical Formulae and Equations,Naming inorganic compounds,medium,Baking soda is $\mathrm{NaHCO_3}$. What is its systematic name?,Sodium trioxocarbonate (IV),Sodium hydrogen trioxocarbonate (IV),Sodium hydroxide,Sodium hydrogen tetraoxosulphate (VI),,B,"The ion $\mathrm{HCO_3^-}$ is the **hydrogen trioxocarbonate (IV)** ion. Carbon has an oxidation number of +4 in it.
+
+Option Sodium trioxocarbonate (IV) is $\mathrm{Na_2CO_3}$, which has no hydrogen. Option Sodium hydroxide is $\mathrm{NaOH}$, which has no carbon. Option Sodium hydrogen tetraoxosulphate (VI) is $\mathrm{NaHSO_4}$, which contains sulphur.",,no
+Chemistry,Chemical Formulae and Equations,Naming inorganic compounds,medium,Which formula is **copper (I) oxide**?,$\mathrm{CuO}$,$\mathrm{CuO_2}$,$\mathrm{Cu_2O}$,$\mathrm{Cu(OH)_2}$,,C,"In copper (I) oxide, copper has an oxidation number of +1. Two copper atoms are needed to balance the −2 of one oxygen: $\mathrm{Cu_2O}$.
+
+Option $\mathrm{CuO}$ is copper (**II**) oxide. Option $\mathrm{CuO_2}$ would need copper with an oxidation number of +4. Option $\mathrm{Cu(OH)_2}$ is copper (II) hydroxide.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,hard,"When 5.20 g of chromium is burnt in oxygen, 7.60 g of an oxide is formed. What is its empirical formula? (O = 16, Cr = 52)",$\mathrm{CrO}$,$\mathrm{Cr_3O_2}$,$\mathrm{CrO_3}$,$\mathrm{Cr_2O_3}$,,D,"Mass of oxygen $= 7.60 - 5.20 = 2.40$ g
+
+Moles of Cr $= \dfrac{5.20}{52} = 0.10$ and moles of O $= \dfrac{2.40}{16} = 0.15$
+
+The ratio $0.10 : 0.15$ is $2 : 3$.
+
+Option $\mathrm{CrO}$ rounds 1.5 down to 1. Option $\mathrm{Cr_3O_2}$ turns the ratio upside down. Option $\mathrm{CrO_3}$ divides the mass of oxygen by 8 instead of 16.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,hard,"When 4.88 g of hydrated barium chloride, $\mathrm{BaCl_2 \cdot xH_2O}$, is heated, 4.16 g of the anhydrous salt is left. What is $x$? (H = 1, O = 16, Cl = 35.5, Ba = 137)",2,0.5,4,0.17,,A,"Moles of $\mathrm{BaCl_2}$ $= \dfrac{4.16}{208} = 0.02$
+
+Mass of water $= 4.88 - 4.16 = 0.72$ g, so moles of water $= \dfrac{0.72}{18} = 0.04$
+
+$x = \dfrac{0.04}{0.02} = 2$
+
+Option 0.5 divides the wrong way round. Option 4 comes from the 0.04 mole of water alone. Option 0.17 divides the masses instead of the moles.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,hard,"Chlorophyll is 2.7% magnesium by mass. Each molecule contains **one** magnesium atom. What is its relative molecular mass, to the nearest whole number? (Mg = 24)",9,889,65,444,,B,"2.7% of the relative molecular mass is 24, so:
+
+$M_r = \dfrac{24 \times 100}{2.7} = 889$
+
+Option 9 divides 24 by 2.7 and forgets that 2.7 is a percentage. Option 65 multiplies 24 by 2.7. Option 444 uses 12, the atomic number of magnesium.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,hard,What is the oxidation number of sulphur in $\mathrm{Na_2S_2O_3}$?,+4,+6,+2,-2,,C,"$2(+1) + 2x + 3(-2) = 0$
+
+$2x = 4$, so $x = +2$ (the average for the two sulphur atoms)
+
+Option +4 is the total for both sulphur atoms. Option +6 is the oxidation number in tetraoxosulphate (VI) salts, such as $\mathrm{Na_2SO_4}$. Option -2 is the oxidation number in sulphides, such as $\mathrm{Na_2S}$.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,hard,"A farmer wants the fertiliser with the **highest** percentage of nitrogen by mass. Which one is it? (H = 1, C = 12, N = 14, O = 16, Na = 23, S = 32)","Ammonium trioxonitrate (V), $\mathrm{NH_4NO_3}$","Ammonium tetraoxosulphate (VI), $\mathrm{(NH_4)_2SO_4}$","Sodium trioxonitrate (V), $\mathrm{NaNO_3}$","Urea, $\mathrm{CO(NH_2)_2}$",,D,"Work out $\dfrac{\text{mass of N}}{\text{relative mass}} \times 100$ for each.
+
+Urea: $\dfrac{28}{60} \times 100 = 46.7\%$
+
+Option Ammonium trioxonitrate (V), $\mathrm{NH_4NO_3}$ has $\dfrac{28}{80}$, or 35.0%. Option Ammonium tetraoxosulphate (VI), $\mathrm{(NH_4)_2SO_4}$ has $\dfrac{28}{132}$, or 21.2%. Option Sodium trioxonitrate (V), $\mathrm{NaNO_3}$ has $\dfrac{14}{85}$, or 16.5%.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,hard,"An acid contains 26.7% carbon, 2.2% hydrogen and 71.1% oxygen by mass. Its relative molecular mass is 90. What is its molecular formula? (H = 1, C = 12, O = 16)",$\mathrm{C_2H_2O_4}$,$\mathrm{CHO_2}$,$\mathrm{C_3H_6O_3}$,$\mathrm{C_2H_2O_2}$,,A,"C: $\dfrac{26.7}{12} = 2.2$, H: $\dfrac{2.2}{1} = 2.2$, O: $\dfrac{71.1}{16} = 4.4$
+
+The ratio is 1 : 1 : 2, so the empirical formula is $\mathrm{CHO_2}$, with a mass of 45. Since $\dfrac{90}{45} = 2$, the molecular formula is $\mathrm{C_2H_2O_4}$.
+
+Option $\mathrm{CHO_2}$ is only the empirical formula. Option $\mathrm{C_3H_6O_3}$ also has a relative molecular mass of 90, but it is 40% carbon. Option $\mathrm{C_2H_2O_2}$ has too little oxygen, and its relative molecular mass is 58.",,no
+Chemistry,Atomic Structure,Relative atomic and molecular mass,hard,"The relative formula mass of $\mathrm{M_2(SO_4)_3}$ is 400. What is the relative atomic mass of the metal M? (O = 16, S = 32)",112,56,152,200,,B,"Mass of three $\mathrm{SO_4}$ groups $= 3 \times 96 = 288$
+
+Mass of two M atoms $= 400 - 288 = 112$, so M $= \dfrac{112}{2} = 56$
+
+Option 112 is the mass of both atoms of M. Option 152 takes away only one $\mathrm{SO_4}$ group before halving. Option 200 halves the whole mass and ignores the $\mathrm{SO_4}$ groups.",,no

@@ -1,0 +1,141 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,easy,"In a chemical reaction, the total mass of the products equals the total mass of the reactants. Which law is this?",The law of conservation of mass,The law of definite proportions,The law of multiple proportions,Boyle's law,,A,"Atoms are only rearranged in a reaction. None are made or lost, so the total mass **stays the same**.
+
+Option The law of definite proportions says that a pure compound always has the same elements in the same ratio by mass. Option The law of multiple proportions is about two elements that form more than one compound. Option Boyle's law is about the pressure and volume of a gas.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,easy,What does the state symbol **(aq)** mean in a chemical equation?,A pure liquid,Dissolved in water,A solid,A gas,,B,"(aq) is short for *aqueous*, which means **dissolved in water**.
+
+Option A pure liquid is shown by (l). Option A solid is shown by (s). Option A gas is shown by (g).",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,easy,"This equation is not balanced: $\mathrm{H_2 \,+\, Cl_2 \rightarrow HCl}$. Which number must be put in front of $\mathrm{HCl}$?",1,3,2,4,,C,"There are 2 hydrogen atoms and 2 chlorine atoms on the left. Two molecules of $\mathrm{HCl}$ contain the same:
+
+$\mathrm{H_2 \,+\, Cl_2 \rightarrow 2HCl}$
+
+Option 1 leaves the equation as it is, with atoms missing on the right. Option 3 gives 3 of each atom on the right. Option 4 gives 4 of each atom on the right.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,easy,How many **oxygen** atoms are shown by $\mathrm{4HNO_3}$?,3,7,4,12,,D,"Each $\mathrm{HNO_3}$ has 3 oxygen atoms, and the 4 in front multiplies the whole formula:
+
+$4 \times 3 = 12$
+
+Option 3 is the number in one molecule. Option 7 adds 4 and 3. Option 4 is the number of molecules.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,easy,Which equation for the burning of sodium in chlorine is **balanced**?,"$\mathrm{2Na \,+\, Cl_2 \rightarrow 2NaCl}$","$\mathrm{Na \,+\, Cl_2 \rightarrow NaCl}$","$\mathrm{2Na \,+\, Cl_2 \rightarrow NaCl}$","$\mathrm{Na \,+\, Cl_2 \rightarrow 2NaCl}$",,A,"In $\mathrm{2Na \,+\, Cl_2 \rightarrow 2NaCl}$, each side has 2 sodium atoms and 2 chlorine atoms.
+
+Option $\mathrm{Na \,+\, Cl_2 \rightarrow NaCl}$ has 2 chlorine atoms on the left and 1 on the right. Option $\mathrm{2Na \,+\, Cl_2 \rightarrow NaCl}$ has too few sodium and chlorine atoms on the right. Option $\mathrm{Na \,+\, Cl_2 \rightarrow 2NaCl}$ has 1 sodium atom on the left and 2 on the right.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,easy,"Pure water from rain, from a river and from a laboratory reaction always contains 11.1% hydrogen by mass. Which law does this show?",The law of conservation of mass,The law of definite proportions,The law of multiple proportions,Charles' law,,B,"The law of **definite proportions** says that all pure samples of a compound contain the same elements in the same proportion by mass.
+
+Option The law of conservation of mass compares the masses before and after a reaction. Option The law of multiple proportions needs two or more compounds of the same elements, but there is only one compound here. Option Charles' law is about the volume and temperature of a gas.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,easy,What name is given to the substances on the **left-hand side** of a chemical equation?,Products,Residues,Reactants,Filtrates,,C,"The substances that react together, the **reactants**, are written on the left. The arrow points to the products.
+
+Option Products are formed in the reaction and are on the right. Option Residues are the solids left on filter paper. Option Filtrates are the liquids that pass through filter paper.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,easy,"When 2.4 g of magnesium is burnt completely, 4.0 g of magnesium oxide is formed. What mass of oxygen was used?",6.4 g,9.6 g,0.6 g,1.6 g,,D,"Mass is conserved, so magnesium + oxygen = magnesium oxide.
+
+$4.0 - 2.4 = 1.6$ g
+
+Option 6.4 g adds the masses instead of subtracting. Option 9.6 g multiplies them. Option 0.6 g divides 2.4 by 4.0.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,medium,12 g of carbon combines with 16 g of oxygen in one oxide and with 32 g of oxygen in another. Which law do these results show?,The law of multiple proportions,The law of definite proportions,The law of conservation of mass,Gay-Lussac's law,,A,"The same mass of carbon combines with 16 g and 32 g of oxygen. These are in the simple ratio **1 : 2**, which is what the law of multiple proportions says.
+
+Option The law of definite proportions is about one compound, but there are two here. Option The law of conservation of mass compares the masses before and after a reaction. Option Gay-Lussac's law is about the volumes of reacting gases.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,medium,"What are the smallest whole numbers, in order, that balance this equation? $\mathrm{Al \,+\, O_2 \rightarrow Al_2O_3}$","2, 3, 1","4, 3, 2","2, 1, 1","4, 2, 3",,B,"Oxygen comes in twos on the left and in threes on the right, so 6 oxygen atoms are needed on each side. That gives $\mathrm{3O_2}$ and $\mathrm{2Al_2O_3}$, and so 4 aluminium atoms:
+
+$\mathrm{4Al \,+\, 3O_2 \rightarrow 2Al_2O_3}$
+
+Option 2, 3, 1 has 6 oxygen atoms on the left and only 3 on the right. Option 2, 1, 1 has 2 oxygen atoms on the left and 3 on the right. Option 4, 2, 3 swaps the numbers for oxygen and the oxide.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"What mass of calcium oxide is formed when 25 g of calcium trioxocarbonate (IV) is heated until no more gas is given off? (C = 12, O = 16, Ca = 40)
+
+$\mathrm{CaCO_3(s) \rightarrow CaO(s) \,+\, CO_2(g)}$",11 g,56 g,14 g,44.6 g,,C,"100 g of $\mathrm{CaCO_3}$ gives 56 g of $\mathrm{CaO}$.
+
+$\dfrac{56}{100} \times 25 = 14$ g
+
+Option 11 g is the mass of carbon (IV) oxide given off. Option 56 g is the mass formed from 100 g. Option 44.6 g divides by 56 and multiplies by 100, which is upside down. It is also more than the 25 g used.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,medium,Phosphorus is burnt inside a **sealed** flask. The flask and its contents are weighed before and after. What happens to the total mass?,"It increases, because oxides are heavier","It decreases, because the phosphorus is used up","It decreases, because smoke has no mass",It stays the same,,D,"Nothing can enter or leave the sealed flask, and no atoms are made or destroyed. The total mass is **conserved**.
+
+Option It increases, because oxides are heavier forgets that the oxygen was already in the flask and had already been weighed. Option It decreases, because the phosphorus is used up is wrong because its atoms are still there, in the oxide. Option It decreases, because smoke has no mass is wrong because smoke is made of tiny solid particles, which have mass.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"What mass of iron is obtained from 80 g of iron (III) oxide? (O = 16, Fe = 56)
+
+$\mathrm{Fe_2O_3(s) \,+\, 3CO(g) \rightarrow 2Fe(s) \,+\, 3CO_2(g)}$",56 g,28 g,112 g,24 g,,A,"160 g of $\mathrm{Fe_2O_3}$ gives $2 \times 56 = 112$ g of iron.
+
+$\dfrac{112}{160} \times 80 = 56$ g
+
+Option 28 g forgets that each $\mathrm{Fe_2O_3}$ gives two iron atoms. Option 112 g is the mass from 160 g of the oxide. Option 24 g is the mass of oxygen removed.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,medium,"Cooking gas contains propane, $\mathrm{C_3H_8}$. How many molecules of oxygen are needed to burn **one** molecule of propane completely?",10,5,7,3,,B,"$\mathrm{C_3H_8 \,+\, 5O_2 \rightarrow 3CO_2 \,+\, 4H_2O}$
+
+The products contain $6 + 4 = 10$ oxygen atoms, which is **5** molecules of $\mathrm{O_2}$.
+
+Option 10 is the number of oxygen atoms, not molecules. Option 7 adds the numbers in front of $\mathrm{CO_2}$ and $\mathrm{H_2O}$. Option 3 supplies oxygen for the carbon only and forgets the hydrogen.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"What mass of hydrogen is given off when 13 g of zinc reacts with excess hydrochloric acid? (H = 1, Zn = 65)
+
+$\mathrm{Zn(s) \,+\, 2HCl(aq) \rightarrow ZnCl_2(aq) \,+\, H_2(g)}$",0.2 g,0.8 g,0.4 g,2 g,,C,"Moles of zinc $= \dfrac{13}{65} = 0.2$, so 0.2 mole of $\mathrm{H_2}$ is formed.
+
+Mass $= 0.2 \times 2 = 0.4$ g
+
+Option 0.2 g is the number of **moles** of hydrogen, or uses 1 for the mass of $\mathrm{H_2}$. Option 0.8 g doubles the answer because of the 2 in front of $\mathrm{HCl}$. Option 2 g is the mass given by 65 g of zinc.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,medium,Which **ionic** equation shows what happens when any strong acid neutralises any strong alkali?,"$\mathrm{Na^+(aq) \,+\, Cl^-(aq) \rightarrow NaCl(s)}$","$\mathrm{2H^+(aq) \,+\, O^{2-}(aq) \rightarrow H_2O(l)}$","$\mathrm{H_2(g) \,+\, Cl_2(g) \rightarrow 2HCl(g)}$","$\mathrm{H^+(aq) \,+\, OH^-(aq) \rightarrow H_2O(l)}$",,D,"The acid supplies $\mathrm{H^+}$ ions and the alkali supplies $\mathrm{OH^-}$ ions. They join to form **water**. The other ions stay in the solution unchanged.
+
+Option $\mathrm{Na^+(aq) \,+\, Cl^-(aq) \rightarrow NaCl(s)}$ happens only when the water is evaporated, and only for one salt. Option $\mathrm{2H^+(aq) \,+\, O^{2-}(aq) \rightarrow H_2O(l)}$ is wrong because an alkali in water contains $\mathrm{OH^-}$ ions, not $\mathrm{O^{2-}}$ ions. Option $\mathrm{H_2(g) \,+\, Cl_2(g) \rightarrow 2HCl(g)}$ shows how hydrogen chloride is made, not neutralisation.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,medium,A 4.0 g sample of copper (II) oxide contains 3.2 g of copper. What mass of copper is in a 10.0 g sample of the **same** oxide?,8.0 g,2.0 g,12.5 g,9.2 g,,A,"By the law of definite proportions, the fraction of copper is the same in both samples.
+
+$\dfrac{3.2}{4.0} \times 10.0 = 8.0$ g
+
+Option 2.0 g is the mass of oxygen in the second sample. Option 12.5 g turns the fraction upside down, and is more than the whole sample. Option 9.2 g adds 6.0 g to the copper, because the sample is 6.0 g heavier. But part of the extra mass is oxygen.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"What volume of oxygen, measured at s.t.p., is given off when 17 g of sodium trioxonitrate (V) is heated? (N = 14, O = 16, Na = 23; molar volume at s.t.p. = 22.4 $\text{dm}^3$)
+
+$\mathrm{2NaNO_3(s) \rightarrow 2NaNO_2(s) \,+\, O_2(g)}$",$4.48\text{ dm}^3$,$2.24\text{ dm}^3$,$22.4\text{ dm}^3$,$1.12\text{ dm}^3$,,B,"Moles of $\mathrm{NaNO_3}$ $= \dfrac{17}{85} = 0.2$
+
+2 moles of $\mathrm{NaNO_3}$ give 1 mole of $\mathrm{O_2}$, so 0.1 mole of $\mathrm{O_2}$ is formed.
+
+$0.1 \times 22.4 = 2.24\text{ dm}^3$
+
+Option $4.48\text{ dm}^3$ takes the moles of oxygen as 0.2. Option $22.4\text{ dm}^3$ is the volume of one whole mole. Option $1.12\text{ dm}^3$ halves the moles twice.",,no
+Chemistry,Chemical Formulae and Equations,Chemical equations,medium,"This equation is balanced with the smallest whole numbers: $\mathrm{NH_3 \,+\, O_2 \rightarrow NO \,+\, H_2O}$. Which number goes in front of $\mathrm{NH_3}$?",2,6,4,5,,C,"$\mathrm{4NH_3 \,+\, 5O_2 \rightarrow 4NO \,+\, 6H_2O}$
+
+Each side has 4 nitrogen, 12 hydrogen and 10 oxygen atoms.
+
+Option 2 would need $2\frac{1}{2}$ molecules of oxygen, which is not a whole number. Option 6 is the number in front of $\mathrm{H_2O}$. Option 5 is the number in front of $\mathrm{O_2}$.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"10 g of hydrogen is mixed with 64 g of oxygen and exploded. What mass of water is formed? (H = 1, O = 16)
+
+$\mathrm{2H_2(g) \,+\, O_2(g) \rightarrow 2H_2O(g)}$",90 g,74 g,36 g,72 g,,D,"Moles of $\mathrm{H_2}$ $= \dfrac{10}{2} = 5$ and moles of $\mathrm{O_2}$ $= \dfrac{64}{32} = 2$
+
+2 moles of $\mathrm{O_2}$ need only 4 moles of $\mathrm{H_2}$, so the oxygen runs out first. It gives 4 moles of water:
+
+$4 \times 18 = 72$ g
+
+Option 90 g uses all 5 moles of hydrogen, but there is not enough oxygen for that. Option 74 g adds the two masses, but 2 g of hydrogen is left over. Option 36 g takes 1 mole of oxygen as giving 1 mole of water.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,hard,One oxide of sulphur is 50% sulphur by mass and another is 40% sulphur. What is the ratio of the masses of oxygen that combine with **1 g of sulphur** in the two oxides?,$2 : 3$,$5 : 6$,$5 : 4$,$3 : 2$,,A,"First oxide: 50 g of sulphur combines with 50 g of oxygen, so 1 g combines with 1 g.
+
+Second oxide: 40 g of sulphur combines with 60 g of oxygen, so 1 g combines with 1.5 g.
+
+The ratio is $1 : 1.5$, or $2 : 3$. A simple ratio like this shows the law of multiple proportions.
+
+Option $5 : 6$ compares the percentages of oxygen without fixing the mass of sulphur. Option $5 : 4$ compares the percentages of sulphur. Option $3 : 2$ puts the second oxide first.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"A 5.0 g sample of impure zinc reacts with excess hydrochloric acid and gives 1.344 $\text{dm}^3$ of hydrogen at s.t.p. The impurities don't react. What is the percentage purity of the zinc? (Zn = 65; molar volume at s.t.p. = 22.4 $\text{dm}^3$)
+
+$\mathrm{Zn(s) \,+\, 2HCl(aq) \rightarrow ZnCl_2(aq) \,+\, H_2(g)}$",$22\%$,$78\%$,$39\%$,$6\%$,,B,"Moles of hydrogen $= \dfrac{1.344}{22.4} = 0.06$, so 0.06 mole of zinc reacted.
+
+Mass of zinc $= 0.06 \times 65 = 3.9$ g
+
+Purity $= \dfrac{3.9}{5.0} \times 100 = 78\%$
+
+Option $22\%$ is the percentage of the impurities. Option $39\%$ halves the moles because of the 2 in front of $\mathrm{HCl}$. Option $6\%$ turns the 0.06 mole straight into a percentage.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"A 20 g mixture of calcium trioxocarbonate (IV) and calcium oxide is heated strongly until its mass stops changing. It loses 4.4 g. What mass of calcium **trioxocarbonate (IV)** was in the mixture? (C = 12, O = 16, Ca = 40)
+
+$\mathrm{CaCO_3(s) \rightarrow CaO(s) \,+\, CO_2(g)}$",4.4 g,5.6 g,10 g,15.6 g,,C,"Calcium oxide does not break down, so the loss is all carbon (IV) oxide from the calcium trioxocarbonate (IV).
+
+44 g of $\mathrm{CO_2}$ comes from 100 g of $\mathrm{CaCO_3}$, so 4.4 g comes from 10 g.
+
+Option 4.4 g is the mass of carbon (IV) oxide. Option 5.6 g is the mass of new calcium oxide formed. Option 15.6 g is the mass of solid left at the end.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"7.2 g of magnesium is heated with 3.2 g of oxygen until the reaction stops. What mass of magnesium is **left over**? (O = 16, Mg = 24)
+
+$\mathrm{2Mg(s) \,+\, O_2(g) \rightarrow 2MgO(s)}$",4.0 g,4.8 g,0.8 g,2.4 g,,D,"Moles of $\mathrm{O_2}$ $= \dfrac{3.2}{32} = 0.1$, which reacts with $2 \times 0.1 = 0.2$ mole of magnesium.
+
+Mass of magnesium used $= 0.2 \times 24 = 4.8$ g
+
+Mass left $= 7.2 - 4.8 = 2.4$ g
+
+Option 4.0 g subtracts the mass of oxygen from the mass of magnesium. Option 4.8 g is the mass that reacted. Option 0.8 g takes the ratio 2 : 1 as a ratio of masses, not of moles.",,no
+Chemistry,Chemical Formulae and Equations,Laws of chemical combination,hard,"In methane, 3 g of carbon combines with 1 g of hydrogen. In water, 8 g of oxygen combines with 1 g of hydrogen. What does the law of **reciprocal proportions** predict for carbon and oxygen when they combine with each other?","3 g of carbon to 8 g of oxygen, or a simple multiple of this","8 g of carbon to 3 g of oxygen, or a simple multiple of this","4 g of carbon to 9 g of oxygen, or a simple multiple of this","Any masses, because the compounds are different",,A,"The masses of carbon and oxygen that combine with the **same** mass of hydrogen (1 g) are 3 g and 8 g. The law says that they combine with each other in this ratio, or a simple multiple of it. In $\mathrm{CO_2}$ the ratio is $12 : 32$, which is exactly $3 : 8$.
+
+Option 8 g of carbon to 3 g of oxygen, or a simple multiple of this has the two elements the wrong way round. Option 4 g of carbon to 9 g of oxygen, or a simple multiple of this adds the hydrogen to each mass. Option Any masses, because the compounds are different is wrong because elements always combine in fixed proportions.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"When 0.1 mole of a hydrocarbon is burnt completely, it gives 17.6 g of carbon (IV) oxide and 9.0 g of water. What is its **molecular** formula? (H = 1, C = 12, O = 16)",$\mathrm{C_4H_5}$,$\mathrm{C_4H_{10}}$,$\mathrm{C_2H_5}$,$\mathrm{C_5H_4}$,,B,"Moles of $\mathrm{CO_2}$ $= \dfrac{17.6}{44} = 0.4$, so 0.1 mole of the hydrocarbon holds 0.4 mole of C.
+
+Moles of $\mathrm{H_2O}$ $= \dfrac{9.0}{18} = 0.5$, which holds $2 \times 0.5 = 1.0$ mole of H.
+
+One mole of the hydrocarbon therefore has 4 moles of C and 10 moles of H.
+
+Option $\mathrm{C_4H_5}$ forgets that each water molecule has 2 hydrogen atoms. Option $\mathrm{C_2H_5}$ is the empirical formula. Option $\mathrm{C_5H_4}$ swaps the moles of carbon (IV) oxide and water.",,no

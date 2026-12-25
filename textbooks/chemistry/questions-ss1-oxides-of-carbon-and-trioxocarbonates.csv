@@ -1,0 +1,129 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Carbon and Its Compounds,Oxides of carbon,easy,Ice cream sellers sometimes use **solid carbon (IV) oxide** to keep ice cream cold. What is its common name?,Dry ice,Soda ash,Quicklime,Washing soda,,A,"Solid carbon (IV) oxide is called **dry ice** because it changes straight to a gas and leaves no liquid.
+
+Option Soda ash is anhydrous sodium trioxocarbonate (IV). Option Quicklime is calcium oxide. Option Washing soda is hydrated sodium trioxocarbonate (IV).",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,easy,Why is **carbon (II) oxide** so dangerous to breathe in?,It burns the lungs like a strong acid,It joins with haemoglobin and stops it carrying oxygen,It turns the blood into carbon,It smells so bad that people faint,,B,"Carbon (II) oxide holds on to the **haemoglobin** in red blood cells much more strongly than oxygen does, so the body is starved of oxygen.
+
+Option It burns the lungs like a strong acid is wrong because the gas is neutral. Option It turns the blood into carbon is wrong because no such change takes place. Option It smells so bad that people faint is wrong because it has **no smell**, which makes it even more dangerous.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,easy,About what percentage of the air by volume is **carbon (IV) oxide**?,$4\%$,$21\%$,$0.04\%$,$78\%$,,C,"Air contains only about **0.04%** carbon (IV) oxide. Older books give 0.03%, because the amount has been rising.
+
+Option $4\%$ is about the amount in the air that we breathe **out**. Option $21\%$ is the percentage of oxygen. Option $78\%$ is the percentage of nitrogen.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,easy,"Limestone, marble and chalk are all forms of the same compound. Which compound is it?",$\mathrm{CaO}$,$\mathrm{Ca(OH)_2}$,$\mathrm{CaSO_4}$,$\mathrm{CaCO_3}$,,D,"All three are mostly **calcium trioxocarbonate (IV)**, $\mathrm{CaCO_3}$.
+
+Option $\mathrm{CaO}$ is quicklime, which is made by heating limestone. Option $\mathrm{Ca(OH)_2}$ is slaked lime. Option $\mathrm{CaSO_4}$ is found in gypsum and plaster of Paris.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,easy,Which property makes carbon (IV) oxide good for putting out fires?,It is denser than air and does not burn,It is lighter than air and does not burn,It gives out oxygen,It is a good fuel,,A,"The heavy gas settles over the fire like a **blanket** and keeps the air away.
+
+Option It is lighter than air and does not burn is wrong because a lighter gas would float away from the fire. Option It gives out oxygen would make the fire burn better. Option It is a good fuel is wrong because carbon (IV) oxide can't burn.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,easy,A petrol generator is run in a closed room. Which **poisonous** gas builds up when the fuel does not get enough air?,Nitrogen,Carbon (II) oxide,Water vapour,Oxygen,,B,"When fuel burns in too little air, its carbon is only partly oxidised and forms **carbon (II) oxide**. This gas has killed many families in Nigeria. A generator must always be kept outside.
+
+Option Nitrogen is most of the ordinary air and is not poisonous. Option Water vapour is formed too, but it is harmless. Option Oxygen is used up, not made.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,easy,Which of these trioxocarbonates (IV) **dissolves** in water?,$\mathrm{CaCO_3}$,$\mathrm{ZnCO_3}$,$\mathrm{Na_2CO_3}$,$\mathrm{CuCO_3}$,,C,"Only the trioxocarbonates (IV) of sodium, potassium and ammonium are soluble. $\mathrm{Na_2CO_3}$ is one of these.
+
+Option $\mathrm{CaCO_3}$ is insoluble, and that is why limestone rocks last so long. Option $\mathrm{ZnCO_3}$ is insoluble. Option $\mathrm{CuCO_3}$ is insoluble too.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,easy,**Baking powder** contains sodium hydrogen trioxocarbonate (IV). Which gas does it give off to make a cake rise?,Oxygen,Nitrogen,Ammonia,Carbon (IV) oxide,,D,"In the hot oven, sodium hydrogen trioxocarbonate (IV) breaks down:
+
+$\mathrm{2NaHCO_3(s) \rightarrow Na_2CO_3(s) \,+\, H_2O(g) \,+\, CO_2(g)}$
+
+Bubbles of **carbon (IV) oxide** make the cake light.
+
+Option Oxygen stays combined in the products. Option Nitrogen is wrong because the compound contains no nitrogen. Option Ammonia is wrong for the same reason.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,"Carbon (IV) oxide is bubbled into lime water. It turns milky, but after a longer time it becomes **clear** again. Why?",The solid changes into a soluble salt,The solid turns into a gas,The solid sinks and can't be seen,The lime water runs out of water,,A,"Extra carbon (IV) oxide changes the white $\mathrm{CaCO_3}$ into calcium hydrogen trioxocarbonate (IV), which **dissolves**:
+
+$\mathrm{CaCO_3(s) \,+\, H_2O(l) \,+\, CO_2(g) \rightarrow Ca(HCO_3)_2(aq)}$
+
+Option The solid turns into a gas is wrong because calcium compounds are not gases. Option The solid sinks and can't be seen is wrong because a white layer would show at the bottom. Option The lime water runs out of water is wrong because bubbling a gas does not remove the water.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,"Dry carbon (IV) oxide can be collected in an **upright** open gas jar, with the delivery tube reaching the bottom. Why does this work?",It is lighter than air,It is denser than air,It does not dissolve in water,It reacts with the air in the jar,,B,"The relative molecular mass of $\mathrm{CO_2}$ is 44, and that of air is about 29. The **denser** gas fills the jar from the bottom and pushes the air out at the top.
+
+Option It is lighter than air would need the jar to be upside down. Option It does not dissolve in water has nothing to do with this method, and the gas does dissolve slightly. Option It reacts with the air in the jar is wrong because it does not react with air.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,A mixture of carbon (II) oxide and carbon (IV) oxide is bubbled through **concentrated sodium hydroxide** solution. What comes out?,Carbon (IV) oxide only,Both gases,Carbon (II) oxide only,Neither gas,,C,"Carbon (IV) oxide is acidic, so the alkali absorbs it:
+
+$\mathrm{2NaOH(aq) \,+\, CO_2(g) \rightarrow Na_2CO_3(aq) \,+\, H_2O(l)}$
+
+Carbon (II) oxide is **neutral**, so it passes through.
+
+Option Carbon (IV) oxide only has the two the wrong way round. Option Both gases is wrong because the acidic gas is absorbed. Option Neither gas is wrong because the neutral gas does not react.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,medium,The same mass of each solid is heated with a Bunsen burner. Which one gives off **no** carbon (IV) oxide?,Copper (II) trioxocarbonate (IV),Zinc trioxocarbonate (IV),Sodium hydrogen trioxocarbonate (IV),Sodium trioxocarbonate (IV),,D,"The trioxocarbonates (IV) of the very reactive metals **sodium** and potassium are stable to heat.
+
+Option Copper (II) trioxocarbonate (IV) breaks down easily to its oxide and carbon (IV) oxide. Option Zinc trioxocarbonate (IV) does the same. Option Sodium hydrogen trioxocarbonate (IV) breaks down to $\mathrm{Na_2CO_3}$, water and carbon (IV) oxide.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,medium,"4.2 g of sodium hydrogen trioxocarbonate (IV) is heated until its mass is constant. What mass is **lost**? (H = 1, C = 12, O = 16, Na = 23)
+
+$\mathrm{2NaHCO_3(s) \rightarrow Na_2CO_3(s) \,+\, H_2O(g) \,+\, CO_2(g)}$",1.55 g,1.10 g,2.65 g,3.10 g,,A,"168 g of $\mathrm{NaHCO_3}$ gives off $18 + 44 = 62$ g of water and carbon (IV) oxide.
+
+$\dfrac{4.2}{168} \times 62 = 1.55$ g
+
+Option 1.10 g counts the carbon (IV) oxide but forgets the water. Option 2.65 g is the mass of solid **left**. Option 3.10 g uses 84 g instead of 168 g, as if the equation had only one $\mathrm{NaHCO_3}$.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,Burning magnesium goes on burning in a jar of carbon (IV) oxide. A white ash and some **black specks** are formed. What are the black specks?,Magnesium oxide,Carbon,Unburnt magnesium,Magnesium trioxocarbonate (IV),,B,"Magnesium is so reactive that it takes the oxygen away from carbon (IV) oxide and leaves **carbon**:
+
+$\mathrm{2Mg(s) \,+\, CO_2(g) \rightarrow 2MgO(s) \,+\, C(s)}$
+
+Option Magnesium oxide is the white ash. Option Unburnt magnesium is silvery, not black. Option Magnesium trioxocarbonate (IV) is a white solid.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,"Look at this reaction: $\mathrm{PbO(s) \,+\, CO(g) \rightarrow Pb(s) \,+\, CO_2(g)}$. What happens to the **carbon (II) oxide**?",It is reduced,It is neutralised,It is oxidised,It is not changed,,C,"Carbon (II) oxide **gains** oxygen and becomes carbon (IV) oxide, so it is oxidised. It is the reducing agent, because it takes the oxygen from the lead (II) oxide.
+
+Option It is reduced describes the lead (II) oxide, which loses oxygen. Option It is neutralised is wrong because this is not a reaction between an acid and a base. Option It is not changed is wrong because a new substance, $\mathrm{CO_2}$, is formed.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,medium,How would you show that a white powder contains the **trioxocarbonate (IV)** ion?,Add dilute acid and hold a glowing splint in the gas,Warm it with an alkali and test the gas with red litmus,Dissolve it in water and add silver trioxonitrate (V),Add dilute acid and pass the gas into lime water,,D,"With dilute acid, the powder fizzes and gives off carbon (IV) oxide, which turns **lime water milky**:
+
+$\mathrm{CO_3^{2-}(aq) \,+\, 2H^+(aq) \rightarrow H_2O(l) \,+\, CO_2(g)}$
+
+Option Add dilute acid and hold a glowing splint in the gas is the test for oxygen. Option Warm it with an alkali and test the gas with red litmus is the test for ammonium salts. Option Dissolve it in water and add silver trioxonitrate (V) is used to test for chlorides.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,medium,Green copper (II) trioxocarbonate (IV) is heated strongly in a test tube. What is the colour of the solid that is **left**?,Black,Green,Blue,White,,A,"The compound breaks down to **black** copper (II) oxide:
+
+$\mathrm{CuCO_3(s) \rightarrow CuO(s) \,+\, CO_2(g)}$
+
+Option Green is the colour before heating. Option Blue is the colour of hydrated copper (II) tetraoxosulphate (VI). Option White is the colour of the solid left by zinc trioxocarbonate (IV) after cooling.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,"What volume of carbon (IV) oxide, measured at s.t.p., is given off when 5.0 g of pure marble reacts with excess hydrochloric acid? (C = 12, O = 16, Ca = 40; molar volume at s.t.p. = 22.4 $\text{dm}^3$)
+
+$\mathrm{CaCO_3(s) \,+\, 2HCl(aq) \rightarrow CaCl_2(aq) \,+\, H_2O(l) \,+\, CO_2(g)}$",$2.24\text{ dm}^3$,$1.12\text{ dm}^3$,$0.56\text{ dm}^3$,$4.48\text{ dm}^3$,,B,"Moles of $\mathrm{CaCO_3}$ $= \dfrac{5.0}{100} = 0.05$
+
+1 mole of $\mathrm{CaCO_3}$ gives 1 mole of $\mathrm{CO_2}$: $0.05 \times 22.4 = 1.12\text{ dm}^3$
+
+Option $2.24\text{ dm}^3$ doubles the moles because of the 2 in front of $\mathrm{HCl}$. Option $0.56\text{ dm}^3$ halves them for the same reason. Option $4.48\text{ dm}^3$ divides 22.4 by 5.0.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,medium,Which process **removes** carbon (IV) oxide from the air?,Respiration,Burning of petrol,Photosynthesis,Decay of dead leaves,,C,"In **photosynthesis**, green plants use carbon (IV) oxide, water and sunlight to make sugar:
+
+$\mathrm{6CO_2(g) \,+\, 6H_2O(l) \rightarrow C_6H_{12}O_6(aq) \,+\, 6O_2(g)}$
+
+Option Respiration is the opposite. Living things break down sugar and give out carbon (IV) oxide. Option Burning of petrol turns its carbon into carbon (IV) oxide. Option Decay of dead leaves also gives out the gas.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,hard,"The Solvay process makes sodium trioxocarbonate (IV), but it can't be used in the same way to make **potassium** trioxocarbonate (IV). Why?",Potassium chloride does not dissolve in water,Potassium does not form a trioxocarbonate (IV),Potassium chloride reacts violently with ammonia,Potassium hydrogen trioxocarbonate (IV) is too soluble to come out of the solution,,D,"In the process, sodium hydrogen trioxocarbonate (IV) separates as a **solid**, because it is only slightly soluble in the cold solution. It is then filtered off and heated. The potassium salt would stay dissolved.
+
+Option Potassium chloride does not dissolve in water is wrong because it is very soluble. Option Potassium does not form a trioxocarbonate (IV) is wrong because $\mathrm{K_2CO_3}$ is well known. Option Potassium chloride reacts violently with ammonia is wrong because the two do not react.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,hard,"10.0 g of a mixture of $\mathrm{Na_2CO_3}$ and $\mathrm{NaHCO_3}$ is heated until its mass is constant. The loss in mass is 1.55 g. What percentage of the mixture is $\mathrm{Na_2CO_3}$? (H = 1, C = 12, O = 16, Na = 23)
+
+$\mathrm{2NaHCO_3(s) \rightarrow Na_2CO_3(s) \,+\, H_2O(g) \,+\, CO_2(g)}$",$58\%$,$42\%$,$84.5\%$,$79\%$,,A,"Only $\mathrm{NaHCO_3}$ breaks down. 168 g of it loses 62 g, so a loss of 1.55 g comes from
+
+$\dfrac{1.55}{62} \times 168 = 4.2$ g of $\mathrm{NaHCO_3}$
+
+Mass of $\mathrm{Na_2CO_3}$ $= 10.0 - 4.2 = 5.8$ g, which is $58\%$.
+
+Option $42\%$ is the percentage of $\mathrm{NaHCO_3}$. Option $84.5\%$ takes the loss, 1.55 g, as the mass of $\mathrm{NaHCO_3}$. Option $79\%$ uses 84 g instead of 168 g for the two $\mathrm{NaHCO_3}$ in the equation.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,hard,"9.0 g of ethanedioic acid is heated with concentrated tetraoxosulphate (VI) acid. The gases are passed through excess potassium hydroxide solution. What volume of gas is left, measured dry at s.t.p.? (H = 1, C = 12, O = 16; molar volume at s.t.p. = 22.4 $\text{dm}^3$)
+
+$\mathrm{H_2C_2O_4(s) \rightarrow CO(g) \,+\, CO_2(g) \,+\, H_2O(l)}$",$4.48\text{ dm}^3$,$2.24\text{ dm}^3$,$1.12\text{ dm}^3$,$6.72\text{ dm}^3$,,B,"Moles of acid $= \dfrac{9.0}{90} = 0.1$, which gives 0.1 mole of $\mathrm{CO}$ and 0.1 mole of $\mathrm{CO_2}$.
+
+The alkali absorbs the $\mathrm{CO_2}$. Only the $\mathrm{CO}$ is left: $0.1 \times 22.4 = 2.24\text{ dm}^3$
+
+Option $4.48\text{ dm}^3$ counts both gases. Option $1.12\text{ dm}^3$ shares 0.1 mole between the two gases. Option $6.72\text{ dm}^3$ counts all three products.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,hard,You have two white powders. One is $\mathrm{Na_2CO_3}$ and the other is $\mathrm{NaHCO_3}$. A solution of each is made in cold water. Which test shows **which is which**?,Add dilute hydrochloric acid,Test with red litmus paper,Add magnesium tetraoxosulphate (VI) solution,Do a flame test,,C,"$\mathrm{Na_2CO_3}$ gives a white precipitate at once, but $\mathrm{NaHCO_3}$ gives none in the cold:
+
+$\mathrm{Mg^{2+}(aq) \,+\, CO_3^{2-}(aq) \rightarrow MgCO_3(s)}$
+
+Option Add dilute hydrochloric acid makes **both** fizz. Option Test with red litmus paper turns it blue with both, because both solutions are alkaline. Option Do a flame test gives a yellow flame with both, because both contain sodium.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,hard,"8.4 g of a trioxocarbonate (IV), $\mathrm{XCO_3}$, reacts completely with acid and gives 4.4 g of carbon (IV) oxide. What is the relative atomic mass of the metal X? (C = 12, O = 16)",84,40,12,24,,D,"Moles of $\mathrm{CO_2}$ $= \dfrac{4.4}{44} = 0.1$, so there is 0.1 mole of $\mathrm{XCO_3}$.
+
+Relative mass of $\mathrm{XCO_3} = \dfrac{8.4}{0.1} = 84$
+
+$X = 84 - 60 = 24$ (magnesium)
+
+Option 84 is the mass of the whole compound. Option 40 takes away 44, the mass of $\mathrm{CO_2}$, instead of 60, the mass of $\mathrm{CO_3}$. Option 12 halves the answer, or gives the atomic number of magnesium.",,no
+Chemistry,Carbon and Its Compounds,Oxides of carbon,hard,"25 $\text{cm}^3$ of carbon (IV) oxide is passed over red-hot charcoal. Only part of it reacts, and the volume of gas at the end is 40 $\text{cm}^3$. How much carbon (IV) oxide did **not** react? All volumes are measured at the same temperature and pressure.
+
+$\mathrm{CO_2(g) \,+\, C(s) \rightarrow 2CO(g)}$",$10\text{ cm}^3$,$15\text{ cm}^3$,$30\text{ cm}^3$,$5\text{ cm}^3$,,A,"Let $x\text{ cm}^3$ of carbon (IV) oxide react. It gives $2x\text{ cm}^3$ of carbon (II) oxide.
+
+$(25 - x) + 2x = 40$, so $x = 15$
+
+Left over: $25 - 15 = 10\text{ cm}^3$
+
+Option $15\text{ cm}^3$ is the volume that **did** react. Option $30\text{ cm}^3$ is the volume of carbon (II) oxide formed. Option $5\text{ cm}^3$ takes the 40 $\text{cm}^3$ as all carbon (II) oxide, so that 20 $\text{cm}^3$ reacted.",,no
+Chemistry,Carbon and Its Compounds,Trioxocarbonate (IV) salts,hard,A cement factory gives off carbon (IV) oxide when it burns its fuel. What is the **other** main source of the gas in the factory?,The clay burns in the kiln,The limestone breaks down when it is heated,The quicklime reacts with water,The cement sets hard,,B,"Heating limestone, $\mathrm{CaCO_3}$, drives off a large amount of carbon (IV) oxide:
+
+$\mathrm{CaCO_3(s) \rightarrow CaO(s) \,+\, CO_2(g)}$
+
+Option The clay burns in the kiln is wrong because clay is not a fuel and contains almost no carbon. Option The quicklime reacts with water gives slaked lime and heat, but no gas from carbon. Option The cement sets hard is a reaction with water that gives off no carbon (IV) oxide.",,no
