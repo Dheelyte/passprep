@@ -1,0 +1,107 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,"Acids, Bases and Salts",pH and indicators,easy,Which formula gives the **pH** of a solution?,$\text{pH} = -\log_{10}[\mathrm{H^+}]$,$\text{pH} = \log_{10}[\mathrm{H^+}]$,$\text{pH} = -\log_{10}[\mathrm{OH^-}]$,$\text{pH} = 14 \times [\mathrm{H^+}]$,,A,"pH is the **negative** logarithm, to base 10, of the hydrogen ion concentration in $\text{mol/dm}^3$.
+
+Option $\text{pH} = \log_{10}[\mathrm{H^+}]$ leaves out the minus sign. Option $\text{pH} = -\log_{10}[\mathrm{OH^-}]$ is the formula for pOH. Option $\text{pH} = 14 \times [\mathrm{H^+}]$ uses no logarithm, so it would be almost zero for most solutions.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,easy,The pOH of a solution at 25 °C is 5. What is its **pH**?,5,9,19,2,,B,"At 25 °C, $\text{pH} + \text{pOH} = 14$
+
+$\text{pH} = 14 - 5 = 9$
+
+Option 5 takes the pH to be the same as the pOH. Option 19 adds 5 to 14. Option 2 takes 5 from 7.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,easy,Which salt gives a **neutral** solution in water?,Ammonium chloride,Sodium ethanoate,Potassium chloride,Aluminium chloride,,C,"Potassium chloride comes from a **strong** acid ($\mathrm{HCl}$) and a **strong** base ($\mathrm{KOH}$), so its ions do not react with water.
+
+Option Ammonium chloride comes from a weak base, so its solution is acidic. Option Sodium ethanoate comes from a weak acid, so its solution is alkaline. Option Aluminium chloride gives an acidic solution, because aluminium hydroxide is a weak base.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,easy,"What is the reaction of the ions of a salt with **water**, to give an acidic or alkaline solution, called?",Hydration,Neutralisation,Dehydration,Hydrolysis,,D,"In **hydrolysis**, an ion of the salt reacts with water and leaves extra $\mathrm{H^+}$ or $\mathrm{OH^-}$ ions.
+
+Option Hydration is when water molecules surround an ion or join a crystal. Option Neutralisation is the reaction of an acid with a base. Option Dehydration is the removal of water.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,easy,"In the **Brønsted–Lowry** theory, what is an acid?",A proton donor,A proton acceptor,An electron donor,A neutron donor,,A,"An acid **gives** a proton, $\mathrm{H^+}$, to another substance.
+
+Option A proton acceptor is a base. Option An electron donor is a reducing agent. Option A neutron donor is wrong because neutrons are not passed on in chemical reactions.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,easy,What colour is **methyl orange** in an alkali?,Red,Yellow,Blue,Colourless,,B,"Methyl orange is red in acids and **yellow** in alkalis.
+
+Option Red is its colour in acids. Option Blue is the colour of litmus in alkalis. Option Colourless is how phenolphthalein looks in acids.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,easy,The hydrogen ion concentration of a solution is $10^{-4}\text{ mol/dm}^3$. What is its **pH**?,-4,10,4,0.0001,,C,"$\text{pH} = -\log_{10}(10^{-4}) = 4$
+
+Option -4 forgets the minus sign in the formula. Option 10 is the pOH, $14 - 4$. Option 0.0001 is the hydrogen ion concentration written as a decimal.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,easy,Why is ammonia solution called a **weak** base?,It has a strong smell,It is always very dilute,It does not react with acids,It is only slightly ionised in water,,D,"Only a few ammonia molecules react with water to form ions:
+
+$\mathrm{NH_3(aq) \,+\, H_2O(l) \rightleftharpoons NH_4^+(aq) \,+\, OH^-(aq)}$
+
+Option It has a strong smell is true, but the smell has nothing to do with strength as a base. Option It is always very dilute is wrong because concentrated ammonia is still a weak base. Option It does not react with acids is wrong because it neutralises them to form ammonium salts.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,"What is the pH of 0.005 $\text{mol/dm}^3$ **tetraoxosulphate (VI) acid**, if it is fully ionised? [$\log_{10} 5 = 0.70$]",2.0,2.3,3.0,1.7,,A,"Each $\mathrm{H_2SO_4}$ gives **two** $\mathrm{H^+}$ ions:
+
+$[\mathrm{H^+}] = 2 \times 0.005 = 0.01 = 10^{-2}\text{ mol/dm}^3$
+
+$\text{pH} = 2.0$
+
+Option 2.3 uses 0.005 and forgets that there are two hydrogen ions. Option 3.0 uses $10^{-3}$, with a slip in the powers of ten. Option 1.7 uses 0.02, which counts four hydrogen ions.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,What is the pH of 0.001 $\text{mol/dm}^3$ sodium hydroxide at 25 °C? ($K_w = 1.0 \times 10^{-14}$),3,11,13,10,,B,"$[\mathrm{OH^-}] = 10^{-3}$, so $\text{pOH} = 3$
+
+$\text{pH} = 14 - 3 = 11$
+
+Option 3 is the pOH. An alkali can't have such a low pH. Option 13 is the pH of a 0.1 $\text{mol/dm}^3$ solution. Option 10 adds 3 to 7, the neutral pH.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,medium,Which of these salts gives an **acidic** solution in water?,$\mathrm{NaCl}$,$\mathrm{Na_2CO_3}$,$\mathrm{NH_4Cl}$,$\mathrm{KNO_3}$,,C,"$\mathrm{NH_4Cl}$ comes from a **strong acid** and a **weak base**. The ammonium ion gives $\mathrm{H^+}$ to water:
+
+$\mathrm{NH_4^+(aq) \,+\, H_2O(l) \rightleftharpoons NH_3(aq) \,+\, H_3O^+(aq)}$
+
+Option $\mathrm{NaCl}$ comes from a strong acid and a strong base, so it is neutral. Option $\mathrm{Na_2CO_3}$ comes from a weak acid, so it is alkaline. Option $\mathrm{KNO_3}$ comes from a strong acid and a strong base, so it is neutral.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,medium,"Why is a solution of sodium ethanoate, $\mathrm{CH_3COONa}$, **alkaline**?",Sodium ions take hydroxide ions from water,Ethanoate ions are strong acids,The salt contains hydroxide ions,Ethanoate ions take hydrogen ions from water and leave hydroxide ions,,D,"$\mathrm{CH_3COO^-(aq) \,+\, H_2O(l) \rightleftharpoons CH_3COOH(aq) \,+\, OH^-(aq)}$
+
+Ethanoic acid is weak, so it stays mostly as molecules. The extra $\mathrm{OH^-}$ ions make the solution alkaline.
+
+Option Sodium ions take hydroxide ions from water is wrong because sodium hydroxide is a strong base, so its ions stay apart. Option Ethanoate ions are strong acids is wrong because they accept protons, which makes them a base. Option The salt contains hydroxide ions is wrong because its formula has none.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,Which indicator is best for titrating **ethanoic acid** with **sodium hydroxide**?,Phenolphthalein,Methyl orange,Starch,No indicator is suitable,,A,"This is a weak acid with a strong base, so the end point is at a pH **above 7**. Phenolphthalein changes colour at about pH 8.3 to 10.
+
+Option Methyl orange changes at about pH 3 to 4.5, long before the end point. Option Starch is used to test for iodine. Option No indicator is suitable is true for a weak acid with a **weak** base.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,medium,"In this reaction, which substance acts as a **base**?
+
+$\mathrm{HCl(aq) \,+\, H_2O(l) \rightarrow H_3O^+(aq) \,+\, Cl^-(aq)}$",$\mathrm{HCl}$,$\mathrm{H_2O}$,$\mathrm{Cl^-}$,Neither of the reactants,,B,"Water **accepts** a proton from $\mathrm{HCl}$ and becomes $\mathrm{H_3O^+}$. A proton acceptor is a base.
+
+Option $\mathrm{HCl}$ gives away the proton, so it is the acid. Option $\mathrm{Cl^-}$ is a product of the reaction. Option Neither of the reactants is wrong because a proton is passed from one to the other.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,medium,"What is the **conjugate base** of the ammonium ion, $\mathrm{NH_4^+}$?",$\mathrm{NH_2^-}$,$\mathrm{OH^-}$,$\mathrm{NH_3}$,$\mathrm{N_2}$,,C,"A conjugate base is what is left when an acid **loses one proton**:
+
+$\mathrm{NH_4^+ \rightarrow NH_3 \,+\, H^+}$
+
+Option $\mathrm{NH_2^-}$ is left when the ammonium ion loses two protons. Option $\mathrm{OH^-}$ is the conjugate base of water. Option $\mathrm{N_2}$ is an element and is not formed by losing one proton.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,"At 25 °C, the hydroxide ion concentration of a solution is $1.0 \times 10^{-9}\text{ mol/dm}^3$. What is its **hydrogen** ion concentration? ($K_w = 1.0 \times 10^{-14}$)",$1.0 \times 10^{-9}\text{ mol/dm}^3$,$1.0 \times 10^{-23}\text{ mol/dm}^3$,$1.0 \times 10^{5}\text{ mol/dm}^3$,$1.0 \times 10^{-5}\text{ mol/dm}^3$,,D,"$[\mathrm{H^+}][\mathrm{OH^-}] = 1.0 \times 10^{-14}$
+
+$[\mathrm{H^+}] = \dfrac{1.0 \times 10^{-14}}{1.0 \times 10^{-9}} = 1.0 \times 10^{-5}\text{ mol/dm}^3$
+
+Option $1.0 \times 10^{-9}\text{ mol/dm}^3$ takes the two concentrations to be equal, which is true only for a neutral solution. Option $1.0 \times 10^{-23}\text{ mol/dm}^3$ multiplies instead of dividing. Option $1.0 \times 10^{5}\text{ mol/dm}^3$ leaves out the minus sign of the power.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,"Which list shows the colours of **universal indicator** in lemon juice, pure water and sodium hydroxide solution?","Red or orange, green, violet","Violet, green, red or orange","Green, red or orange, violet","Colourless, green, pink",,A,"Lemon juice is acidic (**red or orange**), pure water is neutral (**green**) and sodium hydroxide is strongly alkaline (**violet**).
+
+Option Violet, green, red or orange has the acid and the alkali the wrong way round. Option Green, red or orange, violet gives the neutral colour to an acid. Option Colourless, green, pink mixes in the colours of phenolphthalein.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,medium,0.1 $\text{mol/dm}^3$ hydrochloric acid has a pH of 1. What is the most likely pH of 0.1 $\text{mol/dm}^3$ **ethanoic acid**?,About 1,About 3,About 7,About 11,,B,"Ethanoic acid is **weak**, so it gives fewer $\mathrm{H^+}$ ions than hydrochloric acid of the same concentration. Its pH is higher than 1, but still below 7.
+
+Option About 1 would mean that it is a strong acid. Option About 7 is the pH of a neutral solution. Option About 11 is the pH of an alkali.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,medium,A few drops of acid are added to pure water at 25 °C. What happens to the product $[\mathrm{H^+}][\mathrm{OH^-}]$?,It becomes greater than $1.0 \times 10^{-14}$,It becomes less than $1.0 \times 10^{-14}$,It stays at $1.0 \times 10^{-14}$,It becomes zero,,C,"At a fixed temperature the **ionic product of water** is constant. When $[\mathrm{H^+}]$ goes up, $[\mathrm{OH^-}]$ goes down by the same factor.
+
+Option It becomes greater than $1.0 \times 10^{-14}$ forgets that $[\mathrm{OH^-}]$ falls. Option It becomes less than $1.0 \times 10^{-14}$ forgets that $[\mathrm{H^+}]$ rises. Option It becomes zero is wrong because even an acid contains a few hydroxide ions.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,hard,"10 $\text{cm}^3$ of hydrochloric acid of pH 2 is diluted with water to 1,000 $\text{cm}^3$. What is the **new** pH?",3,200,0.02,4,,D,"$[\mathrm{H^+}]$ at first $= 10^{-2}\text{ mol/dm}^3$
+
+The acid is diluted 100 times, so $[\mathrm{H^+}] = \dfrac{10^{-2}}{100} = 10^{-4}\text{ mol/dm}^3$ and $\text{pH} = 4$.
+
+Option 3 is the result of diluting it only 10 times. Option 200 multiplies the pH by 100. Option 0.02 divides the pH by 100.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,hard,Equal volumes of 0.3 $\text{mol/dm}^3$ $\mathrm{HCl}$ and 0.1 $\text{mol/dm}^3$ $\mathrm{NaOH}$ are mixed. What is the pH of the mixture?,1.0,0.7,0.5,7.0,,A,"Take 1 $\text{dm}^3$ of each. Acid left over $= 0.3 - 0.1 = 0.2$ mole.
+
+The total volume is now 2 $\text{dm}^3$, so $[\mathrm{H^+}] = \dfrac{0.2}{2} = 0.1\text{ mol/dm}^3$ and $\text{pH} = 1.0$.
+
+Option 0.7 uses 0.2 $\text{mol/dm}^3$ and forgets that the volume has doubled. Option 0.5 is the pH of the acid before mixing. Option 7.0 would need equal numbers of moles of acid and alkali.",,no
+Chemistry,"Acids, Bases and Salts",Strong and weak acids and bases,hard,A 0.1 $\text{mol/dm}^3$ solution of a weak acid HA has a pH of 3. What **percentage** of its molecules is ionised?,$3\%$,$1\%$,$0.1\%$,$10\%$,,B,"$[\mathrm{H^+}] = 10^{-3} = 0.001\text{ mol/dm}^3$
+
+Percentage ionised $= \dfrac{0.001}{0.1} \times 100\% = 1\%$
+
+Option $3\%$ just uses the pH as the answer. Option $0.1\%$ is 0.001 written as a percentage, without dividing by 0.1. Option $10\%$ is the concentration of the acid, 0.1, written as a percentage.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,hard,"Solutions of $\mathrm{NaCl}$, $\mathrm{NH_4Cl}$ and $\mathrm{Na_2CO_3}$ of the same concentration are tested. Which list is in order of **increasing pH**?","$\mathrm{Na_2CO_3}$, $\mathrm{NaCl}$, $\mathrm{NH_4Cl}$","$\mathrm{NaCl}$, $\mathrm{NH_4Cl}$, $\mathrm{Na_2CO_3}$","$\mathrm{NH_4Cl}$, $\mathrm{NaCl}$, $\mathrm{Na_2CO_3}$","$\mathrm{NH_4Cl}$, $\mathrm{Na_2CO_3}$, $\mathrm{NaCl}$",,C,"$\mathrm{NH_4Cl}$ is acidic (below 7), $\mathrm{NaCl}$ is neutral (7) and $\mathrm{Na_2CO_3}$ is alkaline (above 7).
+
+Option $\mathrm{Na_2CO_3}$, $\mathrm{NaCl}$, $\mathrm{NH_4Cl}$ is the order of decreasing pH. Option $\mathrm{NaCl}$, $\mathrm{NH_4Cl}$, $\mathrm{Na_2CO_3}$ puts the neutral salt before the acidic one. Option $\mathrm{NH_4Cl}$, $\mathrm{Na_2CO_3}$, $\mathrm{NaCl}$ puts the neutral salt after the alkaline one.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,hard,Pure water at 60 °C has a pH of about 6.5. What does this show?,The water has become acidic,The water contains more $\mathrm{H^+}$ ions than $\mathrm{OH^-}$ ions,Water is not ionised above 25 °C,"The water is still neutral, but more of it is ionised",,D,"The ionisation of water takes in heat, so more molecules split up when it is hot. $[\mathrm{H^+}]$ is higher, but $[\mathrm{OH^-}]$ rises by the **same** amount. The water is neutral because the two are equal.
+
+Option The water has become acidic is wrong because an acidic solution has more $\mathrm{H^+}$ than $\mathrm{OH^-}$. Option The water contains more $\mathrm{H^+}$ ions than $\mathrm{OH^-}$ ions is wrong because each molecule that splits gives one of each. Option Water is not ionised above 25 °C is wrong because it is ionised even more.",,no
+Chemistry,"Acids, Bases and Salts",pH and indicators,hard,"In water, an indicator HIn is in equilibrium: $\mathrm{HIn \rightleftharpoons H^+ + In^-}$. HIn is yellow and $\mathrm{In^-}$ is blue. What is seen when **acid** is added?",The solution turns yellow,The solution turns blue,The solution turns green and stays green,The solution loses all its colour,,A,"The acid adds $\mathrm{H^+}$ ions, so the equilibrium shifts to the **left** and more yellow HIn is formed.
+
+Option The solution turns blue is what happens in an alkali, which removes $\mathrm{H^+}$ ions. Option The solution turns green and stays green needs equal amounts of the two colours, but the acid makes nearly all of it HIn. Option The solution loses all its colour is wrong because both forms are coloured.",,no
+Chemistry,"Acids, Bases and Salts",Hydrolysis of salts,hard,"Aluminium chloride solution is added to magnesium ribbon, and bubbles of **hydrogen** are seen. Why?",The salt contains hydrogen in its formula,"The salt is hydrolysed, so its solution contains hydrogen ions",Magnesium reacts with the chloride ions to give hydrogen,Aluminium ions change into hydrogen,,B,"Aluminium chloride comes from a strong acid and a weak base. Its ions react with water, and the solution is **acidic**. The magnesium then reacts with the $\mathrm{H^+}$ ions:
+
+$\mathrm{Mg(s) \,+\, 2H^+(aq) \rightarrow Mg^{2+}(aq) \,+\, H_2(g)}$
+
+Option The salt contains hydrogen in its formula is wrong because its formula is $\mathrm{AlCl_3}$. Option Magnesium reacts with the chloride ions to give hydrogen is wrong because chloride ions contain no hydrogen. Option Aluminium ions change into hydrogen is wrong because one element can't change into another in a chemical reaction.",,no

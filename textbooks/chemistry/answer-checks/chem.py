@@ -121,7 +121,7 @@ _shown = physics.shown
 def shown(opt):
     if opt.startswith(r"$\mathrm{") or re.fullmatch(r"\d+(, \d+)+|[+-]\d+|\+?0", opt):
         return opt
-    return _shown(opt)
+    return _shown(re.sub(r"^\$\+(?=\d)", "$", opt))  # an enthalpy change may be written $+90\text{ kJ/mol}$
 physics.shown = shown
 
 _equal = physics.equal

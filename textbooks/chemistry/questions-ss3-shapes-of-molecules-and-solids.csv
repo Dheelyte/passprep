@@ -1,0 +1,86 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Chemical Bonding,Shapes of molecules,easy,"What is the shape of a **methane** molecule, $\mathrm{CH_4}$?",Tetrahedral,Linear,Flat and square,V-shaped,,A,"The four pairs of electrons push each other as far apart as possible, towards the corners of a **tetrahedron**.
+
+Option Linear is the shape of carbon (IV) oxide. Option Flat and square would put the electron pairs closer together. Option V-shaped is the shape of a water molecule.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,easy,What is the shape of a **carbon (IV) oxide** molecule?,Tetrahedral,Linear,V-shaped,Pyramidal,,B,"The atoms are in a straight line, O=C=O, with a bond angle of **180°**.
+
+Option Tetrahedral is the shape of methane. Option V-shaped is the shape of water. Option Pyramidal is the shape of ammonia.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,easy,Which of these is an **ionic** solid?,Diamond,Iodine,Potassium chloride,Copper,,C,"It is made of $\mathrm{K^+}$ and $\mathrm{Cl^-}$ **ions** in a regular pattern.
+
+Option Diamond is a giant covalent solid. Option Iodine is a molecular solid. Option Copper is a metallic solid.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,easy,Which type of solid is **dry ice** (solid carbon (IV) oxide)?,Ionic,Metallic,Giant covalent,Molecular,,D,"It is made of separate $\mathrm{CO_2}$ **molecules** held together by weak forces.
+
+Option Ionic solids are made of ions. Option Metallic solids are made of metal atoms. Option Giant covalent solids, such as diamond, have covalent bonds all through the crystal.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,easy,"What is the regular, repeating arrangement of particles in a crystal **called**?",A lattice,A mixture,A solution,A suspension,,A,"The **lattice** gives a crystal its flat faces and fixed shape.
+
+Option A mixture is two or more substances that are not chemically joined. Option A solution is a solid, liquid or gas dissolved in another substance. Option A suspension has solid particles spread through a liquid.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,easy,What is the shape of a **water** molecule?,Linear,V-shaped,Tetrahedral,Flat and triangular,,B,"The oxygen atom has two **lone pairs**, which push the two O–H bonds towards each other. The angle is about 105°.
+
+Option Linear would be right if there were no lone pairs. Option Tetrahedral needs four atoms around the central atom. Option Flat and triangular is the shape of boron trifluoride.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,easy,Which of these solids is likely to have the **lowest** melting point?,Sodium chloride,Iron,Naphthalene (camphor balls),Diamond,,C,"Naphthalene is a **molecular** solid, so only weak forces hold its molecules together. It melts at 80 °C.
+
+Option Sodium chloride melts at about 800 °C. Option Iron melts at about 1,530 °C. Option Diamond stays solid at more than 3,500 °C.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,easy,"What is the shape of an **ammonia** molecule, $\mathrm{NH_3}$?",Linear,Flat and triangular,V-shaped,Pyramidal,,D,"The three hydrogen atoms form the base of a **pyramid**, with the nitrogen atom above them. There is one lone pair on the nitrogen atom.
+
+Option Linear is wrong because there are three N–H bonds. Option Flat and triangular would be right if there were no lone pair. Option V-shaped needs only two bonds, as in water.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,medium,What decides the **shape** of a simple molecule?,Electron pairs around the central atom repel each other,The nuclei of the atoms attract each other,The mass of the central atom,The colour of the compound,,A,"All the pairs, **bonding** and lone, move as far apart as they can.
+
+Option The nuclei of the atoms attract each other is wrong because nuclei are positive and repel. Option The mass of the central atom does not set the angles. Option The colour of the compound has nothing to do with shape.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,medium,"Boron trifluoride, $\mathrm{BF_3}$, has **three** bonding pairs and no lone pairs around the boron atom. What are its shape and bond angle?","Pyramidal, 107°","Flat and triangular, 120°","Tetrahedral, 109.5°","Linear, 180°",,B,"Three pairs are furthest apart when they point to the corners of a flat **triangle**: $\dfrac{360°}{3} = 120°$.
+
+Option Pyramidal, 107° is ammonia, which also has a lone pair. Option Tetrahedral, 109.5° needs four bonding pairs. Option Linear, 180° needs only two groups of electrons.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,Solid sodium chloride **breaks** when it is hit with a hammer. Why?,Its ions turn into atoms,Its electrons are free to move,Ions of the same charge come next to each other and repel,Its molecules are far apart,,C,"The blow shifts a **layer** of ions. Positive ions now face positive ions, and the crystal splits.
+
+Option Its ions turn into atoms is wrong because hitting does not move electrons between them. Option Its electrons are free to move is true of metals, which bend instead. Option Its molecules are far apart is wrong because it contains ions, not molecules.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,"Solid Z melts at 1,085 °C and conducts electricity **both** when solid and when molten. Which type of solid is it?",Ionic,Molecular,"Giant covalent, like diamond",Metallic,,D,"Only a metal has **free electrons** in both states. Z is copper.
+
+Option Ionic solids conduct only when molten or dissolved. Option Molecular solids have low melting points and do not conduct. Option Giant covalent, like diamond is wrong because diamond has no free electrons.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,medium,Which of these molecules is **linear**?,$\mathrm{BeCl_2}$,$\mathrm{H_2O}$,$\mathrm{NH_3}$,$\mathrm{CCl_4}$,,A,"Beryllium has only **two** pairs of electrons around it in $\mathrm{BeCl_2}$ vapour, so they point in opposite directions.
+
+Option $\mathrm{H_2O}$ is V-shaped because of its two lone pairs. Option $\mathrm{NH_3}$ is pyramidal because of its one lone pair. Option $\mathrm{CCl_4}$ is tetrahedral.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,Iodine crystals are easily turned into **vapour** by gentle heat. What is overcome when this happens?,Covalent bonds inside the molecules,Weak forces between the molecules,Attraction between ions,Metallic bonds,,B,"The vapour still contains $\mathrm{I_2}$ molecules, so the covalent bonds have not broken. Only the **van der Waals** forces are overcome.
+
+Option Covalent bonds inside the molecules are strong and stay unbroken. Option Attraction between ions is wrong because iodine has no ions. Option Metallic bonds are wrong because iodine is a non-metal.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,"Silicon (IV) oxide (sand) melts at about 1,700 °C, but carbon (IV) oxide is a **gas**. What is the reason?",Silicon (IV) oxide is made of ions,Carbon (IV) oxide has weak covalent bonds,Silicon (IV) oxide has a giant covalent structure,Silicon (IV) oxide is a metal,,C,"In sand, strong **covalent bonds** join every atom to its neighbours throughout the solid. Carbon (IV) oxide is made of small separate molecules.
+
+Option Silicon (IV) oxide is made of ions is wrong because both elements are non-metals and share electrons. Option Carbon (IV) oxide has weak covalent bonds is wrong because its C=O bonds are strong. Option Silicon (IV) oxide is a metal is wrong because it is a compound of two non-metals.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,medium,How many **lone pairs** are on the central atom of $\mathrm{NH_3}$? (Atomic number of nitrogen = 7),2,3,0,1,,D,"Nitrogen has 5 outer electrons. Three are shared with hydrogen atoms, and the other two form **one** lone pair.
+
+Option 2 is the number of electrons in the lone pair, and also the number of lone pairs on oxygen in water. Option 3 is the number of bonding pairs. Option 0 is the number on carbon in methane.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,Which substance does **not** conduct electricity as a solid but conducts when it is melted?,Magnesium chloride,Magnesium,Sulphur,Graphite,,A,"Its ions are fixed in the solid. When it melts, the **ions** are free to move.
+
+Option Magnesium is a metal and conducts as a solid too. Option Sulphur is a molecular solid and never conducts. Option Graphite conducts as a solid because it has free electrons.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,medium,Which pair of molecules has the **same** shape?,$\mathrm{CO_2}$ and $\mathrm{H_2O}$,$\mathrm{CH_4}$ and $\mathrm{SiCl_4}$,$\mathrm{NH_3}$ and $\mathrm{BF_3}$,$\mathrm{CH_4}$ and $\mathrm{NH_3}$,,B,"Carbon and silicon are both in Group 4. Each has four bonding pairs and no lone pairs, so both molecules are **tetrahedral**.
+
+Option $\mathrm{CO_2}$ and $\mathrm{H_2O}$ are linear and V-shaped. Option $\mathrm{NH_3}$ and $\mathrm{BF_3}$ are pyramidal and flat. Option $\mathrm{CH_4}$ and $\mathrm{NH_3}$ are tetrahedral and pyramidal.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,medium,"In **ice**, which forces hold the water molecules to one another?",Ionic bonds,Metallic bonds,Hydrogen bonds,Covalent bonds between molecules,,C,"Ice is a molecular solid. **Hydrogen bonds** are stronger than other forces between molecules, but much weaker than covalent bonds.
+
+Option Ionic bonds are wrong because water is not made of ions. Option Metallic bonds are found only in metals. Option Covalent bonds between molecules is wrong because covalent bonds are inside each molecule.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,hard,"Methane, ammonia and water each have **four** electron pairs around the central atom. Their bond angles are 109.5°, 107° and 105°. Why do the angles get smaller?",Bonding pairs repel more strongly than lone pairs,The hydrogen atoms get heavier,Oxygen atoms are bigger than carbon atoms,Lone pairs repel more strongly than bonding pairs,,D,"There are 0, 1 and 2 **lone pairs**. Each one pushes the bonds a little closer together.
+
+Option Bonding pairs repel more strongly than lone pairs would make the angles larger. Option The hydrogen atoms get heavier is wrong because the hydrogen atoms are the same. Option Oxygen atoms are bigger than carbon atoms is wrong because they are smaller.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,hard,"What is the shape of the **ammonium** ion, $\mathrm{NH_4^+}$?",Tetrahedral,Pyramidal,Flat and square,Flat and triangular,,A,"The lone pair of ammonia now forms a bond with a hydrogen ion. The nitrogen atom has **four bonding pairs** and no lone pairs, as carbon has in methane.
+
+Option Pyramidal is the shape of ammonia, before the lone pair is used. Option Flat and square would put the pairs only 90° apart. Option Flat and triangular needs only three pairs.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,hard,"A C=O bond is polar, but a **carbon (IV) oxide** molecule is not polar. Why?",Oxygen and carbon attract electrons equally,The two equal bonds point in opposite directions and cancel,The molecule is V-shaped,The molecule contains no electrons,,B,"The molecule is **linear**, so the pull of one oxygen atom balances the pull of the other.
+
+Option Oxygen and carbon attract electrons equally is wrong because oxygen is more electronegative. Option The molecule is V-shaped is wrong, and that shape would make it polar, as in water. Option The molecule contains no electrons is wrong because it has 22.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,hard,"Four solids were tested. Which one is a **giant covalent** solid?
+
+| Solid | Melting point (°C) | Conducts when solid | Conducts when molten |
+|---|---|---|---|
+| A1 | 114 | No | No |
+| A2 | 1,610 | No | No |
+| A3 | 801 | No | Yes |
+| A4 | 660 | Yes | Yes |",A1,A3,A2,A4,,C,"A very **high** melting point with no conduction in either state means strong covalent bonds all through the solid and no free charges.
+
+Option A1 melts at a low temperature, so it is a molecular solid. Option A3 conducts only when molten, so it is ionic. Option A4 conducts as a solid, so it is a metal.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,hard,"Magnesium oxide melts at about 2,850 °C, but sodium chloride melts at about 800 °C. Both are **ionic**. What is the best explanation?",Magnesium oxide is made of molecules,Magnesium oxide has free electrons,The ions in magnesium oxide are much larger,The ions in magnesium oxide have bigger charges,,D,"$\mathrm{Mg^{2+}}$ and $\mathrm{O^{2-}}$ attract each other much more **strongly** than $\mathrm{Na^+}$ and $\mathrm{Cl^-}$. The ions are also smaller, which brings them closer.
+
+Option Magnesium oxide is made of molecules is wrong because it is a giant ionic lattice. Option Magnesium oxide has free electrons is wrong because it does not conduct as a solid. Option The ions in magnesium oxide are much larger is wrong because they are smaller.",,no
+Chemistry,Chemical Bonding,Types of solids and their properties,hard,"In **graphite**, why can the layers slide over each other, although the solid melts only at a very high temperature?","Bonds inside the layers are strong, but forces between the layers are weak","Bonds inside the layers are weak, but forces between the layers are strong",All its bonds are equally weak,Its layers are made of ions,,A,"Each carbon atom has three strong covalent bonds **within** its layer. Only van der Waals forces hold one layer to the next.
+
+Option Bonds inside the layers are weak, but forces between the layers are strong is the wrong way round. Option All its bonds are equally weak would give a low melting point. Option Its layers are made of ions is wrong because graphite is pure carbon.",,no
+Chemistry,Chemical Bonding,Shapes of molecules,hard,Which molecule has the **largest** bond angle?,$\mathrm{CH_4}$,$\mathrm{CO_2}$,$\mathrm{BF_3}$,$\mathrm{H_2O}$,,B,"$\mathrm{CO_2}$ is linear, so its bond angle is **180°**, the largest possible.
+
+Option $\mathrm{CH_4}$ has angles of 109.5°. Option $\mathrm{BF_3}$ has angles of 120°. Option $\mathrm{H_2O}$ has an angle of about 105°.",,no

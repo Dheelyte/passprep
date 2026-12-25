@@ -1,0 +1,95 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,easy,What energy change takes place in a torch **battery** when the torch is on?,Chemical energy to electrical energy,Electrical energy to chemical energy,Heat energy to chemical energy,Light energy to electrical energy,,A,"The chemicals inside the cell react and push electrons round the circuit.
+
+Option Electrical energy to chemical energy happens in electrolysis, or when a battery is being charged. Option Heat energy to chemical energy is not what a battery does. Option Light energy to electrical energy happens in a solar cell.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,easy,What two things does iron need in order to **rust**?,Nitrogen and water,Oxygen and water,Oxygen and oil,Carbon (IV) oxide and light,,B,"Rust is hydrated iron (III) oxide, so both **oxygen** and **water** are needed.
+
+Option Nitrogen and water is wrong because nitrogen does not take part. Option Oxygen and oil is wrong because oil keeps water away. Option Carbon (IV) oxide and light are used by green plants.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,easy,Coating iron sheets with **zinc** to stop rusting is called what?,Vulcanising,Electrolysis,Galvanising,Tempering,,C,"**Galvanised** iron is used for roofing sheets and buckets.
+
+Option Vulcanising is heating rubber with sulphur. Option Electrolysis is breaking down a compound with electricity. Option Tempering is heating steel to make it less brittle.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,easy,Which of these cells can be **recharged**?,Dry Leclanché cell,Daniell cell,Zinc-carbon torch cell,Lead-acid accumulator,,D,"The **lead-acid accumulator** in a car is a secondary cell. Passing a current through it the other way brings back its chemicals.
+
+Option Dry Leclanché cell is a primary cell, which is thrown away when it runs down. Option Daniell cell is also a primary cell. Option Zinc-carbon torch cell is another name for the dry Leclanché cell.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,easy,"In the zinc and copper cell, which metal is the **negative** electrode?",Zinc,Copper,Both of them,Neither of them,,A,"**Zinc** is more reactive than copper. It gives up electrons and becomes the negative electrode:
+
+$\mathrm{Zn \rightarrow Zn^{2+} \,+\, 2e^-}$
+
+Option Copper is the positive electrode, where copper ions take electrons. Option Both of them would give no voltage. Option Neither of them is wrong because a cell must have a negative side.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,easy,Which method is best for keeping a **bicycle chain** from rusting?,Washing it with salt water,Oiling it,Painting it,Leaving it in the rain,,B,"**Oil** keeps out water and air, and it also lets the chain move easily.
+
+Option Washing it with salt water makes rusting faster. Option Painting it would come off as the parts rub together. Option Leaving it in the rain gives it the water it needs to rust.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,easy,What is the value of the standard electrode potential of **hydrogen**?,$1.00\text{ V}$,$0.34\text{ V}$,$0.00\text{ V}$,$1.10\text{ V}$,,C,"The hydrogen electrode is the **standard** that others are compared with, so its value is taken as zero.
+
+Option $1.00\text{ V}$ mixes up the voltage with the 1 $\text{mol/dm}^3$ acid that is used. Option $0.34\text{ V}$ is the value for copper. Option $1.10\text{ V}$ is the voltage of a zinc and copper cell.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,easy,Which metal **corrodes least** in air?,Iron,Zinc,Calcium,Gold,,D,"**Gold** is at the bottom of the activity series, so it stays shiny for a very long time.
+
+Option Iron rusts in moist air. Option Zinc slowly forms a dull coat of its oxide and trioxocarbonate (IV). Option Calcium reacts quickly with air and water.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,The standard electrode potentials are: $\mathrm{Zn^{2+}}$/Zn = -0.76 V and $\mathrm{Cu^{2+}}$/Cu = +0.34 V. What is the **e.m.f.** of a cell made from these two?,$1.10\text{ V}$,$0.42\text{ V}$,$0.34\text{ V}$,$0.76\text{ V}$,,A,"$E = E_{\text{right}} - E_{\text{left}} = 0.34 - (-0.76) = 1.10$ V
+
+Option $0.42\text{ V}$ takes 0.34 from 0.76 and loses the minus sign. Option $0.34\text{ V}$ is the value for copper only. Option $0.76\text{ V}$ is the value for zinc only.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,What is the job of the **salt bridge** in a cell?,It carries electrons from one solution to the other,It lets ions move and completes the circuit,It heats the two solutions,It supplies the metal for the electrodes,,B,"As the cell works, charge would build up in the two solutions. **Ions** from the salt bridge keep each solution neutral.
+
+Option It carries electrons from one solution to the other is wrong because electrons travel in the wire. Option It heats the two solutions is wrong because no heating is needed. Option It supplies the metal for the electrodes is wrong because it contains a salt solution, not a metal.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,"Which is the correct **cell diagram** for a cell in which this reaction takes place?
+
+$\mathrm{Fe \,+\, Cu^{2+} \rightarrow Fe^{2+} \,+\, Cu}$",$\mathrm{Cu/Cu^{2+}//Fe^{2+}/Fe}$,$\mathrm{Fe^{2+}/Fe//Cu/Cu^{2+}}$,$\mathrm{Fe/Fe^{2+}//Cu^{2+}/Cu}$,$\mathrm{Fe/Cu//Fe^{2+}/Cu^{2+}}$,,C,"The electrode where **oxidation** happens is written on the left. Iron is oxidised: $\mathrm{Fe \rightarrow Fe^{2+} \,+\, 2e^-}$. Copper (II) ions are reduced on the right.
+
+Option $\mathrm{Cu/Cu^{2+}//Fe^{2+}/Fe}$ is for the reverse reaction. Option $\mathrm{Fe^{2+}/Fe//Cu/Cu^{2+}}$ has each half-cell written backwards. Option $\mathrm{Fe/Cu//Fe^{2+}/Cu^{2+}}$ does not keep each metal with its own ion.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,medium,An iron ship has blocks of **zinc** fixed to its hull. How do they protect the iron?,"Zinc is less reactive, so it does not corrode",Zinc covers the whole hull and keeps out water,Zinc turns the rust back into iron ore,"Zinc is more reactive, so it corrodes instead of the iron",,D,"Zinc gives up electrons more easily than iron, so it is used up **first**. This is called sacrificial protection. The blocks must be replaced from time to time.
+
+Option Zinc is less reactive, so it does not corrode is wrong because zinc is above iron in the series. Option Zinc covers the whole hull and keeps out water is wrong because only a few blocks are used. Option Zinc turns the rust back into iron ore is wrong because it stops the rust from forming.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,"In a zinc and copper cell, what happens to the **mass** of the two metals as it works?",The zinc gets lighter and the copper gets heavier,The zinc gets heavier and the copper gets lighter,Both get lighter,Both stay the same,,A,"Zinc: $\mathrm{Zn \rightarrow Zn^{2+} \,+\, 2e^-}$, so the metal **dissolves**.
+
+Copper: $\mathrm{Cu^{2+} \,+\, 2e^- \rightarrow Cu}$, so new metal is **deposited**.
+
+Option The zinc gets heavier and the copper gets lighter is the opposite. Option Both get lighter is wrong because copper is deposited. Option Both stay the same is wrong because the reaction uses up zinc.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,"Which metal in this list is the **strongest reducing agent**? The standard electrode potentials are: Mg = -2.37 V, Fe = -0.44 V, Pb = -0.13 V, Ag = +0.80 V.",Fe,Mg,Pb,Ag,,B,"The more **negative** the value, the more easily the metal gives up electrons.
+
+Option Fe has a negative value, but it is much smaller in size than that of magnesium. Option Pb is only slightly negative. Option Ag is positive, so silver holds its electrons best and is the weakest reducing agent.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,medium,Four iron nails are kept in different conditions. Which nail rusts **fastest**?,One in boiled water under a layer of oil,One in dry air,One half covered in sea water,One coated with grease,,C,"It has air and water, and the dissolved **salt** helps the current of ions that makes rusting go faster.
+
+Option One in boiled water under a layer of oil has almost no oxygen. Option One in dry air has no water. Option One coated with grease is kept away from both air and water.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,"In a dry **Leclanché** cell, what is the zinc container used for?",It is the positive electrode,It is the electrolyte,It removes hydrogen,It is the negative electrode,,D,"The zinc gives up electrons and is slowly used up: $\mathrm{Zn \rightarrow Zn^{2+} \,+\, 2e^-}$. This is why old cells leak.
+
+Option It is the positive electrode describes the carbon rod. Option It is the electrolyte describes the ammonium chloride paste. Option It removes hydrogen is the job of the manganese (IV) oxide.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,medium,"Aluminium is above iron in the activity series, but aluminium pans do not wear away in moist air as iron does. Why?",Its oxide forms a thin layer that sticks and protects the metal,Aluminium does not react with oxygen,Aluminium oxide falls off in flakes,Aluminium is always painted,,A,"The oxide layer is **tough and has no holes**, so air and water can't reach the metal below. Rust on iron is loose and falls off.
+
+Option Aluminium does not react with oxygen is wrong because the layer is its oxide. Option Aluminium oxide falls off in flakes is what rust does. Option Aluminium is always painted is wrong because cooking pans are not painted.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,The standard electrode potentials are: $\mathrm{Mg^{2+}}$/Mg = -2.37 V and $\mathrm{Zn^{2+}}$/Zn = -0.76 V. What is the **e.m.f.** of a magnesium and zinc cell?,$3.13\text{ V}$,$1.61\text{ V}$,$2.37\text{ V}$,$0.76\text{ V}$,,B,"Magnesium is more negative, so it is on the left.
+
+$E = -0.76 - (-2.37) = 1.61$ V
+
+Option $3.13\text{ V}$ adds the two numbers. Option $2.37\text{ V}$ is the size of the value for magnesium only. Option $0.76\text{ V}$ is the size of the value for zinc only.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,medium,What is used as the **electrolyte** in a lead-acid accumulator?,Ammonium chloride paste,Copper (II) tetraoxosulphate (VI) solution,Dilute tetraoxosulphate (VI) acid,Sodium hydroxide solution,,C,"The plates are lead and lead (IV) oxide, and they stand in **dilute tetraoxosulphate (VI) acid**.
+
+Option Ammonium chloride paste is used in the dry Leclanché cell. Option Copper (II) tetraoxosulphate (VI) solution is used in the Daniell cell. Option Sodium hydroxide solution is not used in this battery.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,hard,"The standard electrode potentials are: $\mathrm{Ni^{2+}}$/Ni = -0.25 V, $\mathrm{Sn^{2+}}$/Sn = -0.14 V and $\mathrm{Ag^+}$/Ag = +0.80 V. Which reaction happens **by itself**?","$\mathrm{2Ag \,+\, Ni^{2+} \rightarrow 2Ag^+ \,+\, Ni}$","$\mathrm{Sn \,+\, Ni^{2+} \rightarrow Sn^{2+} \,+\, Ni}$","$\mathrm{2Ag \,+\, Sn^{2+} \rightarrow 2Ag^+ \,+\, Sn}$","$\mathrm{Ni \,+\, 2Ag^+ \rightarrow Ni^{2+} \,+\, 2Ag}$",,D,"The metal with the more negative value gives electrons to the ion of the other one. For nickel and silver, $E = 0.80 - (-0.25) = +1.05$ V. A **positive** e.m.f. means that the reaction can go.
+
+Option $\mathrm{2Ag \,+\, Ni^{2+} \rightarrow 2Ag^+ \,+\, Ni}$ has an e.m.f. of -1.05 V. Option $\mathrm{Sn \,+\, Ni^{2+} \rightarrow Sn^{2+} \,+\, Ni}$ has an e.m.f. of $-0.25 - (-0.14) = -0.11$ V. Option $\mathrm{2Ag \,+\, Sn^{2+} \rightarrow 2Ag^+ \,+\, Sn}$ has an e.m.f. of -0.94 V.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,hard,The e.m.f. of the cell $\mathrm{X/X^{2+}//Ag^+/Ag}$ is 1.24 V. The standard electrode potential of silver is +0.80 V. What is the standard electrode potential of **X**?,$-0.44\text{ V}$,$2.04\text{ V}$,$0.44\text{ V}$,$-2.04\text{ V}$,,A,"$E_{\text{cell}} = E_{\text{right}} - E_{\text{left}}$
+
+$1.24 = 0.80 - E_X$
+
+$E_X = 0.80 - 1.24 = -0.44$ V
+
+This is the value for iron.
+
+Option $2.04\text{ V}$ adds the two numbers. Option $0.44\text{ V}$ has the wrong sign. Option $-2.04\text{ V}$ adds them and then changes the sign.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,hard,"A tin can is made of iron coated with **tin**. When the coat is scratched, the iron rusts faster than iron with no coat. Why?","Tin is more reactive than iron, so tin gives up the electrons","Iron is more reactive than tin, so iron gives up the electrons",Tin lets more oxygen dissolve in the iron,Tin turns into iron when it is scratched,,B,"With water, the two metals form a small cell. Iron is **more reactive**, so it is the metal that is eaten away. With a zinc coat, it is the zinc that corrodes.
+
+Option Tin is more reactive than iron, so tin gives up the electrons is true of zinc, not of tin. Option Tin lets more oxygen dissolve in the iron is wrong because oxygen does not dissolve in solid iron. Option Tin turns into iron when it is scratched is wrong because one element can't change into another.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,hard,"The standard electrode potentials are: Mg = -2.37 V, Zn = -0.76 V, Fe = -0.44 V and Cu = +0.34 V. Which pair of metals gives the cell with the **largest** e.m.f.?",Zn and Cu,Mg and Fe,Mg and Cu,Fe and Cu,,C,"Choose the two values that are **furthest apart**: $0.34 - (-2.37) = 2.71$ V.
+
+Option Zn and Cu give 1.10 V. Option Mg and Fe give 1.93 V. Option Fe and Cu give only 0.78 V.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,hard,"When a **lead-acid** battery gives out current, the acid becomes less concentrated. Why?
+
+$\mathrm{Pb \,+\, PbO_2 \,+\, 2H_2SO_4 \rightarrow 2PbSO_4 \,+\, 2H_2O}$",Acid evaporates from the battery,Lead dissolves and dilutes the acid,Hydrogen gas pushes the acid out,Acid is used up and water is formed,,D,"The equation shows that $\mathrm{H_2SO_4}$ is a reactant and that **water** is a product. A mechanic can check how much charge is left by measuring the density of the acid.
+
+Option Acid evaporates from the battery is wrong because this acid has a very high boiling point. Option Lead dissolves and dilutes the acid is wrong because the lead becomes solid lead (II) tetraoxosulphate (VI). Option Hydrogen gas pushes the acid out is wrong because hydrogen is not in this equation.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Corrosion of metals,hard,"In the rusting of iron, one part of the metal acts as the anode. Which half-equation shows what happens to the iron **there**?","$\mathrm{Fe \rightarrow Fe^{2+} \,+\, 2e^-}$","$\mathrm{Fe^{2+} \,+\, 2e^- \rightarrow Fe}$","$\mathrm{O_2 \,+\, 2H_2O \,+\, 4e^- \rightarrow 4OH^-}$","$\mathrm{Fe^{3+} \,+\, e^- \rightarrow Fe^{2+}}$",,A,"Oxidation takes place at the anode, so iron atoms **lose electrons**. The iron (II) ions are later oxidised to iron (III) and form rust.
+
+Option $\mathrm{Fe^{2+} \,+\, 2e^- \rightarrow Fe}$ is a reduction and would make iron, not remove it. Option $\mathrm{O_2 \,+\, 2H_2O \,+\, 4e^- \rightarrow 4OH^-}$ does happen in rusting, but at the cathode, and it is oxygen that changes. Option $\mathrm{Fe^{3+} \,+\, e^- \rightarrow Fe^{2+}}$ is also a reduction.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrode potentials and cells,hard,How does an **electrolytic** cell differ from an **electrochemical** cell?,"An electrolytic cell produces electricity, but an electrochemical cell uses it","An electrolytic cell uses electricity, but an electrochemical cell produces it",Oxidation happens at the cathode of an electrolytic cell only,Only an electrochemical cell has electrodes,,B,"In an electrolytic cell, a **battery** forces a reaction to happen. In an electrochemical cell, a reaction that goes by itself drives the current.
+
+Option An electrolytic cell produces electricity, but an electrochemical cell uses it is the wrong way round. Option Oxidation happens at the cathode of an electrolytic cell only is wrong because oxidation is always at the anode, in both kinds of cell. Option Only an electrochemical cell has electrodes is wrong because both kinds have two electrodes.",,no

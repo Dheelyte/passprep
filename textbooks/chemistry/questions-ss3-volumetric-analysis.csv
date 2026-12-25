@@ -1,0 +1,139 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Chemical Analysis,Redox titration,easy,What is the colour of potassium tetraoxomanganate (VII) solution?,Purple,Orange,Green,Blue,,A,"The $\mathrm{MnO_4^-}$ ion is deep **purple**.
+
+Option Orange is the colour of potassium heptaoxodichromate (VI) solution. Option Green is the colour of chromium (III) ions. Option Blue is the colour of copper (II) ions.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,Why is **no indicator** added when potassium tetraoxomanganate (VII) is used in a titration?,Its reactions have no end point,Its own colour change shows the end point,Indicators explode in it,It is always colourless,,B,"The purple $\mathrm{MnO_4^-}$ ion changes to almost colourless $\mathrm{Mn^{2+}}$. It acts as its **own indicator**.
+
+Option Its reactions have no end point is wrong because the reaction ends when the other reactant is used up. Option Indicators explode in it is not true. Option It is always colourless is wrong because it is purple.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,Which indicator is used in titrations of **iodine**?,Litmus,Methyl orange,Starch,Phenolphthalein,,C,"**Starch** gives a blue-black colour with iodine. The colour goes when all the iodine has reacted.
+
+Option Litmus shows acids and alkalis, not iodine. Option Methyl orange is for acid-base titrations. Option Phenolphthalein is also for acid-base titrations.",,no
+Chemistry,"Acids, Bases and Salts",Acid-base titration,easy,"One mole of $\mathrm{H_2SO_4}$ needs how many moles of $\mathrm{NaOH}$ to neutralise it completely?
+
+$\mathrm{H_2SO_4 \,+\, 2NaOH \rightarrow Na_2SO_4 \,+\, 2H_2O}$",1,3,4,2,,D,"The equation shows 1 mole of the acid with **2** moles of the alkali, because the acid has two replaceable hydrogen atoms.
+
+Option 1 is enough for hydrochloric acid. Option 3 is needed for an acid with three replaceable hydrogen atoms. Option 4 is double the number needed.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,Which acid is usually added to potassium tetraoxomanganate (VII) in a titration?,Dilute tetraoxosulphate (VI) acid,Hydrochloric acid,Ethanoic acid,Concentrated trioxonitrate (V) acid,,A,"**Dilute tetraoxosulphate (VI) acid** gives the hydrogen ions needed and does not take part in the redox reaction.
+
+Option Hydrochloric acid is oxidised to chlorine. Option Ethanoic acid is too weak to give enough hydrogen ions. Option Concentrated trioxonitrate (V) acid is itself an oxidising agent.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,Potassium tetraoxomanganate (VII) is run from a burette into iron (II) solution. What is seen at the **end point**?,A blue-black colour,A pale pink colour that stays,A white solid,The pink colour goes at once,,B,"When all the iron (II) ions have reacted, one extra drop of $\mathrm{MnO_4^-}$ stays and colours the solution **pale pink**.
+
+Option A blue-black colour is seen with starch and iodine. Option A white solid does not form in this titration. Option The pink colour goes at once is seen before the end point.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,How many moles of $\mathrm{KMnO_4}$ are in 20.0 $\text{cm}^3$ of a 0.020 $\text{mol/dm}^3$ solution?,0.4 mol,0.001 mol,0.0004 mol,0.0008 mol,,C,"$\text{Moles} = \dfrac{0.020 \times 20.0}{1{,}000} = 0.0004$ mol
+
+Option 0.4 mol does not change $\text{cm}^3$ to $\text{dm}^3$. Option 0.001 mol divides the concentration by the volume. Option 0.0008 mol doubles the answer for no reason.",,no
+Chemistry,Chemical Analysis,Redox titration,easy,"In a redox titration, the oxidising agent takes something from the reducing agent. What is it?",Neutrons,Protons,Water,Electrons,,D,"Redox reactions are transfers of **electrons**. In an acid-base titration, protons are transferred instead.
+
+Option Neutrons stay in the nucleus. Option Protons are transferred in acid-base reactions. Option Water may be a product, but it is not what is transferred.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"$\mathrm{MnO_4^- \,+\, 8H^+ \,+\, 5Fe^{2+} \rightarrow Mn^{2+} \,+\, 5Fe^{3+} \,+\, 4H_2O}$
+
+25.0 $\text{cm}^3$ of an iron (II) solution needs 20.0 $\text{cm}^3$ of 0.020 $\text{mol/dm}^3$ potassium tetraoxomanganate (VII). What is the concentration of the iron (II) ions?",$0.080\text{ mol/dm}^3$,$0.016\text{ mol/dm}^3$,$0.0032\text{ mol/dm}^3$,$0.100\text{ mol/dm}^3$,,A,"Moles of $\mathrm{MnO_4^-} = \dfrac{0.020 \times 20.0}{1{,}000} = 0.0004$
+
+Moles of $\mathrm{Fe^{2+}} = 5 \times 0.0004 = 0.002$
+
+Concentration $= \dfrac{0.002 \times 1{,}000}{25.0} = 0.080\text{ mol/dm}^3$
+
+Option $0.016\text{ mol/dm}^3$ uses a ratio of 1 : 1. Option $0.0032\text{ mol/dm}^3$ divides by 5 instead of multiplying. Option $0.100\text{ mol/dm}^3$ divides by 20.0 $\text{cm}^3$ instead of 25.0 $\text{cm}^3$.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,What **mass** of iron (II) ions reacts with 15.0 $\text{cm}^3$ of 0.020 $\text{mol/dm}^3$ potassium tetraoxomanganate (VII)? One mole of $\mathrm{MnO_4^-}$ reacts with 5 moles of $\mathrm{Fe^{2+}}$. (Fe = 56),0.0168 g,0.084 g,0.42 g,84 g,,B,"Moles of $\mathrm{MnO_4^-} = \dfrac{0.020 \times 15.0}{1{,}000} = 0.0003$
+
+Moles of $\mathrm{Fe^{2+}} = 5 \times 0.0003 = 0.0015$
+
+Mass $= 0.0015 \times 56 = 0.084$ g
+
+Option 0.0168 g uses a ratio of 1 : 1. Option 0.42 g multiplies by 5 twice. Option 84 g does not change $\text{cm}^3$ to $\text{dm}^3$.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,Why is **hydrochloric acid** not used to acidify potassium tetraoxomanganate (VII) in a titration?,It is too weak to give hydrogen ions,It turns the solution blue,"The $\mathrm{MnO_4^-}$ ions oxidise its chloride ions, so the titre is too high",It reduces the iron (III) ions to iron metal,,C,"Some of the $\mathrm{MnO_4^-}$ would be used up in changing **chloride ions to chlorine**. More of it would then be needed than the iron (II) alone uses.
+
+Option It is too weak to give hydrogen ions is wrong because it is a strong acid. Option It turns the solution blue is not true. Option It reduces the iron (III) ions to iron metal is wrong because the acid is not a strong enough reducing agent.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"$\mathrm{I_2 \,+\, 2S_2O_3^{2-} \rightarrow 2I^- \,+\, S_4O_6^{2-}}$
+
+25.0 $\text{cm}^3$ of iodine solution needs 20.0 $\text{cm}^3$ of 0.10 $\text{mol/dm}^3$ sodium thiosulphate. What is the concentration of the **iodine**?",$0.080\text{ mol/dm}^3$,$0.160\text{ mol/dm}^3$,$0.050\text{ mol/dm}^3$,$0.040\text{ mol/dm}^3$,,D,"Moles of thiosulphate $= \dfrac{0.10 \times 20.0}{1{,}000} = 0.002$
+
+Moles of iodine $= \dfrac{0.002}{2} = 0.001$
+
+Concentration $= \dfrac{0.001 \times 1{,}000}{25.0} = 0.040\text{ mol/dm}^3$
+
+Option $0.080\text{ mol/dm}^3$ uses a ratio of 1 : 1. Option $0.160\text{ mol/dm}^3$ multiplies by 2 instead of dividing. Option $0.050\text{ mol/dm}^3$ divides by 20.0 $\text{cm}^3$ instead of 25.0 $\text{cm}^3$.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"$\mathrm{2MnO_4^- \,+\, 5C_2O_4^{2-} \,+\, 16H^+ \rightarrow 2Mn^{2+} \,+\, 10CO_2 \,+\, 8H_2O}$
+
+How many moles of **ethanedioate** ions, $\mathrm{C_2O_4^{2-}}$, react with 0.20 mole of $\mathrm{MnO_4^-}$?",0.50 mol,0.08 mol,0.20 mol,1.00 mol,,A,"2 moles of $\mathrm{MnO_4^-}$ react with 5 moles of $\mathrm{C_2O_4^{2-}}$.
+
+$0.20 \times \dfrac{5}{2} = 0.50$ mol
+
+Option 0.08 mol multiplies by $\dfrac{2}{5}$, which is upside down. Option 0.20 mol uses a ratio of 1 : 1. Option 1.00 mol multiplies by 5 and forgets to divide by 2.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,Iodine solution is titrated with sodium thiosulphate. When should the **starch** be added?,Before the titration starts,When the iodine colour has faded to pale yellow,After the solution has become colourless,Only when the solution is boiling,,B,"Near the end point there is only a **little iodine** left, so the blue-black colour goes sharply with one drop.
+
+Option Before the titration starts is wrong because starch holds on to a lot of iodine and the colour then goes slowly. Option After the solution has become colourless is too late, because the end point has passed. Option Only when the solution is boiling is wrong because the blue-black colour goes when it is hot.",,no
+Chemistry,"Acids, Bases and Salts",Acid-base titration,medium,30.0 $\text{cm}^3$ of 0.20 $\text{mol/dm}^3$ hydrochloric acid is mixed with 20.0 $\text{cm}^3$ of 0.20 $\text{mol/dm}^3$ sodium hydroxide. What is the concentration of the hydrochloric acid that is **left**?,$0.10\text{ mol/dm}^3$,$0.12\text{ mol/dm}^3$,$0.04\text{ mol/dm}^3$,$0.20\text{ mol/dm}^3$,,C,"Acid at the start: 0.006 mol. Alkali: 0.004 mol. Acid left: 0.002 mol.
+
+The total volume is 50.0 $\text{cm}^3$, so the concentration is $\dfrac{0.002 \times 1{,}000}{50.0} = 0.04\text{ mol/dm}^3$.
+
+Option $0.10\text{ mol/dm}^3$ uses 20.0 $\text{cm}^3$ as the volume. Option $0.12\text{ mol/dm}^3$ only dilutes the acid and ignores the reaction. Option $0.20\text{ mol/dm}^3$ is the concentration before mixing.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"$\mathrm{2MnO_4^- \,+\, 5H_2O_2 \,+\, 6H^+ \rightarrow 2Mn^{2+} \,+\, 8H_2O \,+\, 5O_2}$
+
+25.0 $\text{cm}^3$ of hydrogen peroxide solution needs 20.0 $\text{cm}^3$ of 0.050 $\text{mol/dm}^3$ potassium tetraoxomanganate (VII). What is the concentration of the **hydrogen peroxide**?",$0.040\text{ mol/dm}^3$,$0.016\text{ mol/dm}^3$,$0.125\text{ mol/dm}^3$,$0.100\text{ mol/dm}^3$,,D,"Moles of $\mathrm{MnO_4^-} = \dfrac{0.050 \times 20.0}{1{,}000} = 0.001$
+
+Moles of $\mathrm{H_2O_2} = 0.001 \times \dfrac{5}{2} = 0.0025$
+
+Concentration $= \dfrac{0.0025 \times 1{,}000}{25.0} = 0.100\text{ mol/dm}^3$
+
+Option $0.040\text{ mol/dm}^3$ uses a ratio of 1 : 1. Option $0.016\text{ mol/dm}^3$ multiplies by $\dfrac{2}{5}$ instead of $\dfrac{5}{2}$. Option $0.125\text{ mol/dm}^3$ divides by 20.0 $\text{cm}^3$ instead of 25.0 $\text{cm}^3$.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"Why is the **top** of the liquid read on a burette that holds potassium tetraoxomanganate (VII), and not the bottom of the curve?",The solution is too dark for the bottom of the curve to be seen,The liquid has no curved surface,Dark liquids are always denser,It gives a bigger titre,,A,"The deep purple hides the **bottom of the meniscus**. Reading the top both times gives the right volume, because the difference is the same.
+
+Option The liquid has no curved surface is wrong because it has one, as water has. Option Dark liquids are always denser is not true. Option It gives a bigger titre is wrong because the two readings are both raised by the same amount.",,no
+Chemistry,Chemical Analysis,Redox titration,medium,"$\mathrm{MnO_4^- \,+\, 8H^+ \,+\, 5Fe^{2+} \rightarrow Mn^{2+} \,+\, 5Fe^{3+} \,+\, 4H_2O}$
+
+Which statement about this titration reaction is correct?",$\mathrm{Fe^{2+}}$ is reduced and $\mathrm{MnO_4^-}$ is oxidised,$\mathrm{Fe^{2+}}$ is oxidised and $\mathrm{MnO_4^-}$ is reduced,$\mathrm{H^+}$ is reduced to hydrogen gas,Both $\mathrm{Fe^{2+}}$ and $\mathrm{MnO_4^-}$ are oxidised,,B,"Iron goes from +2 to +3, so it **loses** electrons. Manganese goes from +7 to +2, so it **gains** electrons.
+
+Option $\mathrm{Fe^{2+}}$ is reduced and $\mathrm{MnO_4^-}$ is oxidised is the wrong way round. Option $\mathrm{H^+}$ is reduced to hydrogen gas is wrong because the hydrogen ends up in water, still at +1. Option Both $\mathrm{Fe^{2+}}$ and $\mathrm{MnO_4^-}$ are oxidised is wrong because one substance must be reduced.",,no
+Chemistry,"Acids, Bases and Salts",Acid-base titration,medium,"25.0 $\text{cm}^3$ of sodium hydroxide needs 30.0 $\text{cm}^3$ of 0.10 $\text{mol/dm}^3$ $\mathrm{H_2SO_4}$. What is the concentration of the sodium hydroxide in $\text{g/dm}^3$? (H = 1, O = 16, Na = 23)",$4.8\text{ g/dm}^3$,$2.4\text{ g/dm}^3$,$9.6\text{ g/dm}^3$,$8.0\text{ g/dm}^3$,,C,"Moles of acid $= \dfrac{0.10 \times 30.0}{1{,}000} = 0.003$, so moles of alkali $= 2 \times 0.003 = 0.006$.
+
+Concentration $= \dfrac{0.006 \times 1{,}000}{25.0} = 0.24\text{ mol/dm}^3$
+
+$0.24 \times 40 = 9.6\text{ g/dm}^3$
+
+Option $4.8\text{ g/dm}^3$ uses a ratio of 1 : 1. Option $2.4\text{ g/dm}^3$ divides by 2 instead of multiplying. Option $8.0\text{ g/dm}^3$ divides by 30.0 $\text{cm}^3$ instead of 25.0 $\text{cm}^3$.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,"1.40 g of iron wire is dissolved in dilute acid to give iron (II) ions, and made up to 250 $\text{cm}^3$. 25.0 $\text{cm}^3$ of this needs 24.0 $\text{cm}^3$ of 0.020 $\text{mol/dm}^3$ $\mathrm{KMnO_4}$. What is the percentage of **iron** in the wire? One mole of $\mathrm{MnO_4^-}$ reacts with 5 moles of $\mathrm{Fe^{2+}}$. (Fe = 56)",9.6%,19.2%,4%,96%,,D,"Moles of $\mathrm{MnO_4^-} = \dfrac{0.020 \times 24.0}{1{,}000} = 0.00048$
+
+Moles of $\mathrm{Fe^{2+}}$ in 25.0 $\text{cm}^3 = 5 \times 0.00048 = 0.0024$, so there is 0.024 mol in 250 $\text{cm}^3$.
+
+Mass of iron $= 0.024 \times 56 = 1.344$ g, and $\dfrac{1.344}{1.40} \times 100 = 96\%$.
+
+Option 9.6% forgets that only one tenth of the solution was used. Option 19.2% uses a ratio of 1 : 1. Option 4% is the percentage of impurities.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,"6.95 g of hydrated iron (II) tetraoxosulphate (VI), $\mathrm{FeSO_4 \cdot xH_2O}$, is dissolved to make 250 $\text{cm}^3$ of solution. 25.0 $\text{cm}^3$ of this needs 25.0 $\text{cm}^3$ of 0.020 $\text{mol/dm}^3$ $\mathrm{KMnO_4}$. What is **x**? One mole of $\mathrm{MnO_4^-}$ reacts with 5 moles of $\mathrm{Fe^{2+}}$. (H = 1, O = 16, S = 32, Fe = 56)",7,5,126,10,,A,"Moles of $\mathrm{Fe^{2+}}$ in 25.0 $\text{cm}^3 = 5 \times \dfrac{0.020 \times 25.0}{1{,}000} = 0.0025$, so there is 0.025 mol in 250 $\text{cm}^3$.
+
+Molar mass $= \dfrac{6.95}{0.025} = 278$ g/mol
+
+$278 - 152 = 126$, and $\dfrac{126}{18} = 7$.
+
+Option 5 is the value for copper (II) tetraoxosulphate (VI) crystals. Option 126 is the mass of water in one mole, not the number of moles. Option 10 is the value for washing soda.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,"Excess potassium iodide is added to 25.0 $\text{cm}^3$ of a copper (II) solution. The iodine set free needs 20.0 $\text{cm}^3$ of 0.10 $\text{mol/dm}^3$ sodium thiosulphate. What is the concentration of the **copper (II)** ions?
+
+$\mathrm{2Cu^{2+} \,+\, 4I^- \rightarrow 2CuI \,+\, I_2}$
+
+$\mathrm{I_2 \,+\, 2S_2O_3^{2-} \rightarrow 2I^- \,+\, S_4O_6^{2-}}$",$0.04\text{ mol/dm}^3$,$0.08\text{ mol/dm}^3$,$0.16\text{ mol/dm}^3$,$0.10\text{ mol/dm}^3$,,B,"2 moles of $\mathrm{Cu^{2+}}$ give 1 mole of $\mathrm{I_2}$, which needs 2 moles of thiosulphate. So the ratio of $\mathrm{Cu^{2+}}$ to thiosulphate is **1 : 1**.
+
+Moles of $\mathrm{Cu^{2+}} = \dfrac{0.10 \times 20.0}{1{,}000} = 0.002$
+
+Concentration $= \dfrac{0.002 \times 1{,}000}{25.0} = 0.08\text{ mol/dm}^3$
+
+Option $0.04\text{ mol/dm}^3$ is found if one mole of copper (II) gives one mole of iodine. Option $0.16\text{ mol/dm}^3$ doubles instead. Option $0.10\text{ mol/dm}^3$ is the concentration of the thiosulphate.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,"$\mathrm{Cr_2O_7^{2-} \,+\, 14H^+ \,+\, 6Fe^{2+} \rightarrow 2Cr^{3+} \,+\, 6Fe^{3+} \,+\, 7H_2O}$
+
+What volume of 0.025 $\text{mol/dm}^3$ potassium heptaoxodichromate (VI) reacts with 25.0 $\text{cm}^3$ of 0.12 $\text{mol/dm}^3$ iron (II) solution?",$120\text{ cm}^3$,$24.0\text{ cm}^3$,$20.0\text{ cm}^3$,$5.2\text{ cm}^3$,,C,"Moles of $\mathrm{Fe^{2+}} = \dfrac{0.12 \times 25.0}{1{,}000} = 0.003$
+
+Moles of $\mathrm{Cr_2O_7^{2-}} = \dfrac{0.003}{6} = 0.0005$
+
+Volume $= \dfrac{0.0005 \times 1{,}000}{0.025} = 20.0\text{ cm}^3$
+
+Option $120\text{ cm}^3$ uses a ratio of 1 : 1. Option $24.0\text{ cm}^3$ divides by 5, the ratio for potassium tetraoxomanganate (VII). Option $5.2\text{ cm}^3$ has the two concentrations the wrong way round and uses a ratio of 1 : 1.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,20.0 $\text{cm}^3$ of 0.020 $\text{mol/dm}^3$ $\mathrm{MnO_4^-}$ reacts exactly with 20.0 $\text{cm}^3$ of a 0.050 $\text{mol/dm}^3$ solution of a reducing agent X. Each $\mathrm{MnO_4^-}$ ion gains 5 electrons. How many electrons does each particle of **X** lose?,1,5,10,2,,D,"Moles of $\mathrm{MnO_4^-} = 0.0004$, so moles of electrons gained $= 5 \times 0.0004 = 0.002$.
+
+Moles of X $= 0.001$, so each particle loses $\dfrac{0.002}{0.001} = 2$ electrons.
+
+Option 1 is the number for iron (II) ions. Option 5 is the number that each $\mathrm{MnO_4^-}$ ion gains. Option 10 is the total number in the equation, for 2 ions of $\mathrm{MnO_4^-}$ and 5 particles of X.",,no
+Chemistry,"Acids, Bases and Salts",Acid-base titration,hard,"There is an **air bubble** in the tip of the burette at the start of a titration, and it comes out during the titration. The acid in the burette has a known concentration. What is the effect on the result for the alkali?",The concentration of the alkali comes out too high,The concentration of the alkali comes out too low,There is no effect,The alkali turns into an acid,,A,"Some acid only fills the space left by the bubble. The burette shows **more** acid than really reached the flask, so the alkali seems to be more concentrated.
+
+Option The concentration of the alkali comes out too low would need a titre that is too small. Option There is no effect is wrong because the reading is changed. Option The alkali turns into an acid is not possible.",,no
+Chemistry,Chemical Analysis,Redox titration,hard,An iron (II) solution of known concentration is left in an **open** beaker for a day. It then needs less potassium tetraoxomanganate (VII) than expected. Why?,Air has reduced some iron (II) ions to iron,Air has oxidised some iron (II) ions to iron (III) ions,The solution has become more concentrated,Some potassium tetraoxomanganate (VII) has turned back to purple,,B,"Only **iron (II)** ions react with $\mathrm{MnO_4^-}$. Oxygen in the air slowly changes them to iron (III), so fewer are left.
+
+Option Air has reduced some iron (II) ions to iron is wrong because air oxidises. Option The solution has become more concentrated would make the titre bigger. Option Some potassium tetraoxomanganate (VII) has turned back to purple does not happen in the beaker, because none has been added yet.",,no

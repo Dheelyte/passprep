@@ -1,0 +1,97 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Metals and Their Compounds,Aluminium,easy,What is the main ore of **aluminium**?,Bauxite,Haematite,Cassiterite,Limestone,,A,"**Bauxite** is hydrated aluminium oxide, with iron (III) oxide and other impurities.
+
+Option Haematite is an ore of iron. Option Cassiterite is an ore of tin. Option Limestone is calcium trioxocarbonate (IV).",,no
+Chemistry,Metals and Their Compounds,Tin,easy,Where in Nigeria are the best-known deposits of **tin** ore?,Lagos Island,The Jos Plateau,The Niger Delta,Lake Chad,,B,"Tin ore has been mined on the **Jos Plateau** for more than a hundred years.
+
+Option Lagos Island is a business area, not a mining area. Option The Niger Delta is known for crude oil. Option Lake Chad is known for fishing and natural soda.",,no
+Chemistry,Metals and Their Compounds,Aluminium,easy,Why are aluminium alloys used to build **aeroplanes**?,They are heavy and soft,They are magnetic,They are light but strong,They melt at room temperature,,C,"Aluminium has a **low density**. Small amounts of copper and magnesium make it much stronger.
+
+Option They are heavy and soft is the opposite of what is needed. Option They are magnetic is wrong because aluminium is not. Option They melt at room temperature is wrong because aluminium melts at 660 °C.",,no
+Chemistry,Metals and Their Compounds,Tin,easy,What is the main ore of **tin** called?,Galena,Bauxite,Gypsum,Cassiterite,,D,"**Cassiterite**, or tinstone, is tin (IV) oxide, $\mathrm{SnO_2}$.
+
+Option Galena is lead (II) sulphide. Option Bauxite is the main ore of aluminium. Option Gypsum is hydrated calcium tetraoxosulphate (VI).",,no
+Chemistry,Metals and Their Compounds,Aluminium,easy,What is the formula of **aluminium oxide**?,$\mathrm{Al_2O_3}$,$\mathrm{AlO}$,$\mathrm{Al_3O_2}$,$\mathrm{AlO_3}$,,A,"The ions are $\mathrm{Al^{3+}}$ and $\mathrm{O^{2-}}$. Two aluminium ions balance **three** oxide ions.
+
+Option $\mathrm{AlO}$ does not balance the charges. Option $\mathrm{Al_3O_2}$ has the numbers the wrong way round. Option $\mathrm{AlO_3}$ has only one aluminium ion for three oxide ions.",,no
+Chemistry,Metals and Their Compounds,Tin,easy,"**Solder**, used to join wires, is a mixture of tin and which other metal?",Gold,Lead,Sodium,Iron,,B,"Tin and **lead** form an alloy with a low melting point. Lead-free solders are now common, because lead is poisonous.
+
+Option Gold is too expensive and is not in ordinary solder. Option Sodium is far too reactive. Option Iron would make the alloy hard to melt.",,no
+Chemistry,Metals and Their Compounds,Aluminium,easy,Why is aluminium used for overhead **electric cables**?,It does not conduct electricity,It rusts quickly,It is light and conducts well,It is heavier than copper,,C,"Light cables put less weight on the poles, and aluminium is a **good conductor**.
+
+Option It does not conduct electricity would make it useless as a cable. Option It rusts quickly is wrong because only iron rusts, and aluminium resists corrosion. Option It is heavier than copper is wrong because it is about three times lighter.",,no
+Chemistry,Metals and Their Compounds,Tin,easy,Steel food cans are coated with a thin layer of **tin**. Why?,Tin makes the food taste sweet,Tin is cheaper than air,Tin reacts quickly with the food,Tin does not corrode easily and is not poisonous,,D,"The tin keeps air and water away from the steel, and it is **safe** to use with food.
+
+Option Tin makes the food taste sweet is not true. Option Tin is cheaper than air makes no sense, because air is free. Option Tin reacts quickly with the food would spoil the food.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,"In the extraction of aluminium, purified aluminium oxide is dissolved in molten **cryolite**. Why?",The mixture melts at a much lower temperature than the oxide,Cryolite reduces the oxide to aluminium,Cryolite removes the iron (III) oxide,Cryolite stops the electric current,,A,"Pure aluminium oxide melts above 2,000 °C. Dissolved in cryolite, it can be electrolysed at about **1,000 °C**, which saves energy.
+
+Option Cryolite reduces the oxide to aluminium is wrong because electricity does this. Option Cryolite removes the iron (III) oxide is wrong because sodium hydroxide is used for that, earlier on. Option Cryolite stops the electric current is wrong because the melt must conduct.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,The **graphite anodes** in an aluminium cell must be replaced often. Why?,They dissolve in the molten aluminium,They burn away in the oxygen that is formed there,"They melt at 1,000 °C",They turn into diamond,,B,"Oxygen is given off at the anodes. At this high temperature it reacts with the graphite: $\mathrm{C \,+\, O_2 \rightarrow CO_2}$
+
+Option They dissolve in the molten aluminium is wrong because the aluminium collects at the cathode. Option They melt at 1,000 °C is wrong because graphite has a very high melting point. Option They turn into diamond does not happen in the cell.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,Bauxite is heated with concentrated **sodium hydroxide** solution before electrolysis. How does this purify it?,"Iron (III) oxide dissolves, but aluminium oxide does not",Both oxides dissolve,"Aluminium oxide dissolves, but iron (III) oxide does not",Both oxides are reduced to metals,,C,"Aluminium oxide is **amphoteric**, so it dissolves in the alkali. Iron (III) oxide is basic, so it stays as a solid and is filtered off.
+
+Option Iron (III) oxide dissolves, but aluminium oxide does not has the two the wrong way round. Option Both oxides dissolve would not separate them. Option Both oxides are reduced to metals is wrong because sodium hydroxide is not a reducing agent.",,no
+Chemistry,Metals and Their Compounds,Tin,medium,How is tin obtained from **tin (IV) oxide**?,By electrolysis of its solution,By dissolving it in water,By adding copper to it,By heating it with coke,,D,"Tin is below carbon in reactivity, so **carbon** can reduce its oxide: $\mathrm{SnO_2 \,+\, 2C \rightarrow Sn \,+\, 2CO}$
+
+Option By electrolysis of its solution is wrong because the oxide does not dissolve in water. Option By dissolving it in water is wrong for the same reason. Option By adding copper to it is wrong because copper is less reactive than tin.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,"$\mathrm{2Al \,+\, Fe_2O_3 \rightarrow Al_2O_3 \,+\, 2Fe}$
+
+This reaction gives molten iron for **welding** railway lines. Why does it happen?",Aluminium is more reactive than iron,Iron is more reactive than aluminium,Aluminium is a catalyst,Iron (III) oxide is a reducing agent,,A,"Aluminium holds oxygen **more strongly**, so it takes it from the iron (III) oxide. So much heat is given out that the iron melts.
+
+Option Iron is more reactive than aluminium is the opposite of the truth. Option Aluminium is a catalyst is wrong because it is used up. Option Iron (III) oxide is a reducing agent is wrong because it is the oxidising agent.",,no
+Chemistry,Metals and Their Compounds,Tin,medium,"Before tin ore is reduced, it is **roasted** in air. What does this do?",It melts the tin (IV) oxide,It removes sulphur and arsenic as gaseous oxides,It turns the ore into tin chloride,It adds carbon to the ore,,B,"The impurities burn and leave as **volatile oxides**. The tin (IV) oxide is not changed.
+
+Option It melts the tin (IV) oxide is wrong because the oxide has a very high melting point. Option It turns the ore into tin chloride is wrong because no chlorine is present. Option It adds carbon to the ore is done in the next step, with coke.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,Why should aluminium pots **not** be cleaned with caustic soda?,Caustic soda turns aluminium into iron,Caustic soda makes aluminium magnetic,"Aluminium reacts with it and dissolves, giving off hydrogen",Aluminium turns it into an acid,,C,"The alkali removes the oxide layer and then attacks the **metal**, giving soluble sodium aluminate (III) and hydrogen.
+
+Option Caustic soda turns aluminium into iron is impossible, because one element can't turn into another in a chemical reaction. Option Caustic soda makes aluminium magnetic is not true. Option Aluminium turns it into an acid is wrong because the solution stays alkaline.",,no
+Chemistry,Metals and Their Compounds,Tin,medium,Which two **oxidation numbers** does tin usually show in its compounds?,+1 and +2,+2 and +3,+3 and +5,+2 and +4,,D,"Tin is in Group 4. It can use two or all **four** of its outer electrons, as in $\mathrm{SnCl_2}$ and $\mathrm{SnCl_4}$.
+
+Option +1 and +2 are shown by copper. Option +2 and +3 are shown by iron. Option +3 and +5 are shown by elements of Group 5, such as phosphorus.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,Aluminium hydroxide is **amphoteric**. What does this mean?,It reacts with both acids and alkalis,It reacts with acids only,It does not react with anything,It dissolves easily in water,,A,"With an acid it acts as a base: $\mathrm{Al(OH)_3 \,+\, 3HCl \rightarrow AlCl_3 \,+\, 3H_2O}$. With an **alkali** it acts as an acid and forms an aluminate (III).
+
+Option It reacts with acids only describes a basic hydroxide, such as that of iron (III). Option It does not react with anything is wrong. Option It dissolves easily in water is wrong because it is almost insoluble.",,no
+Chemistry,Metals and Their Compounds,Tin,medium,Impure tin is heated gently on a **sloping** surface. Pure tin runs down and leaves the impurities behind. Which property of tin makes this possible?,Its high density,Its low melting point,Its silvery colour,Its reaction with water,,B,"Tin melts at about **232 °C**. The impurities do not melt at this temperature, or turn into solid oxides.
+
+Option Its high density does not separate it from solids in this way. Option Its silvery colour does not help to separate it. Option Its reaction with water is not important, because tin does not react with cold water.",,no
+Chemistry,Metals and Their Compounds,Aluminium,medium,"$\mathrm{Al^{3+} \,+\, 3e^- \rightarrow Al}$
+
+How many moles of **electrons** are needed to make 54 g of aluminium? (Al = 27)",2 mol,3 mol,6 mol,18 mol,,C,"$\dfrac{54}{27} = 2$ moles of aluminium, and each mole needs 3 moles of electrons.
+
+$2 \times 3 = 6$ mol
+
+Option 2 mol is the number of moles of aluminium. Option 3 mol is enough for 27 g. Option 18 mol multiplies by 3 twice.",,no
+Chemistry,Metals and Their Compounds,Aluminium,hard,"$\mathrm{2Al \,+\, Fe_2O_3 \rightarrow Al_2O_3 \,+\, 2Fe}$
+
+What mass of **iron** is made when 54 g of aluminium reacts with excess iron (III) oxide? (O = 16, Al = 27, Fe = 56)",56 g,102 g,160 g,112 g,,D,"Moles of aluminium $= \dfrac{54}{27} = 2$, and 2 moles of aluminium give 2 moles of iron.
+
+Mass $= 2 \times 56 = 112$ g
+
+Option 56 g is the mass of 1 mole of iron. Option 102 g is the mass of aluminium oxide formed. Option 160 g is the mass of iron (III) oxide used.",,no
+Chemistry,Metals and Their Compounds,Aluminium,hard,"How long must a current of **9.65 A** flow through molten aluminium oxide to give 2.7 g of aluminium? (Al = 27, 1 F = 96,500 C)","3,000 s","1,000 s","9,000 s","1,500 s",,A,"$\dfrac{2.7}{27} = 0.1$ mole of aluminium needs 0.3 mole of electrons.
+
+$Q = 0.3 \times 96{,}500 = 28{,}950$ C
+
+$t = \dfrac{Q}{I} = \dfrac{28{,}950}{9.65} = 3{,}000$ s
+
+Option 1,000 s uses 1 electron for each ion. Option 9,000 s multiplies by 3 twice. Option 1,500 s halves the answer for no reason.",,no
+Chemistry,Metals and Their Compounds,Tin,hard,"Tin (II) chloride solution is added to yellow **iron (III)** chloride solution, which turns pale green. What does tin (II) chloride do?",It oxidises iron (III) ions to iron metal,It reduces iron (III) ions to iron (II) ions,It neutralises the iron (III) chloride,It acts as a catalyst only,,B,"$\mathrm{Sn^{2+} \,+\, 2Fe^{3+} \rightarrow Sn^{4+} \,+\, 2Fe^{2+}}$
+
+Tin (II) ions easily **lose two more electrons**, so they are good reducing agents.
+
+Option It oxidises iron (III) ions to iron metal is wrong because changing an ion to a metal is reduction. Option It neutralises the iron (III) chloride is wrong because no acid reacts with a base here. Option It acts as a catalyst only is wrong because tin (II) ions are used up.",,no
+Chemistry,Metals and Their Compounds,Aluminium,hard,"Anhydrous aluminium chloride can **not** be made by heating its hydrated crystals, $\mathrm{AlCl_3 \cdot 6H_2O}$. Why?",The crystals contain no aluminium,The crystals turn straight into chlorine and aluminium metal,The salt reacts with its own water and gives off hydrogen chloride,The water can't be removed by heating,,C,"The hot salt is **hydrolysed**, and aluminium oxide is left. The anhydrous chloride is made by passing dry chlorine over heated aluminium instead.
+
+Option The crystals contain no aluminium is wrong, as the formula shows. Option The crystals turn straight into chlorine and aluminium metal is wrong because heat can't set free such a reactive metal. Option The water can't be removed by heating is wrong because water does leave, but the salt breaks down too.",,no
+Chemistry,Metals and Their Compounds,Tin,hard,"What is the percentage by mass of **tin** in pure cassiterite, $\mathrm{SnO_2}$? (O = 16, Sn = 119)",88.1%,33.3%,21.2%,78.8%,,D,"Relative molecular mass $= 119 + 32 = 151$
+
+$\dfrac{119}{151} \times 100 = 78.8\%$
+
+Option 88.1% counts only one oxygen atom. Option 33.3% counts atoms instead of masses. Option 21.2% is the percentage of oxygen.",,no
+Chemistry,Metals and Their Compounds,Aluminium,hard,Recycling aluminium cans uses only about 5% of the energy needed to make new aluminium from bauxite. What is the best **explanation**?,"The metal only has to be melted, with no electrolysis",Recycled aluminium is a different element,"Cans contain cryolite, which burns",Bauxite is a better conductor than aluminium,,A,"Getting aluminium from its oxide needs a very large amount of **electricity**. A used can is already the metal, and it melts at only 660 °C.
+
+Option Recycled aluminium is a different element is not true. Option Cans contain cryolite, which burns is wrong because cans are made of metal, and cryolite does not burn. Option Bauxite is a better conductor than aluminium is wrong because solid bauxite does not conduct.",,no
+Chemistry,Metals and Their Compounds,Tin,hard,"Tin forms $\mathrm{SnCl_2}$ with hydrochloric acid, but $\mathrm{SnCl_4}$ when it is heated in dry chlorine. Why does **chlorine** give $\mathrm{SnCl_4}$?",Chlorine is a stronger acid than hydrochloric acid,"Chlorine is a stronger oxidising agent, so it removes more electrons",Chlorine reduces the tin,Hydrochloric acid contains no chlorine,,B,"Chlorine takes **four** electrons from each tin atom. Hydrogen ions in the acid are weaker oxidising agents and take only two.
+
+Option Chlorine is a stronger acid than hydrochloric acid is wrong because dry chlorine is not an acid. Option Chlorine reduces the tin is wrong because the tin loses electrons. Option Hydrochloric acid contains no chlorine is wrong because its formula is HCl.",,no

@@ -1,0 +1,105 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Organic Functional Groups,Alkanols,easy,Which **functional group** do all alkanols contain?,$\mathrm{-OH}$,$\mathrm{-COOH}$,$\mathrm{-CHO}$,$\mathrm{-NH_2}$,,A,"The **hydroxyl** group, $\mathrm{-OH}$, gives alkanols their properties.
+
+Option $\mathrm{-COOH}$ is found in alkanoic acids. Option $\mathrm{-CHO}$ is found in alkanals. Option $\mathrm{-NH_2}$ is found in amines.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,Which alkanol is found in **palm wine** and beer?,Methanol,Ethanol,Propan-1-ol,Butan-1-ol,,B,"Yeast changes the sugar in palm juice into **ethanol**.
+
+Option Methanol is very poisonous and can cause blindness. Option Propan-1-ol is used as a solvent. Option Butan-1-ol is also used as a solvent, not as a drink.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,What is the process in which **yeast** changes sugar into ethanol called?,Distillation,Polymerisation,Fermentation,Neutralisation,,C,"$\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH \,+\, 2CO_2}$
+
+Enzymes in the yeast speed up this **fermentation**.
+
+Option Distillation is used later to separate the ethanol. Option Polymerisation is the joining of small molecules into large ones. Option Neutralisation is the reaction of an acid with a base.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,What is the formula of **methanol**?,$\mathrm{C_2H_5OH}$,$\mathrm{CH_4}$,$\mathrm{HCOOH}$,$\mathrm{CH_3OH}$,,D,"Methanol is the first alkanol. It has **one** carbon atom and one $\mathrm{-OH}$ group.
+
+Option $\mathrm{C_2H_5OH}$ is ethanol. Option $\mathrm{CH_4}$ is methane. Option $\mathrm{HCOOH}$ is methanoic acid.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,Which gas is given off when sugar **ferments**?,Carbon (IV) oxide,Oxygen,Hydrogen,Nitrogen,,A,"The bubbles in fresh palm wine are **carbon (IV) oxide**. The same gas makes bread dough rise.
+
+Option Oxygen is not produced, and fermentation works best without air. Option Hydrogen is not formed from sugar by yeast. Option Nitrogen is wrong because sugar contains no nitrogen.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,Which of these is a **use** of ethanol?,As a fertiliser,As a solvent for perfumes,For making cement,For galvanising iron,,B,"Ethanol dissolves many substances that water does not, and it **evaporates** quickly from the skin.
+
+Option As a fertiliser is wrong because it contains no nitrogen, phosphorus or potassium. Option For making cement uses limestone and clay. Option For galvanising iron uses zinc.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,Which process is used to get purer **ethanol** from a fermented mixture?,Filtration,Evaporation to dryness,Fractional distillation,Sieving,,C,"Ethanol boils at **78 °C** and water at 100 °C, so ethanol comes off first.
+
+Option Filtration removes the yeast, but not the water. Option Evaporation to dryness would lose the ethanol. Option Sieving separates solid pieces of different sizes.",,no
+Chemistry,Organic Functional Groups,Alkanols,easy,What is seen when ethanol **burns** in plenty of air?,"A yellow, smoky flame",A green flame,Dense white smoke,A pale blue flame,,D,"Ethanol burns cleanly, with a **pale blue** flame, to give carbon (IV) oxide and water.
+
+Option A yellow, smoky flame is seen with compounds that are rich in carbon, such as benzene. Option A green flame is seen with copper compounds. Option Dense white smoke is not formed when ethanol burns.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,What is the **general formula** of the alkanols with one $\mathrm{-OH}$ group?,$\mathrm{C}_n\mathrm{H}_{2n+1}\mathrm{OH}$,$\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{OH}$,$\mathrm{C}_n\mathrm{H}_{2n}\mathrm{OH}$,$\mathrm{C}_n\mathrm{H}_{2n+1}\mathrm{COOH}$,,A,"One hydrogen atom of an alkane, $\mathrm{C}_n\mathrm{H}_{2n+2}$, is **replaced** by $\mathrm{-OH}$. That leaves $2n + 1$ hydrogen atoms on the carbon chain.
+
+Option $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{OH}$ forgets to take away the hydrogen atom. Option $\mathrm{C}_n\mathrm{H}_{2n}\mathrm{OH}$ takes away one too many. Option $\mathrm{C}_n\mathrm{H}_{2n+1}\mathrm{COOH}$ is for the alkanoic acids.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,"Why does **ethanol** mix with water, although ethane does not dissolve in it?",It forms ions in water,Its $\mathrm{-OH}$ group forms hydrogen bonds with water,It is less dense than water,It has a lower boiling point than ethane,,B,"The $\mathrm{-OH}$ group is polar, so ethanol and water molecules attract each other by **hydrogen bonds**.
+
+Option It forms ions in water is wrong because ethanol is a neutral covalent compound. Option It is less dense than water is true, but kerosene is also less dense and does not mix. Option It has a lower boiling point than ethane is wrong because its boiling point is much higher.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,"A small piece of **sodium** is added to ethanol. Which gas is given off?
+
+$\mathrm{2C_2H_5OH \,+\, 2Na \rightarrow 2C_2H_5ONa \,+\, H_2}$",Oxygen,Ethene,Hydrogen,Carbon (IV) oxide,,C,"Sodium takes the place of the hydrogen atom in the **$\mathrm{-OH}$** group. The reaction is slower than with water.
+
+Option Oxygen stays in the sodium ethoxide. Option Ethene is formed when ethanol loses water. Option Carbon (IV) oxide is formed when ethanol burns.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,Palm wine left open for some days tastes **sour**. What has happened to the ethanol?,It has been reduced to ethane,It has been changed back into sugar,It has formed ethene,It has been oxidised to ethanoic acid,,D,"Bacteria use oxygen from the air to change ethanol into **ethanoic acid**, which is the sour substance in vinegar.
+
+Option It has been reduced to ethane is wrong because adding oxygen is oxidation, and ethane is not sour. Option It has been changed back into sugar is wrong because sugar is sweet. Option It has formed ethene is wrong because this needs hot concentrated acid.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,Which of these is a **secondary** alkanol?,$\mathrm{CH_3CH(OH)CH_3}$,$\mathrm{CH_3CH_2CH_2OH}$,$\mathrm{CH_3OH}$,$\mathrm{(CH_3)_3COH}$,,A,"In a secondary alkanol, the carbon atom with the $\mathrm{-OH}$ group is joined to **two** other carbon atoms. This is propan-2-ol.
+
+Option $\mathrm{CH_3CH_2CH_2OH}$ is primary, because that carbon atom is joined to only one other. Option $\mathrm{CH_3OH}$ is joined to no other carbon atom, and it is also classed as primary. Option $\mathrm{(CH_3)_3COH}$ is tertiary, because that carbon atom is joined to three others.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,What is formed when ethanol is warmed with **ethanoic acid** and a little concentrated tetraoxosulphate (VI) acid?,A soap,A sweet-smelling ester,An alkane,A plastic,,B,"This is **esterification**. The product is ethyl ethanoate:
+
+$\mathrm{CH_3COOH \,+\, C_2H_5OH \rightleftharpoons CH_3COOC_2H_5 \,+\, H_2O}$
+
+Option A soap is made from a fat and an alkali. Option An alkane is not formed from an alkanol and an acid. Option A plastic is made of very large molecules.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,"$\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH \,+\, 2CO_2}$
+
+What mass of **ethanol** can be made from 90 g of glucose, if all of it ferments? (H = 1, C = 12, O = 16)",23 g,92 g,46 g,44 g,,C,"Moles of glucose $= \dfrac{90}{180} = 0.5$
+
+Moles of ethanol $= 2 \times 0.5 = 1.0$
+
+Mass $= 1.0 \times 46 = 46$ g
+
+Option 23 g uses a ratio of 1 : 1. Option 92 g is the mass from 1 mole of glucose. Option 44 g is the mass of carbon (IV) oxide.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,How is most **industrial** ethanol made from ethene?,By adding hydrogen with a nickel catalyst,By burning it in oxygen,By adding chlorine,By adding steam with an acid catalyst,,D,"Water **adds** across the double bond:
+
+$\mathrm{C_2H_4(g) \,+\, H_2O(g) \rightarrow C_2H_5OH(g)}$
+
+Option By adding hydrogen with a nickel catalyst gives ethane. Option By burning it in oxygen gives carbon (IV) oxide and water. Option By adding chlorine gives 1,2-dichloroethane.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,"Butan-1-ol boils at 118 °C, but **pentane**, with nearly the same relative molecular mass, boils at 36 °C. Why?",Butan-1-ol molecules are held together by hydrogen bonds,Butan-1-ol is an ionic compound,Pentane has stronger covalent bonds,Pentane has more carbon atoms,,A,"The $\mathrm{-OH}$ groups attract one another by **hydrogen bonds**, so more energy is needed to separate the molecules.
+
+Option Butan-1-ol is an ionic compound is wrong because it is covalent. Option Pentane has stronger covalent bonds is wrong because covalent bonds do not break in boiling. Option Pentane has more carbon atoms is true, but this would make its boiling point higher, not lower.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,"How many $\mathrm{-OH}$ groups are in one molecule of **propane-1,2,3-triol** (glycerol)?",1,3,2,6,,B,"**Tri**ol means three $\mathrm{-OH}$ groups, one on each carbon atom: $\mathrm{CH_2(OH)CH(OH)CH_2OH}$.
+
+Option 1 is the number in propan-1-ol. Option 2 is the number in ethane-1,2-diol. Option 6 adds the three position numbers.",,no
+Chemistry,Organic Functional Groups,Alkanols,medium,Which list shows alkanols in order of **decreasing** solubility in water?,"Octan-1-ol, pentan-1-ol, ethanol","Pentan-1-ol, ethanol, octan-1-ol","Ethanol, pentan-1-ol, octan-1-ol","Octan-1-ol, ethanol, pentan-1-ol",,C,"The $\mathrm{-OH}$ group likes water, but the carbon chain does not. The **longer** the chain, the less soluble the alkanol.
+
+Option Octan-1-ol, pentan-1-ol, ethanol is the order of increasing solubility. Option Pentan-1-ol, ethanol, octan-1-ol puts pentan-1-ol before ethanol, which mixes with water completely. Option Octan-1-ol, ethanol, pentan-1-ol starts with the least soluble.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"Ethanol is warmed with **acidified potassium heptaoxodichromate (VI)**. What colour change is seen, and what happens to the ethanol?","Green to orange, and the ethanol is oxidised","Orange to green, and the ethanol is reduced","Purple to colourless, and the ethanol is reduced","Orange to green, and the ethanol is oxidised",,D,"The ethanol is oxidised first to ethanal and then to **ethanoic acid**. The orange chromium (VI) is reduced to green chromium (III).
+
+Option Green to orange, and the ethanol is oxidised has the colours the wrong way round. Option Orange to green, and the ethanol is reduced has the right colours, but ethanol gains oxygen. Option Purple to colourless, and the ethanol is reduced uses the colours of potassium tetraoxomanganate (VII).",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"Three alkanols are warmed with an acidified oxidising agent. X gives an alkanoic acid, Y gives an alkanone and Z does **not** react. What types of alkanol are they?","X is primary, Y is secondary, Z is tertiary","X is tertiary, Y is secondary, Z is primary","X is secondary, Y is primary, Z is tertiary","X is primary, Y is tertiary, Z is secondary",,A,"- **Primary** alkanols are oxidised to alkanals and then to alkanoic acids.
+- **Secondary** alkanols are oxidised to alkanones.
+- **Tertiary** alkanols are not easily oxidised.
+
+Option X is tertiary, Y is secondary, Z is primary has the first and last the wrong way round. Option X is secondary, Y is primary, Z is tertiary has the first two the wrong way round. Option X is primary, Y is tertiary, Z is secondary has the last two the wrong way round.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"$\mathrm{C_2H_5OH \,+\, 3O_2 \rightarrow 2CO_2 \,+\, 3H_2O}$
+
+What volume of **carbon (IV) oxide**, at s.t.p., is formed when 11.5 g of ethanol burns completely? (H = 1, C = 12, O = 16; molar volume at s.t.p. = 22.4 $\text{dm}^3$)",$5.6\text{ dm}^3$,$11.2\text{ dm}^3$,$16.8\text{ dm}^3$,$22.4\text{ dm}^3$,,B,"Moles of ethanol $= \dfrac{11.5}{46} = 0.25$
+
+Moles of $\mathrm{CO_2}$ $= 2 \times 0.25 = 0.5$
+
+Volume $= 0.5 \times 22.4 = 11.2\text{ dm}^3$
+
+Option $5.6\text{ dm}^3$ uses a ratio of 1 : 1. Option $16.8\text{ dm}^3$ is the volume of oxygen used. Option $22.4\text{ dm}^3$ is the volume of 1 mole.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"Ethanol is heated with concentrated tetraoxosulphate (VI) acid at two temperatures. What is the **main** organic product at 180 °C with excess acid, and at 140 °C with excess ethanol?",Ethoxyethane at 180 °C and ethene at 140 °C,Ethane at 180 °C and ethanal at 140 °C,Ethene at 180 °C and ethoxyethane at 140 °C,Ethanoic acid at 180 °C and ethene at 140 °C,,C,"At 180 °C, **one** molecule loses water: $\mathrm{C_2H_5OH \rightarrow C_2H_4 \,+\, H_2O}$
+
+At 140 °C, **two** molecules lose one water molecule between them: $\mathrm{2C_2H_5OH \rightarrow C_2H_5OC_2H_5 \,+\, H_2O}$
+
+Option Ethoxyethane at 180 °C and ethene at 140 °C has the products the wrong way round. Option Ethane at 180 °C and ethanal at 140 °C is wrong because removing water does not give these. Option Ethanoic acid at 180 °C and ethene at 140 °C is wrong because the acid needs an oxidising agent.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"An alkanol with one $\mathrm{-OH}$ group has a relative molecular mass of **74**. What is its molecular formula? (H = 1, C = 12, O = 16)",$\mathrm{C_3H_8O}$,$\mathrm{C_5H_{12}O}$,$\mathrm{C_4H_8O}$,$\mathrm{C_4H_{10}O}$,,D,"The formula is $\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}$, so $14n + 2 + 16 = 74$.
+
+$14n = 56$, so $n = 4$. The formula is $\mathrm{C_4H_{10}O}$.
+
+Option $\mathrm{C_3H_8O}$ has a relative molecular mass of 60. Option $\mathrm{C_5H_{12}O}$ has a relative molecular mass of 88. Option $\mathrm{C_4H_8O}$ has a relative molecular mass of 72, and it has too few hydrogen atoms for this kind of alkanol.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"Fermentation of sugar solution stops when the mixture contains about **15%** ethanol, even if some sugar is left. Why?",The ethanol kills the yeast,All the water has been used up,The ethanol turns back into sugar,The carbon (IV) oxide has frozen the mixture,,A,"Yeast is a living thing, and too much **ethanol** is poisonous to it. Stronger drinks are made by distilling the mixture.
+
+Option All the water has been used up is wrong because water is still most of the mixture. Option The ethanol turns back into sugar is wrong because the reaction does not go backwards. Option The carbon (IV) oxide has frozen the mixture is wrong because fermentation gives out heat.",,no
+Chemistry,Organic Functional Groups,Alkanols,hard,"2-methylpropan-2-ol, $\mathrm{(CH_3)_3COH}$, is an isomer of butan-1-ol. Why is it called a **tertiary** alkanol?",It contains three $\mathrm{-OH}$ groups,The carbon atom with the $\mathrm{-OH}$ group is joined to three other carbon atoms,It has three carbon atoms in its molecule,It is the third member of the alkanol series,,B,"Alkanols are primary, secondary or tertiary according to the number of **carbon atoms joined** to the carbon atom that holds the $\mathrm{-OH}$ group.
+
+Option It contains three $\mathrm{-OH}$ groups describes a triol, such as glycerol. Option It has three carbon atoms in its molecule is wrong because it has four. Option It is the third member of the alkanol series is wrong because the third member is propanol.",,no

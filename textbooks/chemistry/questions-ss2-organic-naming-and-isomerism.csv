@@ -1,0 +1,87 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,Which element is found in **every** organic compound?,Carbon,Oxygen,Nitrogen,Chlorine,,A,"Organic chemistry is the study of the compounds of **carbon**.
+
+Option Oxygen is found in many organic compounds, such as ethanol, but not in methane. Option Nitrogen is found in proteins, but not in most hydrocarbons. Option Chlorine is found only in some, such as chloromethane.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,What is a **hydrocarbon**?,"A compound of carbon, hydrogen and oxygen",A compound of carbon and hydrogen only,A mixture of carbon and water,Any compound that contains hydrogen,,B,"Methane, $\mathrm{CH_4}$, and ethene, $\mathrm{C_2H_4}$, are hydrocarbons. They contain **only** carbon and hydrogen.
+
+Option A compound of carbon, hydrogen and oxygen describes sugars and alkanols. Option A mixture of carbon and water is not a compound. Option Any compound that contains hydrogen would include water and ammonia.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,What is the name of the alkane with **three** carbon atoms?,Ethane,Butane,Propane,Pentane,,C,"The first five alkanes are methane (1), ethane (2), **propane** (3), butane (4) and pentane (5).
+
+Option Ethane has two carbon atoms. Option Butane has four. Option Pentane has five.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,The name of a hydrocarbon ends in **-ene**. Which bond does its molecule contain?,A carbon-carbon triple bond,Only single bonds,An ionic bond,A carbon-carbon double bond,,D,"**-ene** shows an alkene, such as ethene, which has a double bond.
+
+Option A carbon-carbon triple bond is shown by the ending -yne. Option Only single bonds are shown by the ending -ane. Option An ionic bond is not found in hydrocarbons.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,easy,Two compounds have the same **molecular formula** but different structures. What are they called?,Isomers,Isotopes,Allotropes,Polymers,,A,"**Isomers** have the same numbers of the same atoms, joined in different ways.
+
+Option Isotopes are atoms of one element with different numbers of neutrons. Option Allotropes are different forms of one element. Option Polymers are very large molecules made from many small ones.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,By which group do two **neighbouring** members of a homologous series differ?,$\mathrm{CH_3}$,$\mathrm{CH_2}$,$\mathrm{CH_4}$,$\mathrm{C_2H_4}$,,B,"Methane is $\mathrm{CH_4}$ and ethane is $\mathrm{C_2H_6}$. The difference is one carbon atom and two hydrogen atoms, which is **$\mathrm{CH_2}$**.
+
+Option $\mathrm{CH_3}$ is the methyl group. Option $\mathrm{CH_4}$ is methane, the first alkane. Option $\mathrm{C_2H_4}$ is ethene.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,What is the name of the group $\mathrm{-CH_3}$?,Ethyl,Methane,Methyl,Propyl,,C,"An alkyl group is an alkane that has lost one hydrogen atom. Methane, $\mathrm{CH_4}$, gives the **methyl** group.
+
+Option Ethyl is the group $\mathrm{-C_2H_5}$. Option Methane is the whole molecule, $\mathrm{CH_4}$. Option Propyl is the group $\mathrm{-C_3H_7}$.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,easy,What does **catenation** mean?,Atoms losing electrons to form ions,Molecules breaking up when heated,A liquid turning into a gas,Atoms of the same element joining to form chains,,D,"Carbon atoms can join **to each other** in long chains, branches and rings. This is why there are so many organic compounds.
+
+Option Atoms losing electrons to form ions is ionisation. Option Molecules breaking up when heated is thermal decomposition. Option A liquid turning into a gas is evaporation.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,What is the **general formula** of the alkenes?,$\mathrm{C}_n\mathrm{H}_{2n}$,$\mathrm{C}_n\mathrm{H}_{2n+2}$,$\mathrm{C}_n\mathrm{H}_{2n-2}$,$\mathrm{C}_n\mathrm{H}_{2n+1}$,,A,"Ethene is $\mathrm{C_2H_4}$ and propene is $\mathrm{C_3H_6}$. There are always **twice** as many hydrogen atoms as carbon atoms.
+
+Option $\mathrm{C}_n\mathrm{H}_{2n+2}$ is for the alkanes. Option $\mathrm{C}_n\mathrm{H}_{2n-2}$ is for the alkynes. Option $\mathrm{C}_n\mathrm{H}_{2n+1}$ is for an alkyl group.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,What is the molecular formula of the **alkane** that has 8 carbon atoms?,$\mathrm{C_8H_{16}}$,$\mathrm{C_8H_{18}}$,$\mathrm{C_8H_{14}}$,$\mathrm{C_8H_{17}}$,,B,"For alkanes, the formula is $\mathrm{C}_n\mathrm{H}_{2n+2}$.
+
+Number of hydrogen atoms $= 2(8) + 2 = 18$
+
+Option $\mathrm{C_8H_{16}}$ uses the formula of the alkenes. Option $\mathrm{C_8H_{14}}$ uses the formula of the alkynes. Option $\mathrm{C_8H_{17}}$ is the octyl group, not a whole molecule.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,What is the IUPAC name of $\mathrm{CH_3CH(CH_3)CH_2CH_3}$?,3-methylbutane,2-ethylpropane,2-methylbutane,Pentane,,C,"The **longest chain** has 4 carbon atoms, so it is a butane. The methyl group is on carbon 2 when we count from the nearer end.
+
+Option 3-methylbutane counts from the wrong end. Option 2-ethylpropane does not use the longest chain. Option Pentane has five carbon atoms in one straight chain.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,medium,"Which compound is an **isomer** of butane, $\mathrm{CH_3CH_2CH_2CH_3}$?",Propane,But-1-ene,2-methylbutane,2-methylpropane,,D,"Both butane and 2-methylpropane are **$\mathrm{C_4H_{10}}$**.
+
+Option Propane is $\mathrm{C_3H_8}$. Option But-1-ene is $\mathrm{C_4H_8}$. Option 2-methylbutane is $\mathrm{C_5H_{12}}$.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,Which statement is true of the members of a **homologous series**?,They have similar chemical properties,They have the same boiling point,They have the same molecular formula,They have the same relative molecular mass,,A,"They all have the same **functional group**, so they react in similar ways.
+
+Option They have the same boiling point is wrong because the boiling point rises as the molecules get bigger. Option They have the same molecular formula describes isomers. Option They have the same relative molecular mass is wrong because it goes up by 14 each time.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,Which part of an organic molecule mostly decides its **chemical** reactions?,The number of neutrons,The functional group,The colour of the compound,The length of the carbon chain,,B,"For example, all compounds with the $\mathrm{-COOH}$ **functional group** behave as acids.
+
+Option The number of neutrons does not affect chemical reactions much. Option The colour of the compound is a physical property. Option The length of the carbon chain mainly affects physical properties, such as the boiling point.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,Which compound belongs to the **alkanoic acids**?,$\mathrm{CH_3CH_2OH}$,$\mathrm{CH_3CHO}$,$\mathrm{CH_3COOH}$,$\mathrm{CH_3CH_3}$,,C,"Alkanoic acids contain the group **$\mathrm{-COOH}$**. $\mathrm{CH_3COOH}$ is ethanoic acid, which is in vinegar.
+
+Option $\mathrm{CH_3CH_2OH}$ is ethanol, an alkanol. Option $\mathrm{CH_3CHO}$ is ethanal, an alkanal. Option $\mathrm{CH_3CH_3}$ is ethane, an alkane.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,medium,How many **structural isomers** have the formula $\mathrm{C_5H_{12}}$?,2,4,5,3,,D,"They are pentane, 2-methylbutane and 2,2-dimethylpropane, so there are **3**.
+
+Option 2 is the number for $\mathrm{C_4H_{10}}$. Option 4 counts 3-methylbutane as well, but that is the same molecule as 2-methylbutane. Option 5 is the number for $\mathrm{C_6H_{14}}$.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,What is the IUPAC name of $\mathrm{CH_3CH{=}CHCH_3}$?,But-2-ene,But-1-ene,But-3-ene,But-2-yne,,A,"There are four carbon atoms, and the double bond starts at carbon **2** from either end.
+
+Option But-1-ene is $\mathrm{CH_2{=}CHCH_2CH_3}$. Option But-3-ene is not a correct name, because counting from the other end gives but-1-ene. Option But-2-yne has a triple bond.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,medium,"An alkene has a relative molecular mass of **70**. How many carbon atoms are in one molecule? (H = 1, C = 12)",6,5,10,7,,B,"The formula is $\mathrm{C}_n\mathrm{H}_{2n}$, so the mass is $12n + 2n = 14n$.
+
+$14n = 70$, so $n = 5$. The alkene is $\mathrm{C_5H_{10}}$.
+
+Option 6 divides 70 by 12 and leaves out the hydrogen atoms. Option 10 is the number of hydrogen atoms. Option 7 divides 70 by 10.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,medium,"Ethanol and methoxymethane both have the formula $\mathrm{C_2H_6O}$, but ethanol reacts with sodium and methoxymethane does **not**. Why?",They have different numbers of carbon atoms,Methoxymethane contains no oxygen,They have different functional groups,They have different relative molecular masses,,C,"Ethanol is $\mathrm{CH_3CH_2OH}$ and has an **$\mathrm{-OH}$ group**. Methoxymethane is $\mathrm{CH_3OCH_3}$ and has none.
+
+Option They have different numbers of carbon atoms is wrong because each has two. Option Methoxymethane contains no oxygen is wrong because it has one oxygen atom. Option They have different relative molecular masses is wrong because isomers have the same mass, 46 here.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,hard,What is the IUPAC name of $\mathrm{CH_3CH_2CH(CH_3)CH_2CH_2CH_3}$?,4-methylhexane,2-ethylpentane,3-methylpentane,3-methylhexane,,D,"The longest chain has **6** carbon atoms. The methyl group is on carbon 3 from the left and on carbon 4 from the right. We use the **lower** number.
+
+Option 4-methylhexane counts from the wrong end. Option 2-ethylpentane does not use the longest chain. Option 3-methylpentane has a chain of only five carbon atoms.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,hard,Which alkene has **cis and trans** (geometric) isomers?,But-2-ene,But-1-ene,Propene,2-methylpropene,,A,"Each carbon atom of the double bond must have **two different groups** on it. In $\mathrm{CH_3CH{=}CHCH_3}$ each has $\mathrm{H}$ and $\mathrm{CH_3}$.
+
+Option But-1-ene has a carbon atom with two hydrogen atoms. Option Propene also has a $\mathrm{CH_2{=}}$ end. Option 2-methylpropene has two methyl groups on one carbon atom and two hydrogen atoms on the other.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,hard,"Pentane boils at 36 °C, but its isomer 2,2-dimethylpropane boils at about 10 °C. What is the best explanation?",Its molecules have a smaller mass,"Its molecules are rounder, so the forces between them are weaker",Its covalent bonds are weaker,Its molecules are held together by ionic bonds,,B,"Straight molecules can lie close together along their whole length. **Branched** molecules touch over a smaller area, so less energy is needed to separate them.
+
+Option Its molecules have a smaller mass is wrong because isomers have the same mass. Option Its covalent bonds are weaker is wrong because covalent bonds do not break in boiling. Option Its molecules are held together by ionic bonds is wrong, and that would give a much higher boiling point.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,hard,"An organic compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its vapour density is **30**. What is its molecular formula? (H = 1, C = 12, O = 16)",$\mathrm{CH_2O}$,$\mathrm{C_2H_6O}$,$\mathrm{C_2H_4O_2}$,$\mathrm{C_4H_8O_4}$,,C,"C : H : O $= \dfrac{40.0}{12} : \dfrac{6.7}{1} : \dfrac{53.3}{16} = 3.33 : 6.7 : 3.33 = 1 : 2 : 1$
+
+The empirical formula is $\mathrm{CH_2O}$, with a mass of 30.
+
+$M_r = 2 \times 30 = 60$, so $n = \dfrac{60}{30} = 2$. The formula is $\mathrm{C_2H_4O_2}$.
+
+Option $\mathrm{CH_2O}$ is the empirical formula. It takes the vapour density to be the relative molecular mass. Option $\mathrm{C_2H_6O}$ is ethanol, which contains 52.2% carbon. Option $\mathrm{C_4H_8O_4}$ has a relative molecular mass of 120.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,hard,A student names a compound **2-ethylbutane**. What is its correct IUPAC name?,2-methylpentane,Hexane,"2,2-dimethylbutane",3-methylpentane,,D,"2-ethylbutane is $\mathrm{CH_3CH(C_2H_5)CH_2CH_3}$. The longest chain goes **through the ethyl group** and has 5 carbon atoms: $\mathrm{CH_3CH_2CH(CH_3)CH_2CH_3}$.
+
+Option 2-methylpentane has the methyl group next to the end carbon atom. Option Hexane has no branch. Option 2,2-dimethylbutane has two methyl branches on one carbon atom.",,no
+Chemistry,Hydrocarbons and Petroleum,Isomerism,hard,"How many different alkanols have the formula $\mathrm{C_3H_8O}$, and what are their **names**?",Two: propan-1-ol and propan-2-ol,One: propan-1-ol,"Three: propan-1-ol, propan-2-ol and propan-3-ol",Two: propan-1-ol and methoxyethane,,A,"The $\mathrm{-OH}$ group can be on an **end** carbon atom or on the **middle** one.
+
+Option One: propan-1-ol leaves out the one with the group in the middle. Option Three: propan-1-ol, propan-2-ol and propan-3-ol counts propan-1-ol twice, because propan-3-ol is the same molecule seen from the other end. Option Two: propan-1-ol and methoxyethane includes an ether, which is an isomer but not an alkanol.",,no
+Chemistry,Hydrocarbons and Petroleum,Homologous series and naming organic compounds,hard,What is the IUPAC name of $\mathrm{CH_3CHBrCH_2CH_2Cl}$?,2-bromo-4-chlorobutane,3-bromo-1-chlorobutane,1-chloro-3-bromobutane,3-bromo-1-chloropropane,,B,"Count from the end that gives the lower set of numbers: **1 and 3**, not 2 and 4. Then write the groups in **alphabetical** order, so bromo comes before chloro.
+
+Option 2-bromo-4-chlorobutane counts from the wrong end. Option 1-chloro-3-bromobutane has the right numbers, but the groups are not in alphabetical order. Option 3-bromo-1-chloropropane has a chain of only three carbon atoms.",,no

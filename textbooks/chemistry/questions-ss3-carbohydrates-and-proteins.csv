@@ -1,0 +1,91 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Biochemistry and Polymers,Carbohydrates,easy,Which **elements** are in all carbohydrates?,"Carbon, hydrogen and oxygen","Carbon, nitrogen and sulphur",Carbon and hydrogen only,"Hydrogen, oxygen and iron",,A,"Glucose, for example, is $\mathrm{C_6H_{12}O_6}$. The hydrogen and oxygen are usually in the ratio **2 : 1**, as in water.
+
+Option Carbon, nitrogen and sulphur leaves out hydrogen and oxygen. Option Carbon and hydrogen only describes hydrocarbons. Option Hydrogen, oxygen and iron leaves out carbon.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,easy,**Iodine** solution is dropped on a slice of yam. Which colour shows that starch is present?,Brick red,Blue-black,Yellow,White,,B,"Starch gives a **blue-black** colour with iodine.
+
+Option Brick red is the colour given by reducing sugars with Fehling's solution. Option Yellow is close to the colour of iodine solution itself, so no starch is present. Option White is the colour of the yam before the test.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,easy,What are the small molecules that join together to make **proteins**?,Simple sugars,Fatty acids,Amino acids,Alkenes,,C,"About twenty different **amino acids** are found in proteins.
+
+Option Simple sugars join to make starch and cellulose. Option Fatty acids join with glycerol to make fats and oils. Option Alkenes are the monomers of many plastics.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,easy,Which of these foods is **richest** in protein?,Cassava,Sugar,Palm oil,Beans,,D,"**Beans**, fish, eggs and meat contain a lot of protein, which the body uses to grow and repair itself.
+
+Option Cassava is mostly starch. Option Sugar is a pure carbohydrate. Option Palm oil is almost pure oil.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,easy,Which of these sugars is a **monosaccharide** (a single sugar)?,Glucose,Sucrose,Maltose,Lactose,,A,"**Glucose** can't be broken down into simpler sugars by water.
+
+Option Sucrose is made of glucose and fructose. Option Maltose is made of two glucose units. Option Lactose is made of glucose and galactose.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,easy,**Cotton** is almost pure:,protein,cellulose,starch,nylon,,B,"**Cellulose** makes up the cell walls and fibres of plants.
+
+Option protein makes up wool and silk, which come from animals. Option starch is a food store in seeds and tubers. Option nylon is a synthetic fibre.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,easy,Which element is always in **proteins** but not in carbohydrates?,Carbon,Hydrogen,Nitrogen,Oxygen,,C,"Every amino acid has an amino group, which contains **nitrogen**.
+
+Option Carbon is in both. Option Hydrogen is in both. Option Oxygen is in both as well.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,easy,What is the name of the sugar in **milk**?,Fructose,Sucrose,Cellulose,Lactose,,D,"**Lactose** is found in the milk of mammals.
+
+Option Fructose is found in fruits and honey. Option Sucrose is found in sugar cane. Option Cellulose is not a sugar and is found in plant cell walls.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,Which two sugars are formed when **sucrose** is hydrolysed?,Glucose and fructose,Glucose only,Glucose and galactose,Maltose and lactose,,A,"$\mathrm{C_{12}H_{22}O_{11} \,+\, H_2O \rightarrow C_6H_{12}O_6 \,+\, C_6H_{12}O_6}$
+
+The two products have the same formula but **different structures**.
+
+Option Glucose only is formed from maltose. Option Glucose and galactose are formed from lactose. Option Maltose and lactose are themselves double sugars.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,medium,Sodium hydroxide solution and then a little dilute **copper (II) tetraoxosulphate (VI)** are added to egg white. Which colour shows protein?,Blue-black,Violet,Brick red,Green,,B,"This is the **biuret test**. The copper ions form a violet complex with the peptide links.
+
+Option Blue-black is the colour of starch with iodine. Option Brick red is the colour of copper (I) oxide in the test for reducing sugars. Option Green is not the result of this test.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,medium,What is the name of the **link** between two amino acids in a protein?,Ester link,Hydrogen bond,Peptide link,Ionic bond,,C,"The $\mathrm{-COOH}$ group of one amino acid reacts with the $\mathrm{-NH_2}$ group of the next, and water is lost. The **–CO–NH–** group is formed.
+
+Option Ester link joins fatty acids to glycerol. Option Hydrogen bond is weaker and helps to fold the chain. Option Ionic bond can form between side groups, but it does not build the chain.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,Which sugar does **not** give a red solid with Fehling's solution?,Glucose,Maltose,Lactose,Sucrose,,D,"**Sucrose** has no free alkanal or alkanone group, so it is not a reducing sugar.
+
+Option Glucose has an alkanal group and is a reducing sugar. Option Maltose is a reducing sugar. Option Lactose is a reducing sugar too.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,"Cows can get energy from grass, but people can't. What is the reason?",People have no enzyme that breaks down cellulose,Grass contains no carbohydrate,Cellulose is poisonous to people,Cellulose is a protein,,A,"Microbes in a cow's stomach make **cellulase**, which turns cellulose into sugar. In people, cellulose is roughage and helps food to move along.
+
+Option Grass contains no carbohydrate is wrong because it is rich in cellulose. Option Cellulose is poisonous to people is wrong because we eat it in vegetables. Option Cellulose is a protein is wrong because it is a carbohydrate.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,medium,Egg white becomes **solid** and white when an egg is boiled. What has happened to the protein?,It has turned into starch,Its shape has changed for good,It has dissolved in the water,It has become a sugar,,B,"Heat **denatures** the protein. The weak links that hold its folded shape break, and the change can't be reversed by cooling.
+
+Option It has turned into starch is wrong because a protein can't become a carbohydrate in this way. Option It has dissolved in the water is wrong because it has become less soluble. Option It has become a sugar is wrong for the same reason as starch.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,Malt contains the enzyme **diastase**. What does it change starch into?,Cellulose,Ethanol,Maltose,Amino acids,,C,"Diastase hydrolyses starch to the double sugar **maltose**. Another enzyme, maltase, then turns maltose into glucose.
+
+Option Cellulose is another large carbohydrate and is not made from starch in this way. Option Ethanol is formed later, when yeast ferments the sugar. Option Amino acids are formed from proteins.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,medium,Which two **functional groups** are in every amino acid?,$\mathrm{-OH}$ and $\mathrm{-CHO}$,$\mathrm{-NH_2}$ and $\mathrm{-OH}$,$\mathrm{-COOH}$ and $\mathrm{-Cl}$,$\mathrm{-NH_2}$ and $\mathrm{-COOH}$,,D,"Because of these two groups, an amino acid can react both as a **base** and as an acid.
+
+Option $\mathrm{-OH}$ and $\mathrm{-CHO}$ are in sugars such as glucose. Option $\mathrm{-NH_2}$ and $\mathrm{-OH}$ leaves out the acid group. Option $\mathrm{-COOH}$ and $\mathrm{-Cl}$ are in chloroethanoic acid.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,"Two molecules of glucose, $\mathrm{C_6H_{12}O_6}$, join and lose **one** molecule of water. What is the formula of the sugar that forms?",$\mathrm{C_{12}H_{22}O_{11}}$,$\mathrm{C_{12}H_{24}O_{12}}$,$\mathrm{C_{12}H_{26}O_{13}}$,$\mathrm{C_{12}H_{20}O_{10}}$,,A,"$2 \times \mathrm{C_6H_{12}O_6} = \mathrm{C_{12}H_{24}O_{12}}$
+
+Take away $\mathrm{H_2O}$ to get $\mathrm{C_{12}H_{22}O_{11}}$. This is a **condensation** reaction.
+
+Option $\mathrm{C_{12}H_{24}O_{12}}$ forgets the water. Option $\mathrm{C_{12}H_{26}O_{13}}$ adds water instead of taking it away. Option $\mathrm{C_{12}H_{20}O_{10}}$ takes away two molecules of water.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,medium,A protein is boiled for a long time with **hydrochloric acid**. What is formed?,Glucose,A mixture of amino acids,Fatty acids and glycerol,Starch,,B,"Water breaks the **peptide links**. This is hydrolysis, and it also happens when food is digested.
+
+Option Glucose is formed when starch is hydrolysed. Option Fatty acids and glycerol are formed when fats are hydrolysed. Option Starch is not formed from proteins.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,medium,Starch is a natural **polymer** of glucose. By which type of reaction does it form?,Addition polymerisation,Cracking,Condensation polymerisation,Neutralisation,,C,"A molecule of **water** is lost each time a glucose unit joins the chain.
+
+Option Addition polymerisation needs monomers with double bonds between carbon atoms, and nothing is lost. Option Cracking breaks large molecules into smaller ones. Option Neutralisation is a reaction between an acid and a base.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,hard,"Aminoethanoic acid melts at a high temperature and dissolves well in water, like a **salt**. In which form is it mostly found in the solid and in neutral water?",$\mathrm{H_2NCH_2COOH}$,$\mathrm{{}^+H_3NCH_2COOH}$,$\mathrm{H_2NCH_2COO^-}$,$\mathrm{{}^+H_3NCH_2COO^-}$,,D,"The $\mathrm{-COOH}$ group gives its proton to the $\mathrm{-NH_2}$ group. The result has a positive and a negative end and is called a **zwitterion**.
+
+Option $\mathrm{H_2NCH_2COOH}$ has no charges, so it would not behave like a salt. Option $\mathrm{{}^+H_3NCH_2COOH}$ is the form in acid. Option $\mathrm{H_2NCH_2COO^-}$ is the form in alkali.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,hard,"The formula of starch is $\mathrm{(C_6H_{10}O_5)}_n$. A sample has a relative molecular mass of 162,000. What is the value of **n**? (H = 1, C = 12, O = 16)","1,000",900,500,162,,A,"Mass of one unit $= 72 + 10 + 80 = 162$
+
+$n = \dfrac{162{,}000}{162} = 1{,}000$
+
+Option 900 divides by 180, the mass of glucose, and forgets the water that is lost. Option 500 divides by 324, the mass of two units. Option 162 is the mass of one unit.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,hard,"$\mathrm{(C_6H_{10}O_5)}_n + n\mathrm{H_2O} \rightarrow n\mathrm{C_6H_{12}O_6}$
+
+What mass of **glucose** can be made from 81 g of starch? (H = 1, C = 12, O = 16)",81 g,90 g,72.9 g,180 g,,B,"Each unit of starch (162) gives one molecule of glucose (180).
+
+$\dfrac{81}{162} \times 180 = 90$ g
+
+Option 81 g forgets the water that is added. Option 72.9 g multiplies by $\dfrac{162}{180}$, which is upside down. Option 180 g is the mass of 1 mole of glucose.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,hard,**One** molecule of aminoethanoic acid (glycine) joins with **one** molecule of 2-aminopropanoic acid (alanine). How many different dipeptides can form?,1,3,2,4,,C,"Either amino acid can use its $\mathrm{-COOH}$ group while the other uses its $\mathrm{-NH_2}$ group. So glycine–alanine and alanine–glycine are **different** molecules.
+
+Option 1 forgets that the order matters. Option 3 has no third way of joining them. Option 4 also counts glycine–glycine and alanine–alanine, which do not use one of each.",,no
+Chemistry,Biochemistry and Polymers,Carbohydrates,hard,"Sucrose solution gives no change with Fehling's solution. It is boiled with a little dilute acid, neutralised and tested again, and a **red** solid forms. Why?",The acid itself reduced the Fehling's solution,The sucrose turned into starch,Boiling removed the oxygen from the sucrose,"The acid hydrolysed the sucrose to glucose and fructose, which are reducing sugars",,D,"Both products can **reduce** copper (II) ions to red copper (I) oxide.
+
+Option The acid itself reduced the Fehling's solution is wrong because dilute acids are not reducing agents, and it was neutralised. Option The sucrose turned into starch is wrong because starch does not reduce Fehling's solution. Option Boiling removed the oxygen from the sucrose is not possible.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,hard,"Two molecules of aminoethanoic acid, $\mathrm{C_2H_5NO_2}$, join to form a **dipeptide**. What is its relative molecular mass? (H = 1, C = 12, N = 14, O = 16)",132,150,114,168,,A,"Relative molecular mass of the amino acid $= 24 + 5 + 14 + 32 = 75$
+
+$2 \times 75 = 150$, and one molecule of water is lost: $150 - 18 = 132$.
+
+Option 150 forgets the water. Option 114 takes away two molecules of water. Option 168 adds the water.",,no
+Chemistry,Biochemistry and Polymers,Proteins and amino acids,hard,An **enzyme** works well at 37 °C but does not work at all after it has been heated to 80 °C and cooled again. What is the best explanation?,It turned into a sugar at 80 °C,"Its folded shape was destroyed, so it no longer fits the molecules it works on",It was used up at 37 °C,Its particles stopped moving at 80 °C,,B,"Enzymes are **proteins**. Strong heating denatures them, and the shape does not come back on cooling.
+
+Option It turned into a sugar at 80 °C is wrong because proteins do not become sugars. Option It was used up at 37 °C is wrong because enzymes are catalysts and are not used up. Option Its particles stopped moving at 80 °C is wrong because particles move faster when hot.",,no

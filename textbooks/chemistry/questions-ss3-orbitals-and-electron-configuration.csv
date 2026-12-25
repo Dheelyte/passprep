@@ -1,0 +1,81 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Atomic Structure,Orbitals,easy,What is an **orbital**?,A region where an electron is most likely to be found,A fixed circular path that an electron follows,The centre of the atom,The space between two atoms,,A,"We can't say exactly where an electron is. We can only say where it is **likely** to be.
+
+Option A fixed circular path that an electron follows describes an orbit in Bohr's model. Option The centre of the atom is the nucleus. Option The space between two atoms is not an orbital of one atom.",,no
+Chemistry,Atomic Structure,Orbitals,easy,What is the **shape** of an s orbital?,A dumb-bell,A sphere,A cube,A flat ring,,B,"An s orbital is the same in every direction, like a **ball** with the nucleus at the centre.
+
+Option A dumb-bell is the shape of a p orbital. Option A cube is not the shape of any orbital. Option A flat ring looks like an orbit in Bohr's model, not an s orbital.",,no
+Chemistry,Atomic Structure,Orbitals,easy,What is the **greatest** number of electrons that one orbital can hold?,1,6,2,8,,C,"Two electrons can share an orbital if they have **opposite spins**.
+
+Option 1 is the number in a half-filled orbital. Option 6 is the number that a whole p sub-shell can hold. Option 8 is the number that the whole second shell can hold.",,no
+Chemistry,Atomic Structure,Orbitals,easy,How many **orbitals** are in a p sub-shell?,6,1,5,3,,D,"They are called $\mathrm{p}_x$, $\mathrm{p}_y$ and $\mathrm{p}_z$, and they point at **right angles** to one another.
+
+Option 6 is the number of electrons that they can hold. Option 1 is the number of orbitals in an s sub-shell. Option 5 is the number in a d sub-shell.",,no
+Chemistry,Atomic Structure,Electron configuration,easy,The atomic number of nitrogen is 7. What is its electron configuration?,"$\mathrm{1s^{2}\,2s^{2}\,2p^{3}}$","$\mathrm{1s^{2}\,2s^{2}\,2p^{2}}$","$\mathrm{1s^{2}\,2s^{2}\,2p^{5}}$","$\mathrm{1s^{2}\,2p^{5}}$",,A,"Add up the small numbers: $2 + 2 + 3 = 7$.
+
+Option $\mathrm{1s^{2}\,2s^{2}\,2p^{2}}$ adds up to 6, which is carbon. Option $\mathrm{1s^{2}\,2s^{2}\,2p^{5}}$ adds up to 9, which is fluorine. Option $\mathrm{1s^{2}\,2p^{5}}$ leaves out the 2s sub-shell, which is filled before 2p.",,no
+Chemistry,Atomic Structure,Models of the atom,easy,"Which scientist showed in 1897 that **cathode rays** are streams of negative particles, now called electrons?",James Chadwick,J.J. Thomson,John Dalton,Dmitri Mendeleev,,B,"**Thomson** found that the rays bend towards a positive plate, so they are negatively charged.
+
+Option James Chadwick discovered the neutron. Option John Dalton stated the first modern atomic theory. Option Dmitri Mendeleev arranged the elements in a periodic table.",,no
+Chemistry,Atomic Structure,Orbitals,easy,Which **sub-shells** are in the second shell of an atom?,2s only,"2s, 2p and 2d",2s and 2p,2p and 2d,,C,"The second shell has **two** sub-shells.
+
+Option 2s only leaves out 2p. Option 2s, 2p and 2d is wrong because d sub-shells begin in the third shell. Option 2p and 2d leaves out 2s and adds a sub-shell that does not exist.",,no
+Chemistry,Atomic Structure,Models of the atom,easy,Which particle did James **Chadwick** discover in 1932?,The electron,The proton,The alpha particle,The neutron,,D,"The **neutron** was the last of the three to be found, because it has no charge.
+
+Option The electron was discovered by J.J. Thomson. Option The proton was already known from work on positive rays. Option The alpha particle was used by Rutherford years before.",,no
+Chemistry,Atomic Structure,Orbitals,medium,Which rule says that electrons fill the orbitals of a sub-shell **one at a time** before they pair up?,Hund's rule,Pauli exclusion principle,Aufbau principle,Periodic law,,A,"Electrons repel each other, so they stay in **separate** orbitals of the same energy when they can.
+
+Option Pauli exclusion principle says that two electrons in one orbital must have opposite spins. Option Aufbau principle says that orbitals of the lowest energy are filled first. Option Periodic law is about the repeating properties of the elements.",,no
+Chemistry,Atomic Structure,Orbitals,medium,The atomic number of oxygen is 8. How many **unpaired** electrons does an oxygen atom have?,4,2,0,6,,B,"The configuration is $\mathrm{1s^2\,2s^2\,2p^4}$. Four electrons go into three 2p orbitals, so one orbital has a pair and **two** have one electron each.
+
+Option 4 is the number of 2p electrons. Option 0 would mean that two 2p orbitals were full and one was empty, which breaks Hund's rule. Option 6 is the number of electrons in the outer shell.",,no
+Chemistry,Atomic Structure,Electron configuration,medium,The atomic number of calcium is 20. What is its electron configuration?,"$\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{6}\,3d^{2}}$","$\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{8}}$","$\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{6}\,4s^{2}}$","$\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{6}\,4s^{1}}$",,C,"The **4s** sub-shell has a lower energy than 3d, so it is filled first.
+
+Option $\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{6}\,3d^{2}}$ fills 3d before 4s. Option $\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{8}}$ puts eight electrons in a p sub-shell, which holds only six. Option $\mathrm{1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{6}\,4s^{1}}$ is potassium, with 19 electrons.",,no
+Chemistry,Atomic Structure,Orbitals,medium,Which list shows the sub-shells in order of **increasing** energy?,"3s, 3p, 3d, 4s","4s, 3s, 3p, 3d","3d, 4s, 3p, 3s","3s, 3p, 4s, 3d",,D,"In an atom such as potassium or calcium, the **4s** sub-shell is a little lower than 3d, so it fills first.
+
+Option 3s, 3p, 3d, 4s follows the shell numbers only. Option 4s, 3s, 3p, 3d puts 4s below 3s. Option 3d, 4s, 3p, 3s is the order of decreasing energy.",,no
+Chemistry,Atomic Structure,Orbitals,medium,How many electrons can the **third** shell hold when it is full?,18,8,9,32,,A,"It has 3s, 3p and 3d sub-shells: $2 + 6 + 10 = 18$. The formula $2n^2$ gives the same answer.
+
+Option 8 counts only 3s and 3p. Option 9 is the number of orbitals. Option 32 is the number for the fourth shell.",,no
+Chemistry,Atomic Structure,Electron configuration,medium,"An atom has the configuration $\mathrm{1s^2\,2s^2\,2p^6\,3s^2\,3p^5}$. In which **group** of the periodic table is it?",5,7,3,2,,B,"The outer shell is the third shell. It has $2 + 5 = 7$ electrons, so the element is in **Group 7**. It is chlorine.
+
+Option 5 counts only the 3p electrons. Option 3 is the period, because three shells are used. Option 2 counts only the 3s electrons.",,no
+Chemistry,Atomic Structure,Models of the atom,medium,"Hydrogen gives a **line** spectrum, with only certain colours of light. What does this show about its electron?",It can have any amount of energy,It has no energy,It can have only certain amounts of energy,It is inside the nucleus,,C,"Each line is light given out when the electron **falls** from one fixed energy level to a lower one.
+
+Option It can have any amount of energy would give all colours, a continuous spectrum. Option It has no energy is wrong because it gives out energy as light. Option It is inside the nucleus is wrong because electrons are outside the nucleus.",,no
+Chemistry,Atomic Structure,Orbitals,medium,How does a **2s** orbital differ from a 1s orbital?,It is smaller and has a lower energy,It has a dumb-bell shape,It can hold more electrons,It is larger and has a higher energy,,D,"Both are **spheres**, but an electron in 2s is, on average, further from the nucleus.
+
+Option It is smaller and has a lower energy is the wrong way round. Option It has a dumb-bell shape describes a p orbital. Option It can hold more electrons is wrong because every orbital holds at most two.",,no
+Chemistry,Atomic Structure,Electron configuration,medium,"Which **ion** has the electron configuration $\mathrm{1s^2\,2s^2\,2p^6}$? (Atomic numbers: Li = 3, Al = 13, Cl = 17, K = 19)",$\mathrm{Al^{3+}}$,$\mathrm{Li^+}$,$\mathrm{Cl^-}$,$\mathrm{K^+}$,,A,"The configuration has 10 electrons. $\mathrm{Al^{3+}}$ has $13 - 3 = 10$.
+
+Option $\mathrm{Li^+}$ has only 2 electrons. Option $\mathrm{Cl^-}$ has 18 electrons. Option $\mathrm{K^+}$ has 18 electrons too.",,no
+Chemistry,Atomic Structure,Orbitals,medium,Why can two electrons in the **same** orbital not have the same spin?,It would break Hund's rule,It would break the Pauli exclusion principle,It would break the law of conservation of mass,Electrons have no spin,,B,"No two electrons in an atom can be **exactly** alike. In one orbital they can differ only in spin.
+
+Option It would break Hund's rule is wrong because that rule is about spreading electrons over orbitals of equal energy. Option It would break the law of conservation of mass has nothing to do with spin. Option Electrons have no spin is wrong because each has one of two kinds of spin.",,no
+Chemistry,Atomic Structure,Models of the atom,medium,Why was **Thomson's** model of the atom given up?,Atoms were found to have no electrons,Atoms were found to have no mass,Some alpha particles bounced back from thin gold foil,Gold foil was found to be a liquid,,C,"In his model the positive charge was **spread out**, so it could not push back a fast alpha particle. Rutherford's result needs a small, heavy, positive nucleus.
+
+Option Atoms were found to have no electrons is wrong because they have electrons. Option Atoms were found to have no mass is wrong because atoms have mass. Option Gold foil was found to be a liquid is not true.",,no
+Chemistry,Atomic Structure,Electron configuration,hard,"The atomic number of chromium is 24. Its outer sub-shells are $\mathrm{3d^5\,4s^1}$, not $\mathrm{3d^4\,4s^2}$. What is the reason?",The 4s sub-shell can hold only one electron,Chromium has lost one electron,The 3d sub-shell can hold only five electrons,A half-filled 3d sub-shell is especially stable,,D,"With $\mathrm{3d^5}$, each 3d orbital has **one** electron, which gives a lower energy.
+
+Option The 4s sub-shell can hold only one electron is wrong because it can hold two. Option Chromium has lost one electron is wrong because both forms have six electrons. Option The 3d sub-shell can hold only five electrons is wrong because it can hold ten.",,no
+Chemistry,Atomic Structure,Electron configuration,hard,The atomic number of copper is 29. What is the configuration of the **$\mathrm{Cu^{2+}}$** ion? ([Ar] stands for the 18 electrons of argon.),"$\mathrm{[Ar]\,3d^{9}}$","$\mathrm{[Ar]\,3d^{10}\,4s^{1}}$","$\mathrm{[Ar]\,3d^{10}}$","$\mathrm{[Ar]\,3d^{7}\,4s^{2}}$",,A,"The atom is $\mathrm{[Ar]\,3d^{10}\,4s^{1}}$. It loses the 4s electron first and then **one** 3d electron. That leaves $27 - 18 = 9$ electrons in 3d.
+
+Option $\mathrm{[Ar]\,3d^{10}\,4s^{1}}$ is the copper atom. Option $\mathrm{[Ar]\,3d^{10}}$ is the $\mathrm{Cu^{+}}$ ion. Option $\mathrm{[Ar]\,3d^{7}\,4s^{2}}$ takes both electrons from 3d.",,no
+Chemistry,Atomic Structure,Orbitals,hard,The atomic number of sulphur is 16. How many orbitals in a sulphur atom contain **at least one** electron?,8,9,7,16,,B,"$\mathrm{1s^2\,2s^2\,2p^6\,3s^2\,3p^4}$ uses $1 + 1 + 3 + 1 + 3 = 9$ orbitals. By Hund's rule, all **three** 3p orbitals are used.
+
+Option 8 pairs all the electrons, which leaves one 3p orbital empty. Option 7 counts only the full orbitals. Option 16 is the number of electrons.",,no
+Chemistry,Atomic Structure,Orbitals,hard,A student writes the configuration of carbon (atomic number 6) with **both** 2p electrons in the same orbital and the other two 2p orbitals empty. Which rule is broken?,Pauli exclusion principle,Aufbau principle,Hund's rule,None of them,,C,"The two 2p electrons should be in **different** 2p orbitals, because these have the same energy.
+
+Option Pauli exclusion principle is not broken if the two electrons have opposite spins. Option Aufbau principle is not broken because 1s and 2s are still filled before 2p. Option None of them is wrong because the electrons paired up too early.",,no
+Chemistry,Atomic Structure,Electron configuration,hard,"An element has **four** electrons in its 3p sub-shell, and this is its outermost sub-shell. What is its atomic number?",14,10,8,16,,D,"All the sub-shells below 3p are full: $\mathrm{1s^2\,2s^2\,2p^6\,3s^2\,3p^4}$
+
+$2 + 2 + 6 + 2 + 4 = 16$, which is **sulphur**.
+
+Option 14 leaves out the two 3s electrons. Option 10 leaves out the six 2p electrons. Option 8 adds only the two 1s, two 2s and four p electrons.",,no
+Chemistry,Atomic Structure,Models of the atom,hard,"In a hydrogen atom, which electron jump gives out light of the **highest** energy?",From the 2nd level to the 1st level,From the 3rd level to the 2nd level,From the 1st level to the 3rd level,From the 5th level to the 4th level,,A,"The energy levels get **closer together** further from the nucleus. The gap between levels 1 and 2 is much bigger than the gap between 2 and 3 or between 4 and 5.
+
+Option From the 3rd level to the 2nd level gives visible red light, which has less energy. Option From the 1st level to the 3rd level takes in energy instead of giving it out. Option From the 5th level to the 4th level is a small gap and gives infrared.",,no
+Chemistry,Atomic Structure,Orbitals,hard,The atomic number of manganese is 25. How many **unpaired** electrons does a manganese atom have?,7,5,3,2,,B,"The configuration is $\mathrm{[Ar]\,3d^5\,4s^2}$. The five 3d electrons are in **five** separate orbitals, and the two 4s electrons are paired.
+
+Option 7 counts the paired 4s electrons too. Option 3 comes from putting all seven outer electrons into the five 3d orbitals. Option 2 is the number of 4s electrons.",,no

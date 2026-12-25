@@ -1,0 +1,171 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Introduction to Chemistry,Measurements and SI units,easy,What is the S.I. unit of the **amount of substance**?,Mole,Gram,Litre,Kelvin,,A,"The **mole** (mol) is the S.I. unit of the amount of substance.
+
+Option Gram is a unit of mass. Option Litre is a unit of volume. Option Kelvin is the unit of temperature.",,no
+Chemistry,Introduction to Chemistry,Measurements and SI units,easy,What is 250 $\text{cm}^3$ in $\text{dm}^3$?,$2.5\text{ dm}^3$,$0.25\text{ dm}^3$,$25\text{ dm}^3$,$250000\text{ dm}^3$,,B,"$1\text{ dm}^3 = 1{,}000\text{ cm}^3$
+
+$\dfrac{250}{1{,}000} = 0.25\text{ dm}^3$
+
+Option $2.5\text{ dm}^3$ divides by 100. Option $25\text{ dm}^3$ divides by 10. Option $250000\text{ dm}^3$ multiplies by 1,000 instead of dividing.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,easy,"$\mathrm{Mg \,+\, 2HCl \rightarrow MgCl_2 \,+\, H_2}$
+
+How many moles of **hydrochloric acid** react with 3 moles of magnesium?",3 mol,1.5 mol,6 mol,5 mol,,C,"1 mole of magnesium reacts with 2 moles of hydrochloric acid:
+
+$3 \times 2 = 6$ mol
+
+Option 3 mol uses a ratio of 1 : 1. Option 1.5 mol divides by 2 instead of multiplying. Option 5 mol adds 2 to 3.",,no
+Chemistry,Mole Concept and Stoichiometry,The mole and Avogadro's constant,easy,"What is the mass of 2 moles of **sodium hydroxide**, $\mathrm{NaOH}$? (H = 1, O = 16, Na = 23)",40 g,20 g,42 g,80 g,,D,"Molar mass $= 23 + 16 + 1 = 40$ g
+
+Mass $= 2 \times 40 = 80$ g
+
+Option 40 g is the mass of 1 mole. Option 20 g divides by 2 instead of multiplying. Option 42 g adds 2 to 40.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,easy,"$\mathrm{CaCO_3 \rightarrow CaO \,+\, CO_2}$
+
+What mass of **calcium oxide** is made from 100 g of pure calcium trioxocarbonate (IV)? (C = 12, O = 16, Ca = 40)",56 g,44 g,100 g,50 g,,A,"$\mathrm{CaCO_3} = 40 + 12 + 48 = 100$, so 100 g is 1 mole. It gives 1 mole of calcium oxide:
+
+$40 + 16 = 56$ g
+
+Option 44 g is the mass of the carbon (IV) oxide. Option 100 g forgets that a gas is lost. Option 50 g splits the mass equally between the two products.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,easy,How many moles are in 5.6 $\text{dm}^3$ of oxygen at s.t.p.? (Molar volume at s.t.p. = 22.4 $\text{dm}^3$),4 mol,0.25 mol,0.5 mol,125.44 mol,,B,"Moles $= \dfrac{5.6}{22.4} = 0.25$
+
+Option 4 mol divides 22.4 by 5.6. Option 0.5 mol doubles the answer because oxygen has two atoms in a molecule. Option 125.44 mol multiplies instead of dividing.",,no
+Chemistry,Introduction to Chemistry,Measurements and SI units,easy,Which piece of apparatus measures exactly **25.0** $\text{cm}^3$ of a solution?,Beaker,Test tube,Pipette,Conical flask,,C,"A **pipette** is made to deliver one exact volume, such as 25.0 $\text{cm}^3$.
+
+Option Beaker has only rough marks. Option Test tube has no volume marks. Option Conical flask is used for mixing the solutions, not for measuring them.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,easy,"In a reaction, one reactant is used up while some of the other is left over. What is the reactant that is **used up** called?",The excess reactant,The catalyst,The product,The limiting reactant,,D,"The **limiting** reactant decides how much product can be formed. When it is used up, the reaction stops.
+
+Option The excess reactant is the one that is left over. Option The catalyst is not used up. Option The product is what the reaction makes.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"$\mathrm{2Mg \,+\, O_2 \rightarrow 2MgO}$
+
+What mass of **magnesium oxide** is formed when 6 g of magnesium burns completely? (O = 16, Mg = 24)",10 g,20 g,6 g,22 g,,A,"Moles of magnesium $= \dfrac{6}{24} = 0.25$
+
+This gives 0.25 mole of $\mathrm{MgO}$: $0.25 \times 40 = 10$ g
+
+Option 20 g uses a ratio of 1 : 2. Option 6 g forgets that oxygen adds to the mass. Option 22 g adds the relative atomic mass of oxygen to 6.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,medium,"$\mathrm{2KClO_3 \rightarrow 2KCl \,+\, 3O_2}$
+
+What volume of **oxygen**, at s.t.p., is given off when 0.2 mole of potassium trioxochlorate (V) is heated? (Molar volume at s.t.p. = 22.4 $\text{dm}^3$)",$4.48\text{ dm}^3$,$6.72\text{ dm}^3$,$13.44\text{ dm}^3$,$2.99\text{ dm}^3$,,B,"2 moles of $\mathrm{KClO_3}$ give 3 moles of $\mathrm{O_2}$:
+
+$0.2 \times \dfrac{3}{2} = 0.3$ mole
+
+$0.3 \times 22.4 = 6.72\text{ dm}^3$
+
+Option $4.48\text{ dm}^3$ uses a ratio of 1 : 1. Option $13.44\text{ dm}^3$ uses 0.6 mole, as if each mole of $\mathrm{KClO_3}$ gave 3 moles of oxygen. Option $2.99\text{ dm}^3$ turns the ratio upside down.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"$\mathrm{Fe_2O_3 \,+\, 3CO \rightarrow 2Fe \,+\, 3CO_2}$
+
+What mass of **iron** can be got from 32 g of iron (III) oxide? (O = 16, Fe = 56)",11.2 g,44.8 g,22.4 g,32 g,,C,"Moles of $\mathrm{Fe_2O_3}$ $= \dfrac{32}{160} = 0.2$
+
+Moles of iron $= 2 \times 0.2 = 0.4$
+
+Mass $= 0.4 \times 56 = 22.4$ g
+
+Option 11.2 g uses 0.2 mole of iron. Option 44.8 g uses 0.8 mole, which doubles twice. Option 32 g forgets that oxygen is lost.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"$\mathrm{Zn \,+\, H_2SO_4 \rightarrow ZnSO_4 \,+\, H_2}$
+
+6.5 g of zinc is added to acid that contains **0.05 mole** of $\mathrm{H_2SO_4}$. What mass of zinc is **left over**? (Zn = 65)",6.5 g,0 g,6.45 g,3.25 g,,D,"Moles of zinc $= \dfrac{6.5}{65} = 0.1$
+
+0.05 mole of acid reacts with only 0.05 mole of zinc. Zinc left $= 0.1 - 0.05 = 0.05$ mole $= 0.05 \times 65 = 3.25$ g
+
+Option 6.5 g is the mass at the start. Option 0 g takes the zinc to be the limiting reactant. Option 6.45 g takes 0.05 mole away from 6.5 **grams**.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,medium,"$\mathrm{CaCO_3 \,+\, 2HCl \rightarrow CaCl_2 \,+\, H_2O \,+\, CO_2}$
+
+What mass of calcium trioxocarbonate (IV) gives 1.12 $\text{dm}^3$ of carbon (IV) oxide at s.t.p. with excess acid? (C = 12, O = 16, Ca = 40; molar volume at s.t.p. = 22.4 $\text{dm}^3$)",5 g,2.2 g,10 g,112 g,,A,"Moles of $\mathrm{CO_2}$ $= \dfrac{1.12}{22.4} = 0.05$
+
+The ratio $\mathrm{CaCO_3}$ : $\mathrm{CO_2}$ is 1 : 1, so the mass is $0.05 \times 100 = 5$ g
+
+Option 2.2 g is the mass of the carbon (IV) oxide. Option 10 g uses a ratio of 2 : 1. Option 112 g multiplies the volume by 100 without finding the moles.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"On heating, 50 g of an **impure** sample of limestone gives 22 g of calcium oxide. What is the percentage of calcium trioxocarbonate (IV) in the sample? (C = 12, O = 16, Ca = 40)
+
+$\mathrm{CaCO_3 \rightarrow CaO \,+\, CO_2}$",$44\%$,$78.6\%$,$56\%$,$100\%$,,B,"56 g of $\mathrm{CaO}$ comes from 100 g of $\mathrm{CaCO_3}$, so 22 g comes from $\dfrac{100}{56} \times 22 = 39.3$ g
+
+Percentage $= \dfrac{39.3}{50} \times 100\% = 78.6\%$
+
+Option $44\%$ divides the mass of calcium oxide by the mass of the sample. Option $56\%$ is the percentage of calcium oxide that **pure** limestone gives. Option $100\%$ would need 28 g of calcium oxide from 50 g.",,no
+Chemistry,Introduction to Chemistry,Measurements and SI units,medium,Which of these masses is written in the S.I. **base unit** of mass?,500 g,"500,000 mg",0.5 kg,0.0005 tonne,,C,"The S.I. base unit of mass is the **kilogram** (kg). All four masses here are equal.
+
+Option 500 g uses the gram, which chemists often use, but it is not the base unit. Option 500,000 mg uses the milligram. Option 0.0005 tonne uses the tonne, which is 1,000 kg.",,no
+Chemistry,Mole Concept and Stoichiometry,The mole and Avogadro's constant,medium,"How many **sodium ions** are in 5.3 g of sodium trioxocarbonate (IV), $\mathrm{Na_2CO_3}$? (C = 12, O = 16, Na = 23; Avogadro's constant = $6.02 \times 10^{23}$)",$3.01 \times 10^{22}\text{ ions}$,$1.20 \times 10^{24}\text{ ions}$,$9.03 \times 10^{22}\text{ ions}$,$6.02 \times 10^{22}\text{ ions}$,,D,"Moles of $\mathrm{Na_2CO_3}$ $= \dfrac{5.3}{106} = 0.05$
+
+Moles of $\mathrm{Na^+}$ $= 2 \times 0.05 = 0.1$
+
+Number of ions $= 0.1 \times 6.02 \times 10^{23} = 6.02 \times 10^{22}$
+
+Option $3.01 \times 10^{22}\text{ ions}$ forgets that each unit has two sodium ions. Option $1.20 \times 10^{24}\text{ ions}$ is the number in one whole mole of the salt. Option $9.03 \times 10^{22}\text{ ions}$ counts the trioxocarbonate (IV) ions as well.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,medium,"$\mathrm{Pb(NO_3)_2 \,+\, 2KI \rightarrow PbI_2 \,+\, 2KNO_3}$
+
+What mass of **lead (II) iodide** forms when 0.1 mole of potassium iodide reacts with excess lead (II) trioxonitrate (V)? (I = 127, Pb = 207)",23.05 g,46.1 g,92.2 g,16.7 g,,A,"2 moles of $\mathrm{KI}$ give 1 mole of $\mathrm{PbI_2}$, so 0.1 mole gives 0.05 mole.
+
+$\mathrm{PbI_2} = 207 + 254 = 461$
+
+Mass $= 0.05 \times 461 = 23.05$ g
+
+Option 46.1 g uses a ratio of 1 : 1. Option 92.2 g doubles the moles instead of halving them. Option 16.7 g uses 334, with only one iodine in the formula.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,medium,100 $\text{cm}^3$ of a mixture of nitrogen and carbon (IV) oxide is shaken with sodium hydroxide solution. The volume falls to 65 $\text{cm}^3$. What percentage of the mixture is **nitrogen**?,$35\%$,$65\%$,$53.8\%$,$32.5\%$,,B,"Sodium hydroxide takes in the acidic gas, carbon (IV) oxide. The 65 $\text{cm}^3$ left is nitrogen:
+
+$\dfrac{65}{100} \times 100\% = 65\%$
+
+Option $35\%$ is the percentage of carbon (IV) oxide. Option $53.8\%$ divides 35 by 65. Option $32.5\%$ halves the answer because nitrogen has two atoms in a molecule.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,medium,"8 g of copper (II) oxide is **reduced** by hydrogen, and 6.4 g of copper is left. What is the ratio of moles of copper atoms to moles of oxygen atoms in the oxide? (O = 16, Cu = 64)",$4 : 1$,$1 : 2$,$1 : 1$,$2 : 1$,,C,"Mass of oxygen $= 8 - 6.4 = 1.6$ g
+
+Copper: $\dfrac{6.4}{64} = 0.1$ mole. Oxygen: $\dfrac{1.6}{16} = 0.1$ mole.
+
+The ratio is $1 : 1$, so the formula is $\mathrm{CuO}$.
+
+Option $4 : 1$ is the ratio of the **masses**. Option $1 : 2$ uses 32 as the mass of one mole of oxygen atoms and then turns the ratio round. Option $2 : 1$ uses 32, the relative molecular mass of $\mathrm{O_2}$, for the oxygen.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"$\mathrm{2Al \,+\, 3Cl_2 \rightarrow 2AlCl_3}$
+
+5.4 g of aluminium is heated with 14.2 g of chlorine. What is the greatest mass of aluminium chloride that can form? (Al = 27, Cl = 35.5)",26.7 g,19.6 g,40.05 g,17.8 g,,D,"Aluminium: $\dfrac{5.4}{27} = 0.2$ mole. Chlorine: $\dfrac{14.2}{71} = 0.2$ mole.
+
+0.2 mole of aluminium would need 0.3 mole of $\mathrm{Cl_2}$, so **chlorine** is limiting.
+
+$\mathrm{AlCl_3}$ formed $= \dfrac{2}{3} \times 0.2$ mole. Mass $= \dfrac{2}{3} \times 0.2 \times 133.5 = 17.8$ g
+
+Option 26.7 g takes aluminium as the limiting reactant. Option 19.6 g adds the two masses, but some aluminium is left over. Option 40.05 g turns the ratio 2 : 3 upside down.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,hard,"$\mathrm{C_3H_8 \,+\, 5O_2 \rightarrow 3CO_2 \,+\, 4H_2O}$
+
+What volume of **air** at s.t.p. is needed to burn 11 g of propane completely? Air is 20% oxygen by volume. (H = 1, C = 12; molar volume at s.t.p. = 22.4 $\text{dm}^3$)",$140\text{ dm}^3$,$28\text{ dm}^3$,$5.6\text{ dm}^3$,$112\text{ dm}^3$,,A,"Moles of propane $= \dfrac{11}{44} = 0.25$
+
+Moles of oxygen $= 5 \times 0.25 = 1.25$, which is $1.25 \times 22.4 = 28\text{ dm}^3$
+
+Volume of air $= 28 \times \dfrac{100}{20} = 140\text{ dm}^3$
+
+Option $28\text{ dm}^3$ is the volume of pure oxygen. Option $5.6\text{ dm}^3$ takes 20% of the oxygen instead of dividing by 20%. Option $112\text{ dm}^3$ uses 5 moles of oxygen, the amount for a whole mole of propane.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,2.8 g of a metal M reacts with excess dilute acid and gives 1.12 $\text{dm}^3$ of hydrogen at s.t.p. The equation is $\mathrm{M + 2HCl \rightarrow MCl_2 + H_2}$. What is the **relative atomic mass** of M? (Molar volume at s.t.p. = 22.4 $\text{dm}^3$),28,56,112,2.5,,B,"Moles of hydrogen $= \dfrac{1.12}{22.4} = 0.05$
+
+1 mole of M gives 1 mole of $\mathrm{H_2}$, so there is 0.05 mole of M.
+
+$\dfrac{2.8}{0.05} = 56$. The metal is iron.
+
+Option 28 takes the ratio of M to hydrogen as 2 : 1. Option 112 takes the ratio as 1 : 2. Option 2.5 divides 2.8 by the volume, 1.12.",,no
+Chemistry,Chemical Formulae and Equations,Empirical and molecular formulae,hard,"Burning 3.0 g of a compound of carbon, hydrogen and oxygen gives 4.4 g of $\mathrm{CO_2}$ and 1.8 g of $\mathrm{H_2O}$ only. What is its **empirical formula**? (H = 1, C = 12, O = 16)",$\mathrm{CHO}$,$\mathrm{CH_2}$,$\mathrm{CH_2O}$,$\mathrm{CH_2O_2}$,,C,"Carbon: $\dfrac{4.4}{44} = 0.1$ mole, or 1.2 g
+
+Hydrogen: $2 \times \dfrac{1.8}{18} = 0.2$ mole, or 0.2 g
+
+Oxygen in the compound: $3.0 - 1.2 - 0.2 = 1.6$ g, or 0.1 mole
+
+The ratio C : H : O is $1 : 2 : 1$.
+
+Option $\mathrm{CHO}$ forgets that each water molecule has 2 hydrogen atoms. Option $\mathrm{CH_2}$ leaves out the oxygen in the compound. Option $\mathrm{CH_2O_2}$ doubles the oxygen, as if its atoms were counted in pairs.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"A mixture of sand and $\mathrm{CaCO_3}$ has a mass of 8 g. With excess dilute acid it gives 1.32 g of carbon (IV) oxide. What is the mass of the **sand**? (C = 12, O = 16, Ca = 40)
+
+$\mathrm{CaCO_3 \,+\, 2HCl \rightarrow CaCl_2 \,+\, H_2O \,+\, CO_2}$",3 g,6.68 g,2 g,5 g,,D,"Moles of $\mathrm{CO_2}$ $= \dfrac{1.32}{44} = 0.03$, so there is 0.03 mole of $\mathrm{CaCO_3}$, or $0.03 \times 100 = 3$ g.
+
+Sand does not react: $8 - 3 = 5$ g
+
+Option 3 g is the mass of the calcium trioxocarbonate (IV). Option 6.68 g takes the mass of gas away from 8 g. Option 2 g uses 6 g of $\mathrm{CaCO_3}$, with a ratio of 2 : 1.",,no
+Chemistry,Mole Concept and Stoichiometry,Reacting masses and volumes,hard,"In a factory, 28 tonnes of nitrogen is mixed with excess hydrogen, and **6.8 tonnes** of ammonia is obtained. What is the percentage yield? (H = 1, N = 14)
+
+$\mathrm{N_2 \,+\, 3H_2 \rightarrow 2NH_3}$",$20\%$,$40\%$,$24.3\%$,$80\%$,,A,"28 g of nitrogen can give $2 \times 17 = 34$ g of ammonia, so 28 tonnes can give 34 tonnes.
+
+Percentage yield $= \dfrac{6.8}{34} \times 100\% = 20\%$
+
+Option $40\%$ uses 17 tonnes, from only one mole of ammonia. Option $24.3\%$ divides by the mass of nitrogen. Option $80\%$ is the percentage that was not obtained.",,no
+Chemistry,Mole Concept and Stoichiometry,Molar volume and vapour density,hard,"$\mathrm{2NaHCO_3(s) \rightarrow Na_2CO_3(s) \,+\, H_2O(g) \,+\, CO_2(g)}$
+
+8.4 g of sodium hydrogen trioxocarbonate (IV) is heated. What is the **total** volume of gas given off, measured at 273 °C and 1 atm? (H = 1, C = 12, O = 16, Na = 23; molar volume at s.t.p. = 22.4 $\text{dm}^3$)",$2.24\text{ dm}^3$,$4.48\text{ dm}^3$,$1.12\text{ dm}^3$,$8.96\text{ dm}^3$,,B,"Moles of $\mathrm{NaHCO_3}$ $= \dfrac{8.4}{84} = 0.1$
+
+It gives 0.05 mole of steam and 0.05 mole of $\mathrm{CO_2}$, which is 0.1 mole of gas.
+
+At 0 °C: $0.1 \times 22.4 = 2.24\text{ dm}^3$. At 273 °C (546 K) the volume is **twice** as large: $4.48\text{ dm}^3$
+
+Option $2.24\text{ dm}^3$ is the volume at 0 °C. Option $1.12\text{ dm}^3$ is the volume of the carbon (IV) oxide alone at 0 °C. Option $8.96\text{ dm}^3$ takes 0.2 mole of gas, as if one mole of $\mathrm{NaHCO_3}$ gave a mole of each gas.",,no

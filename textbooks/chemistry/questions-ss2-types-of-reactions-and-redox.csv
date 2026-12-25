@@ -1,0 +1,121 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Oxidation and Reduction,Redox reactions,easy,"In terms of **electrons**, what is oxidation?",Loss of electrons,Gain of electrons,Sharing of electrons,Splitting of electrons,,A,"**O**xidation **i**s **l**oss and **r**eduction **i**s **g**ain (OIL RIG).
+
+Option Gain of electrons is reduction. Option Sharing of electrons is covalent bonding. Option Splitting of electrons does not happen in chemical reactions.",,no
+Chemistry,Chemical Formulae and Equations,Types of chemical reactions,easy,"What **type** of reaction is this?
+
+$\mathrm{CaCO_3 \rightarrow CaO \,+\, CO_2}$",Combination,Decomposition,Displacement,Double decomposition,,B,"One compound breaks up into two simpler substances. This is **decomposition**.
+
+Option Combination is the joining of two or more substances into one. Option Displacement is when one element takes the place of another. Option Double decomposition is when two compounds exchange ions.",,no
+Chemistry,Chemical Formulae and Equations,Types of chemical reactions,easy,"What **type** of reaction is this?
+
+$\mathrm{Zn \,+\, CuSO_4 \rightarrow ZnSO_4 \,+\, Cu}$",Decomposition,Combination,Displacement,Neutralisation,,C,"Zinc takes the place of copper in the salt, because zinc is **more reactive**.
+
+Option Decomposition is the breaking up of one compound. Option Combination would give only one product. Option Neutralisation is the reaction of an acid with a base.",,no
+Chemistry,Oxidation and Reduction,Redox reactions,easy,"Carbon is burnt in oxygen. What happens to the **carbon**?
+
+$\mathrm{C \,+\, O_2 \rightarrow CO_2}$",It is reduced,It is neutralised,It is dissolved,It is oxidised,,D,"The carbon **gains oxygen**, so it is oxidised.
+
+Option It is reduced would mean that it lost oxygen. Option It is neutralised happens to acids and bases. Option It is dissolved is wrong because no solvent is used.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,easy,"What is the oxidation number of any **uncombined element**, such as sodium metal?",0,+1,-1,+11,,A,"The atoms have not lost or gained any electrons, so the number is **0**.
+
+Option +1 is the oxidation number of sodium in its compounds. Option -1 is the oxidation number of chlorine in sodium chloride. Option +11 uses the atomic number of sodium.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,easy,What does an **oxidising agent** do to the substance that it reacts with?,It gives electrons to it,It takes electrons from it,It gives protons to it,It takes neutrons from it,,B,"An oxidising agent oxidises something else by **taking electrons**. It is itself reduced.
+
+Option It gives electrons to it describes a reducing agent. Option It gives protons to it describes an acid. Option It takes neutrons from it is wrong because chemical reactions do not change the nucleus.",,no
+Chemistry,Chemical Formulae and Equations,Types of chemical reactions,easy,Which reaction is a **combination** reaction?,"$\mathrm{2HgO \rightarrow 2Hg \,+\, O_2}$","$\mathrm{Fe \,+\, CuCl_2 \rightarrow FeCl_2 \,+\, Cu}$","$\mathrm{2Mg \,+\, O_2 \rightarrow 2MgO}$","$\mathrm{HCl \,+\, NaOH \rightarrow NaCl \,+\, H_2O}$",,C,"Two substances **join** to form only one product.
+
+Option $\mathrm{2HgO \rightarrow 2Hg \,+\, O_2}$ is decomposition. Option $\mathrm{Fe \,+\, CuCl_2 \rightarrow FeCl_2 \,+\, Cu}$ is displacement. Option $\mathrm{HCl \,+\, NaOH \rightarrow NaCl \,+\, H_2O}$ is neutralisation.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,easy,Which of these is a common **reducing agent**?,Oxygen,Chlorine,Potassium tetraoxomanganate (VII),Carbon,,D,"**Carbon** takes away oxygen from many metal oxides. It is used in this way to get iron from its ore.
+
+Option Oxygen is an oxidising agent. Option Chlorine is an oxidising agent, because it takes electrons easily. Option Potassium tetraoxomanganate (VII) is a strong oxidising agent.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,medium,What is the oxidation number of **manganese** in the ion $\mathrm{MnO_4^-}$?,+7,+8,+9,-1,,A,"The oxidation numbers must add up to the charge, $-1$:
+
+$x + 4(-2) = -1$, so $x = +7$
+
+Option +8 leaves out the charge on the ion. Option +9 adds 1 where it should be taken away. Option -1 is the charge on the whole ion.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,medium,"$\mathrm{Fe_2O_3 \,+\, 3CO \rightarrow 2Fe \,+\, 3CO_2}$
+
+Which substance is the **reducing agent**?",$\mathrm{Fe_2O_3}$,$\mathrm{CO}$,$\mathrm{Fe}$,$\mathrm{CO_2}$,,B,"Carbon (II) oxide takes oxygen away from the iron (III) oxide and is itself **oxidised** to carbon (IV) oxide.
+
+Option $\mathrm{Fe_2O_3}$ is reduced, so it is the oxidising agent. Option $\mathrm{Fe}$ is a product. Option $\mathrm{CO_2}$ is also a product.",,no
+Chemistry,Oxidation and Reduction,Redox reactions,medium,"$\mathrm{Mg \,+\, 2Ag^+ \rightarrow Mg^{2+} \,+\, 2Ag}$
+
+Which statement is correct?",Magnesium gains electrons and is reduced,Silver ions lose electrons and are oxidised,Magnesium loses electrons and is oxidised,Silver ions lose electrons and are reduced,,C,"$\mathrm{Mg \rightarrow Mg^{2+} \,+\, 2e^-}$ (oxidation)
+
+$\mathrm{Ag^+ \,+\, e^- \rightarrow Ag}$ (reduction)
+
+Option Magnesium gains electrons and is reduced is wrong because a metal atom becomes a positive ion by losing electrons. Option Silver ions lose electrons and are oxidised is wrong because they gain electrons. Option Silver ions lose electrons and are reduced is wrong because reduction is a gain of electrons.",,no
+Chemistry,Oxidation and Reduction,Redox reactions,medium,Which of these is **not** a redox reaction?,"$\mathrm{2Na \,+\, Cl_2 \rightarrow 2NaCl}$","$\mathrm{CuO \,+\, H_2 \rightarrow Cu \,+\, H_2O}$","$\mathrm{Zn \,+\, 2HCl \rightarrow ZnCl_2 \,+\, H_2}$","$\mathrm{NaOH \,+\, HCl \rightarrow NaCl \,+\, H_2O}$",,D,"In neutralisation, **no oxidation number changes**: Na stays +1, Cl stays -1, H stays +1 and O stays -2.
+
+Option $\mathrm{2Na \,+\, Cl_2 \rightarrow 2NaCl}$ takes sodium from 0 to +1 and chlorine from 0 to -1. Option $\mathrm{CuO \,+\, H_2 \rightarrow Cu \,+\, H_2O}$ takes copper from +2 to 0. Option $\mathrm{Zn \,+\, 2HCl \rightarrow ZnCl_2 \,+\, H_2}$ takes zinc from 0 to +2.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,medium,What is the oxidation number of **phosphorus** in $\mathrm{H_3PO_4}$?,+5,+8,+3,-3,,A,"$3(+1) + x + 4(-2) = 0$
+
+$x = 8 - 3 = +5$
+
+Option +8 leaves out the hydrogen atoms. Option +3 is the oxidation number in $\mathrm{H_3PO_3}$. Option -3 is the oxidation number in phosphine, $\mathrm{PH_3}$.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,medium,"A gas is bubbled into **orange** acidified potassium heptaoxodichromate (VI) solution, and the solution turns **green**. What does this show about the gas?",It is an oxidising agent,It is a reducing agent,It is a catalyst,It is a drying agent,,B,"The orange $\mathrm{Cr_2O_7^{2-}}$ ions gain electrons and become green $\mathrm{Cr^{3+}}$ ions. The gas **gives** these electrons.
+
+Option It is an oxidising agent would take electrons and could not reduce the chromium. Option It is a catalyst is wrong because the solution itself is changed. Option It is a drying agent only removes water.",,no
+Chemistry,Chemical Formulae and Equations,Types of chemical reactions,medium,"Silver trioxonitrate (V) and sodium chloride solutions are mixed, and a white solid forms. What **type** of reaction is this?
+
+$\mathrm{AgNO_3 \,+\, NaCl \rightarrow AgCl \,+\, NaNO_3}$",Thermal decomposition,Redox reaction,Double decomposition,Combination,,C,"The two salts **exchange ions**. One of the products, silver chloride, is insoluble.
+
+Option Thermal decomposition is the breaking up of one compound by heat. Option Redox reaction is wrong because no oxidation number changes. Option Combination would give only one product.",,no
+Chemistry,Oxidation and Reduction,Balancing redox equations,medium,"How many **electrons** are needed to balance this half-equation?
+
+$\mathrm{NO_3^- + 4H^+ + }x\mathrm{e^- \rightarrow NO + 2H_2O}$",2,4,5,3,,D,"The charge on the right is 0. On the left, without electrons, it is $-1 + 4 = +3$.
+
+So 3 electrons are needed: $\mathrm{NO_3^- \,+\, 4H^+ \,+\, 3e^- \rightarrow NO \,+\, 2H_2O}$
+
+This agrees with nitrogen going from +5 to +2.
+
+Option 2 is the number of water molecules. Option 4 is the number of hydrogen ions. Option 5 adds the charges as $1 + 4$ and forgets the minus sign.",,no
+Chemistry,Chemical Formulae and Equations,Types of chemical reactions,medium,"Solid ammonium chloride is heated in a test tube. It seems to vanish, and then a white solid appears on the **cool** part of the tube. What is this kind of change called?
+
+$\mathrm{NH_4Cl(s) \rightleftharpoons NH_3(g) \,+\, HCl(g)}$",Thermal dissociation,Double decomposition,Displacement,Neutralisation only,,A,"Heat splits the salt into two gases, and they **join again** when they cool. A reversible splitting by heat is thermal dissociation.
+
+Option Double decomposition needs two compounds that exchange ions. Option Displacement needs an element that takes the place of another. Option Neutralisation only is the backward reaction, and it leaves out the splitting.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,medium,"$\mathrm{2FeCl_2 \,+\, Cl_2 \rightarrow 2FeCl_3}$
+
+What is the **change** in the oxidation number of iron?",From +3 to +2,From +2 to +3,From 0 to +3,From +2 to 0,,B,"In $\mathrm{FeCl_2}$ iron is +2. In $\mathrm{FeCl_3}$ it is +3. The number goes **up**, so the iron is oxidised.
+
+Option From +3 to +2 reads the equation backwards. Option From 0 to +3 would be the change for iron metal. Option From +2 to 0 would mean that iron metal is formed.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,medium,Which test shows that a solution contains an **oxidising agent**?,It turns purple potassium tetraoxomanganate (VII) colourless,It turns blue litmus red,It turns potassium iodide solution brown,It gives a white solid with barium chloride,,C,"An oxidising agent takes electrons from iodide ions and frees **iodine**, which is brown: $\mathrm{2I^- \rightarrow I_2 \,+\, 2e^-}$
+
+Option It turns purple potassium tetraoxomanganate (VII) colourless is the test for a reducing agent. Option It turns blue litmus red is the test for an acid. Option It gives a white solid with barium chloride is part of the test for tetraoxosulphate (VI) ions.",,no
+Chemistry,Oxidation and Reduction,Balancing redox equations,hard,"The equation below is to be balanced. What is the value of $x$?
+
+$\mathrm{MnO_4^- + 8H^+ + }x\mathrm{Fe^{2+} \rightarrow Mn^{2+} + 4H_2O + }x\mathrm{Fe^{3+}}$",3,7,8,5,,D,"Manganese goes from +7 to +2, which is a gain of **5 electrons**. Each iron (II) ion loses 1 electron, so 5 iron (II) ions are needed.
+
+Check the charges: left $-1 + 8 + 10 = +17$, right $+2 + 15 = +17$.
+
+Option 3 is the charge on the iron (III) ion. Option 7 is the oxidation number of manganese in $\mathrm{MnO_4^-}$. Option 8 is the number of hydrogen ions.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,hard,"$\mathrm{2H_2O_2 \rightarrow 2H_2O \,+\, O_2}$
+
+The oxidation number of oxygen in hydrogen peroxide is -1. What happens to the **oxygen** in this reaction?",Some of it is oxidised and some is reduced,All of it is oxidised,All of it is reduced,Its oxidation number does not change,,A,"In water, oxygen is **-2**, so some of the oxygen goes from -1 to -2 (reduction). In oxygen gas it is **0**, so the rest goes from -1 to 0 (oxidation).
+
+Option All of it is oxidised leaves out the oxygen that ends up in the water. Option All of it is reduced leaves out the oxygen gas. Option Its oxidation number does not change is wrong because it goes both up and down.",,no
+Chemistry,Oxidation and Reduction,Balancing redox equations,hard,Which is the correct balanced **ionic equation** for aluminium and copper (II) ions?,"$\mathrm{Al \,+\, Cu^{2+} \rightarrow Al^{3+} \,+\, Cu}$","$\mathrm{2Al \,+\, 3Cu^{2+} \rightarrow 2Al^{3+} \,+\, 3Cu}$","$\mathrm{3Al \,+\, 2Cu^{2+} \rightarrow 3Al^{3+} \,+\, 2Cu}$","$\mathrm{2Al \,+\, Cu^{2+} \rightarrow 2Al^{3+} \,+\, Cu}$",,B,"$\mathrm{Al \rightarrow Al^{3+} \,+\, 3e^-}$ and $\mathrm{Cu^{2+} \,+\, 2e^- \rightarrow Cu}$
+
+The electrons lost must equal the electrons gained. The smallest common number is **6**: 2 aluminium atoms and 3 copper (II) ions.
+
+Option $\mathrm{Al \,+\, Cu^{2+} \rightarrow Al^{3+} \,+\, Cu}$ has a charge of +2 on the left and +3 on the right. Option $\mathrm{3Al \,+\, 2Cu^{2+} \rightarrow 3Al^{3+} \,+\, 2Cu}$ has +4 on the left and +9 on the right. Option $\mathrm{2Al \,+\, Cu^{2+} \rightarrow 2Al^{3+} \,+\, Cu}$ has +2 on the left and +6 on the right.",,no
+Chemistry,Oxidation and Reduction,Oxidation numbers,hard,In which compound does **nitrogen** have its highest oxidation number?,$\mathrm{NO_2}$,$\mathrm{N_2O}$,$\mathrm{HNO_3}$,$\mathrm{NH_3}$,,C,"$\mathrm{HNO_3}$: $+1 + x - 6 = 0$, so $x = +5$.
+
+Option $\mathrm{NO_2}$ has nitrogen at +4. Option $\mathrm{N_2O}$ has nitrogen at +1. Option $\mathrm{NH_3}$ has nitrogen at -3, which is the lowest.",,no
+Chemistry,Oxidation and Reduction,Balancing redox equations,hard,"$\mathrm{Cr_2O_7^{2-} \,+\, 14H^+ \,+\, 6e^- \rightarrow 2Cr^{3+} \,+\, 7H_2O}$
+
+How many moles of $\mathrm{Fe^{2+}}$ can be oxidised to $\mathrm{Fe^{3+}}$ by **0.02 mole** of $\mathrm{Cr_2O_7^{2-}}$?",0.02 mol,0.04 mol,0.06 mol,0.12 mol,,D,"1 mole of $\mathrm{Cr_2O_7^{2-}}$ takes **6 moles** of electrons. Each $\mathrm{Fe^{2+}}$ ion gives 1 electron.
+
+Moles of $\mathrm{Fe^{2+}}$ $= 6 \times 0.02 = 0.12$
+
+Option 0.02 mol uses a ratio of 1 : 1. Option 0.04 mol uses the 2 in front of $\mathrm{Cr^{3+}}$. Option 0.06 mol counts the electrons for one chromium atom only.",,no
+Chemistry,Oxidation and Reduction,Oxidising and reducing agents,hard,"Sulphur (IV) oxide can be an oxidising agent **or** a reducing agent, but hydrogen sulphide can only be a reducing agent. Why? (Sulphur shows oxidation numbers from -2 to +6.)",Sulphur in hydrogen sulphide is already at its lowest oxidation number,Hydrogen sulphide contains no sulphur atoms that can lose electrons,Sulphur in sulphur (IV) oxide is at its highest oxidation number,Sulphur in both compounds has the same oxidation number,,A,"In $\mathrm{H_2S}$ sulphur is at **-2**. It can't go lower, so it can only lose electrons. In $\mathrm{SO_2}$ it is at +4, between the two ends, so it can go up or down.
+
+Option Hydrogen sulphide contains no sulphur atoms that can lose electrons is wrong because losing electrons is just what a reducing agent does. Option Sulphur in sulphur (IV) oxide is at its highest oxidation number is wrong because +6 is higher. Option Sulphur in both compounds has the same oxidation number is wrong because the numbers are -2 and +4.",,no
+Chemistry,Oxidation and Reduction,Redox reactions,hard,"Potassium iodide solution and iron (III) solution are in separate beakers, joined by a **salt bridge**. A wire with a meter joins the platinum rods in the two beakers. Which way do the electrons flow in the wire?
+
+$\mathrm{2Fe^{3+} \,+\, 2I^- \rightarrow 2Fe^{2+} \,+\, I_2}$",From the iron (III) beaker to the iodide beaker,From the iodide beaker to the iron (III) beaker,In both directions equally,"Nowhere, because the solutions do not touch",,B,"Iodide ions **lose** electrons at their rod. The electrons go through the wire to the other rod, where iron (III) ions take them.
+
+Option From the iron (III) beaker to the iodide beaker is wrong because iron (III) ions gain electrons. Option In both directions equally is wrong because the meter shows a current one way. Option Nowhere, because the solutions do not touch is wrong because the salt bridge lets ions move and completes the circuit.",,no

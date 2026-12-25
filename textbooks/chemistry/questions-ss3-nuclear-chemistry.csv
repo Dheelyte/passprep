@@ -1,0 +1,99 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,easy,What is **radioactivity**?,"The breakdown of unstable nuclei, which gives out radiation",The sharing of electrons between atoms,The burning of a metal in air,The change of a solid into a gas,,A,"It happens **by itself**, and heat or pressure can't change it.
+
+Option The sharing of electrons between atoms is covalent bonding. Option The burning of a metal in air is a chemical reaction and does not change the nucleus. Option The change of a solid into a gas is sublimation.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,easy,"Who discovered radioactivity in 1896, while working with **uranium** salts?",John Dalton,Henri Becquerel,Michael Faraday,Antoine Lavoisier,,B,"**Becquerel** found that uranium salts blackened a photographic plate even in the dark.
+
+Option John Dalton is known for his atomic theory. Option Michael Faraday is known for the laws of electrolysis. Option Antoine Lavoisier is known for the law of conservation of mass.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,easy,Which type of radiation has the **greatest** penetrating power?,Alpha particles,Beta particles,Gamma rays,Positive ions,,C,"**Gamma rays** have no mass and no charge. Only thick lead or concrete reduces them greatly.
+
+Option Alpha particles are stopped by paper or skin. Option Beta particles are stopped by a few millimetres of aluminium. Option Positive ions are charged, so they are stopped easily.",,no
+Chemistry,Nuclear Chemistry,Half-life,easy,What is the **half-life** of a radioactive element?,Half of the time for all its atoms to decay,The time for all its atoms to decay,The time for one atom to decay,The time for half of its atoms to decay,,D,"It is the **same** for any sample of the isotope, large or small.
+
+Option Half of the time for all its atoms to decay is wrong because the decay never has a clear end. Option The time for all its atoms to decay is wrong for the same reason. Option The time for one atom to decay can't be predicted.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,easy,What is it called when two light nuclei **join** to make a heavier one?,Nuclear fusion,Nuclear fission,Beta decay,Ionisation,,A,"**Fusion** of hydrogen nuclei gives the Sun and other stars their energy.
+
+Option Nuclear fission is the splitting of a heavy nucleus. Option Beta decay is the loss of an electron from a nucleus. Option Ionisation is the loss or gain of electrons by an atom.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,easy,Which instrument is used to **detect** radiation?,A barometer,A Geiger-Müller counter,A burette,A thermometer,,B,"Radiation ionises the gas in the tube, and the counter gives a **click** or a count.
+
+Option A barometer measures atmospheric pressure. Option A burette measures the volume of a liquid. Option A thermometer measures temperature.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,easy,Which radioactive isotope is used to find the **age** of old wood and bones?,Cobalt-60,Iodine-131,Carbon-14,Uranium-235,,C,"When a living thing dies, it stops taking in carbon, so its **carbon-14** slowly decreases.
+
+Option Cobalt-60 is used to treat cancer and to check welds. Option Iodine-131 is used for the thyroid gland. Option Uranium-235 is a fuel for nuclear reactors.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,easy,How is **gamma** radiation used in hospitals?,To measure body temperature,To test for sugar,To set broken bones,To kill cancer cells,,D,"A beam of gamma rays from cobalt-60 is aimed at the **tumour**. It is also used to sterilise instruments.
+
+Option To measure body temperature needs a thermometer. Option To test for sugar needs a chemical test. Option To set broken bones is done with plaster.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,medium,"Radium-226, $\mathrm{^{226}_{88}Ra}$, gives out an **alpha** particle. Which nucleus is formed?",$\mathrm{^{222}_{86}Rn}$,$\mathrm{^{226}_{89}Ac}$,$\mathrm{^{222}_{88}Ra}$,$\mathrm{^{224}_{84}Po}$,,A,"An alpha particle is $\mathrm{^{4}_{2}He}$, so the mass number falls by **4** and the atomic number by **2**.
+
+$226 - 4 = 222$ and $88 - 2 = 86$
+
+Option $\mathrm{^{226}_{89}Ac}$ would be formed by losing a beta particle. Option $\mathrm{^{222}_{88}Ra}$ changes only the mass number. Option $\mathrm{^{224}_{84}Po}$ swaps the two changes.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,medium,What happens to a nucleus when it gives out a **beta** particle?,A proton changes into a neutron,A neutron changes into a proton,It loses two protons and two neutrons,It loses one of the electrons in its shells,,B,"The **neutron** becomes a proton and an electron. The electron flies out as the beta particle, and the atomic number rises by one.
+
+Option A proton changes into a neutron would lower the atomic number. Option It loses two protons and two neutrons is alpha decay. Option It loses one of the electrons in its shells is ionisation, not a nuclear change.",,no
+Chemistry,Nuclear Chemistry,Half-life,medium,The half-life of iodine-131 is 8 days. What mass of a 48 g sample is left after **24 days**?,16 g,12 g,6 g,42 g,,C,"Number of half-lives $= \dfrac{24}{8} = 3$
+
+$48 \rightarrow 24 \rightarrow 12 \rightarrow 6$ g
+
+Option 16 g divides by 3 instead of halving three times. Option 12 g halves only twice. Option 42 g is the mass that has decayed.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,medium,How does a **nuclear** reaction differ from a chemical reaction?,It only moves electrons from atom to atom,It is always faster when heated,It gives out no energy,"It changes the nucleus, so a new element can form",,D,"In a chemical reaction the nuclei stay the same. In a nuclear reaction the number of **protons** can change.
+
+Option It only moves electrons from atom to atom describes a chemical reaction. Option It is always faster when heated is true of most chemical reactions, but radioactive decay is not changed by heat. Option It gives out no energy is wrong because it gives out far more than a chemical reaction.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,medium,A beam of radiation passes between two charged plates and bends slightly towards the **negative** plate. Which radiation is it?,Alpha,Beta,Gamma,X-rays,,A,"**Alpha** particles have a charge of +2, so the negative plate attracts them. They bend only slightly because they are heavy.
+
+Option Beta particles are negative and bend towards the positive plate. Option Gamma rays have no charge and go straight on. Option X-rays also have no charge.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,medium,"$\mathrm{^{14}_{7}N + {}^{4}_{2}He \rightarrow {}^{17}_{8}O + X}$
+
+What is **X** in this reaction?",$\mathrm{^{1}_{0}n}$,$\mathrm{^{1}_{1}H}$,$\mathrm{^{0}_{-1}e}$,$\mathrm{^{2}_{1}H}$,,B,"Mass numbers: $14 + 4 = 17 + 1$. Atomic numbers: $7 + 2 = 8 + 1$.
+
+So X has a mass number of 1 and an atomic number of 1. It is a **proton**.
+
+Option $\mathrm{^{1}_{0}n}$ has the right mass number, but its atomic number is 0. Option $\mathrm{^{0}_{-1}e}$ has the wrong mass number and charge. Option $\mathrm{^{2}_{1}H}$ would make the mass numbers add up to 19.",,no
+Chemistry,Nuclear Chemistry,Half-life,medium,The mass of a radioactive isotope falls from 40 g to 5 g in **36 hours**. What is its half-life?,4.5 hours,9 hours,12 hours,18 hours,,C,"$40 \rightarrow 20 \rightarrow 10 \rightarrow 5$, which is **3 half-lives**.
+
+$\dfrac{36}{3} = 12$ hours
+
+Option 4.5 hours divides by 8, the number of times that the mass has become smaller. Option 9 hours divides by 4, because it counts the four masses instead of the steps between them. Option 18 hours divides by 2.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,medium,"In a nuclear reactor, what is the job of the **moderator**, such as graphite?",To make more uranium,To turn the reactor off,To change neutrons into protons,To slow down the neutrons,,D,"**Slow** neutrons are captured more easily by uranium-235, so the chain reaction can continue.
+
+Option To make more uranium is not its job. Option To turn the reactor off is done with control rods. Option To change neutrons into protons is not done by graphite.",,no
+Chemistry,Nuclear Chemistry,Half-life,medium,A radioactive metal is changed into its **chloride**. What happens to its half-life?,It stays the same,It becomes shorter,It becomes longer,It becomes zero,,A,"Forming a compound changes only the outer electrons. Decay depends on the **nucleus**, which does not change.
+
+Option It becomes shorter is wrong because chlorine does not affect the nucleus. Option It becomes longer is wrong for the same reason. Option It becomes zero is wrong because the atoms are still radioactive in the compound.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,medium,Which statement about **gamma** decay is true?,The mass number falls by 4,The mass number and the atomic number do not change,The atomic number rises by 1,The nucleus becomes heavier,,B,"Gamma rays are electromagnetic **waves**. The nucleus only loses extra energy.
+
+Option The mass number falls by 4 describes alpha decay. Option The atomic number rises by 1 describes beta decay. Option The nucleus becomes heavier is wrong because nothing is added to it.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,medium,Farmers can give plants a fertiliser that contains radioactive **phosphorus-32**. Why?,To make the plant glow at night,To kill the plant quickly,To follow where the phosphorus goes in the plant,To raise the temperature of the soil,,C,"It behaves like ordinary phosphorus, but a counter can **trace** its radiation. It is called a tracer.
+
+Option To make the plant glow at night is not true. Option To kill the plant quickly is wrong because only a tiny amount is used. Option To raise the temperature of the soil is not possible with such small amounts.",,no
+Chemistry,Nuclear Chemistry,Radioactivity and types of radiation,hard,"Uranium-238, $\mathrm{^{238}_{92}U}$, changes by several steps into radium-226, $\mathrm{^{226}_{88}Ra}$. How many **alpha** and how many **beta** particles are given out?",3 alpha and 4 beta,2 alpha and 3 beta,2 alpha and 0 beta,3 alpha and 2 beta,,D,"Only alpha particles change the mass number: $\dfrac{238 - 226}{4} = 3$ alpha.
+
+These lower the atomic number to $92 - 6 = 86$. It must rise to 88, so there are **2 beta** particles.
+
+Option 3 alpha and 4 beta uses the fall in atomic number, 4, as the number of beta particles. Option 2 alpha and 3 beta swaps the two numbers. Option 2 alpha and 0 beta explains the atomic number but not the mass number.",,no
+Chemistry,Nuclear Chemistry,Half-life,hard,The half-life of a radioactive isotope is 15 minutes. What percentage of it has **decayed** after 1 hour?,93.75%,6.25%,75%,87.5%,,A,"1 hour is 4 half-lives, so the part left is $\left(\dfrac{1}{2}\right)^4 = \dfrac{1}{16} = 6.25\%$.
+
+Decayed: $100 - 6.25 = 93.75\%$
+
+Option 6.25% is the percentage that is left. Option 75% is for two half-lives. Option 87.5% is for three half-lives.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,hard,"$\mathrm{^{235}_{92}U + {}^{1}_{0}n \rightarrow {}^{144}_{56}Ba + {}^{89}_{36}Kr + }$ neutrons
+
+How many **neutrons** are given out in this fission?",2,3,1,4,,B,"Total mass number on the left: $235 + 1 = 236$
+
+On the right: $144 + 89 = 233$, so $236 - 233 = 3$ neutrons.
+
+Option 2 forgets the neutron on the left. Option 1 counts only the neutron that starts the fission. Option 4 adds the neutron on the left again.",,no
+Chemistry,Nuclear Chemistry,Half-life,hard,"After **four** half-lives, 2.5 g of a radioactive isotope is left. What was the mass at the start?",10 g,20 g,40 g,80 g,,C,"Work backwards by **doubling** four times: $2.5 \rightarrow 5 \rightarrow 10 \rightarrow 20 \rightarrow 40$ g
+
+Option 10 g multiplies by 4 instead of $2^4$. Option 20 g doubles only three times. Option 80 g doubles five times.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,hard,"In nuclear fission, the products have slightly **less** mass than the starting materials. What has happened to the missing mass?",It has changed into electrons,It has escaped as smoke,It has dissolved in the coolant,It has changed into energy,,D,"Einstein's equation, $E = mc^2$, shows that a very small mass gives a **huge** amount of energy, because $c$ is so large.
+
+Option It has changed into electrons is wrong because electrons also have mass and would be counted. Option It has escaped as smoke is wrong because nothing burns. Option It has dissolved in the coolant is wrong because dissolving does not destroy mass.",,no
+Chemistry,Nuclear Chemistry,Half-life,hard,"Two radioactive isotopes, P and Q, start with **equal** masses. The half-life of P is 3 hours and that of Q is 6 hours. After 12 hours, how many times as much Q as P is left?",4,2,8,16,,A,"P: 4 half-lives, so $\dfrac{1}{16}$ is left. Q: 2 half-lives, so $\dfrac{1}{4}$ is left.
+
+$\dfrac{1}{4} \div \dfrac{1}{16} = 4$
+
+Option 2 compares the two half-lives only. Option 8 uses three half-lives as the difference instead of two. Option 16 compares the starting mass of P with what is left of it.",,no
+Chemistry,Nuclear Chemistry,Nuclear reactions and their uses,hard,Why must waste from nuclear power stations be stored **safely** for a very long time?,It catches fire at room temperature,Some of its isotopes have very long half-lives,Its isotopes become more radioactive every year,It reacts with all metals,,B,"These isotopes give out harmful radiation for **thousands** of years, and nothing can speed up their decay.
+
+Option It catches fire at room temperature is not the reason. Option Its isotopes become more radioactive every year is wrong because the amount falls as they decay. Option It reacts with all metals is wrong because it is stored in metal containers.",,no

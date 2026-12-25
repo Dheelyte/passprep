@@ -1,0 +1,119 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,easy,What is the **negative** electrode in electrolysis called?,Cathode,Anode,Electrolyte,Anion,,A,"The **cathode** is joined to the negative side of the battery.
+
+Option Anode is the positive electrode. Option Electrolyte is the liquid that conducts and is broken down. Option Anion is a negative ion.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,easy,Which of these is a **non-electrolyte**?,Salt solution,Sugar solution,Dilute hydrochloric acid,Sodium hydroxide solution,,B,"Sugar dissolves as whole molecules, not **ions**, so its solution does not conduct electricity.
+
+Option Salt solution contains sodium and chloride ions. Option Dilute hydrochloric acid contains hydrogen and chloride ions. Option Sodium hydroxide solution contains sodium and hydroxide ions.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,easy,Which particles carry the current through an **electrolyte**?,Protons in the nucleus,Neutrons,Ions,Whole molecules,,C,"Positive and negative **ions** move to the electrodes. In the wires, the current is carried by electrons.
+
+Option Protons in the nucleus do not leave the nucleus. Option Neutrons have no charge. Option Whole molecules have no overall charge.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Uses of electrolysis,easy,Covering an iron spoon with a thin layer of **silver** by electrolysis is called what?,Galvanising,Distillation,Smelting,Electroplating,,D,"**Electroplating** puts a thin coat of one metal on another, to make it look better or to protect it.
+
+Option Galvanising is coating with zinc. Option Distillation is used to separate liquids. Option Smelting is getting a metal from its ore with heat.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,easy,Which gas is given off at the **cathode** when acidified water is electrolysed?,Hydrogen,Oxygen,Chlorine,Carbon (IV) oxide,,A,"Hydrogen ions are positive, so they go to the negative electrode: $\mathrm{2H^+ \,+\, 2e^- \rightarrow H_2}$
+
+Option Oxygen is given off at the anode. Option Chlorine is given off only when chloride ions are present. Option Carbon (IV) oxide is not formed from water.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,easy,"Which formula gives the **quantity of electricity** $Q$, for a current $I$ that flows for a time $t$?",$Q = \dfrac{I}{t}$,$Q = It$,$Q = \dfrac{t}{I}$,$Q = I + t$,,B,"Quantity of electricity = current × time. With amperes and **seconds**, the answer is in coulombs.
+
+Option $Q = \dfrac{I}{t}$ divides instead of multiplying. Option $Q = \dfrac{t}{I}$ also divides, the other way round. Option $Q = I + t$ adds two different kinds of quantity.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,easy,Which material is often used for electrodes because it conducts and hardly **reacts**?,Wood,Sodium,Graphite,Glass,,C,"**Graphite** is a form of carbon that conducts electricity. It is cheap and usually does not take part in the reaction.
+
+Option Wood does not conduct electricity. Option Sodium conducts, but it reacts violently with water. Option Glass does not conduct electricity.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Uses of electrolysis,easy,"Which metal is obtained by **electrolysis** of its purified ore, bauxite?",Iron,Gold,Tin,Aluminium,,D,"**Aluminium** is too reactive to be obtained easily with carbon, so electricity is used.
+
+Option Iron is obtained by heating its ore with coke. Option Gold is found as the free metal. Option Tin is obtained by heating its ore with carbon.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,medium,**Molten** lead (II) bromide is electrolysed with carbon electrodes. What are the products?,Lead at the cathode and bromine at the anode,Bromine at the cathode and lead at the anode,Hydrogen at the cathode and bromine at the anode,Lead at the cathode and oxygen at the anode,,A,"$\mathrm{Pb^{2+} \,+\, 2e^- \rightarrow Pb}$ at the **cathode**, and $\mathrm{2Br^- \rightarrow Br_2 \,+\, 2e^-}$ at the **anode**.
+
+Option Bromine at the cathode and lead at the anode has the electrodes the wrong way round. Option Hydrogen at the cathode and bromine at the anode is wrong because the molten salt contains no water. Option Lead at the cathode and oxygen at the anode is wrong because there is no oxygen in the salt.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,medium,**Concentrated** sodium chloride solution is electrolysed with carbon electrodes. Which gases are formed?,Chlorine at the cathode and hydrogen at the anode,Hydrogen at the cathode and chlorine at the anode,Hydrogen at the cathode and oxygen at the anode only,Oxygen at the cathode and chlorine at the anode,,B,"$\mathrm{2H^+ \,+\, 2e^- \rightarrow H_2}$ and $\mathrm{2Cl^- \rightarrow Cl_2 \,+\, 2e^-}$
+
+Hydrogen ions are discharged before sodium ions. Chloride ions are discharged because their **concentration** is much higher than that of hydroxide ions.
+
+Option Chlorine at the cathode and hydrogen at the anode has the electrodes the wrong way round. Option Hydrogen at the cathode and oxygen at the anode only happens when the solution is very dilute. Option Oxygen at the cathode and chlorine at the anode is wrong because oxygen can't form at a cathode.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,medium,A current of 2 A flows through a solution for **30 minutes**. What quantity of electricity passes?,60 C,900 C,"3,600 C","1,800 C",,C,"$t = 30 \times 60 = 1{,}800$ s
+
+$Q = It = 2 \times 1{,}800 = 3{,}600$ C
+
+Option 60 C uses the time in minutes. Option 900 C divides 1,800 by 2. Option 1,800 C is the time in seconds, without the current.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,medium,"$\mathrm{Ag^+ \,+\, e^- \rightarrow Ag}$
+
+What mass of **silver** is deposited by 9,650 C? (Ag = 108, 1 F = 96,500 C)",108 g,5.4 g,21.6 g,10.8 g,,D,"Moles of electrons $= \dfrac{9{,}650}{96{,}500} = 0.1$
+
+1 mole of electrons deposits 1 mole of silver, so the mass is $0.1 \times 108 = 10.8$ g.
+
+Option 108 g is the mass deposited by 1 faraday. Option 5.4 g divides by 2, as if the ion were $\mathrm{Ag^{2+}}$. Option 21.6 g multiplies by 2 instead.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Uses of electrolysis,medium,A key is to be plated with **copper**. Which arrangement is correct?,"The key as the cathode, pure copper as the anode, copper (II) tetraoxosulphate (VI) solution","The key as the anode, pure copper as the cathode, copper (II) tetraoxosulphate (VI) solution","The key as the cathode, pure copper as the anode, sugar solution","The key as the cathode, carbon as the anode, sodium chloride solution",,A,"Copper ions are positive, so they go to the **cathode**, which must be the key. The copper anode dissolves and replaces the ions.
+
+Option The key as the anode, pure copper as the cathode, copper (II) tetraoxosulphate (VI) solution would put copper on the wrong object. Option The key as the cathode, pure copper as the anode, sugar solution does not conduct. Option The key as the cathode, carbon as the anode, sodium chloride solution contains no copper.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Uses of electrolysis,medium,"During the **purification of copper** by electrolysis, what happens to the electrodes?",The impure anode gets bigger and the pure cathode gets smaller,The impure anode gets smaller and the pure cathode gets bigger,Both electrodes get bigger,Neither electrode changes,,B,"Anode: $\mathrm{Cu \rightarrow Cu^{2+} \,+\, 2e^-}$
+
+Cathode: $\mathrm{Cu^{2+} \,+\, 2e^- \rightarrow Cu}$
+
+Copper moves from the **anode to the cathode**, and the impurities fall to the bottom.
+
+Option The impure anode gets bigger and the pure cathode gets smaller is the opposite. Option Both electrodes get bigger is wrong because the copper has to come from somewhere. Option Neither electrode changes is true only for unreactive electrodes on which nothing is deposited.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,medium,Copper (II) tetraoxosulphate (VI) solution is electrolysed with **platinum** electrodes. What happens to the blue colour?,"It gets darker, because copper ions are added","It stays the same, because the anode dissolves","It fades, because copper ions are removed and not replaced","It turns green, because chlorine is formed",,C,"Copper is deposited at the cathode, but the **platinum anode does not dissolve**, so no new copper ions are made. Oxygen is given off at the anode and the solution becomes acidic.
+
+Option It gets darker, because copper ions are added is wrong because the ions are used up. Option It stays the same, because the anode dissolves is what happens with copper electrodes. Option It turns green, because chlorine is formed is wrong because there are no chloride ions.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,medium,Which solution of the same concentration is the **weakest** conductor?,Hydrochloric acid,Sodium chloride,Potassium hydroxide,Ethanoic acid,,D,"Ethanoic acid is a **weak electrolyte**. Only a few of its molecules form ions.
+
+Option Hydrochloric acid is fully ionised. Option Sodium chloride is made entirely of ions. Option Potassium hydroxide is a strong alkali and is fully ionised.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,medium,"How many **faradays** are needed to deposit 1 mole of aluminium?
+
+$\mathrm{Al^{3+} \,+\, 3e^- \rightarrow Al}$",3 F,1 F,2 F,27 F,,A,"Each aluminium ion needs 3 electrons. 1 mole of ions needs 3 moles of electrons, which is **3 F**.
+
+Option 1 F is enough for 1 mole of an ion with one charge, such as $\mathrm{Ag^+}$. Option 2 F is enough for 1 mole of an ion with two charges, such as $\mathrm{Cu^{2+}}$. Option 27 F uses the relative atomic mass of aluminium.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,medium,"In an experiment, 0.4 g of copper is deposited in 10 minutes by a steady current. What mass is deposited by the **same current** in 25 minutes?",0.16 g,1.0 g,0.4 g,10 g,,B,"By Faraday's first law, the mass is **proportional to the time** when the current is constant.
+
+$0.4 \times \dfrac{25}{10} = 1.0$ g
+
+Option 0.16 g turns the ratio upside down. Option 0.4 g takes the mass to be the same for any time. Option 10 g multiplies 0.4 by 25 and forgets to divide by 10.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,medium,"When dilute tetraoxosulphate (VI) acid is electrolysed, 30 $\text{cm}^3$ of gas collects at the **anode**. What collects at the cathode, at the same temperature and pressure?",15 $\text{cm}^3$ of hydrogen,60 $\text{cm}^3$ of oxygen,60 $\text{cm}^3$ of hydrogen,30 $\text{cm}^3$ of hydrogen,,C,"Water gives **2 volumes of hydrogen** at the cathode for every 1 volume of oxygen at the anode:
+
+$\mathrm{2H_2O \rightarrow 2H_2 \,+\, O_2}$
+
+Option 15 $\text{cm}^3$ of hydrogen turns the ratio upside down. Option 60 $\text{cm}^3$ of oxygen names the gas from the anode. Option 30 $\text{cm}^3$ of hydrogen uses a ratio of 1 : 1.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,hard,"A current of 5 A is passed through copper (II) tetraoxosulphate (VI) solution for **32 minutes 10 seconds**. What mass of copper is deposited? (Cu = 64, 1 F = 96,500 C)",6.4 g,1.6 g,0.053 g,3.2 g,,D,"$t = 32 \times 60 + 10 = 1{,}930$ s
+
+$Q = 5 \times 1{,}930 = 9{,}650$ C, which is 0.1 F.
+
+$\mathrm{Cu^{2+} \,+\, 2e^- \rightarrow Cu}$, so 0.1 F gives 0.05 mole of copper.
+
+Mass $= 0.05 \times 64 = 3.2$ g
+
+Option 6.4 g forgets that each copper ion needs 2 electrons. Option 1.6 g divides by 2 once too often. Option 0.053 g uses the time in minutes.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,hard,"The same current passes through silver trioxonitrate (V) solution and copper (II) tetraoxosulphate (VI) solution **in series**. If 5.4 g of silver is deposited, what mass of copper is deposited? (Cu = 64, Ag = 108)",1.6 g,3.2 g,5.4 g,6.4 g,,A,"Moles of silver $= \dfrac{5.4}{108} = 0.05$, so 0.05 mole of electrons passed.
+
+Copper needs 2 electrons for each ion: $\dfrac{0.05}{2} = 0.025$ mole of copper.
+
+Mass $= 0.025 \times 64 = 1.6$ g
+
+Option 3.2 g takes copper to need only 1 electron. Option 5.4 g takes the masses to be equal. Option 6.4 g multiplies by 2 instead of dividing.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,hard,"What volume of **chlorine**, at s.t.p., is given off when 0.5 F passes through concentrated sodium chloride solution? (Molar volume at s.t.p. = 22.4 $\text{dm}^3$)
+
+$\mathrm{2Cl^- \rightarrow Cl_2 \,+\, 2e^-}$",$11.2\text{ dm}^3$,$5.6\text{ dm}^3$,$22.4\text{ dm}^3$,$2.8\text{ dm}^3$,,B,"2 F gives 1 mole of $\mathrm{Cl_2}$, so 0.5 F gives $\dfrac{0.5}{2} = 0.25$ mole.
+
+Volume $= 0.25 \times 22.4 = 5.6\text{ dm}^3$
+
+Option $11.2\text{ dm}^3$ takes 1 F to give 1 mole of chlorine molecules. Option $22.4\text{ dm}^3$ multiplies by 2 instead of dividing. Option $2.8\text{ dm}^3$ divides by 4, which is right for oxygen.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Faraday's laws of electrolysis,hard,"0.65 g of a metal M is deposited by **1,930 C**. The relative atomic mass of M is 65. What is the charge on the ion of M? (1 F = 96,500 C)",+1,+3,+2,+4,,C,"Moles of M $= \dfrac{0.65}{65} = 0.01$
+
+Moles of electrons $= \dfrac{1{,}930}{96{,}500} = 0.02$
+
+Each ion takes $\dfrac{0.02}{0.01} = 2$ electrons, so its charge is **+2**.
+
+Option +1 would need only 965 C. Option +3 would need 2,895 C. Option +4 would need 3,860 C.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Uses of electrolysis,hard,"How long must a current of **2 A** flow to plate a spoon with 2.16 g of silver? (Ag = 108, 1 F = 96,500 C)","1,930 s",482.5 s,"3,860 s",965 s,,D,"Moles of silver $= \dfrac{2.16}{108} = 0.02$
+
+$Q = 0.02 \times 96{,}500 = 1{,}930$ C
+
+$t = \dfrac{Q}{I} = \dfrac{1{,}930}{2} = 965$ s (about 16 minutes)
+
+Option 1,930 s is the charge, not divided by the current. Option 482.5 s divides by 2 twice. Option 3,860 s multiplies by the current.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,hard,"In the electrolysis of dilute tetraoxosulphate (VI) acid, the solution slowly becomes **more concentrated**. Why?","Water is used up, but the acid is not",More acid is made at the anode,The acid is discharged at the cathode,The electrodes dissolve in the acid,,A,"The hydrogen and oxygen come from the **water**: $\mathrm{2H_2O \rightarrow 2H_2 \,+\, O_2}$. The same amount of acid is then left in less water.
+
+Option More acid is made at the anode is wrong because the total amount of acid does not change. Option The acid is discharged at the cathode would make the solution weaker. Option The electrodes dissolve in the acid is wrong because platinum does not react.",,no
+Chemistry,Electrolysis and Electrochemical Cells,Electrolytes and electrolysis,hard,"Brine is electrolysed with carbon electrodes, and **red litmus** is added to the solution near the cathode. What is seen, and why?","It stays red, because hydrogen ions are left behind","It turns blue, because hydroxide ions are left behind","It turns blue, because sodium metal floats on the solution","It is bleached, because chlorine forms at the cathode",,B,"Hydrogen ions are discharged at the cathode. The **hydroxide** ions stay with the sodium ions, so sodium hydroxide solution is formed.
+
+Option It stays red, because hydrogen ions are left behind is wrong because these are the ions that are removed. Option It turns blue, because sodium metal floats on the solution is wrong because sodium ions are not discharged at a carbon cathode. Option It is bleached, because chlorine forms at the cathode is wrong because chlorine forms at the anode.",,no

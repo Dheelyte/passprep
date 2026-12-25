@@ -1,0 +1,107 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Hydrocarbons and Petroleum,Alkanes,easy,Alkanes are called **saturated** hydrocarbons. What does this mean?,Their carbon atoms are joined by single bonds only,They are full of water,They contain a double bond,They can't burn,,A,"Each carbon atom holds as many other atoms as it can, because all the bonds are **single**.
+
+Option They are full of water is the everyday meaning of the word, not the chemical one. Option They contain a double bond describes the alkenes. Option They can't burn is wrong because alkanes are used as fuels.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,easy,"Which method is used to separate **crude oil** into petrol, kerosene and other useful parts?",Filtration,Fractional distillation,Crystallisation,Decantation,,B,"The parts of crude oil have **different boiling points**, so they are collected at different heights in a tall tower.
+
+Option Filtration separates a solid from a liquid. Option Crystallisation is used to get a solid from its solution. Option Decantation is pouring off a liquid from a solid that has settled.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,easy,What is the formula of **ethene**?,$\mathrm{C_2H_6}$,$\mathrm{C_2H_2}$,$\mathrm{C_2H_4}$,$\mathrm{CH_4}$,,C,"Ethene is the first alkene. It has two carbon atoms joined by a double bond, and **four** hydrogen atoms.
+
+Option $\mathrm{C_2H_6}$ is ethane. Option $\mathrm{C_2H_2}$ is ethyne. Option $\mathrm{CH_4}$ is methane.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,easy,Which part of crude oil is used for surfacing **roads**?,Petrol,Kerosene,Natural gas,Bitumen,,D,"**Bitumen** is the thick, black part that is left at the bottom of the tower.
+
+Option Petrol is used in car engines. Option Kerosene is used in lamps, stoves and jet engines. Option Natural gas is used for cooking and for making electricity.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,easy,Which gas is burnt with oxygen to give the very hot flame used for **welding**?,Ethyne,Methane,Nitrogen,Carbon (IV) oxide,,A,"The **oxy-ethyne** (oxy-acetylene) flame is hot enough to melt steel.
+
+Option Methane burns with a cooler flame and is used for cooking. Option Nitrogen does not burn in this way. Option Carbon (IV) oxide does not burn and is used to put out fires.",,no
+Chemistry,Hydrocarbons and Petroleum,Benzene,easy,How many carbon atoms are in the ring of a **benzene** molecule?,5,6,8,12,,B,"Benzene is $\mathrm{C_6H_6}$. Its **six** carbon atoms form a flat ring.
+
+Option 5 is the number in cyclopentane. Option 8 is the number of carbon atoms in octane. Option 12 is the total number of atoms in the molecule.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,easy,Many ethene molecules join together to form which **plastic**?,Nylon,Glass,Poly(ethene),Natural rubber,,C,"The joining of many small molecules into a very large one is **polymerisation**. Poly(ethene) is used for bags and bottles.
+
+Option Nylon is made from different starting materials that contain nitrogen. Option Glass is not a plastic. Option Natural rubber comes from the rubber tree.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkanes,easy,Which alkane has the **smallest** molecule?,Ethane,Propane,Butane,Methane,,D,"**Methane**, $\mathrm{CH_4}$, has only one carbon atom.
+
+Option Ethane has two carbon atoms. Option Propane has three carbon atoms. Option Butane has four carbon atoms.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,medium,Which **test** tells ethene from ethane?,Ethene turns bromine water colourless,Ethene turns lime water milky,Ethane turns bromine water colourless,Ethene turns blue litmus red,,A,"Bromine adds across the **double bond**, so its brown colour disappears:
+
+$\mathrm{C_2H_4 \,+\, Br_2 \rightarrow C_2H_4Br_2}$
+
+Option Ethene turns lime water milky is the test for carbon (IV) oxide. Option Ethane turns bromine water colourless is wrong because ethane has no double bond. Option Ethene turns blue litmus red is wrong because ethene is neutral.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkanes,medium,"Methane reacts with chlorine in sunlight. What **type** of reaction is this?
+
+$\mathrm{CH_4 \,+\, Cl_2 \rightarrow CH_3Cl \,+\, HCl}$",Addition,Substitution,Polymerisation,Neutralisation,,B,"One hydrogen atom is **replaced** by a chlorine atom. Saturated compounds react in this way.
+
+Option Addition needs a double or triple bond and gives only one product. Option Polymerisation is the joining of many small molecules. Option Neutralisation is the reaction of an acid with a base.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,medium,How is **ethyne** prepared in the laboratory?,By heating ethanol with concentrated tetraoxosulphate (VI) acid,By heating sodium ethanoate with soda lime,By dropping water on calcium carbide,By adding dilute acid to marble,,C,"$\mathrm{CaC_2(s) \,+\, 2H_2O(l) \rightarrow C_2H_2(g) \,+\, Ca(OH)_2(aq)}$
+
+Option By heating ethanol with concentrated tetraoxosulphate (VI) acid gives ethene. Option By heating sodium ethanoate with soda lime gives methane. Option By adding dilute acid to marble gives carbon (IV) oxide.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,medium,What is the purpose of **cracking** in an oil refinery?,To join small molecules into larger ones,To remove water from crude oil,To separate crude oil into fractions,"To break large molecules into smaller, more useful ones",,D,"There is more demand for petrol than for heavy oils. **Cracking** turns the heavy oils into petrol and alkenes, with heat and a catalyst.
+
+Option To join small molecules into larger ones is polymerisation. Option To remove water from crude oil does not involve breaking molecules. Option To separate crude oil into fractions is done by distillation, in which no molecules are broken.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,medium,Ethene is prepared by heating **ethanol** with excess concentrated tetraoxosulphate (VI) acid at about 180 °C. What does the acid do?,It removes water from the ethanol,It adds water to the ethanol,It neutralises the ethanol,It adds hydrogen to the ethanol,,A,"This is **dehydration**:
+
+$\mathrm{C_2H_5OH \rightarrow C_2H_4 \,+\, H_2O}$
+
+Option It adds water to the ethanol is the opposite. Option It neutralises the ethanol is wrong because ethanol is not a base. Option It adds hydrogen to the ethanol is wrong because no hydrogen is supplied.",,no
+Chemistry,Hydrocarbons and Petroleum,Benzene,medium,"Benzene has three double bonds in its Kekulé structure, but it does **not** turn bromine water colourless quickly. Why?",It has no carbon atoms,Its bonding electrons are spread evenly round the ring,It is a saturated alkane,It does not mix with any other liquid,,B,"The electrons are shared by **all six** carbon atoms, which makes the ring very stable. So benzene prefers substitution to addition.
+
+Option It has no carbon atoms is wrong because it has six. Option It is a saturated alkane is wrong because its formula, $\mathrm{C_6H_6}$, does not fit $\mathrm{C}_n\mathrm{H}_{2n+2}$. Option It does not mix with any other liquid is wrong because it mixes with many organic liquids.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,medium,"What volume of **oxygen** is needed to burn 20 $\text{cm}^3$ of ethyne completely, at the same temperature and pressure?
+
+$\mathrm{2C_2H_2(g) \,+\, 5O_2(g) \rightarrow 4CO_2(g) \,+\, 2H_2O(g)}$",$100\text{ cm}^3$,$8\text{ cm}^3$,$50\text{ cm}^3$,$20\text{ cm}^3$,,C,"2 volumes of ethyne need 5 volumes of oxygen.
+
+$\dfrac{5}{2} \times 20 = 50\text{ cm}^3$
+
+Option $100\text{ cm}^3$ multiplies by 5 but forgets to divide by 2. Option $8\text{ cm}^3$ turns the ratio upside down. Option $20\text{ cm}^3$ uses a ratio of 1 : 1.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,medium,What is formed when **ethene** reacts with hydrogen on a hot nickel catalyst?,Ethyne,Ethanol,Methane,Ethane,,D,"Hydrogen **adds** across the double bond:
+
+$\mathrm{C_2H_4(g) \,+\, H_2(g) \rightarrow C_2H_6(g)}$
+
+Option Ethyne has fewer hydrogen atoms than ethene, not more. Option Ethanol is formed when water, not hydrogen, is added. Option Methane has only one carbon atom, but no carbon-carbon bond is broken here.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,medium,Which fraction leaves near the **top** of the fractionating tower?,"Petrol, because it has a low boiling point","Petrol, because it has a high boiling point","Lubricating oil, because it has a low boiling point","Bitumen, because it is the lightest",,A,"The tower is coolest at the top. Only vapours with **low** boiling points get that far before they condense.
+
+Option Petrol, because it has a high boiling point gives the wrong reason. Option Lubricating oil, because it has a low boiling point is wrong because its boiling point is high, so it leaves lower down. Option Bitumen, because it is the lightest is wrong because it is the heaviest and stays at the bottom.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkanes,medium,"Sodium ethanoate is heated with **soda lime**. Which gas is given off?
+
+$\mathrm{CH_3COONa(s) \,+\, NaOH(s) \rightarrow CH_4(g) \,+\, Na_2CO_3(s)}$",Ethane,Methane,Carbon (IV) oxide,Hydrogen,,B,"The ethanoate has two carbon atoms. One goes into the trioxocarbonate (IV), and the other goes into the alkane, so the gas is **methane**.
+
+Option Ethane would be formed from sodium propanoate. Option Carbon (IV) oxide is taken up by the alkali as sodium trioxocarbonate (IV). Option Hydrogen is not formed in this equation.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,medium,"Ethyne, ethene and ethane burn in air. Which has the **smokiest** flame, and why?","Ethane, because it has the highest percentage of carbon","Ethane, because it has the most hydrogen","Ethyne, because it has the highest percentage of carbon","Ethene, because it has a double bond",,C,"$\mathrm{C_2H_2}$ is $\dfrac{24}{26} \times 100 = 92\%$ carbon. Some of the carbon does not burn at once and forms **soot**.
+
+Option Ethane, because it has the highest percentage of carbon is wrong because $\mathrm{C_2H_6}$ is only 80% carbon. Option Ethane, because it has the most hydrogen is wrong because more hydrogen gives a cleaner flame. Option Ethene, because it has a double bond is wrong because $\mathrm{C_2H_4}$ is 86% carbon, which is less than ethyne.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,hard,"How many moles of **hydrogen** are needed to change 13 g of ethyne completely into ethane? (H = 1, C = 12)",0.5 mol,2.0 mol,0.25 mol,1.0 mol,,D,"$\mathrm{C_2H_2 \,+\, 2H_2 \rightarrow C_2H_6}$
+
+Moles of ethyne $= \dfrac{13}{26} = 0.5$
+
+Moles of hydrogen $= 2 \times 0.5 = 1.0$
+
+Option 0.5 mol changes the ethyne only into ethene. Option 2.0 mol is the number needed for 1 mole of ethyne. Option 0.25 mol divides by 2 instead of multiplying.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkynes,hard,A gas turns bromine water colourless. It also gives a **reddish-brown** solid with ammoniacal copper (I) chloride solution. Which gas is it?,Ethyne,Ethene,Ethane,Propene,,A,"The first test shows a double or triple bond. The second works only for alkynes with the triple bond at the **end** of the chain. The solid is copper (I) dicarbide.
+
+Option Ethene passes the first test but not the second. Option Ethane passes neither test. Option Propene passes only the first test, like ethene.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkenes,hard,"**Propene**, $\mathrm{CH_3CH{=}CH_2}$, reacts with hydrogen chloride. According to Markovnikov's rule, what is the main product?",1-chloropropane,2-chloropropane,"1,2-dichloropropane",3-chloropropene,,B,"The hydrogen atom goes to the carbon atom that **already has more hydrogen** atoms, which is the $\mathrm{CH_2}$ end. The chlorine atom goes to the middle carbon atom: $\mathrm{CH_3CHClCH_3}$.
+
+Option 1-chloropropane puts the two atoms the wrong way round. Option 1,2-dichloropropane is formed with chlorine gas, not with hydrogen chloride. Option 3-chloropropene still has its double bond, so nothing has been added.",,no
+Chemistry,Hydrocarbons and Petroleum,Benzene,hard,"$\mathrm{C_6H_6 \,+\, HNO_3 \rightarrow C_6H_5NO_2 \,+\, H_2O}$
+
+What mass of **nitrobenzene**, $\mathrm{C_6H_5NO_2}$, could be made from 15.6 g of benzene? (H = 1, C = 12, N = 14, O = 16)",12.3 g,15.6 g,24.6 g,28.2 g,,C,"Moles of benzene $= \dfrac{15.6}{78} = 0.2$
+
+Molar mass of nitrobenzene $= 72 + 5 + 14 + 32 = 123$ g
+
+Mass $= 0.2 \times 123 = 24.6$ g
+
+Option 12.3 g is the mass from 0.1 mole of benzene. Option 15.6 g takes the mass of the product to be the same as the mass of benzene. Option 28.2 g adds the mass of 0.2 mole of trioxonitrate (V) acid but forgets the water that is lost.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,hard,"One molecule of $\mathrm{C_{12}H_{26}}$ is cracked to give **one** molecule of octane, $\mathrm{C_8H_{18}}$, and another product made only of ethene. How many ethene molecules are formed?",1,4,3,2,,D,"$\mathrm{C_{12}H_{26} \rightarrow C_8H_{18} \,+\, 2C_2H_4}$
+
+The atoms left over are $12 - 8 = 4$ carbon and $26 - 18 = 8$ hydrogen, which is **two** $\mathrm{C_2H_4}$ molecules.
+
+Option 1 leaves two carbon atoms and four hydrogen atoms out. Option 4 is the number of carbon atoms left, not molecules. Option 3 would need six carbon atoms.",,no
+Chemistry,Hydrocarbons and Petroleum,Alkanes,hard,"10 $\text{cm}^3$ of a gaseous alkane needs exactly **50 $\text{cm}^3$** of oxygen to burn completely, at the same temperature and pressure. What is the alkane?",$\mathrm{C_3H_8}$,$\mathrm{CH_4}$,$\mathrm{C_2H_6}$,$\mathrm{C_4H_{10}}$,,A,"1 volume of the alkane needs 5 volumes of oxygen.
+
+$\mathrm{C_3H_8 \,+\, 5O_2 \rightarrow 3CO_2 \,+\, 4H_2O}$
+
+Option $\mathrm{CH_4}$ needs only 2 volumes of oxygen. Option $\mathrm{C_2H_6}$ needs 3.5 volumes. Option $\mathrm{C_4H_{10}}$ needs 6.5 volumes.",,no
+Chemistry,Hydrocarbons and Petroleum,Petroleum and natural gas,hard,Petrol **A** has an octane number of 95 and petrol **B** has an octane number of 70. What does this tell a driver?,A contains 95% octane and nothing else,A causes less knocking in the engine,B burns more smoothly than A,A has a higher density than B,,B,"**Knocking** is when petrol explodes too early in the engine. The higher the octane number, the more smoothly the petrol burns. Branched and ring compounds give a higher number.
+
+Option A contains 95% octane and nothing else is wrong because the number compares how it burns with a standard mixture. Option B burns more smoothly than A is the opposite. Option A has a higher density than B is wrong because the octane number is not a measure of density.",,no

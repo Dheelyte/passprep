@@ -1,0 +1,103 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,What is the common name of **calcium oxide**?,Quicklime,Slaked lime,Limestone,Gypsum,,A,"**Quicklime**, $\mathrm{CaO}$, is made by heating limestone.
+
+Option Slaked lime is calcium hydroxide. Option Limestone is calcium trioxocarbonate (IV). Option Gypsum is hydrated calcium tetraoxosulphate (VI).",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,What is a clear solution of **calcium hydroxide** in water called?,Hard water,Lime water,Brine,Distilled water,,B,"**Lime water** is used to test for carbon (IV) oxide.
+
+Option Hard water contains dissolved calcium or magnesium salts, but it is not a solution of the hydroxide. Option Brine is sodium chloride solution. Option Distilled water contains no dissolved solids.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,**Plaster of Paris** is made by heating which substance?,Marble,Rock salt,Gypsum,Clay,,C,"Heating **gypsum** gently removes most of its water of crystallisation:
+
+$\mathrm{2(CaSO_4 \cdot 2H_2O) \rightarrow (CaSO_4)_2 \cdot H_2O \,+\, 3H_2O}$
+
+Option Marble is calcium trioxocarbonate (IV). Option Rock salt is sodium chloride. Option Clay is used with limestone to make cement.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,**Cement** is made by heating limestone strongly with which substance?,Sugar,Common salt,Charcoal,Clay,,D,"Limestone and **clay** form calcium trioxosilicate (IV) and calcium aluminate, which are ground into a fine powder.
+
+Option Sugar would burn away. Option Common salt is not used to make cement. Option Charcoal is carbon and would only burn as a fuel.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,In which part of the body is most of the **calcium** found?,Bones and teeth,Hair and nails,Blood and sweat,Muscles and fat,,A,"Bones and teeth contain **calcium tetraoxophosphate (V)**, which makes them hard.
+
+Option Hair and nails are made mostly of protein. Option Blood and sweat contain only a little calcium. Option Muscles and fat also contain very little.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,Why do farmers add **slaked lime** to some soils?,To make the soil more acidic,To make the soil less acidic,To kill the crops,To cool the soil,,B,"Slaked lime is a **base**, so it neutralises acids in the soil.
+
+Option To make the soil more acidic is the opposite of what a base does. Option To kill the crops is not what a farmer wants. Option To cool the soil is not something that lime does.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,"What is a mixture of slaked lime, sand and water, used to join bricks, called?",Concrete,Glass,Mortar,Bronze,,C,"Lime **mortar** is about one part slaked lime and three parts sand, mixed with water.
+
+Option Concrete is cement, sand, gravel and water. Option Glass is made by melting sand with trioxocarbonates (IV). Option Bronze is an alloy of copper and tin.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,easy,What is the formula of **calcium hydroxide**?,$\mathrm{CaOH}$,$\mathrm{Ca_2OH}$,$\mathrm{CaO}$,$\mathrm{Ca(OH)_2}$,,D,"A calcium ion is $\mathrm{Ca^{2+}}$ and a hydroxide ion is $\mathrm{OH^-}$, so **two** hydroxide ions are needed.
+
+Option $\mathrm{CaOH}$ does not balance the charges. Option $\mathrm{Ca_2OH}$ has the numbers the wrong way round. Option $\mathrm{CaO}$ is calcium oxide.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Water is dripped onto lumps of **quicklime**. What is seen?,"The lumps get hot, swell and crumble to a powder",The lumps get cold and dissolve at once,The lumps give off a gas that burns with a pop,Nothing happens,,A,"Quicklime is **slaked**, and a lot of heat is given out: $\mathrm{CaO \,+\, H_2O \rightarrow Ca(OH)_2}$
+
+Option The lumps get cold and dissolve at once is wrong because the reaction is exothermic and the product is only slightly soluble. Option The lumps give off a gas that burns with a pop is seen with calcium metal, which gives hydrogen. Option Nothing happens is what is seen with sand.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,How is **calcium metal** extracted?,By heating calcium oxide with coke,By electrolysis of molten calcium chloride,By electrolysis of calcium chloride solution,By heating limestone in a kiln,,B,"Calcium is **too reactive** to be obtained with carbon. A little calcium fluoride is added to lower the melting point of the chloride.
+
+Option By heating calcium oxide with coke gives calcium carbide, not the metal. Option By electrolysis of calcium chloride solution gives hydrogen at the cathode, because water is present. Option By heating limestone in a kiln gives calcium oxide.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Lime **mortar** slowly becomes hard after it is put between bricks. Which gas in the air takes part in this change?,Nitrogen,Oxygen,Carbon (IV) oxide,Argon,,C,"The slaked lime turns into hard **calcium trioxocarbonate (IV)**: $\mathrm{Ca(OH)_2 \,+\, CO_2 \rightarrow CaCO_3 \,+\, H_2O}$
+
+Option Nitrogen does not react with slaked lime. Option Oxygen does not react with it either. Option Argon is a noble gas and is unreactive.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Which gas can be dried with **calcium oxide**?,Hydrogen chloride,Sulphur (IV) oxide,Carbon (IV) oxide,Ammonia,,D,"Calcium oxide is a **base**. Ammonia is also basic, so the two do not react.
+
+Option Hydrogen chloride is acidic and would react with it. Option Sulphur (IV) oxide is an acidic oxide and would react. Option Carbon (IV) oxide is also an acidic oxide.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Plaster of Paris is mixed with water and put round a broken arm. Why does it become **hard**?,It takes up water and forms gypsum crystals again,It loses all its water,It reacts with the skin,It turns into limestone,,A,"$\mathrm{(CaSO_4)_2 \cdot H_2O \,+\, 3H_2O \rightarrow 2(CaSO_4 \cdot 2H_2O)}$
+
+The small crystals of **gypsum** lock together.
+
+Option It loses all its water is wrong because it takes water in. Option It reacts with the skin is wrong because it does not. Option It turns into limestone is what happens to lime mortar.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,"$\mathrm{CaO \,+\, 3C \rightarrow CaC_2 \,+\, CO}$
+
+What mass of **calcium carbide**, $\mathrm{CaC_2}$, can be made from 28 g of calcium oxide? (C = 12, O = 16, Ca = 40)",64 g,32 g,14 g,28 g,,B,"Moles of CaO $= \dfrac{28}{56} = 0.5$, and this gives 0.5 mole of $\mathrm{CaC_2}$.
+
+Mass $= 0.5 \times 64 = 32$ g
+
+Option 64 g is the mass of 1 mole. Option 14 g is the mass of the carbon (II) oxide. Option 28 g assumes that the mass does not change.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Small pieces of calcium and magnesium are put into **cold water**. What is seen?,"Magnesium gives a steady stream of bubbles, but calcium hardly reacts",Both catch fire at once,"Calcium gives a steady stream of bubbles, but magnesium hardly reacts",Neither gives any bubbles,,C,"Reactivity **increases** down Group 2: $\mathrm{Ca \,+\, 2H_2O \rightarrow Ca(OH)_2 \,+\, H_2}$
+
+Option Magnesium gives a steady stream of bubbles, but calcium hardly reacts has the two metals the wrong way round. Option Both catch fire at once is wrong, because neither reacts so violently. Option Neither gives any bubbles is wrong because calcium does.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Chlorine is passed over solid **slaked lime**. Which useful product is formed?,Plaster of Paris,Cement,Baking powder,Bleaching powder,,D,"**Bleaching powder** is used to bleach cloth and to kill germs in water.
+
+Option Plaster of Paris is made from gypsum. Option Cement is made from limestone and clay. Option Baking powder contains sodium hydrogen trioxocarbonate (IV).",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,"Which solution gives a **white solid** with calcium ions, and is used to confirm that they are present?",Ammonium ethanedioate,Dilute hydrochloric acid,Potassium trioxonitrate (V),Sodium chloride,,A,"**Calcium ethanedioate** does not dissolve in water: $\mathrm{Ca^{2+} \,+\, C_2O_4^{2-} \rightarrow CaC_2O_4}$
+
+Option Dilute hydrochloric acid gives soluble calcium chloride. Option Potassium trioxonitrate (V) gives no solid, because all trioxonitrates (V) are soluble. Option Sodium chloride also gives soluble calcium chloride.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Which mixture makes **concrete**?,"Slaked lime, sugar and water","Cement, sand, gravel and water",Gypsum and salt,Clay and coal,,B,"The cement reacts with water and binds the sand and gravel into a very **strong** solid.
+
+Option Slaked lime, sugar and water does not set into a strong solid. Option Gypsum and salt is not a building material. Option Clay and coal would be heated in a kiln, not used for building.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,medium,Which statement about the **solubility** of calcium hydroxide in water is correct?,"It is very soluble, and more dissolves in hot water",It does not dissolve at all,"It is slightly soluble, and less dissolves in hot water",It dissolves only in salt water,,C,"Unlike most solids, calcium hydroxide becomes **less** soluble as the temperature rises.
+
+Option It is very soluble, and more dissolves in hot water is true of many other solids. Option It does not dissolve at all is wrong because lime water exists. Option It dissolves only in salt water is not true.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,"$\mathrm{Ca(OH)_2 \,+\, H_2SO_4 \rightarrow CaSO_4 \,+\, 2H_2O}$
+
+The soil on a farm contains 9.8 kg of tetraoxosulphate (VI) acid from acid rain. What mass of slaked lime that is **80% pure** is needed to neutralise it? (H = 1, O = 16, S = 32, Ca = 40)",7.4 kg,5.92 kg,18.5 kg,9.25 kg,,D,"98 kg of $\mathrm{H_2SO_4}$ needs 74 kg of $\mathrm{Ca(OH)_2}$, so 9.8 kg needs 7.4 kg.
+
+Only 80% of the slaked lime is $\mathrm{Ca(OH)_2}$, so the mass needed is $\dfrac{7.4}{0.80} = 9.25$ kg.
+
+Option 7.4 kg is enough only if the slaked lime is pure. Option 5.92 kg multiplies by 0.80 instead of dividing. Option 18.5 kg uses 2 moles of slaked lime for each mole of acid.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,"$\mathrm{2(CaSO_4 \cdot 2H_2O) \rightarrow (CaSO_4)_2 \cdot H_2O \,+\, 3H_2O}$
+
+What mass of **plaster of Paris** is made from 34.4 g of gypsum? (H = 1, O = 16, S = 32, Ca = 40)",29.0 g,27.2 g,58.0 g,5.4 g,,A,"Moles of gypsum $= \dfrac{34.4}{172} = 0.2$, which gives 0.1 mole of plaster of Paris.
+
+Relative molecular mass of the plaster $= (2 \times 136) + 18 = 290$
+
+Mass $= 0.1 \times 290 = 29.0$ g
+
+Option 27.2 g takes away all the water, which gives the anhydrous salt. Option 58.0 g uses a ratio of 1 : 1. Option 5.4 g is the mass of the water that is lost.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,"A sample of limestone is 80% calcium trioxocarbonate (IV). What volume of carbon (IV) oxide, at s.t.p., does 12.5 g of it give with excess dilute hydrochloric acid? (C = 12, O = 16, Ca = 40, molar volume = 22.4 $\text{dm}^3$)",$2.80\text{ dm}^3$,$2.24\text{ dm}^3$,$0.56\text{ dm}^3$,$1.12\text{ dm}^3$,,B,"Mass of $\mathrm{CaCO_3} = 80\%$ of 12.5 g = 10.0 g, which is 0.1 mole.
+
+$\mathrm{CaCO_3 \,+\, 2HCl \rightarrow CaCl_2 \,+\, H_2O \,+\, CO_2}$
+
+0.1 mole of $\mathrm{CO_2}$ has a volume of $0.1 \times 22.4 = 2.24\text{ dm}^3$.
+
+Option $2.80\text{ dm}^3$ treats the limestone as pure. Option $0.56\text{ dm}^3$ uses the 20% that is not $\mathrm{CaCO_3}$. Option $1.12\text{ dm}^3$ divides by 2, the number of moles of acid.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,"X is a white solid. When X is heated, it gives a gas that turns lime water milky and leaves a white solid, Y. Y gets hot with a little water and forms Z. What are **X, Y and Z**?","X = $\mathrm{CaO}$, Y = $\mathrm{CaCO_3}$, Z = $\mathrm{Ca(OH)_2}$","X = $\mathrm{Ca(OH)_2}$, Y = $\mathrm{CaO}$, Z = $\mathrm{CaCO_3}$","X = $\mathrm{CaCO_3}$, Y = $\mathrm{CaO}$, Z = $\mathrm{Ca(OH)_2}$","X = $\mathrm{Na_2CO_3}$, Y = $\mathrm{Na_2O}$, Z = $\mathrm{NaOH}$",,C,"Heat breaks down **limestone** to quicklime and carbon (IV) oxide. Quicklime is then slaked.
+
+Option X = $\mathrm{CaO}$, Y = $\mathrm{CaCO_3}$, Z = $\mathrm{Ca(OH)_2}$ is wrong because calcium oxide does not break down on heating. Option X = $\mathrm{Ca(OH)_2}$, Y = $\mathrm{CaO}$, Z = $\mathrm{CaCO_3}$ is wrong because calcium hydroxide gives steam when heated. Option X = $\mathrm{Na_2CO_3}$, Y = $\mathrm{Na_2O}$, Z = $\mathrm{NaOH}$ is wrong because sodium trioxocarbonate (IV) is not broken down by heating like this.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,Heating limestone is a reversible reaction. Why is a strong **draught of air** kept moving through a lime kiln?,It cools the limestone quickly,It adds oxygen to the calcium oxide,It turns the limestone into calcium metal,"It carries away the carbon (IV) oxide, so the reverse reaction can't happen",,D,"$\mathrm{CaCO_3 \rightleftharpoons CaO \,+\, CO_2}$
+
+Removing the **carbon (IV) oxide** keeps the equilibrium moving to the right until all the limestone is broken down.
+
+Option It cools the limestone quickly would slow the reaction down. Option It adds oxygen to the calcium oxide is wrong because the oxide does not react with oxygen. Option It turns the limestone into calcium metal is not possible with air.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,Calcium and magnesium both have two outer electrons. Why is **calcium** more reactive?,Its outer electrons are further from the nucleus and easier to lose,Its nucleus has a smaller charge,It has more outer electrons,Its atoms are smaller,,A,"Calcium (2, 8, 8, 2) has one **more shell** than magnesium (2, 8, 2), so the nucleus holds the outer electrons less strongly.
+
+Option Its nucleus has a smaller charge is wrong because calcium has 20 protons and magnesium has 12. Option It has more outer electrons is wrong because both have two. Option Its atoms are smaller is wrong because they are bigger.",,no
+Chemistry,Metals and Their Compounds,Calcium and its compounds,hard,"Cement can harden **under water**, but lime mortar can't. What is the best explanation?","Lime mortar melts in water, but cement does not","Cement hardens by reacting with water, but lime mortar needs carbon (IV) oxide from the air","Cement contains no calcium, but lime mortar does","Cement is lighter than water, but lime mortar is heavier",,B,"Lime mortar has to dry and take in **carbon (IV) oxide**. Cement forms hard hydrated compounds with water itself, so it is used for bridges and dams.
+
+Option Lime mortar melts in water, but cement does not is wrong because neither melts. Option Cement contains no calcium, but lime mortar does is wrong because cement contains calcium compounds. Option Cement is lighter than water, but lime mortar is heavier is wrong because both are denser than water.",,no

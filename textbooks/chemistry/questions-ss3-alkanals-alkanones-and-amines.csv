@@ -1,0 +1,91 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Organic Functional Groups,Alkanals and alkanones,easy,Which **group** is found in both alkanals and alkanones?,$\mathrm{C{=}O}$,$\mathrm{C{=}C}$,$\mathrm{-COOH}$,$\mathrm{-NH_2}$,,A,"$\mathrm{C{=}O}$ is called the **carbonyl** group.
+
+Option $\mathrm{C{=}C}$ is found in alkenes. Option $\mathrm{-COOH}$ is found in alkanoic acids. Option $\mathrm{-NH_2}$ is found in primary amines.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,easy,The name of an **alkanal** ends in which letters?,-ol,-al,-one,-ane,,B,"For example, $\mathrm{CH_3CHO}$ is ethan**al**.
+
+Option -ol is the ending for alkanols. Option -one is the ending for alkanones. Option -ane is the ending for alkanes.",,no
+Chemistry,Organic Functional Groups,Amines,easy,Amines can be thought of as **ammonia** in which something has been replaced. What has been replaced?,The nitrogen atom,An oxygen atom,One or more hydrogen atoms,A chlorine atom,,C,"In $\mathrm{CH_3NH_2}$, one **hydrogen** atom of ammonia is replaced by a methyl group.
+
+Option The nitrogen atom is still there in every amine. Option An oxygen atom is not present in ammonia. Option A chlorine atom is not present in ammonia either.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,easy,A solution of which compound is used to **preserve** dead animals in laboratories?,Methane,Ethanol,Glucose,Methanal,,D,"A solution of **methanal**, $\mathrm{HCHO}$, in water is called formalin. It is poisonous, so it must be used with care.
+
+Option Methane is a gas used as fuel. Option Ethanol can preserve small specimens, but it is not formalin. Option Glucose would feed bacteria.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,easy,What is the name of the **simplest** alkanone?,Propanone,Methanone,Ethanone,Butanone,,A,"The carbonyl group of an alkanone must have a **carbon atom on each side**, so at least three carbon atoms are needed: $\mathrm{CH_3COCH_3}$.
+
+Option Methanone can't exist, because one carbon atom has no neighbours. Option Ethanone can't exist, because the carbonyl group would be at the end of the chain. Option Butanone has four carbon atoms, so it is the second member.",,no
+Chemistry,Organic Functional Groups,Amines,easy,What is the functional group of a **primary** amine?,$\mathrm{-OH}$,$\mathrm{-NH_2}$,$\mathrm{-NO_2}$,$\mathrm{-CHO}$,,B,"The **amino** group, $\mathrm{-NH_2}$, is joined to one alkyl group.
+
+Option $\mathrm{-OH}$ is the functional group of the alkanols. Option $\mathrm{-NO_2}$ is the nitro group. Option $\mathrm{-CHO}$ is the functional group of the alkanals.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,easy,Which of these is a common use of **propanone**?,Baking bread,Filling balloons,Removing nail varnish,Making pencils,,C,"Propanone (acetone) is a very good **solvent** for paints, varnishes and plastics.
+
+Option Baking bread uses yeast or baking powder. Option Filling balloons uses helium. Option Making pencils uses graphite and clay.",,no
+Chemistry,Organic Functional Groups,Amines,easy,What do many simple **amines** smell like?,Ripe bananas,Fresh bread,Roses,Rotting fish,,D,"Amines are formed when the proteins in dead **fish** and meat break down.
+
+Option Ripe bananas owe their smell to an ester. Option Fresh bread does not smell of amines. Option Roses also have sweet-smelling compounds, not amines.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,Ethanal is warmed with **Tollens' reagent** in a clean test tube. What is seen?,A silver mirror on the glass,A brick-red solid,A deep blue solution,Bubbles of hydrogen,,A,"The alkanal **reduces** the silver ions to silver metal, which coats the glass.
+
+Option A brick-red solid is seen with Fehling's solution. Option A deep blue solution is seen when excess ammonia is added to copper (II) ions. Option Bubbles of hydrogen are not given off.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,What is formed when **propan-2-ol** is oxidised?,Propanal,Propanone,Propanoic acid,Propene,,B,"A **secondary** alkanol gives an alkanone.
+
+Option Propanal is formed from propan-1-ol, a primary alkanol. Option Propanoic acid is formed when propan-1-ol is oxidised further. Option Propene is formed when water is removed from the alkanol.",,no
+Chemistry,Organic Functional Groups,Amines,medium,"What does a solution of **methylamine** in water do to red litmus paper, and why?","It turns it blue, because the amine gives hydrogen ions to water","It has no effect, because the amine is neutral","It turns it blue, because the amine takes hydrogen ions from water","It bleaches it, because the amine is an oxidising agent",,C,"The lone pair on nitrogen accepts a **proton**, just as in ammonia:
+
+$\mathrm{CH_3NH_2 \,+\, H_2O \rightleftharpoons CH_3NH_3^+ \,+\, OH^-}$
+
+Option It turns it blue, because the amine gives hydrogen ions to water is wrong because an acid does that. Option It has no effect, because the amine is neutral is wrong because amines are basic. Option It bleaches it, because the amine is an oxidising agent is wrong because amines do not bleach.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,Fehling's solution gives a red solid with alkanals but **not** with simple alkanones. Why?,Alkanones contain no oxygen,Alkanals are stronger acids,Alkanones are oxidised much faster,"Alkanals are easily oxidised, but alkanones are not",,D,"In an alkanal, a **hydrogen atom** is joined to the carbonyl carbon, so it is easily oxidised to an acid. An alkanone has no such hydrogen atom.
+
+Option Alkanones contain no oxygen is wrong because they contain the carbonyl group. Option Alkanals are stronger acids is wrong because neither is an acid. Option Alkanones are oxidised much faster is the opposite of the truth.",,no
+Chemistry,Organic Functional Groups,Amines,medium,What type of amine is $\mathrm{(CH_3)_2NH}$?,Secondary,Primary,Tertiary,Quaternary,,A,"The nitrogen atom is joined to **two** alkyl groups and one hydrogen atom.
+
+Option Primary amines have one alkyl group on the nitrogen atom. Option Tertiary amines have three alkyl groups and no hydrogen atom on the nitrogen. Option Quaternary describes an ammonium salt with four such groups.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,What is formed when **ethanal** is reduced?,Ethanoic acid,Ethanol,Ethyl ethanoate,Ethyne,,B,"An alkanal is reduced to a **primary alkanol**. Hydrogen is added across the $\mathrm{C{=}O}$ bond:
+
+$\mathrm{CH_3CHO \,+\, H_2 \rightarrow C_2H_5OH}$
+
+Option Ethanoic acid is formed when ethanal is oxidised. Option Ethyl ethanoate is an ester, made from ethanoic acid and ethanol. Option Ethyne has no oxygen and is not formed in this way.",,no
+Chemistry,Organic Functional Groups,Amines,medium,Ethylamine is added to dilute hydrochloric acid. What is formed?,Chloroethane and ammonia,Ethanol and nitrogen,"A salt, ethylammonium chloride",Ethene and ammonium chloride,,C,"The amine is a **base**, so it reacts with the acid as ammonia does:
+
+$\mathrm{C_2H_5NH_2 \,+\, HCl \rightarrow C_2H_5NH_3Cl}$
+
+Option Chloroethane and ammonia are the starting materials for making ethylamine. Option Ethanol and nitrogen form with dioxonitrate (III) acid. Option Ethene and ammonium chloride are not formed with the cold, dilute acid.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,"When ethanal is made from ethanol, it is **distilled off** as soon as it forms. Why?",To stop it from freezing,To turn it into ethane,To make it react with more ethanol,To stop it from being oxidised to ethanoic acid,,D,"Ethanal boils at only 21 °C, so it leaves the flask easily. If it stays with the **oxidising agent**, it becomes ethanoic acid.
+
+Option To stop it from freezing is wrong because the flask is hot. Option To turn it into ethane is wrong because distilling does not change it. Option To make it react with more ethanol is wrong because distilling takes it away from the ethanol.",,no
+Chemistry,Organic Functional Groups,Amines,medium,Which name fits $\mathrm{CH_3CH_2CH_2NH_2}$?,Propylamine,Ethylamine,Propanamide,Trimethylamine,,A,"It is **ammonia** with one hydrogen atom replaced by a propyl group. Another name is propan-1-amine.
+
+Option Ethylamine has only two carbon atoms. Option Propanamide is $\mathrm{CH_3CH_2CONH_2}$, which also has a carbonyl group. Option Trimethylamine is $\mathrm{(CH_3)_3N}$, an isomer.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,medium,What is the relationship between **propanal** and **propanone**?,They are polymers,They are isomers,They are the same compound,They are allotropes,,B,"Both have the molecular formula $\mathrm{C_3H_6O}$, but the **carbonyl group** is at the end of the chain in one and in the middle in the other.
+
+Option They are polymers is wrong because their molecules are small. Option They are the same compound is wrong because their structures and properties differ. Option They are allotropes is wrong because that word is for forms of one element.",,no
+Chemistry,Organic Functional Groups,Amines,medium,Which of these is an important use of **amines**?,Purifying copper,Welding metals,Making nylon and dyes,Softening water,,C,"Amines with two $\mathrm{-NH_2}$ groups react with dicarboxylic acids to make **nylon**. Phenylamine is used to make many dyes.
+
+Option Purifying copper is done by electrolysis. Option Welding metals uses ethyne and oxygen. Option Softening water uses washing soda or an ion-exchange resin.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,hard,What is the IUPAC name of $\mathrm{CH_3CH_2COCH_2CH_3}$?,Pentan-2-one,Pentanal,Butan-2-one,Pentan-3-one,,D,"There are five carbon atoms, and the carbonyl carbon is the **third** from either end.
+
+Option Pentan-2-one is $\mathrm{CH_3COCH_2CH_2CH_3}$. Option Pentanal has the carbonyl group at the end of the chain. Option Butan-2-one has only four carbon atoms.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,hard,"Alkanol X, $\mathrm{C_4H_{10}O}$, is oxidised to Y, $\mathrm{C_4H_8O}$. Y does **not** react with Tollens' reagent. What is X?",Butan-2-ol,Butan-1-ol,2-methylpropan-1-ol,2-methylpropan-2-ol,,A,"Y is not an alkanal, so it must be an **alkanone**. Only a secondary alkanol gives an alkanone.
+
+Option Butan-1-ol is primary and gives butanal, which reacts with Tollens' reagent. Option 2-methylpropan-1-ol is also primary and gives an alkanal. Option 2-methylpropan-2-ol is tertiary and is not oxidised in this way.",,no
+Chemistry,Organic Functional Groups,Amines,hard,Which list shows the bases in order of **decreasing** strength?,"Phenylamine, ammonia, ethylamine","Ethylamine, ammonia, phenylamine","Ammonia, ethylamine, phenylamine","Phenylamine, ethylamine, ammonia",,B,"The ethyl group **pushes** electrons towards the nitrogen atom, so its lone pair takes a proton more easily. The benzene ring draws the lone pair away, so phenylamine is the weakest.
+
+Option Phenylamine, ammonia, ethylamine is the order of increasing strength. Option Ammonia, ethylamine, phenylamine puts ammonia before the stronger ethylamine. Option Phenylamine, ethylamine, ammonia puts the weakest base first.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,hard,"Butane, propanone and propan-1-ol have nearly the same relative molecular mass. They boil at about 0 °C, 56 °C and 97 °C. Why does propanone boil **below** propan-1-ol?",Propanone molecules are not polar at all,Propanone is much heavier than propan-1-ol,Propanone molecules are polar but can't hydrogen-bond with each other,Propanone has ionic bonds,,C,"Propanone has a polar $\mathrm{C{=}O}$ bond, so it boils above butane. It has no **O–H** bond, so it has no hydrogen bonds between its own molecules, as propan-1-ol has.
+
+Option Propanone molecules are not polar at all would make its boiling point close to that of butane. Option Propanone is much heavier than propan-1-ol is wrong because the masses are 58 and 60. Option Propanone has ionic bonds is wrong because it is covalent.",,no
+Chemistry,Organic Functional Groups,Amines,hard,"What is the percentage by mass of **nitrogen** in ethylamine, $\mathrm{C_2H_5NH_2}$? (H = 1, C = 12, N = 14)",45.2%,82.4%,15.6%,31.1%,,D,"Relative molecular mass $= 24 + 7 + 14 = 45$
+
+$\dfrac{14}{45} \times 100 = 31.1\%$
+
+Option 45.2% is the value for methylamine. Option 82.4% is the value for ammonia. Option 15.6% is the percentage of hydrogen.",,no
+Chemistry,Organic Functional Groups,Alkanals and alkanones,hard,"One mole of an alkanal reduces **2 moles** of silver ions to silver. What mass of silver is deposited by 4.4 g of ethanal, $\mathrm{CH_3CHO}$? (H = 1, C = 12, O = 16, Ag = 108)",21.6 g,10.8 g,43.2 g,5.4 g,,A,"Moles of ethanal $= \dfrac{4.4}{44} = 0.1$, which gives 0.2 mole of silver.
+
+Mass $= 0.2 \times 108 = 21.6$ g
+
+Option 10.8 g uses a ratio of 1 : 1. Option 43.2 g uses 4 moles of silver for each mole of ethanal. Option 5.4 g divides by 2 instead of multiplying.",,no
+Chemistry,Organic Functional Groups,Amines,hard,"How many different **amines** (primary, secondary and tertiary together) have the molecular formula $\mathrm{C_3H_9N}$?",2,4,3,5,,B,"- Primary: $\mathrm{CH_3CH_2CH_2NH_2}$ and $\mathrm{(CH_3)_2CHNH_2}$
+- Secondary: $\mathrm{CH_3CH_2NHCH_3}$
+- Tertiary: $\mathrm{(CH_3)_3N}$
+
+Option 2 counts only the primary amines. Option 3 leaves out one of them, such as the tertiary amine. Option 5 counts one structure twice.",,no

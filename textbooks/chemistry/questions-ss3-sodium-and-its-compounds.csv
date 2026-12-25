@@ -1,0 +1,99 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,How is **sodium** metal stored in the laboratory?,Under paraffin oil,Under water,In an open dish,In dilute acid,,A,"The oil keeps away **air and water**, which both react with sodium.
+
+Option Under water is dangerous, because sodium reacts violently with it. Option In an open dish lets air turn it into its oxide. Option In dilute acid would cause an explosion.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,What is the common name of **sodium hydroxide**?,Baking soda,Caustic soda,Washing soda,Table salt,,B,"**Caustic** means that it burns the skin.
+
+Option Baking soda is sodium hydrogen trioxocarbonate (IV). Option Washing soda is hydrated sodium trioxocarbonate (IV). Option Table salt is sodium chloride.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,From which **molten** compound is sodium metal extracted?,Sodium trioxonitrate (V),Sodium tetraoxosulphate (VI),Sodium chloride,Sodium oxide,,C,"In the Downs cell, molten **sodium chloride** is electrolysed to give sodium and chlorine.
+
+Option Sodium trioxonitrate (V) breaks down when it is heated. Option Sodium tetraoxosulphate (VI) is not used, because sodium chloride is cheap and melts at a lower temperature. Option Sodium oxide does not occur naturally, because it reacts with water.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,What is the name of the industrial process that makes **sodium trioxocarbonate (IV)**?,The Haber process,The Contact process,The Frasch process,The Solvay process,,D,"The **Solvay** process uses salt solution, ammonia and carbon (IV) oxide.
+
+Option The Haber process makes ammonia. Option The Contact process makes tetraoxosulphate (VI) acid. Option The Frasch process brings sulphur up from under the ground.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,What is the chemical name of **baking soda**?,Sodium hydrogen trioxocarbonate (IV),Sodium trioxocarbonate (IV),Sodium chloride,Sodium peroxide,,A,"Its formula is $\mathrm{NaHCO_3}$. It gives off carbon (IV) oxide when it is heated or mixed with an acid.
+
+Option Sodium trioxocarbonate (IV) is soda ash, or washing soda when hydrated. Option Sodium chloride is common salt. Option Sodium peroxide is a pale yellow solid and is not safe in food.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,Which **gas** is given off when sodium reacts with cold water?,Oxygen,Hydrogen,Chlorine,Carbon (IV) oxide,,B,"$\mathrm{2Na \,+\, 2H_2O \rightarrow 2NaOH \,+\, H_2}$
+
+Option Oxygen is given off when sodium peroxide reacts with water. Option Chlorine can't form, because there is none in water or sodium. Option Carbon (IV) oxide can't form, because no carbon is present.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,Which of these is a common use of **sodium chloride**?,Filling weather balloons,Making pencils,Preserving fish and meat,Surfacing roads,,C,"Salt draws water out of food and out of **bacteria**, so the food keeps longer.
+
+Option Filling weather balloons is done with helium or hydrogen. Option Making pencils uses graphite and clay. Option Surfacing roads is done with bitumen.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,easy,A piece of sodium is cut with a knife and left in the air. What happens to its **shiny surface**?,It stays shiny,It turns bright red,It turns into a liquid,It turns dull,,D,"Sodium quickly reacts with **oxygen** in the air, and a layer of oxide covers the surface.
+
+Option It stays shiny is true of metals such as gold. Option It turns bright red does not happen, because sodium compounds are white or pale yellow. Option It turns into a liquid is wrong because sodium melts at 98 °C.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,"In the Downs cell, **calcium chloride** is mixed with the sodium chloride. What is the main reason?",To lower the melting point of the mixture,To give more chlorine,To stop the anode from burning,To colour the sodium,,A,"Pure sodium chloride melts at about 800 °C. The mixture melts at about **600 °C**, so less energy is needed.
+
+Option To give more chlorine is not the purpose. Option To stop the anode from burning is wrong because calcium chloride does not protect the graphite. Option To colour the sodium is not needed.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,What happens at the **cathode** of the Downs cell?,"$\mathrm{Na \rightarrow Na^+ \,+\, e^-}$","$\mathrm{Na^+ \,+\, e^- \rightarrow Na}$","$\mathrm{2Cl^- \rightarrow Cl_2 \,+\, 2e^-}$","$\mathrm{2H^+ \,+\, 2e^- \rightarrow H_2}$",,B,"Sodium ions **gain** electrons at the cathode and become sodium metal.
+
+Option $\mathrm{Na \rightarrow Na^+ \,+\, e^-}$ is the opposite change. Option $\mathrm{2Cl^- \rightarrow Cl_2 \,+\, 2e^-}$ happens at the anode. Option $\mathrm{2H^+ \,+\, 2e^- \rightarrow H_2}$ can't happen, because the molten salt contains no water.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,"Pellets of sodium hydroxide are left in an open dish. What happens **first**, and why?","They become smaller, because they turn into a gas","They turn green, because they react with nitrogen","They become wet, because they take in water from the air","They become a dry powder, because they lose water",,C,"Sodium hydroxide is **deliquescent**. Later, the solution takes in carbon (IV) oxide and slowly forms white sodium trioxocarbonate (IV).
+
+Option They become smaller, because they turn into a gas is wrong because sodium hydroxide does not sublime. Option They turn green, because they react with nitrogen is wrong because there is no such reaction. Option They become a dry powder, because they lose water describes efflorescence, as in washing soda.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,Why are bottles of sodium hydroxide solution closed with **rubber** stoppers and not glass ones?,Rubber neutralises the alkali,Glass turns the solution blue,Glass lets light into the solution,The alkali reacts with glass and makes the stopper stick,,D,"Glass contains silicon (IV) oxide, which is acidic: $\mathrm{2NaOH \,+\, SiO_2 \rightarrow Na_2SiO_3 \,+\, H_2O}$. The product **seals** the stopper in the neck.
+
+Option Rubber neutralises the alkali is wrong because rubber does not react with it. Option Glass turns the solution blue is not true. Option Glass lets light into the solution is not a problem, because light does not affect it.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,"$\mathrm{2Na \,+\, 2H_2O \rightarrow 2NaOH \,+\, H_2}$
+
+What mass of **sodium hydroxide** forms when 4.6 g of sodium reacts completely with water? (H = 1, O = 16, Na = 23)",8.0 g,4.0 g,16.0 g,9.2 g,,A,"Moles of sodium $= \dfrac{4.6}{23} = 0.2$, and this gives 0.2 mole of NaOH.
+
+Mass $= 0.2 \times 40 = 8.0$ g
+
+Option 4.0 g uses half as much sodium hydroxide as sodium. Option 16.0 g uses twice as much. Option 9.2 g only doubles the mass of sodium.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,Which two cheap raw materials are used up in the **Solvay process**?,Sodium metal and chlorine,Sodium chloride and calcium trioxocarbonate (IV),Sodium hydroxide and coke,Sulphur and air,,B,"Brine gives the sodium ions, and heated **limestone** gives the carbon (IV) oxide. Ammonia is also needed, but it is recovered and used again.
+
+Option Sodium metal and chlorine are expensive to make and would only give salt. Option Sodium hydroxide and coke are not used in the process. Option Sulphur and air are used in the Contact process.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,What is formed when **sodium hydrogen trioxocarbonate (IV)** is heated?,Sodium oxide and hydrogen,Sodium metal and carbon (IV) oxide,"Sodium trioxocarbonate (IV), water and carbon (IV) oxide",Sodium hydroxide and oxygen,,C,"$\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 \,+\, H_2O \,+\, CO_2}$
+
+Sodium trioxocarbonate (IV) does not break down any further in a Bunsen flame.
+
+Option Sodium oxide and hydrogen is wrong because the hydrogen leaves as water. Option Sodium metal and carbon (IV) oxide is wrong because heat alone can't give the metal. Option Sodium hydroxide and oxygen is wrong because no oxygen gas is given off.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,What is formed when **sodium trioxonitrate (V)** is heated strongly?,"Sodium oxide, nitrogen (IV) oxide and oxygen",Sodium metal and nitrogen,Sodium hydroxide and ammonia,Sodium dioxonitrate (III) and oxygen,,D,"$\mathrm{2NaNO_3 \rightarrow 2NaNO_2 \,+\, O_2}$
+
+Option Sodium oxide, nitrogen (IV) oxide and oxygen is the pattern for less reactive metals, such as copper and lead. Option Sodium metal and nitrogen is wrong because sodium is too reactive to be set free by heat. Option Sodium hydroxide and ammonia is wrong because the salt contains no hydrogen.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,**Sodium peroxide** is used to keep the air fresh in submarines. What does it do?,It takes in carbon (IV) oxide and gives out oxygen,It takes in oxygen and gives out nitrogen,It turns nitrogen into water,It gives out carbon (IV) oxide,,A,"$\mathrm{2Na_2O_2 \,+\, 2CO_2 \rightarrow 2Na_2CO_3 \,+\, O_2}$
+
+Option It takes in oxygen and gives out nitrogen would make the air unsafe. Option It turns nitrogen into water is not possible. Option It gives out carbon (IV) oxide is the opposite of what it does.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,"Chlorine is passed into **hot, concentrated** sodium hydroxide solution. Which products form?","Sodium chloride, sodium oxochlorate (I) and water","Sodium chloride, sodium trioxochlorate (V) and water","Sodium metal, chlorine and water",Sodium hydride and oxygen,,B,"$\mathrm{6NaOH \,+\, 3Cl_2 \rightarrow 5NaCl \,+\, NaClO_3 \,+\, 3H_2O}$
+
+Option Sodium chloride, sodium oxochlorate (I) and water form when the alkali is cold and dilute. Option Sodium metal, chlorine and water is wrong because sodium ions are not reduced. Option Sodium hydride and oxygen do not form in water.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,medium,Which substance in the Solvay process is **recovered** and used again?,Sodium chloride,Limestone,Ammonia,Calcium chloride,,C,"Ammonium chloride from the tower is heated with calcium hydroxide to give back the **ammonia**:
+
+$\mathrm{2NH_4Cl \,+\, Ca(OH)_2 \rightarrow CaCl_2 \,+\, 2NH_3 \,+\, 2H_2O}$
+
+Option Sodium chloride is used up. Option Limestone is used up. Option Calcium chloride is a waste product.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"$\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 \,+\, H_2O \,+\, CO_2}$
+
+16.8 g of sodium hydrogen trioxocarbonate (IV) is heated until its mass stays the same. What mass of **solid** is left? (H = 1, C = 12, O = 16, Na = 23)",21.2 g,4.4 g,12.4 g,10.6 g,,D,"Moles of $\mathrm{NaHCO_3} = \dfrac{16.8}{84} = 0.2$, which gives 0.1 mole of $\mathrm{Na_2CO_3}$.
+
+Mass $= 0.1 \times 106 = 10.6$ g
+
+Option 21.2 g uses a ratio of 1 : 1. Option 4.4 g is the mass of the carbon (IV) oxide. Option 12.4 g takes away the carbon (IV) oxide but forgets the water.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"10.0 g of a mixture of $\mathrm{Na_2CO_3}$ and $\mathrm{NaHCO_3}$ loses 3.1 g when it is heated strongly. What percentage of the mixture is **$\mathrm{NaHCO_3}$**?
+
+$\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 \,+\, H_2O \,+\, CO_2}$
+
+(H = 1, C = 12, O = 16, Na = 23)",84%,31%,42%,16%,,A,"Only $\mathrm{NaHCO_3}$ breaks down. $2 \times 84 = 168$ g of it loses $18 + 44 = 62$ g.
+
+Mass of $\mathrm{NaHCO_3} = \dfrac{3.1}{62} \times 168 = 8.4$ g, which is 84% of 10.0 g.
+
+Option 31% is the percentage of mass that is lost. Option 42% uses 84 g instead of 168 g. Option 16% is the percentage of $\mathrm{Na_2CO_3}$.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"When brine is electrolysed to make sodium hydroxide, the cell must keep the **chlorine** away from the solution of alkali. Why?",Chlorine turns the alkali into sodium metal,"Chlorine reacts with the alkali, so some of the product is lost",Chlorine stops the electric current,Chlorine makes the alkali too concentrated,,B,"If they mix, bleach forms: $\mathrm{2NaOH \,+\, Cl_2 \rightarrow NaCl \,+\, NaClO \,+\, H_2O}$. A **diaphragm** or a mercury cathode keeps them apart.
+
+Option Chlorine turns the alkali into sodium metal is wrong because chlorine is an oxidising agent. Option Chlorine stops the electric current is not true. Option Chlorine makes the alkali too concentrated is wrong because it uses the alkali up.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"In the Solvay tower, sodium hydrogen trioxocarbonate (IV) **separates out** as a solid. What is the reason?",It melts at a low temperature,It is a gas at that temperature,"It is only slightly soluble in the cold, concentrated solution",It is the only salt that contains sodium,,C,"Of all the salts that could form in the tower, it is the **least soluble**, so it forms the solid and can be filtered off.
+
+Option It melts at a low temperature is wrong because it breaks down before it melts. Option It is a gas at that temperature is wrong because it is a solid. Option It is the only salt that contains sodium is wrong because sodium chloride does too.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,**Potassium** trioxocarbonate (IV) can't be made by the Solvay process. What is the best reason?,Potassium chloride does not dissolve in water,Potassium does not form a trioxocarbonate (IV),Potassium compounds destroy ammonia,Potassium hydrogen trioxocarbonate (IV) is too soluble to separate out,,D,"The process works only if the hydrogen trioxocarbonate (IV) comes out as a **solid**. The potassium salt stays dissolved.
+
+Option Potassium chloride does not dissolve in water is wrong because it is very soluble. Option Potassium does not form a trioxocarbonate (IV) is wrong because $\mathrm{K_2CO_3}$ exists. Option Potassium compounds destroy ammonia is not true.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"$\mathrm{2NaCl \rightarrow 2Na \,+\, Cl_2}$
+
+A Downs cell makes 46 kg of sodium. What mass of **chlorine** is made at the same time? (Na = 23, Cl = 35.5)",71 kg,35.5 kg,142 kg,117 kg,,A,"2 moles of sodium (46 g) form with 1 mole of chlorine (71 g). So 46 kg of sodium forms with **71 kg** of chlorine.
+
+Option 35.5 kg uses one chlorine atom for two sodium atoms. Option 142 kg uses one $\mathrm{Cl_2}$ molecule for each sodium atom. Option 117 kg is the mass of sodium chloride used.",,no
+Chemistry,Metals and Their Compounds,Sodium and its compounds,hard,"A white solid gives a yellow flame. It dissolves in water to give an alkaline solution, and it fizzes with dilute acid. Its mass does **not** change when the dry solid is heated. What is it?",Sodium hydrogen trioxocarbonate (IV),Anhydrous sodium trioxocarbonate (IV),Calcium trioxocarbonate (IV),Sodium chloride,,B,"The flame shows **sodium**, the fizzing shows a trioxocarbonate (IV), and the solid is stable to heat.
+
+Option Sodium hydrogen trioxocarbonate (IV) loses water and carbon (IV) oxide when heated. Option Calcium trioxocarbonate (IV) gives a brick-red flame and does not dissolve in water. Option Sodium chloride does not fizz with acid, and its solution is neutral.",,no

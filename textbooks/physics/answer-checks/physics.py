@@ -140,7 +140,7 @@ class Paper(mcq.Paper):
 
     def write(self, path):
         if "--blind" in sys.argv:  # only the questions, so that the key isn't seen before answering
-            rng = random.Random(len(self.items))
+            rng = random.Random("".join(it["stem"] for it in self.items))  # a different order in every file
             for i, it in enumerate(self.items, 1):
                 if it["hand"]:
                     opts = rng.sample(it["opts"], 4)
