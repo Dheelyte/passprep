@@ -1,0 +1,120 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Heat Energy,Gas laws,easy,"A gas has a volume of $400\text{ cm}^3$ at a pressure of 100 kPa. The pressure is raised to 160 kPa, and the temperature does not change. What is the new volume?",$250\text{ cm}^3$,$640\text{ cm}^3$,$340\text{ cm}^3$,$400\text{ cm}^3$,,A,"Boyle's law: $P_1V_1 = P_2V_2$
+
+$V_2 = \dfrac{100 \times 400}{160} = 250\text{ cm}^3$
+
+Option $640\text{ cm}^3$ turns the fraction upside down, but a higher pressure makes the volume **smaller**. Option $340\text{ cm}^3$ subtracts the rise of 60 from the volume. Option $400\text{ cm}^3$ forgets that the volume changes when the pressure changes.",,no
+Physics,Heat Energy,Gas laws,easy,Which quantity must stay **constant** for Boyle's law to be used on a fixed mass of gas?,Pressure,Temperature,Volume,Density,,B,"Boyle's law says that the pressure of a fixed mass of gas is inversely proportional to its volume at constant **temperature**.
+
+Option Pressure is constant in Charles' law. Option Volume is constant in the pressure law. Option Density changes when the gas is squeezed, because the same mass fills a smaller volume.",,no
+Physics,Heat Energy,Gas laws,easy,"Before the gas laws are used, how must every temperature be written?",In degrees Celsius,In degrees Fahrenheit,In kelvin,"In any unit, if both are the same",,C,"The volume and the pressure of a gas are proportional to the **absolute** temperature, which starts from absolute zero. So change every Celsius temperature to **kelvin** by adding 273.
+
+Option In degrees Celsius gives wrong ratios, because $0^\circ\text{C}$ is not the true zero. Option In degrees Fahrenheit has the same fault. Option In any unit, if both are the same is wrong for the same reason, although any unit may be used for pressure or for volume.",,no
+Physics,Heat Energy,Gas laws,easy,"A gas has a volume of $300\text{ cm}^3$ at 300 K. What is its volume at 400 K, if the pressure does not change?",$225\text{ cm}^3$,$300\text{ cm}^3$,$500\text{ cm}^3$,$400\text{ cm}^3$,,D,"Charles' law: $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$
+
+$V_2 = \dfrac{300 \times 400}{300} = 400\text{ cm}^3$
+
+Option $225\text{ cm}^3$ turns the fraction upside down, but a gas **expands** when it is heated. Option $300\text{ cm}^3$ is the first volume. Option $500\text{ cm}^3$ adds the rise in temperature twice.",,no
+Physics,Heat Energy,Gas laws,easy,How does the kinetic theory explain the **pressure** of a gas on the walls of its container?,Its molecules keep hitting the walls,Its molecules rest on the walls,Its molecules attract the walls,Its molecules expand against the walls,,A,"The molecules move about very fast. Each time one **hits a wall** and bounces back, its momentum changes, so it pushes on the wall. Millions of these hits every second make a steady pressure.
+
+Option Its molecules rest on the walls is wrong because the molecules are always moving. Option Its molecules attract the walls would pull the walls inwards. Option Its molecules expand against the walls is wrong because the molecules themselves do not get bigger.",,no
+Physics,Heat Energy,Gas laws,easy,What are the values of **standard temperature and pressure** (s.t.p.)?,298 K and 760 mmHg,273 K and 760 mmHg,0 K and 760 mmHg,273 K and 76 mmHg,,B,"Standard temperature is $0^\circ\text{C}$, or **273 K**. Standard pressure is **760 mmHg**, or 76 **cm**Hg.
+
+Option 298 K and 760 mmHg uses $25^\circ\text{C}$, which is close to room temperature. Option 0 K and 760 mmHg mixes up $0^\circ\text{C}$ with absolute zero. Option 273 K and 76 mmHg mixes up mm and cm.",,no
+Physics,Heat Energy,Gas laws,easy,A sealed metal can of air is heated. Why does the pressure of the air inside rise?,The number of molecules increases,The molecules become larger,The molecules move faster and hit the walls harder and more often,The molecules stick to the walls,,C,"Heating gives the molecules more kinetic energy. They hit the walls **harder and more often**, so the pressure rises.
+
+Option The number of molecules increases is wrong because the can is sealed. Option The molecules become larger is wrong because the size of a molecule does not change. Option The molecules stick to the walls would make the pressure **fall**.",,no
+Physics,Heat Energy,Gas laws,easy,The pressure of a fixed mass of gas is 90 kPa at 270 K. The volume does not change. What is the pressure at 360 K?,67.5 kPa,180 kPa,90 kPa,120 kPa,,D,"Pressure law: $\dfrac{P_1}{T_1} = \dfrac{P_2}{T_2}$
+
+$P_2 = \dfrac{90 \times 360}{270} = 120\text{ kPa}$
+
+Option 67.5 kPa turns the fraction upside down, but heating **raises** the pressure. Option 180 kPa adds the rise in temperature, 90, to the pressure. Option 90 kPa is the first pressure.",,no
+Physics,Heat Energy,Gas laws,medium,"A balloon holds 6 litres of air at $27^\circ\text{C}$. At what temperature is its volume 7 litres, if the pressure stays the same?",$77^\circ\text{C}$,$31.5^\circ\text{C}$,$350^\circ\text{C}$,$28^\circ\text{C}$,,A,"1. $T_1 = 27 + 273 = 300\text{ K}$
+2. $T_2 = \dfrac{V_2T_1}{V_1} = \dfrac{7 \times 300}{6} = 350\text{ K}$
+3. $350 - 273 = 77^\circ\text{C}$
+
+Option $31.5^\circ\text{C}$ uses the Celsius temperature in the formula. Option $350^\circ\text{C}$ forgets to change kelvin back to Celsius. Option $28^\circ\text{C}$ adds the extra 1 litre to the temperature.",,no
+Physics,Heat Energy,Gas laws,medium,A gas has a volume of $600\text{ cm}^3$ at $27^\circ\text{C}$ and 100 kPa. What is its volume at $127^\circ\text{C}$ and 200 kPa?,$1600\text{ cm}^3$,$400\text{ cm}^3$,$1411\text{ cm}^3$,$225\text{ cm}^3$,,B,"General gas law: $\dfrac{P_1V_1}{T_1} = \dfrac{P_2V_2}{T_2}$, with $T_1 = 300\text{ K}$ and $T_2 = 400\text{ K}$
+
+$V_2 = \dfrac{100 \times 600 \times 400}{300 \times 200} = 400\text{ cm}^3$
+
+Option $1600\text{ cm}^3$ turns the pressures the wrong way round. Option $1411\text{ cm}^3$ uses the Celsius temperatures. Option $225\text{ cm}^3$ turns the temperatures the wrong way round.",,no
+Physics,Heat Energy,Gas laws,medium,Which graph for a fixed mass of gas at constant temperature is a **straight line through the origin**?,$P$ against $V$,$PV$ against $P$,$P$ against $\dfrac{1}{V}$,$P$ against $V^2$,,C,"Boyle's law gives $P = k \times \dfrac{1}{V}$. So $P$ is directly proportional to $\dfrac{1}{V}$, and this graph is a straight line through the origin.
+
+Option $P$ against $V$ is a **curve** that never touches the axes. Option $PV$ against $P$ is a straight line, but it is **level**, because $PV$ is constant. Option $P$ against $V^2$ is also a curve that falls.",,no
+Physics,Heat Energy,Gas laws,medium,A bubble of gas has a volume of $2\text{ cm}^3$ at the bottom of a lake 20 m deep. What is its volume just below the surface? The temperature is the same everywhere. (The atmosphere presses as hard as 10 m of water.),$4\text{ cm}^3$,$0.67\text{ cm}^3$,$40\text{ cm}^3$,$6\text{ cm}^3$,,D,"1. Pressure at the bottom: $20 + 10 = 30\text{ m}$ of water
+2. Pressure at the surface: $10\text{ m}$ of water
+3. Boyle's law: $30 \times 2 = 10 \times V$, so $V = 6\text{ cm}^3$
+
+Option $4\text{ cm}^3$ forgets the pressure of the atmosphere at the bottom. Option $0.67\text{ cm}^3$ turns the fraction upside down, but the bubble **grows** as it rises. Option $40\text{ cm}^3$ multiplies the volume by the depth.",,no
+Physics,Heat Energy,Gas laws,medium,"The air in a car tyre is at an absolute pressure of 300 kPa at $27^\circ\text{C}$. After a long drive, the air is at $57^\circ\text{C}$. What is the absolute pressure now? The volume of the tyre does not change.",330 kPa,633 kPa,273 kPa,357 kPa,,A,"$T_1 = 300\text{ K}$ and $T_2 = 330\text{ K}$
+
+$P_2 = \dfrac{300 \times 330}{300} = 330\text{ kPa}$
+
+Option 633 kPa uses the Celsius temperatures. Option 273 kPa turns the fraction upside down, but the pressure must rise. Option 357 kPa adds 57 to the pressure.",,no
+Physics,Heat Energy,Gas laws,medium,A gas is at $27^\circ\text{C}$. To what temperature must it be heated at constant pressure to **double** its volume?,$54^\circ\text{C}$,$327^\circ\text{C}$,$600^\circ\text{C}$,$300^\circ\text{C}$,,B,"At constant pressure, twice the volume needs twice the **absolute** temperature:
+
+$T_2 = 2 \times (27 + 273) = 600\text{ K}$
+
+$600 - 273 = 327^\circ\text{C}$
+
+Option $54^\circ\text{C}$ doubles the Celsius temperature. Option $600^\circ\text{C}$ forgets to change kelvin back to Celsius. Option $300^\circ\text{C}$ is the **rise** in temperature.",,no
+Physics,Heat Energy,Gas laws,medium,"Air is trapped in a syringe and squeezed slowly at a constant temperature. Why does its pressure rise, by the kinetic theory?",The molecules move faster,The molecules become heavier,The molecules hit the walls more often,Each molecule hits the walls harder,,C,"In a smaller space, the molecules have a shorter way to travel between the walls, so they hit the walls **more often**.
+
+Option The molecules move faster is wrong because the speed depends on the temperature, which does not change. Option The molecules become heavier is wrong because their mass is fixed. Option Each molecule hits the walls harder would also need a higher speed.",,no
+Physics,Heat Energy,Gas laws,medium,A gas has a volume of $152\text{ cm}^3$ at $0^\circ\text{C}$ and 700 mmHg. What is its volume at s.t.p.?,$165\text{ cm}^3$,$152\text{ cm}^3$,$92\text{ cm}^3$,$140\text{ cm}^3$,,D,"The gas is already at $0^\circ\text{C}$, so only the pressure changes, to 760 mmHg:
+
+$V = \dfrac{700 \times 152}{760} = 140\text{ cm}^3$
+
+Option $165\text{ cm}^3$ turns the fraction upside down. Option $152\text{ cm}^3$ forgets that the pressure must change. Option $92\text{ cm}^3$ subtracts the rise of 60 mmHg from the volume.",,no
+Physics,Heat Energy,Gas laws,medium,The volume of a fixed mass of gas is $546\text{ cm}^3$ at $0^\circ\text{C}$. By how much does the volume increase for **each** rise of $1^\circ\text{C}$ at constant pressure?,$2\text{ cm}^3$,$1\text{ cm}^3$,$5.46\text{ cm}^3$,$273\text{ cm}^3$,,A,"At constant pressure, a gas expands by $\dfrac{1}{273}$ of its volume at $0^\circ\text{C}$ for each degree:
+
+$\dfrac{546}{273} = 2\text{ cm}^3$
+
+Option $1\text{ cm}^3$ forgets the size of the volume. Option $5.46\text{ cm}^3$ divides by 100. Option $273\text{ cm}^3$ halves the volume.",,no
+Physics,Heat Energy,Gas laws,medium,Real gases follow the gas laws closely only in some conditions. When does a real gas behave **most like** an ideal gas?,At high pressure and low temperature,At low pressure and high temperature,When it is about to turn into a liquid,"At any pressure, if it is cold enough",,B,"At **low pressure** the molecules are far apart, so their own size does not matter. At **high temperature** they move so fast that the attraction between them hardly matters.
+
+Option At high pressure and low temperature is the worst case, because the molecules are close together and slow. Option When it is about to turn into a liquid is wrong because the attraction is then strong. Option At any pressure, if it is cold enough is wrong because cooling makes the gas closer to a liquid.",,no
+Physics,Heat Energy,Gas laws,medium,"A thread of mercury 10 cm long traps a column of dry air in a narrow tube that is closed at one end. With the tube **horizontal**, the air column is 34.4 cm long. How long is it when the tube stands upright with its **open end at the top**? (Atmospheric pressure = 76 cmHg)",39.6 cm,34.4 cm,30.4 cm,24.4 cm,,C,"- Horizontal: the pressure of the air is 76 cmHg.
+- Upright, open end at the top: the mercury also presses down, so the pressure is $76 + 10 = 86\text{ cmHg}$.
+
+Boyle's law: $76 \times 34.4 = 86 \times l$, so $l = 30.4\text{ cm}$
+
+Option 39.6 cm uses $76 - 10$, which is right when the open end points **down**. Option 34.4 cm forgets the weight of the mercury. Option 24.4 cm subtracts 10 cm from the length.",,no
+Physics,Heat Energy,Gas laws,hard,"The gas in a cylinder is at 8 atmospheres and has a volume of 15 litres. How many balloons of volume 5 litres can be filled at 1 atmosphere from it? The temperature is constant, and the cylinder stops filling balloons when its own pressure is 1 atmosphere.",24,3,8,21,,D,"1. Volume of all the gas at 1 atmosphere: $\dfrac{8 \times 15}{1} = 120\text{ litres}$
+2. 15 litres of this stays in the cylinder: $120 - 15 = 105\text{ litres}$
+3. Number of balloons: $\dfrac{105}{5} = 21$
+
+Option 24 forgets the 15 litres left in the cylinder. Option 3 divides 15 litres by 5 litres and ignores the pressure. Option 8 is the number of atmospheres.",,no
+Physics,Heat Energy,Gas laws,hard,A tyre gauge reads 200 kPa **above** atmospheric pressure when the air in the tyre is at $17^\circ\text{C}$. What does it read at $46^\circ\text{C}$? The volume does not change. (Atmospheric pressure = 100 kPa),230 kPa,220 kPa,330 kPa,541 kPa,,A,"The gas law needs the **absolute** pressure:
+
+1. $P_1 = 200 + 100 = 300\text{ kPa}$, $T_1 = 290\text{ K}$, $T_2 = 319\text{ K}$
+2. $P_2 = \dfrac{300 \times 319}{290} = 330\text{ kPa}$
+3. Gauge reading: $330 - 100 = 230\text{ kPa}$
+
+Option 220 kPa uses the gauge pressure, 200 kPa, in the gas law. Option 330 kPa is the absolute pressure, not the gauge reading. Option 541 kPa uses the Celsius temperatures.",,no
+Physics,Heat Energy,Gas laws,hard,The density of a gas is $1.2\text{ kg/m}^3$ at $27^\circ\text{C}$ and 100 kPa. What is its density at $87^\circ\text{C}$ and 150 kPa?,$2.2\text{ kg/m}^3$,$1.5\text{ kg/m}^3$,$1.0\text{ kg/m}^3$,$1.8\text{ kg/m}^3$,,B,"For a fixed mass, density is $\dfrac{m}{V}$, so $\dfrac{P}{\rho T}$ is constant:
+
+$\rho_2 = \rho_1 \times \dfrac{P_2}{P_1} \times \dfrac{T_1}{T_2} = 1.2 \times \dfrac{150}{100} \times \dfrac{300}{360} = 1.5\text{ kg/m}^3$
+
+Option $2.2\text{ kg/m}^3$ turns the temperatures the wrong way round. Heating makes a gas **less** dense. Option $1.0\text{ kg/m}^3$ forgets the change in pressure. Option $1.8\text{ kg/m}^3$ forgets the change in temperature.",,no
+Physics,Heat Energy,Gas laws,hard,"A vessel of volume 2 litres holds a gas at 300 kPa. It is joined by a thin tube to an **empty** vessel of volume 4 litres, and the tap between them is opened. The temperature does not change. What is the final pressure?",150 kPa,600 kPa,100 kPa,200 kPa,,C,"The gas spreads through both vessels, $2 + 4 = 6\text{ litres}$:
+
+$300 \times 2 = P \times 6$
+
+$P = 100\text{ kPa}$
+
+Option 150 kPa uses only the 4 litres of the empty vessel, but gas also stays in the first one. Option 600 kPa turns the volumes the wrong way round. Option 200 kPa takes $\dfrac{4}{6}$ of the pressure instead of $\dfrac{2}{6}$.",,no
+Physics,Heat Energy,Gas laws,hard,"An open flask holds air at $27^\circ\text{C}$. It is heated to $127^\circ\text{C}$ at constant pressure, so that some air escapes. What fraction of the air **escapes**? Ignore the expansion of the flask.",$\dfrac{3}{4}$,$\dfrac{1}{3}$,$\dfrac{100}{127}$,$\dfrac{1}{4}$,,D,"At $400\text{ K}$, the first air would fill $\dfrac{400}{300} = \dfrac{4}{3}$ of the flask. Only 1 flask of this stays inside:
+
+$\text{Fraction left} = \dfrac{1}{4/3} = \dfrac{3}{4}$, so $\dfrac{1}{4}$ escapes
+
+Option $\dfrac{3}{4}$ is the fraction that **stays** in the flask. Option $\dfrac{1}{3}$ is the increase in volume compared with the first volume. Option $\dfrac{100}{127}$ uses the Celsius temperatures.",,no
+Physics,Heat Energy,Gas laws,hard,"A bubble of gas rises from the bottom of a lake, where the temperature is $7^\circ\text{C}$ and the pressure is 3 atmospheres, to the surface, where the temperature is $27^\circ\text{C}$ and the pressure is 1 atmosphere. Its volume at the bottom is $1.4\text{ cm}^3$. What is its volume at the surface?",$4.5\text{ cm}^3$,$4.2\text{ cm}^3$,$3.9\text{ cm}^3$,$16.2\text{ cm}^3$,,A,"$V_2 = \dfrac{P_1V_1T_2}{P_2T_1} = \dfrac{3 \times 1.4 \times 300}{1 \times 280} = 4.5\text{ cm}^3$
+
+Option $4.2\text{ cm}^3$ forgets the change in temperature. Option $3.9\text{ cm}^3$ turns the temperatures the wrong way round. Option $16.2\text{ cm}^3$ uses the Celsius temperatures.",,no
+Physics,Heat Energy,Gas laws,hard,"A vertical cylinder is closed by a piston of area $0.01\text{ m}^2$ and mass 20 kg, which can move freely. The atmosphere presses on the piston at 100 kPa. A load of 40 kg is then put on the piston. The gas column was 28 cm high at first. How high is it now, at the same temperature? (Take $g = 10\text{ m/s}^2$)",24 cm,21 cm,20 cm,14 cm,,B,"1. Pressure at first: $100\,000 + \dfrac{200}{0.01} = 120\,000\text{ Pa} = 120\text{ kPa}$
+2. Pressure with the load: $100\,000 + \dfrac{600}{0.01} = 160\,000\text{ Pa} = 160\text{ kPa}$
+3. Boyle's law: $120 \times 28 = 160 \times h$, so $h = 21\text{ cm}$
+
+Option 24 cm uses $\dfrac{120}{140}$, which forgets the weight of the piston after the load is added. Option 20 cm forgets the weight of the piston before **and** after: $\dfrac{100}{140}$. Option 14 cm halves the height.",,no

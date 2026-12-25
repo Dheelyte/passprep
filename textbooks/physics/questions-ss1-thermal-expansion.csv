@@ -1,0 +1,121 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Heat Energy,Temperature and thermometers,easy,A hot metal spoon is dropped into a cup of cold water. Which statement is correct?,Heat flows from the spoon to the water until their temperatures are equal,Heat flows from the water to the spoon,Cold flows from the water into the spoon,Heat flows until the spoon and the water hold the same amount of heat,,A,"Heat always flows from the **hotter** body to the **colder** one. It stops when both are at the same **temperature**.
+
+Option Heat flows from the water to the spoon is the wrong direction, because the water is colder. Option Cold flows from the water into the spoon is wrong because ""cold"" is not something that flows. The spoon gets cold because heat leaves it. Option Heat flows until the spoon and the water hold the same amount of heat is wrong because it is the temperatures that become equal, not the amounts of heat.",,no
+Physics,Heat Energy,Thermal expansion,easy,Small gaps filled with soft tar are left between the concrete slabs of a road. What are the gaps for?,To let the slabs dry faster after rain,To let the slabs expand in hot weather,To make the road less slippery,To make the slabs lighter,,B,"Concrete **expands** when it gets hot. The soft tar is squeezed and gives the slabs room to grow. Without the gaps, the slabs would push against each other and crack or lift.
+
+Option To let the slabs dry faster after rain is wrong because the gaps are filled with tar, not left open. Option To make the road less slippery is wrong because grip depends on the rough surface of the slabs. Option To make the slabs lighter is wrong because the gaps are far too thin to change the weight much.",,no
+Physics,Heat Energy,Thermal expansion,easy,A steel rod is 2.0 m long. Its linear expansivity is $1.2 \times 10^{-5}\text{ K}^{-1}$. By how much does it expand when its temperature rises by 50 K?,0.6 mm,2.4 mm,1.2 mm,3.6 mm,,C,"$\text{Expansion} = \alpha l\theta = 1.2 \times 10^{-5} \times 2.0 \times 50 = 1.2 \times 10^{-3}\text{ m} = 1.2\text{ mm}$
+
+Option 0.6 mm leaves out the length, 2.0 m. Option 2.4 mm uses $2\alpha$, which is for area. Option 3.6 mm uses $3\alpha$, which is for volume.",,no
+Physics,Heat Energy,Thermal expansion,easy,The linear expansivity of brass is $1.9 \times 10^{-5}\text{ K}^{-1}$. What is its **cubic** expansivity?,$1.9 \times 10^{-5}\text{ K}^{-1}$,$3.8 \times 10^{-5}\text{ K}^{-1}$,$6.3 \times 10^{-6}\text{ K}^{-1}$,$5.7 \times 10^{-5}\text{ K}^{-1}$,,D,"A solid expands in three directions, so its cubic expansivity is three times its linear expansivity:
+
+$\gamma = 3\alpha = 3 \times 1.9 \times 10^{-5} = 5.7 \times 10^{-5}\text{ K}^{-1}$
+
+Option $1.9 \times 10^{-5}\text{ K}^{-1}$ is the linear expansivity, unchanged. Option $3.8 \times 10^{-5}\text{ K}^{-1}$ is $2\alpha$, the **area** expansivity. Option $6.3 \times 10^{-6}\text{ K}^{-1}$ divides by 3 instead of multiplying.",,no
+Physics,Heat Energy,Thermal expansion,easy,At what temperature does a fixed mass of water have its **smallest** volume?,$4^\circ\text{C}$,$0^\circ\text{C}$,$20^\circ\text{C}$,$100^\circ\text{C}$,,A,"Water contracts as it cools, but only down to $4^\circ\text{C}$. Below that, it **expands** until it freezes. So its volume is smallest, and its density greatest, at $4^\circ\text{C}$. This is called the anomalous expansion of water.
+
+Option $0^\circ\text{C}$ is a common guess, but water has already expanded a little by then. Option $20^\circ\text{C}$ is about the temperature of a cool room, and the water would still contract if cooled further. Option $100^\circ\text{C}$ is the boiling point, where the volume of liquid water is greatest.",,no
+Physics,Heat Energy,Thermal expansion,easy,A straight bimetallic strip is made of brass and iron joined together. Brass expands more than iron. What happens when the strip is **heated**?,"It bends, with the iron on the outside of the curve","It bends, with the brass on the outside of the curve",It gets longer but stays straight,The two metals melt together,,B,"The brass becomes longer than the iron. The outside of a curve is longer than the inside, so the strip bends with the **brass on the outside**.
+
+Option It bends, with the iron on the outside of the curve is what happens when the strip is **cooled**, because brass also contracts more. Option It gets longer but stays straight would need both metals to expand equally. Option The two metals melt together would need a much higher temperature.",,no
+Physics,Heat Energy,Temperature and thermometers,easy,"According to the kinetic theory, the temperature of a body is a measure of what?",The total number of its molecules,The size of its molecules,The average kinetic energy of its molecules,The average distance between its molecules,,C,"The molecules of a body are always moving. When the body gets hotter, they move faster, so their **average kinetic energy** rises.
+
+Option The total number of its molecules depends on how much substance there is. A cup and a bucket of water can be at the same temperature. Option The size of its molecules does not change when the body is heated. Option The average distance between its molecules usually grows on heating, but that is **expansion**, not temperature.",,no
+Physics,Heat Energy,Thermal expansion,easy,A thick glass tumbler cracks when boiling water is poured into it. Why?,The glass melts where the water touches it,The water contracts and pulls the glass inwards,The outside of the glass expands before the inside does,The inside of the glass expands before the outside does,,D,"Glass is a poor conductor of heat. The **inside** gets hot and expands at once, but the outside is still cool. This strain cracks the glass.
+
+Option The glass melts where the water touches it is wrong because glass melts at a much higher temperature than $100^\circ\text{C}$. Option The water contracts and pulls the glass inwards is wrong because a little cooling of the water does not pull on the glass. Option The outside of the glass expands before the inside does is the wrong way round, because the heat comes from the inside.",,no
+Physics,Heat Energy,Thermal expansion,medium,"A metal rod is 0.80 m long at $25^\circ\text{C}$. At $100^\circ\text{C}$, it is 1.02 mm longer. What is the linear expansivity of the metal?",$1.7 \times 10^{-5}\text{ K}^{-1}$,$1.3 \times 10^{-5}\text{ K}^{-1}$,$1.4 \times 10^{-5}\text{ K}^{-1}$,$1.7 \times 10^{-2}\text{ K}^{-1}$,,A,"Temperature rise: $\theta = 100 - 25 = 75\text{ K}$
+
+$\alpha = \dfrac{\text{expansion}}{\text{original length} \times \theta} = \dfrac{1.02 \times 10^{-3}}{0.80 \times 75} = 1.7 \times 10^{-5}\text{ K}^{-1}$
+
+Option $1.3 \times 10^{-5}\text{ K}^{-1}$ uses 100 as the temperature rise. Option $1.4 \times 10^{-5}\text{ K}^{-1}$ leaves out the original length. Option $1.7 \times 10^{-2}\text{ K}^{-1}$ leaves the expansion in millimetres.",,no
+Physics,Heat Energy,Thermal expansion,medium,An aluminium sheet has an area of $500\text{ cm}^2$. Its linear expansivity is $2.3 \times 10^{-5}\text{ K}^{-1}$. By how much does its area increase when it is heated through 40 K?,$0.46\text{ cm}^2$,$0.92\text{ cm}^2$,$1.38\text{ cm}^2$,$0.023\text{ cm}^2$,,B,"For area, use $\beta = 2\alpha = 4.6 \times 10^{-5}\text{ K}^{-1}$.
+
+$\text{Increase in area} = A\beta\theta = 500 \times 4.6 \times 10^{-5} \times 40 = 0.92\text{ cm}^2$
+
+Option $0.46\text{ cm}^2$ uses $\alpha$ instead of $2\alpha$. Option $1.38\text{ cm}^2$ uses $3\alpha$, which is for volume. Option $0.023\text{ cm}^2$ leaves out the temperature rise.",,no
+Physics,Heat Energy,Thermal expansion,medium,The apparent cubic expansivity of a liquid in a glass vessel is $1.80 \times 10^{-4}\text{ K}^{-1}$. The **linear** expansivity of the glass is $8.0 \times 10^{-6}\text{ K}^{-1}$. What is the real cubic expansivity of the liquid?,$1.88 \times 10^{-4}\text{ K}^{-1}$,$1.96 \times 10^{-4}\text{ K}^{-1}$,$2.04 \times 10^{-4}\text{ K}^{-1}$,$1.56 \times 10^{-4}\text{ K}^{-1}$,,C,"The glass expands too, so the real expansion is larger than the one we see.
+
+1. Cubic expansivity of the glass: $3 \times 8.0 \times 10^{-6} = 2.4 \times 10^{-5}\text{ K}^{-1}$
+2. $\gamma_{real} = \gamma_{apparent} + \gamma_{glass} = 1.80 \times 10^{-4} + 0.24 \times 10^{-4} = 2.04 \times 10^{-4}\text{ K}^{-1}$
+
+Option $1.88 \times 10^{-4}\text{ K}^{-1}$ adds the linear expansivity of the glass. Option $1.96 \times 10^{-4}\text{ K}^{-1}$ adds its area expansivity. Option $1.56 \times 10^{-4}\text{ K}^{-1}$ subtracts the cubic expansivity instead of adding it.",,no
+Physics,Heat Energy,Thermal expansion,medium,The metal lid of a glass jar is too tight to open. It becomes loose after hot water is run over it. Why?,The glass expands more than the metal lid,The metal lid contracts when it is heated,The hot water dissolves the rim of the glass,The metal lid expands more than the glass,,D,"Both the lid and the glass expand, but metal has a larger expansivity and heats up faster than glass. The **lid expands more**, so it becomes loose.
+
+Option The glass expands more than the metal lid would make the lid even tighter. Option The metal lid contracts when it is heated is wrong because metals expand when heated. Option The hot water dissolves the rim of the glass is wrong because glass does not dissolve in water like that.",,no
+Physics,Heat Energy,Temperature and thermometers,medium,Ice at $0^\circ\text{C}$ is heated slowly and stirred. What happens to the temperature while the ice is **melting**?,It stays the same until all the ice has melted,It rises steadily from the start,It rises only until half of the ice has melted,It falls until all the ice has melted,,A,"While the ice melts, all the heat is used to change its **state** from solid to liquid. The temperature stays at $0^\circ\text{C}$ until no ice is left.
+
+Option It rises steadily from the start is what happens when heating does not cause a change of state. Option It rises only until half of the ice has melted is wrong because the temperature does not rise at all while any ice is left. Option It falls until all the ice has melted is wrong because heat is being added, not removed.",,no
+Physics,Heat Energy,Thermal expansion,medium,A steel bridge is 150 m long at $15^\circ\text{C}$. The highest temperature expected is $40^\circ\text{C}$. What is the smallest expansion gap needed? (Linear expansivity of steel $= 1.2 \times 10^{-5}\text{ K}^{-1}$),7.2 cm,4.5 cm,0.45 cm,9 cm,,B,"Temperature rise: $\theta = 40 - 15 = 25\text{ K}$
+
+$\text{Expansion} = \alpha l\theta = 1.2 \times 10^{-5} \times 150 \times 25 = 0.045\text{ m} = 4.5\text{ cm}$
+
+Option 7.2 cm uses 40 as the temperature rise. Option 0.45 cm makes a mistake in changing metres to centimetres. Option 9 cm uses $2\alpha$, which is for area.",,no
+Physics,Heat Energy,Thermal expansion,medium,A brass ball has a volume of $200\text{ cm}^3$ at $20^\circ\text{C}$. The linear expansivity of brass is $1.9 \times 10^{-5}\text{ K}^{-1}$. What is its volume at $120^\circ\text{C}$?,$200.38\text{ cm}^3$,$200.76\text{ cm}^3$,$201.14\text{ cm}^3$,$201.37\text{ cm}^3$,,C,"- $\gamma = 3\alpha = 5.7 \times 10^{-5}\text{ K}^{-1}$
+- $\theta = 120 - 20 = 100\text{ K}$
+
+$V_2 = V_1(1 + \gamma\theta) = 200(1 + 5.7 \times 10^{-5} \times 100) = 200 \times 1.0057 = 201.14\text{ cm}^3$
+
+Option $200.38\text{ cm}^3$ uses $\alpha$ instead of $3\alpha$. Option $200.76\text{ cm}^3$ uses $2\alpha$, which is for area. Option $201.37\text{ cm}^3$ uses 120 as the temperature rise.",,no
+Physics,Heat Energy,Thermal expansion,medium,"A glass flask with a narrow tube is full of coloured water. When it is placed in hot water, the level in the tube first **falls** a little and then rises. Why does it fall at first?",The coloured water contracts when heat first reaches it,Some of the coloured water evaporates,The glass contracts before the coloured water gets hot,The glass expands before the coloured water gets hot,,D,"Heat reaches the **glass** first. The flask gets bigger, so the water level drops. Then the water heats up too. It expands more than the glass, so the level rises.
+
+Option The coloured water contracts when heat first reaches it is wrong because water at room temperature expands when heated. Option Some of the coloured water evaporates is wrong because very little evaporates in such a short time, and the level later rises. Option The glass contracts before the coloured water gets hot would make the level **rise**.",,no
+Physics,Heat Energy,Thermal expansion,medium,A copper wire is 5.0 m long at $25^\circ\text{C}$. At what temperature will it be 3.4 mm longer? (Linear expansivity of copper $= 1.7 \times 10^{-5}\text{ K}^{-1}$),$65^\circ\text{C}$,$40^\circ\text{C}$,$15^\circ\text{C}$,$225^\circ\text{C}$,,A,"1. Temperature rise: $\theta = \dfrac{\text{expansion}}{\alpha l} = \dfrac{3.4 \times 10^{-3}}{1.7 \times 10^{-5} \times 5.0} = 40\text{ K}$
+2. Final temperature: $25 + 40 = 65^\circ\text{C}$
+
+Option $40^\circ\text{C}$ is only the **rise** in temperature. Option $15^\circ\text{C}$ subtracts 25 from 40 instead of adding it. Option $225^\circ\text{C}$ leaves out the length of the wire.",,no
+Physics,Heat Energy,Temperature and thermometers,medium,"When the filament of a lamp is very hot, electrons escape from its surface. What is this effect of heat called?",Evaporation,Thermionic emission,Sublimation,Thermal expansion,,B,"In **thermionic emission**, heat gives some electrons in a metal enough energy to leave its surface.
+
+Option Evaporation is the escape of **molecules** from the surface of a liquid. Option Sublimation is the change of a solid straight to a gas. Option Thermal expansion is an increase in size, and nothing leaves the surface.",,no
+Physics,Heat Energy,Thermal expansion,medium,How does the bimetallic strip in an electric pressing iron stop the iron from getting too hot?,It melts and breaks the circuit,It bends and carries the heat away,It bends and breaks the circuit,It shrinks and lets a larger current flow,,C,"When the iron reaches the set temperature, the strip **bends** away from its contact. This **breaks the circuit** and the heater goes off. When the iron cools, the strip straightens and the heater comes on again.
+
+Option It melts and breaks the circuit describes a **fuse**, which works only once. Option It bends and carries the heat away is wrong because the strip is a switch, not a cooler. Option It shrinks and lets a larger current flow would make the iron even hotter.",,no
+Physics,Heat Energy,Thermal expansion,hard,"A steel rod is 57 cm long. A brass rod is to be chosen so that the **difference** in length between the two rods is the same at every temperature. How long must the brass rod be? (Linear expansivities: steel $1.2 \times 10^{-5}\text{ K}^{-1}$, brass $1.9 \times 10^{-5}\text{ K}^{-1}$)",90.25 cm,57 cm,21 cm,36 cm,,D,"The difference stays the same only if both rods expand by the **same amount** for each kelvin:
+
+$l_{brass} \times 1.9 \times 10^{-5} = 57 \times 1.2 \times 10^{-5}$
+
+$l_{brass} = \dfrac{57 \times 1.2}{1.9} = 36\text{ cm}$
+
+Brass expands more for each centimetre, so the brass rod must be shorter.
+
+Option 90.25 cm turns the ratio upside down. Option 57 cm uses equal lengths, but the brass would then expand more. Option 21 cm is the difference between the two lengths.",,no
+Physics,Heat Energy,Thermal expansion,hard,"A bottle holds 62.4 g of a liquid when full at $20^\circ\text{C}$. When it is heated to $80^\circ\text{C}$, some of the liquid overflows and 60.0 g is left. What is the **apparent** cubic expansivity of the liquid?",$6.67 \times 10^{-4}\text{ K}^{-1}$,$6.41 \times 10^{-4}\text{ K}^{-1}$,$5.00 \times 10^{-4}\text{ K}^{-1}$,$4.00 \times 10^{-2}\text{ K}^{-1}$,,A,"- Mass that overflows: $62.4 - 60.0 = 2.4\text{ g}$
+- Temperature rise: $80 - 20 = 60\text{ K}$
+
+$\gamma_a = \dfrac{\text{mass that overflows}}{\text{mass left} \times \theta} = \dfrac{2.4}{60.0 \times 60} = 6.67 \times 10^{-4}\text{ K}^{-1}$
+
+Use the mass **left**, because it is this liquid that expanded to fill the whole bottle.
+
+Option $6.41 \times 10^{-4}\text{ K}^{-1}$ divides by the mass at the start, 62.4 g. Option $5.00 \times 10^{-4}\text{ K}^{-1}$ uses 80 as the temperature rise. Option $4.00 \times 10^{-2}\text{ K}^{-1}$ leaves out the temperature rise.",,no
+Physics,Heat Energy,Thermal expansion,hard,A brass ring has an inside diameter of 5.00 cm at $20^\circ\text{C}$. To what temperature must it be heated so that a rod of diameter 5.01 cm can just pass through it? (Linear expansivity of brass $= 1.9 \times 10^{-5}\text{ K}^{-1}$),$105^\circ\text{C}$,$125^\circ\text{C}$,$85^\circ\text{C}$,$73^\circ\text{C}$,,B,"The hole expands as if it were made of brass, so the diameter must grow by 0.01 cm.
+
+1. $\theta = \dfrac{0.01}{1.9 \times 10^{-5} \times 5.00} = 105\text{ K}$ (to the nearest whole number)
+2. Final temperature: $20 + 105 = 125^\circ\text{C}$
+
+Option $105^\circ\text{C}$ is only the rise in temperature. Option $85^\circ\text{C}$ subtracts 20 instead of adding it. Option $73^\circ\text{C}$ uses $2\alpha$, but a diameter is a **length**.",,no
+Physics,Heat Energy,Thermal expansion,hard,"The density of a cooking oil is $900\text{ kg/m}^3$ at $20^\circ\text{C}$. Its cubic expansivity is $7.0 \times 10^{-4}\text{ K}^{-1}$. What is its density at $80^\circ\text{C}$, to the nearest whole number?",$938\text{ kg/m}^3$,$852\text{ kg/m}^3$,$864\text{ kg/m}^3$,$799\text{ kg/m}^3$,,C,"The mass stays the same but the volume grows, so the density **falls**. The temperature rise is $80 - 20 = 60\text{ K}$.
+
+$\rho_2 = \dfrac{\rho_1}{1 + \gamma\theta} = \dfrac{900}{1 + 7.0 \times 10^{-4} \times 60} = \dfrac{900}{1.042} = 864\text{ kg/m}^3$
+
+Option $938\text{ kg/m}^3$ multiplies by 1.042, but a hot liquid is less dense. Option $852\text{ kg/m}^3$ uses 80 as the temperature rise. Option $799\text{ kg/m}^3$ multiplies the expansivity by 3, but the value given is already the **cubic** one.",,no
+Physics,Heat Energy,Thermal expansion,hard,Water is cooled slowly from $10^\circ\text{C}$ to $0^\circ\text{C}$ without freezing. What happens to its **density**?,It increases all the time,It decreases all the time,It decreases until $4^\circ\text{C}$ and then increases,It increases until $4^\circ\text{C}$ and then decreases,,D,"From $10^\circ\text{C}$ to $4^\circ\text{C}$, water contracts like other liquids, so its density increases. From $4^\circ\text{C}$ to $0^\circ\text{C}$, it **expands**, so its density decreases.
+
+This is why ice forms at the **top** of a lake: the coldest water is less dense and stays at the surface.
+
+Option It increases all the time is true for most other liquids, but not for water. Option It decreases all the time would mean that water expands all the way from $10^\circ\text{C}$. Option It decreases until $4^\circ\text{C}$ and then increases describes the **volume**, not the density.",,no
+Physics,Heat Energy,Thermal expansion,hard,"At $0^\circ\text{C}$, an iron rod is 100.00 cm long and a copper rod is 99.97 cm long. At about what temperature will they have the **same** length? (Linear expansivities: iron $1.2 \times 10^{-5}\text{ K}^{-1}$, copper $1.7 \times 10^{-5}\text{ K}^{-1}$)",$60^\circ\text{C}$,$25^\circ\text{C}$,$18^\circ\text{C}$,$10^\circ\text{C}$,,A,"Both rods expand, but the copper one expands more and catches up. The copper must gain 0.03 cm on the iron.
+
+For each kelvin, the copper gains about $100 \times (1.7 - 1.2) \times 10^{-5} = 5 \times 10^{-4}\text{ cm}$.
+
+$\theta = \dfrac{0.03}{5 \times 10^{-4}} = 60\text{ K}$, so the temperature is about $60^\circ\text{C}$.
+
+Option $25^\circ\text{C}$ uses only the expansion of the iron. Option $18^\circ\text{C}$ uses only the expansion of the copper, as if the iron stayed the same. Option $10^\circ\text{C}$ adds the two expansivities instead of subtracting them.",,no
+Physics,Heat Energy,Temperature and thermometers,hard,A cup holds 0.2 kg of water at $90^\circ\text{C}$. A bathtub holds 100 kg of water at $40^\circ\text{C}$. The room is at $25^\circ\text{C}$. Which statement is correct?,"The cup is at a higher temperature, so it gives out more heat as it cools to room temperature","The cup is at a higher temperature, but the bathtub gives out more heat as it cools to room temperature",The bathtub is at a higher temperature because it holds more water,Both give out the same heat because both contain water,,B,"Temperature tells us how **hot** a body is. Heat is **energy**, and it also depends on the mass.
+
+- Cup: 0.2 kg cools by 65 K, and $0.2 \times 65 = 13$
+- Bathtub: 100 kg cools by 15 K, and $100 \times 15 = 1500$
+
+Both are water, so the bathtub gives out over 100 times as much heat.
+
+Option The cup is at a higher temperature, so it gives out more heat as it cools to room temperature mixes up temperature and heat. Option The bathtub is at a higher temperature because it holds more water is wrong because temperature does not depend on the amount of water. Option Both give out the same heat because both contain water ignores the different masses and temperatures.",,no

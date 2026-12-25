@@ -1,0 +1,97 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Alternating Current Circuits,Peak and r.m.s. values,easy,The peak value of an alternating current is 20 A. What is its **r.m.s.** value?,14.1 A,10.0 A,28.3 A,20.0 A,,A,"$I_{rms} = \dfrac{I_0}{\sqrt{2}} = \dfrac{20}{1.414} = 14.1\text{ A}$
+
+Option 10.0 A divides by 2 instead of $\sqrt{2}$. Option 28.3 A multiplies by $\sqrt{2}$, but the r.m.s. value is **smaller** than the peak value. Option 20.0 A is the peak value.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,easy,In which unit is the **impedance** of an a.c. circuit measured?,Henry,Ohm,Farad,Watt,,B,"Impedance is the total opposition to an alternating current: $Z = \dfrac{V}{I}$. So its unit is the **ohm**, as for resistance.
+
+Option Henry is the unit of inductance. Option Farad is the unit of capacitance. Option Watt is the unit of power.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,easy,What is the reactance of a 0.1 H inductor at a frequency of 50 Hz? (Take $\pi = 3.14$),$5.0\ \Omega$,$15.7\ \Omega$,$31.4\ \Omega$,$314.0\ \Omega$,,C,"$X_L = 2\pi fL = 2 \times 3.14 \times 50 \times 0.1 = 31.4\ \Omega$
+
+Option $5.0\ \Omega$ leaves out $2\pi$. Option $15.7\ \Omega$ leaves out the 2. Option $314.0\ \Omega$ leaves out the inductance.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,easy,An alternating voltage is connected to a pure **resistor**. How do the current and the voltage compare?,The current reaches its peak a quarter of a cycle earlier,The current reaches its peak a quarter of a cycle later,The current reaches its peak half a cycle later,They reach their peaks at the same time,,D,"In a resistor, $I = \dfrac{V}{R}$ at every moment. So the current and the voltage are **in phase**.
+
+Option The current reaches its peak a quarter of a cycle earlier is true of a capacitor. Option The current reaches its peak a quarter of a cycle later is true of an inductor. Option The current reaches its peak half a cycle later is not true of any of the three.",,no
+Physics,Alternating Current Circuits,Peak and r.m.s. values,easy,"An alternating voltage is given by $V = 20\sin 100\pi t$, where $V$ is in volts and $t$ in seconds. What is its **peak** value?",20.0 V,100.0 V,50.0 V,14.1 V,,A,"Compare with $V = V_0\sin 2\pi ft$. The number in front of the sine is the peak value, $V_0 = 20.0\text{ V}$.
+
+Option 100.0 V takes the number inside the sine. Option 50.0 V has the number for the **frequency**, since $2\pi f = 100\pi$. Option 14.1 V is the r.m.s. value.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,easy,"A series circuit contains a resistor, an inductor and a capacitor. Which two quantities are **equal** at resonance?",The resistance and the impedance of the capacitor,The two reactances,The inductance and the capacitance,The peak current and the r.m.s. current,,B,"At resonance, $X_L = X_C$. The two reactances **cancel**, so the impedance is just the resistance and the current is largest.
+
+Option The resistance and the impedance of the capacitor need not be equal. Option The inductance and the capacitance have different units, so they can't be equal. Option The peak current and the r.m.s. current are never equal, because the peak is $\sqrt{2}$ times as large.",,no
+Physics,Alternating Current Circuits,Peak and r.m.s. values,easy,The mains supply in a house is marked **230 V a.c.** Which value of the voltage is this?,The peak value,The average value over a cycle,The r.m.s. value,The lowest value,,C,"Supplies and a.c. meters are marked in **r.m.s.** values. This is the steady voltage that would give the same heating effect.
+
+Option The peak value is larger, about 325 V. Option The average value over a cycle is zero, because the voltage is positive for half the time and negative for the other half. Option The lowest value is about $-325\text{ V}$.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,easy,Which of these lets an **alternating** current flow in a circuit but blocks a steady direct current?,A resistor,An inductor,A closed switch,A capacitor,,D,"There is an insulator between the plates of a **capacitor**, so a steady current can't flow. An alternating voltage charges and discharges it again and again, so a current keeps flowing in the wires.
+
+Option A resistor and Option A closed switch let both kinds of current flow. Option An inductor does the opposite: it lets direct current flow easily and opposes alternating current.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,A resistance of $30\ \Omega$ and an inductor of reactance $40\ \Omega$ are in series. What is the **impedance**?,$50.0\ \Omega$,$70.0\ \Omega$,$10.0\ \Omega$,$26.5\ \Omega$,,A,"$Z = \sqrt{R^2 + X_L^2} = \sqrt{30^2 + 40^2} = \sqrt{2500} = 50.0\ \Omega$
+
+Option $70.0\ \Omega$ adds the two, but their voltages are not in phase. Option $10.0\ \Omega$ subtracts them. Option $26.5\ \Omega$ subtracts the squares instead of adding them.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,What is the reactance of a $4\ \mu\text{F}$ capacitor at a frequency of 100 Hz? (Take $\pi = 3.14$),$2500\ \Omega$,$398\ \Omega$,$796\ \Omega$,$199\ \Omega$,,B,"$X_C = \dfrac{1}{2\pi fC} = \dfrac{1}{2 \times 3.14 \times 100 \times 4 \times 10^{-6}} = 398\ \Omega$
+
+Option $2500\ \Omega$ leaves out $2\pi$. Option $796\ \Omega$ leaves out the 2. Option $199\ \Omega$ divides by 2 twice.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,An alternating voltage is connected to a pure **capacitor**. How is the current related to the voltage?,The current lags behind the voltage by $90^\circ$,The current is in phase with the voltage,The current leads the voltage by $90^\circ$,The current leads the voltage by $180^\circ$,,C,"The current is largest when the capacitor begins to charge. At that moment its voltage is still zero. So the current is **ahead** by a quarter of a cycle, $90^\circ$.
+
+Option The current lags behind the voltage by $90^\circ$ is true of an **inductor**. Option The current is in phase with the voltage is true of a resistor. Option The current leads the voltage by $180^\circ$ is half a cycle, which is too much.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,"In a series circuit, the r.m.s. voltages are 60 V across the resistor, 100 V across the inductor and 20 V across the capacitor. What is the voltage of the **supply**?",180 V,80 V,140 V,100 V,,D,"The voltages across the inductor and the capacitor are in **opposite** phase, and their difference is at right angles to $V_R$:
+
+$V = \sqrt{V_R^2 + (V_L - V_C)^2} = \sqrt{60^2 + 80^2} = 100\text{ V}$
+
+Option 180 V adds all three. Option 80 V is only the difference $V_L - V_C$. Option 140 V adds 60 V to this difference.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,medium,An a.c. circuit has a resistance of $40\ \Omega$ and an impedance of $50\ \Omega$. What is its **power factor**?,0.80,1.25,0.60,0.20,,A,"$\cos\phi = \dfrac{R}{Z} = \dfrac{40}{50} = 0.80$
+
+Option 1.25 turns the fraction upside down, but a power factor can't be more than 1. Option 0.60 is the sine of the phase angle. Option 0.20 is $1 - 0.80$.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,medium,An a.c. motor takes an r.m.s. current of 2 A from a 100 V r.m.s. supply. Its power factor is 0.6. What average power does it use?,200 W,120 W,160 W,333 W,,B,"$P = IV\cos\phi = 2 \times 100 \times 0.6 = 120\text{ W}$
+
+Option 200 W leaves out the power factor. Option 160 W uses $\sin\phi = 0.8$. Option 333 W divides by the power factor instead of multiplying.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,The frequency of an a.c. supply is **increased**. What happens to the reactance of an inductor and to that of a capacitor?,Both reactances increase,Both reactances decrease,"The inductor's reactance increases, and the capacitor's decreases","The inductor's reactance decreases, and the capacitor's increases",,C,"$X_L = 2\pi fL$, so it is **proportional** to the frequency. $X_C = \dfrac{1}{2\pi fC}$, so it is **inversely** proportional to the frequency.
+
+Option Both reactances increase is wrong for the capacitor. Option Both reactances decrease is wrong for the inductor. Option The inductor's reactance decreases, and the capacitor's increases happens when the frequency is lowered.",,no
+Physics,Alternating Current Circuits,Peak and r.m.s. values,medium,"An alternating current is given by $I = 8\sin 100\pi t$, where $I$ is in amperes and $t$ in seconds. What is the current at $t = \dfrac{1}{600}\text{ s}$?",8.0 A,6.9 A,5.7 A,4.0 A,,D,"$100\pi t = \dfrac{100\pi}{600} = \dfrac{\pi}{6}\text{ rad} = 30^\circ$
+
+$I = 8\sin 30^\circ = 4.0\text{ A}$
+
+Option 8.0 A is the peak value, which is reached at $90^\circ$. Option 6.9 A uses the cosine. Option 5.7 A is the r.m.s. value.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,medium,A coil has a resistance of $80\ \Omega$ and a reactance of $60\ \Omega$. It is connected to a 200 V r.m.s. supply. What current flows?,2.0 A,1.4 A,2.5 A,3.3 A,,A,"1. Impedance: $Z = \sqrt{80^2 + 60^2} = 100\ \Omega$
+2. Current: $I = \dfrac{200}{100} = 2.0\text{ A}$
+
+Option 1.4 A adds the resistance and the reactance to get $140\ \Omega$. Option 2.5 A uses only the resistance. Option 3.3 A uses only the reactance.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,medium,"An inductor is often used, instead of a resistor, to reduce the current in an a.c. circuit. What is the advantage?",It gives a larger current,It wastes very little energy as heat,It works better on direct current,It has no effect on the voltage,,B,"In a pure inductor, the current and the voltage are $90^\circ$ out of phase, so the average power is **zero**. A resistor turns electrical energy into heat all the time.
+
+Option It gives a larger current is wrong because the inductor is put there to reduce the current. Option It works better on direct current is wrong because its reactance to a steady current is zero. Option It has no effect on the voltage is wrong because part of the supply voltage is across it.",,no
+Physics,Alternating Current Circuits,Peak and r.m.s. values,medium,A heater uses 1150 W on a 230 V r.m.s. supply. What is the **peak** current in it?,5.0 A,3.5 A,7.1 A,10.0 A,,C,"1. R.m.s. current: $\dfrac{1150}{230} = 5.0\text{ A}$
+2. Peak current: $5.0 \times \sqrt{2} = 7.1\text{ A}$
+
+Option 5.0 A is the r.m.s. value. Option 3.5 A divides by $\sqrt{2}$ instead of multiplying. Option 10.0 A multiplies by 2 instead of $\sqrt{2}$.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,hard,A 0.1 H inductor and a $10\ \mu\text{F}$ capacitor are in series with a resistor. What is the **resonant frequency**? (Take $\pi = 3.14$),1000 Hz,318 Hz,80 Hz,159 Hz,,D,"1. $LC = 0.1 \times 10 \times 10^{-6} = 10^{-6}$, so $\sqrt{LC} = 10^{-3}$
+2. $f_0 = \dfrac{1}{2\pi\sqrt{LC}} = \dfrac{1}{2 \times 3.14 \times 10^{-3}} = 159\text{ Hz}$
+
+Option 1000 Hz leaves out $2\pi$, so it is the angular frequency in rad/s. Option 318 Hz leaves out the 2. Option 80 Hz divides by 2 twice.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,hard,A coil takes a current of 3.0 A from a 12 V **d.c.** supply. It takes only 2.4 A from a 12 V r.m.s. **a.c.** supply. What is the reactance of the coil on the a.c. supply?,$3.0\ \Omega$,$1.0\ \Omega$,$9.0\ \Omega$,$6.4\ \Omega$,,A,"1. On d.c., only the resistance acts: $R = \dfrac{12}{3.0} = 4\ \Omega$
+2. On a.c., the impedance acts: $Z = \dfrac{12}{2.4} = 5\ \Omega$
+3. $X_L = \sqrt{Z^2 - R^2} = \sqrt{25 - 16} = 3.0\ \Omega$
+
+Option $1.0\ \Omega$ just subtracts 4 from 5. Option $9.0\ \Omega$ forgets the square root, or adds 4 and 5. Option $6.4\ \Omega$ adds the squares instead of subtracting.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,hard,"A series circuit is at **resonance**. The resistance is $10\ \Omega$, and each reactance is $200\ \Omega$. The supply is 20 V r.m.s. What is the voltage across the capacitor?",20 V,400 V,19 V,40 V,,B,"1. At resonance, the impedance equals the resistance, so $I = \dfrac{20}{10} = 2\text{ A}$.
+2. $V_C = IX_C = 2 \times 200 = 400\text{ V}$
+
+The voltages across the inductor and the capacitor are both large, but they are opposite and **cancel**.
+
+Option 20 V is the voltage across the resistor. Option 19 V shares 20 V between $10\ \Omega$ and $200\ \Omega$, as in a d.c. circuit. Option 40 V multiplies the current by 20.",,no
+Physics,Alternating Current Circuits,Reactance and impedance,hard,"A series circuit has $R = 60\ \Omega$, $X_L = 100\ \Omega$ and $X_C = 40\ \Omega$. What is the **phase angle** between the supply voltage and the current?",$66.8^\circ$,$59.0^\circ$,$45.0^\circ$,$33.7^\circ$,,C,"$\tan\phi = \dfrac{X_L - X_C}{R} = \dfrac{100 - 40}{60} = 1$, so $\phi = 45.0^\circ$
+
+The current lags, because $X_L$ is larger than $X_C$.
+
+Option $66.8^\circ$ **adds** the two reactances. Option $59.0^\circ$ uses only the inductor. Option $33.7^\circ$ uses only the capacitor.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,hard,"A series circuit has $R = 12\ \Omega$, $X_L = 20\ \Omega$ and $X_C = 4\ \Omega$. It is connected to a 40 V r.m.s. supply. What average power does it use?",80 W,64 W,133 W,48 W,,D,"1. $Z = \sqrt{12^2 + (20 - 4)^2} = \sqrt{144 + 256} = 20\ \Omega$
+2. $I = \dfrac{40}{20} = 2\text{ A}$
+3. Only the resistor uses power: $P = I^2R = 2^2 \times 12 = 48\text{ W}$
+
+Option 80 W is $IV$, without the power factor of 0.6. Option 64 W uses the reactance of $16\ \Omega$ in place of the resistance. Option 133 W is $\dfrac{40^2}{12}$, which forgets the reactances.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,hard,"A series circuit with a resistor, an inductor and a capacitor is at resonance. The frequency of the supply is then **raised** a little. What happens?",The current becomes smaller and lags behind the voltage,The current becomes smaller and leads the voltage,The current becomes larger and lags behind the voltage,The current becomes larger and stays in phase with the voltage,,A,"Above the resonant frequency, $X_L$ is larger than $X_C$. The impedance goes up, so the current **falls**. The circuit now behaves like an inductor, so the current **lags**.
+
+Option The current becomes smaller and leads the voltage happens when the frequency is **lowered**. Option The current becomes larger and lags behind the voltage and Option The current becomes larger and stays in phase with the voltage are wrong because the current is already largest at resonance.",,no
+Physics,Alternating Current Circuits,Resonance and power in a.c. circuits,hard,What capacitance gives resonance at 50 Hz with an inductor of 1.0 H? (Take $\pi^2 = 10$),$400.0\ \mu\text{F}$,$10.0\ \mu\text{F}$,$40.0\ \mu\text{F}$,$100.0\ \mu\text{F}$,,B,"From $f = \dfrac{1}{2\pi\sqrt{LC}}$:
+
+$C = \dfrac{1}{4\pi^2f^2L} = \dfrac{1}{4 \times 10 \times 2500 \times 1.0} = 1.0 \times 10^{-5}\text{ F} = 10.0\ \mu\text{F}$
+
+Option $400.0\ \mu\text{F}$ leaves out $4\pi^2$. Option $40.0\ \mu\text{F}$ leaves out the 4. Option $100.0\ \mu\text{F}$ leaves out $\pi^2$.",,no

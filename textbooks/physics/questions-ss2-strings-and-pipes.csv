@@ -1,0 +1,110 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Sound,Vibrating strings,easy,A guitarist turns a peg to **tighten** a string. What happens to its note?,The pitch becomes higher,The pitch becomes lower,Only the loudness changes,Nothing changes,,A,"The frequency of a string is proportional to the square root of its **tension**. A tighter string vibrates faster, so the pitch is higher.
+
+Option The pitch becomes lower happens when the string is **loosened**. Option Only the loudness changes is wrong because the loudness depends on how hard the string is plucked. Option Nothing changes is wrong because this is how a guitar is tuned.",,no
+Physics,Sound,Vibrating strings,easy,A string 0.6 m long is fixed at both ends and gives its **fundamental** note. What is the wavelength of the wave on the string?,0.6 m,1.2 m,0.3 m,2.4 m,,B,"In the fundamental, the string vibrates in one loop, which is half a wavelength:
+
+$\lambda = 2l = 2 \times 0.6 = 1.2\text{ m}$
+
+Option 0.6 m takes the string as one whole wavelength, which is true for the first **overtone**. Option 0.3 m halves the length. Option 2.4 m uses $4l$, which is for a **closed pipe**.",,no
+Physics,Sound,Vibrating air columns and resonance,easy,Which harmonics can a pipe that is **closed at one end** give?,Only the even ones,All of them,Only the odd ones,Only the first one,,C,"A closed pipe has a node at the closed end and an antinode at the open end. Only $f_0$, $3f_0$, $5f_0$ and so on fit this, so only the **odd** harmonics are present.
+
+Option Only the even ones leaves out the fundamental, which is number 1. Option All of them is true for a pipe that is **open** at both ends. Option Only the first one is wrong because blowing harder gives the overtones as well.",,no
+Physics,Sound,Vibrating strings,easy,The fundamental frequency of a stretched string is 120 Hz. What is the frequency of its **third harmonic**?,40 Hz,240 Hz,123 Hz,360 Hz,,D,"The third harmonic has three times the fundamental frequency:
+
+$3 \times 120 = 360\text{ Hz}$
+
+Option 40 Hz divides by 3. Option 240 Hz is the **second** harmonic. Option 123 Hz adds 3.",,no
+Physics,Sound,Vibrating air columns and resonance,easy,Which of these is a **wind** instrument?,A flute,A guitar,A talking drum,A xylophone,,A,"In a **flute**, the player's breath makes a column of air vibrate.
+
+Option A guitar is a stringed instrument. Option A talking drum and Option A xylophone are percussion instruments, because they are struck.",,no
+Physics,Sound,Vibrating air columns and resonance,easy,Air vibrates in a pipe that is closed at one end. What is always found at the **closed end**?,An antinode,A node,A beat,An echo of a different pitch,,B,"The air next to the closed end cannot move, so there is a **node** there.
+
+Option An antinode is found at the **open** end, where the air is free to move. Option A beat is a rise and fall in loudness when two notes are nearly equal. Option An echo of a different pitch is wrong because reflection does not change the frequency.",,no
+Physics,Sound,Vibrating air columns and resonance,easy,When does **resonance** take place?,When a body is made to vibrate at a very low frequency,When two sounds travel in opposite directions,When a body is made to vibrate at its own natural frequency,When a body stops vibrating,,C,"If the force acts at the **natural frequency** of the body, each push adds to the last one, and the vibration becomes very large.
+
+Option When a body is made to vibrate at a very low frequency is wrong because the natural frequency may be high or low. Option When two sounds travel in opposite directions can give a stationary wave, but this alone is not resonance. Option When a body stops vibrating is the opposite of resonance.",,no
+Physics,Sound,Vibrating strings,easy,Why does a box guitar have a large **hollow body**?,It raises the pitch of the strings,It makes the strings lighter,It stops the strings from vibrating,"It makes a larger amount of air vibrate, so the sound is louder",,D,"A thin string moves very little air. The body is forced to vibrate with the string, and its large surface moves **much more air**, so the sound is louder.
+
+Option It raises the pitch of the strings is wrong because the body vibrates at the same frequency as the string. Option It makes the strings lighter is wrong because the body does not change the strings. Option It stops the strings from vibrating would give no sound.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,A pipe 25 cm long is closed at one end. What is its fundamental frequency? (Speed of sound = 340 m/s. Ignore the end correction.),340 Hz,680 Hz,1360 Hz,85 Hz,,A,"$\lambda = 4l = 4 \times 0.25 = 1.0\text{ m}$
+
+$f = \dfrac{v}{\lambda} = \dfrac{340}{1.0} = 340\text{ Hz}$
+
+Option 680 Hz uses $\lambda = 2l$, which is for an **open** pipe. Option 1360 Hz uses $\lambda = l$. Option 85 Hz multiplies 340 by 0.25.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,An organ pipe 85 cm long is **open at both ends**. What is its fundamental frequency? (Speed of sound = 340 m/s. Ignore the end correction.),100 Hz,200 Hz,400 Hz,289 Hz,,B,"$\lambda = 2l = 2 \times 0.85 = 1.7\text{ m}$
+
+$f = \dfrac{340}{1.7} = 200\text{ Hz}$
+
+Option 100 Hz uses $\lambda = 4l$, which is for a **closed** pipe. Option 400 Hz uses $\lambda = l$. Option 289 Hz multiplies 340 by 0.85.",,no
+Physics,Sound,Vibrating strings,medium,"A string gives a note of 150 Hz. Its tension is made **four times** as large, and its length does not change. What is the new frequency?",600 Hz,75 Hz,300 Hz,38 Hz,,C,"$f \propto \sqrt{T}$
+
+$f = 150 \times \sqrt{4} = 300\text{ Hz}$
+
+Option 600 Hz multiplies by 4 and forgets the square root. Option 75 Hz divides by 2, but a tighter string gives a **higher** note. Option 38 Hz divides by 4.",,no
+Physics,Sound,Vibrating strings,medium,A string 80 cm long gives a note of 300 Hz. The player presses it so that only 50 cm can vibrate. The tension does not change. What is the new frequency?,188 Hz,330 Hz,768 Hz,480 Hz,,D,"$f \propto \dfrac{1}{l}$, so $f_1l_1 = f_2l_2$:
+
+$f_2 = \dfrac{300 \times 80}{50} = 480\text{ Hz}$
+
+Option 188 Hz turns the lengths the wrong way round, but a shorter string gives a **higher** note. Option 330 Hz adds the change in length, 30, to the frequency. Option 768 Hz squares the ratio of the lengths.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,"A fork of 500 Hz is held over a resonance tube. Loud sounds are heard when the air column is 16 cm long, and next when it is 50 cm long. What is the speed of sound?",340 m/s,170 m/s,320 m/s,333 m/s,,A,"The two lengths differ by **half** a wavelength:
+
+$\lambda = 2(0.50 - 0.16) = 0.68\text{ m}$
+
+$v = f\lambda = 500 \times 0.68 = 340\text{ m/s}$
+
+Option 170 m/s takes the difference as a whole wavelength. Option 320 m/s uses only the first length, $4 \times 0.16$, and Option 333 m/s uses only the second, $\dfrac{4}{3} \times 0.50$. Both forget the end correction.",,no
+Physics,Sound,Vibrating strings,medium,A rope of mass 0.01 kg for each metre is stretched with a tension of 64 N. How fast does a wave travel along it?,6400 m/s,80 m/s,0.8 m/s,8 m/s,,B,"$v = \sqrt{\dfrac{T}{M}} = \sqrt{\dfrac{64}{0.01}} = \sqrt{6400} = 80\text{ m/s}$
+
+Option 6400 m/s forgets the square root. Option 0.8 m/s multiplies 64 by 0.01 and then takes the square root. Option 8 m/s is the square root of the tension only.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,"A radio picks up only **one** station at a time, although waves from many stations reach it. Which idea explains this?",Beats: the waves of all the stations are added together,Reverberation: the waves are reflected many times,Resonance: its circuit is tuned to the frequency of that station,Refraction: the waves bend as they enter the radio,,C,"Turning the knob changes the **natural frequency** of the circuit in the radio. Only the wave of the same frequency makes the circuit vibrate strongly. This is **resonance**.
+
+Option Beats: the waves of all the stations are added together would mix the stations, not choose one. Option Reverberation: the waves are reflected many times is about sound in a hall. Option Refraction: the waves bend as they enter the radio does not choose one frequency either.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,The fundamental frequency of a pipe closed at one end is 150 Hz. What is the frequency of its **first overtone**?,300 Hz,600 Hz,151 Hz,450 Hz,,D,"A closed pipe gives only the odd harmonics: $f_0$, $3f_0$, $5f_0$, and so on. The first overtone is the next one after the fundamental:
+
+$3 \times 150 = 450\text{ Hz}$
+
+Option 300 Hz is the first overtone of an **open** pipe. Option 600 Hz is four times the fundamental, and an even harmonic is not possible here. Option 151 Hz adds 1.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,An open pipe and a pipe closed at one end have the **same length**. How do their fundamental notes compare?,The open pipe has twice the frequency of the closed pipe,The closed pipe has twice the frequency of the open pipe,Both have the same frequency,The open pipe has four times the frequency of the closed pipe,,A,"Open pipe: $f = \dfrac{v}{2l}$. Closed pipe: $f = \dfrac{v}{4l}$. So the open pipe has **twice** the frequency and sounds one octave higher.
+
+Option The closed pipe has twice the frequency of the open pipe has the pipes the wrong way round. Option Both have the same frequency forgets that the closed end needs a node. Option The open pipe has four times the frequency of the closed pipe takes the 4 from one formula and forgets the 2 in the other.",,no
+Physics,Sound,Vibrating strings,medium,Two strings have the same length and the same tension. The thick string has **9 times** the mass per metre of the thin one. The thin string gives 330 Hz. What does the thick string give?,37 Hz,110 Hz,990 Hz,330 Hz,,B,"$f \propto \dfrac{1}{\sqrt{M}}$
+
+$f = \dfrac{330}{\sqrt{9}} = 110\text{ Hz}$
+
+Option 37 Hz divides by 9 and forgets the square root. Option 990 Hz multiplies by 3, but a heavier string gives a **lower** note. Option 330 Hz takes it that the mass does not matter.",,no
+Physics,Sound,Vibrating air columns and resonance,medium,"In a resonance tube experiment, why is a small **end correction** added to the length of the air column?",The node is a little above the water,The water rises while the fork is sounding,The antinode is a little above the open end,The fork changes its frequency near the tube,,C,"The air just outside the tube also vibrates, so the antinode is **slightly above** the open end. The true quarter wavelength is $l + c$.
+
+Option The node is a little above the water is wrong because the node is at the water surface, where the air cannot move. Option The water rises while the fork is sounding is wrong because the level is fixed when the length is read. Option The fork changes its frequency near the tube is wrong because the frequency of a fork is fixed.",,no
+Physics,Sound,Vibrating strings,hard,A wire 0.80 m long has a **total** mass of 2 g and is under a tension of 100 N. What is its fundamental frequency?,250 Hz,63 Hz,140 Hz,125 Hz,,D,"1. Mass per metre: $M = \dfrac{0.002}{0.80} = 0.0025\text{ kg/m}$
+2. $f = \dfrac{1}{2l}\sqrt{\dfrac{T}{M}} = \dfrac{1}{1.6}\sqrt{\dfrac{100}{0.0025}} = \dfrac{200}{1.6} = 125\text{ Hz}$
+
+Option 250 Hz uses $\dfrac{1}{l}$, which gives the first overtone. Option 63 Hz uses $\dfrac{1}{4l}$, as for a closed pipe. Option 140 Hz uses the total mass, 0.002 kg, as the mass per metre.",,no
+Physics,Sound,Vibrating air columns and resonance,hard,"With one tuning fork, a tube closed at one end by water resonates first at 15.5 cm and next at 49.5 cm. What is the **end correction**?",1.5 cm,17.0 cm,1.0 cm,18.5 cm,,A,"1. $\dfrac{\lambda}{2} = 49.5 - 15.5 = 34.0\text{ cm}$, so $\dfrac{\lambda}{4} = 17.0\text{ cm}$
+2. $l_1 + c = \dfrac{\lambda}{4}$, so $c = 17.0 - 15.5 = 1.5\text{ cm}$
+
+Option 17.0 cm is a quarter of the wavelength. Option 1.0 cm takes a third of the second length, 16.5 cm, and forgets that it needs the correction too. Option 18.5 cm subtracts 15.5 cm from half of the wavelength.",,no
+Physics,Sound,Vibrating air columns and resonance,hard,The first **overtone** of a closed pipe 30 cm long has the same frequency as the **fundamental** of an open pipe. How long is the open pipe? Ignore end corrections.,60 cm,20 cm,10 cm,45 cm,,B,"Closed pipe, first overtone: $f = \dfrac{3v}{4 \times 30} = \dfrac{v}{40}$
+
+Open pipe, fundamental: $f = \dfrac{v}{2L}$
+
+$2L = 40$, so $L = 20\text{ cm}$
+
+Option 60 cm uses the fundamental of the closed pipe, not its overtone. Option 10 cm is a quarter of the wavelength of 40 cm, not half. Option 45 cm multiplies 30 by $\dfrac{3}{2}$.",,no
+Physics,Sound,Vibrating strings,hard,"Two identical strings, each 50 cm long, both give 245 Hz. One of them is **shortened** to 49 cm with the same tension, and they are plucked together. How many beats are heard each second?",1,495,5,10,,C,"1. $f \propto \dfrac{1}{l}$: the shorter string gives $\dfrac{245 \times 50}{49} = 250\text{ Hz}$
+2. Beats: $250 - 245 = 5$ each second
+
+Option 1 takes the change of 1 cm as a change of 1 Hz. Option 495 adds the frequencies. Option 10 doubles the difference.",,no
+Physics,Sound,Vibrating strings,hard,A string under a tension of 50 N gives 200 Hz. What tension makes the **same length** of it give 240 Hz?,60 N,42 N,35 N,72 N,,D,"$f \propto \sqrt{T}$, so $T \propto f^2$:
+
+$T = 50 \times \left(\dfrac{240}{200}\right)^2 = 50 \times 1.44 = 72\text{ N}$
+
+Option 60 N forgets to square the ratio. Option 42 N divides by 1.2 and Option 35 N divides by 1.44, but a higher note needs a **larger** tension.",,no
+Physics,Sound,Vibrating air columns and resonance,hard,"A fork of 425 Hz sounds above a tall jar 1.1 m deep, which is full of water. The water is slowly run out until the jar is empty. How many times does the air column **resonate**? (Speed of sound = 340 m/s. Ignore the end correction.)",3,5,2,4,,A,"1. $\lambda = \dfrac{340}{425} = 0.80\text{ m}$
+2. A closed column resonates at $\dfrac{\lambda}{4}$, $\dfrac{3\lambda}{4}$, $\dfrac{5\lambda}{4}$ and so on: 0.20 m, 0.60 m, 1.00 m, 1.40 m
+3. Only the first **3** are within 1.1 m.
+
+Option 5 counts every 0.20 m, but only the odd multiples of $\dfrac{\lambda}{4}$ give resonance. Option 2 uses $\dfrac{\lambda}{2}$ and $\lambda$, which is for an open pipe. Option 4 counts 1.40 m as well, which is deeper than the jar.",,no
+Physics,Sound,Vibrating air columns and resonance,hard,"Four pendulums of lengths 20 cm, 40 cm, 60 cm and 80 cm hang from the same loose string. A fifth pendulum, 40 cm long, is tied to the string and set swinging. Which of the four swings with the **largest** amplitude?",The 20 cm one,The 40 cm one,The 80 cm one,They all swing equally,,B,"The natural frequency of a pendulum depends on its **length**. The 40 cm one has the same natural frequency as the driver, so it resonates and swings the most.
+
+Option The 20 cm one is light and quick, but its natural frequency is too high. Option The 80 cm one has a natural frequency that is too low. Option They all swing equally is wrong because the others make only small, forced vibrations.",,no

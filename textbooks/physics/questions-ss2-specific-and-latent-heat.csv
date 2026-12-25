@@ -1,0 +1,135 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Heat Energy,Specific heat capacity,easy,How much heat raises the temperature of 2 kg of water by $30^\circ\text{C}$? (Specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$),252 kJ,126 kJ,8.4 kJ,63 kJ,,A,"$H = mc\theta = 2 \times 4200 \times 30 = 252\,000\text{ J} = 252\text{ kJ}$
+
+Option 126 kJ leaves out the mass. Option 8.4 kJ leaves out the rise in temperature. Option 63 kJ divides by the mass instead of multiplying.",,no
+Physics,Heat Energy,Specific heat capacity,easy,A brass weight has a mass of 0.5 kg. The specific heat capacity of brass is $380\text{ J kg}^{-1}\text{ K}^{-1}$. What is the **heat capacity** of the weight?,760 J/K,190 J/K,380 J/K,380.5 J/K,,B,"$\text{Heat capacity} = mc = 0.5 \times 380 = 190\text{ J/K}$
+
+This is the heat that warms the whole weight by 1 K.
+
+Option 760 J/K divides by the mass. Option 380 J/K is the heat for each **kilogram**, not for the weight. Option 380.5 J/K adds the two numbers.",,no
+Physics,Heat Energy,Latent heat,easy,"How much heat melts 0.5 kg of ice at $0^\circ\text{C}$ to water at $0^\circ\text{C}$? (Specific latent heat of fusion of ice $= 336\,000\text{ J/kg}$)",672 kJ,336 kJ,168 kJ,0 kJ,,C,"$H = ml = 0.5 \times 336\,000 = 168\,000\text{ J} = 168\text{ kJ}$
+
+Option 672 kJ divides by the mass. Option 336 kJ is the heat for 1 kg. Option 0 kJ comes from the thought that no change in temperature means no heat, but melting needs heat.",,no
+Physics,Heat Energy,Latent heat,easy,What is **latent heat**?,Heat that raises the temperature of a substance by 1 K,Heat that a substance loses to the air,Heat that is stored in a hot solid,Heat that changes the state of a substance without changing its temperature,,D,"""Latent"" means hidden. During melting or boiling the heat does not show on a thermometer, because it is used to **separate the molecules**.
+
+Option Heat that raises the temperature of a substance by 1 K is the **heat capacity**. Option Heat that a substance loses to the air is only a loss of heat. Option Heat that is stored in a hot solid describes its internal energy.",,no
+Physics,Heat Energy,Specific heat capacity,easy,Equal masses of water and iron receive the same amount of heat. The iron becomes much hotter than the water. Why?,Iron has a smaller specific heat capacity,Iron has a larger specific heat capacity,Iron is denser than water,Iron is a solid and water is a liquid,,A,"$\theta = \dfrac{H}{mc}$. For the same heat and the same mass, a **smaller** specific heat capacity gives a larger rise in temperature.
+
+Option Iron has a larger specific heat capacity would make the iron warm up **less**. Option Iron is denser than water is true, but the masses are equal, so density does not matter. Option Iron is a solid and water is a liquid is true, but the state alone does not decide the rise in temperature.",,no
+Physics,Heat Energy,Latent heat,easy,What happens to the temperature of a pure crystalline substance while it is **freezing**?,It falls steadily,It stays constant,It rises steadily,It falls and then rises,,B,"While it freezes, the substance gives out **latent heat**. This replaces the heat lost to the surroundings, so the temperature does not change until all of it is solid.
+
+Option It falls steadily describes the liquid before freezing starts, and the solid after it ends. Option It rises steadily is wrong because heat is being lost. Option It falls and then rises is wrong for the same reason.",,no
+Physics,Heat Energy,Latent heat,easy,How much heat is given out when 0.1 kg of steam at $100^\circ\text{C}$ condenses to water at $100^\circ\text{C}$? (Specific latent heat of vaporization of water $= 2.26 \times 10^6\text{ J/kg}$),$2.26 \times 10^7\text{ J}$,$2.26 \times 10^6\text{ J}$,$2.26 \times 10^5\text{ J}$,$4.2 \times 10^4\text{ J}$,,C,"$H = mL = 0.1 \times 2.26 \times 10^6 = 2.26 \times 10^5\text{ J}$
+
+Option $2.26 \times 10^7\text{ J}$ divides by the mass. Option $2.26 \times 10^6\text{ J}$ is the heat for 1 kg. Option $4.2 \times 10^4\text{ J}$ is the heat that the water would give out in cooling from $100^\circ\text{C}$ to $0^\circ\text{C}$: $0.1 \times 4200 \times 100$.",,no
+Physics,Heat Energy,Specific heat capacity,easy,Why is a calorimeter **lagged** (wrapped in cotton wool or felt)?,To make the water boil faster,To make the calorimeter lighter,To raise the specific heat capacity of the water,To reduce the heat lost to the surroundings,,D,"Cotton wool and felt hold trapped air, which is a poor conductor. The lagging **reduces the heat lost**, so the heat lost by the hot body is nearly equal to the heat gained by the cold one.
+
+Option To make the water boil faster is wrong because the water is not boiled in this experiment. Option To make the calorimeter lighter is wrong because lagging adds mass. Option To raise the specific heat capacity of the water is wrong because this is a property of the water itself.",,no
+Physics,Heat Energy,Specific heat capacity,medium,0.2 kg of water at $80^\circ\text{C}$ is mixed with 0.6 kg of water at $20^\circ\text{C}$. What is the final temperature? Ignore heat losses.,$35^\circ\text{C}$,$50^\circ\text{C}$,$65^\circ\text{C}$,$40^\circ\text{C}$,,A,"Heat lost by the hot water = heat gained by the cold water:
+
+$0.2(80 - \theta) = 0.6(\theta - 20)$
+
+$16 - 0.2\theta = 0.6\theta - 12$
+
+$28 = 0.8\theta$, so $\theta = 35^\circ\text{C}$
+
+Option $50^\circ\text{C}$ is the average of the temperatures, which is right only for equal masses. Option $65^\circ\text{C}$ mixes up the two masses. Option $40^\circ\text{C}$ takes the rise as $\dfrac{0.2}{0.6}$ of $60^\circ\text{C}$ instead of $\dfrac{0.2}{0.8}$.",,no
+Physics,Heat Energy,Specific heat capacity,medium,A 50 W heater warms a 1 kg metal block for 4 minutes. The temperature of the block rises by $25^\circ\text{C}$. What is the specific heat capacity of the metal? Ignore heat losses.,$8\text{ J kg}^{-1}\text{ K}^{-1}$,$480\text{ J kg}^{-1}\text{ K}^{-1}$,"$12\,000\text{ J kg}^{-1}\text{ K}^{-1}$",$2\text{ J kg}^{-1}\text{ K}^{-1}$,,B,"1. Heat supplied: $Pt = 50 \times (4 \times 60) = 12\,000\text{ J}$
+2. $c = \dfrac{H}{m\theta} = \dfrac{12\,000}{1 \times 25} = 480\text{ J kg}^{-1}\text{ K}^{-1}$
+
+Option $8\text{ J kg}^{-1}\text{ K}^{-1}$ leaves the time in minutes. Option $12\,000\text{ J kg}^{-1}\text{ K}^{-1}$ has the number for the heat supplied. Option $2\text{ J kg}^{-1}\text{ K}^{-1}$ divides the power by the rise in temperature and leaves out the time.",,no
+Physics,Heat Energy,Latent heat,medium,"How much heat changes 0.1 kg of ice at $0^\circ\text{C}$ to water at $40^\circ\text{C}$? (Specific latent heat of fusion of ice $= 336\,000\text{ J/kg}$, specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$)",33.6 kJ,16.8 kJ,50.4 kJ,504 kJ,,C,"1. Melt the ice: $0.1 \times 336\,000 = 33\,600\text{ J}$
+2. Warm the water: $0.1 \times 4200 \times 40 = 16\,800\text{ J}$
+3. Total: $50\,400\text{ J} = 50.4\text{ kJ}$
+
+Option 33.6 kJ only melts the ice. Option 16.8 kJ only warms the water. Option 504 kJ leaves out the mass of 0.1 kg.",,no
+Physics,Heat Energy,Latent heat,medium,Why does steam at $100^\circ\text{C}$ burn the skin more badly than the same mass of boiling water at $100^\circ\text{C}$?,Steam is at a higher temperature,Steam has a larger specific heat capacity,Steam stays on the skin for longer,Steam gives out latent heat as it condenses on the skin,,D,"When steam touches the skin, it turns to water and gives out its large **latent heat of vaporization**. The hot water that forms then cools and gives out more heat.
+
+Option Steam is at a higher temperature is wrong because both are at $100^\circ\text{C}$. Option Steam has a larger specific heat capacity is wrong because the specific heat capacity of steam is about half that of water. Option Steam stays on the skin for longer is not the reason, because the steam turns to water at once.",,no
+Physics,Heat Energy,Latent heat,medium,A 500 W heater is placed in water that is already boiling. How much water boils away in 7 minutes? (Specific latent heat of vaporization of water $= 2.26 \times 10^6\text{ J/kg}$),0.093 kg,0.0015 kg,0.50 kg,10.8 kg,,A,"1. Heat supplied: $500 \times 7 \times 60 = 210\,000\text{ J}$
+2. $m = \dfrac{H}{L} = \dfrac{210\,000}{2.26 \times 10^6} = 0.093\text{ kg}$
+
+Option 0.0015 kg leaves the time in minutes. Option 0.50 kg uses $4200 \times 100$ in place of $L$, but the water is already at its boiling point. Option 10.8 kg divides the wrong way round.",,no
+Physics,Heat Energy,Specific heat capacity,medium,"A stone falls from the top of a cliff 84 m high into the sea. All its potential energy becomes heat **in the stone**. By how much does its temperature rise? (Specific heat capacity of the stone $= 840\text{ J kg}^{-1}\text{ K}^{-1}$, $g = 10\text{ m/s}^2$)",0.1 K,1 K,10 K,0.01 K,,B,"$mgh = mc\theta$. The mass cancels:
+
+$\theta = \dfrac{gh}{c} = \dfrac{10 \times 84}{840} = 1\text{ K}$
+
+Option 0.1 K leaves out $g$. Option 10 K multiplies by $g$ twice. Option 0.01 K divides by $g$ instead of multiplying.",,no
+Physics,Heat Energy,Specific heat capacity,medium,A copper block of mass 0.3 kg at $100^\circ\text{C}$ is dropped into 0.1 kg of oil at $20^\circ\text{C}$. The final temperature is $60^\circ\text{C}$. What is the specific heat capacity of the oil? Ignore other heat exchanges. (Specific heat capacity of copper $= 400\text{ J kg}^{-1}\text{ K}^{-1}$),$133\text{ J kg}^{-1}\text{ K}^{-1}$,$400\text{ J kg}^{-1}\text{ K}^{-1}$,$1200\text{ J kg}^{-1}\text{ K}^{-1}$,$2400\text{ J kg}^{-1}\text{ K}^{-1}$,,C,"Heat lost by the copper = heat gained by the oil:
+
+$0.3 \times 400 \times (100 - 60) = 0.1 \times c \times (60 - 20)$
+
+$4800 = 4c$, so $c = 1200\text{ J kg}^{-1}\text{ K}^{-1}$
+
+Option $133\text{ J kg}^{-1}\text{ K}^{-1}$ mixes up the two masses. Option $400\text{ J kg}^{-1}\text{ K}^{-1}$ forgets that the masses are different. Option $2400\text{ J kg}^{-1}\text{ K}^{-1}$ uses $100 - 20 = 80^\circ\text{C}$ for the fall in temperature of the copper.",,no
+Physics,Heat Energy,Latent heat,medium,"A thin wire with heavy weights at its ends passes slowly through a block of ice, but the block stays in one piece. What is the reason?",The wire is hot and melts the ice,The wire cuts the ice like a saw,The weights make the ice evaporate,"The pressure melts the ice under the wire, and the water freezes again above it",,D,"High pressure **lowers the melting point** of ice, so the ice under the wire melts. The water flows round to the top of the wire, where the pressure is normal, and freezes again. This is called **regelation**.
+
+Option The wire is hot and melts the ice would leave a cut behind, and the wire is not heated. Option The wire cuts the ice like a saw would also leave the block in two pieces. Option The weights make the ice evaporate is wrong because the weights only add pressure.",,no
+Physics,Heat Energy,Latent heat,medium,"The table shows the temperature of a substance that is heated at a steady rate.
+
+| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 |
+|---|---|---|---|---|---|---|
+| Temperature (°C) | 40 | 60 | 80 | 80 | 80 | 95 |
+
+It is solid at first. What is its **melting point**?",$80^\circ\text{C}$,$40^\circ\text{C}$,$95^\circ\text{C}$,$60^\circ\text{C}$,,A,"The temperature stays at $80^\circ\text{C}$ from 4 to 8 minutes, although heat is still being supplied. The heat is melting the solid.
+
+Option $40^\circ\text{C}$ is the starting temperature. Option $95^\circ\text{C}$ is the temperature of the **liquid** after melting. Option $60^\circ\text{C}$ is only a point on the way up.",,no
+Physics,Heat Energy,Latent heat,medium,Why is ice at $0^\circ\text{C}$ better for keeping fish cold than the same mass of water at $0^\circ\text{C}$?,The ice is colder than the water,The ice takes in latent heat from the fish as it melts,The ice gives out latent heat as it melts,The ice is a better conductor than metal,,B,"Both are at the same temperature, but the ice must first take in a large amount of **latent heat** to melt. It takes this heat from the fish while it stays at $0^\circ\text{C}$.
+
+Option The ice is colder than the water is wrong because both are at $0^\circ\text{C}$. Option The ice gives out latent heat as it melts has the direction wrong. Latent heat is given out in **freezing**. Option The ice is a better conductor than metal is wrong, and it has nothing to do with the question.",,no
+Physics,Heat Energy,Specific heat capacity,medium,A car of mass 1000 kg moving at 20 m/s is stopped by its brakes. The brakes contain 8 kg of steel of specific heat capacity $500\text{ J kg}^{-1}\text{ K}^{-1}$. All the energy goes into the brakes. By how much does their temperature rise?,100 K,2.5 K,50 K,25 K,,C,"1. Kinetic energy: $\dfrac{1}{2} \times 1000 \times 20^2 = 200\,000\text{ J}$
+2. $\theta = \dfrac{200\,000}{8 \times 500} = 50\text{ K}$
+
+Option 100 K leaves out the $\dfrac{1}{2}$ in the kinetic energy. Option 2.5 K forgets to square the speed. Option 25 K halves the kinetic energy twice.",,no
+Physics,Heat Energy,Latent heat,hard,"What mass of ice at $0^\circ\text{C}$ must be added to 0.4 kg of a drink at $30^\circ\text{C}$ to cool it to $10^\circ\text{C}$? All the ice melts. Take the drink as water. (Specific latent heat of fusion of ice $= 336\,000\text{ J/kg}$, specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$)",0.100 kg,0.150 kg,0.800 kg,0.089 kg,,D,"Heat lost by the drink = heat to melt the ice + heat to warm the melted ice to $10^\circ\text{C}$:
+
+$0.4 \times 4200 \times 20 = m \times 336\,000 + m \times 4200 \times 10$
+
+$33\,600 = 378\,000m$, so $m = 0.089\text{ kg}$
+
+Option 0.100 kg forgets to warm the melted ice from $0^\circ\text{C}$ to $10^\circ\text{C}$. Option 0.150 kg cools the drink by $30^\circ\text{C}$ instead of $20^\circ\text{C}$, and also forgets the melted ice. Option 0.800 kg leaves out the latent heat.",,no
+Physics,Heat Energy,Latent heat,hard,"A kettle takes 5 minutes to raise some water from $20^\circ\text{C}$ to $100^\circ\text{C}$. How much **longer** will it take to boil all the water away? The kettle supplies heat at a steady rate. (Specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$, specific latent heat of vaporization $= 2.26 \times 10^6\text{ J/kg}$)",33.6 minutes,26.9 minutes,38.6 minutes,0.7 minutes,,A,"The time is proportional to the heat needed, and the mass cancels:
+
+$\dfrac{t}{5} = \dfrac{mL}{mc\theta} = \dfrac{2.26 \times 10^6}{4200 \times 80} = \dfrac{2\,260\,000}{336\,000} = 6.73$
+
+$t = 5 \times 6.73 = 33.6\text{ minutes}$
+
+Option 26.9 minutes uses a rise of $100^\circ\text{C}$ instead of $80^\circ\text{C}$. Option 38.6 minutes is the total time, with the first 5 minutes included. Option 0.7 minutes divides the wrong way round.",,no
+Physics,Heat Energy,Latent heat,hard,"0.5 kg of ice at $0^\circ\text{C}$ is put into 0.5 kg of water at $60^\circ\text{C}$ in a lagged vessel. (Specific latent heat of fusion of ice $= 336\,000\text{ J/kg}$, specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$. Ignore the vessel.) What mass of ice **melts**?",0.500 kg,0.375 kg,0.125 kg,0.750 kg,,B,"1. The greatest heat the water can give, in cooling to $0^\circ\text{C}$: $0.5 \times 4200 \times 60 = 126\,000\text{ J}$
+2. Heat needed to melt all the ice: $0.5 \times 336\,000 = 168\,000\text{ J}$
+
+There is not enough heat to melt all of it. The mixture stays at $0^\circ\text{C}$, and the mass melted is:
+
+$m = \dfrac{126\,000}{336\,000} = 0.375\text{ kg}$
+
+Option 0.500 kg takes it that all the ice melts. Option 0.125 kg is the mass of ice that is **left**. Option 0.750 kg uses the total mass, 1 kg, for the hot water.",,no
+Physics,Heat Energy,Latent heat,hard,"0.02 kg of steam at $100^\circ\text{C}$ is passed into 0.5 kg of water at $20^\circ\text{C}$, and all of it condenses. What is the final temperature? Ignore heat losses and the container. (Specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$, specific latent heat of vaporization $= 2.26 \times 10^6\text{ J/kg}$)",$23.1^\circ\text{C}$,$40.7^\circ\text{C}$,$43.8^\circ\text{C}$,$41.5^\circ\text{C}$,,C,"Heat given out by the steam (condensing, then cooling) = heat gained by the water:
+
+$0.02 \times 2.26 \times 10^6 + 0.02 \times 4200(100 - \theta) = 0.5 \times 4200(\theta - 20)$
+
+$45\,200 + 8400 - 84\theta = 2100\theta - 42\,000$
+
+$95\,600 = 2184\theta$, so $\theta = 43.8^\circ\text{C}$
+
+Option $23.1^\circ\text{C}$ leaves out the latent heat. Option $40.7^\circ\text{C}$ warms 0.52 kg with only the latent heat, and leaves out the heat from the condensed steam. Option $41.5^\circ\text{C}$ warms 0.5 kg with only the latent heat.",,no
+Physics,Heat Energy,Specific heat capacity,hard,A shower heats water from $25^\circ\text{C}$ to $40^\circ\text{C}$ as it flows through at 0.05 kg every second. What power does the heater supply to the water? (Specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$),8.40 kW,5.25 kW,63.0 kW,3.15 kW,,D,"Power is the heat supplied **each second**:
+
+$P = 0.05 \times 4200 \times (40 - 25) = 3150\text{ W} = 3.15\text{ kW}$
+
+Option 8.40 kW uses the final temperature instead of the rise. Option 5.25 kW uses the first temperature. Option 63.0 kW leaves out the mass of water each second.",,no
+Physics,Heat Energy,Specific heat capacity,hard,"A calorimeter of heat capacity 80 J/K holds 0.2 kg of water at $25^\circ\text{C}$. A metal block of mass 0.4 kg at $95^\circ\text{C}$ is added, and the final temperature is $35^\circ\text{C}$. What is the specific heat capacity of the metal? (Specific heat capacity of water $= 4200\text{ J kg}^{-1}\text{ K}^{-1}$)",$383\text{ J kg}^{-1}\text{ K}^{-1}$,$350\text{ J kg}^{-1}\text{ K}^{-1}$,$317\text{ J kg}^{-1}\text{ K}^{-1}$,$2300\text{ J kg}^{-1}\text{ K}^{-1}$,,A,"Heat lost by the metal = heat gained by the water **and** the calorimeter:
+
+$0.4 \times c \times (95 - 35) = (0.2 \times 4200 + 80) \times (35 - 25)$
+
+$24c = 9200$, so $c = 383\text{ J kg}^{-1}\text{ K}^{-1}$
+
+Option $350\text{ J kg}^{-1}\text{ K}^{-1}$ forgets the calorimeter. Option $317\text{ J kg}^{-1}\text{ K}^{-1}$ subtracts the heat of the calorimeter instead of adding it. Option $2300\text{ J kg}^{-1}\text{ K}^{-1}$ gives the metal the same change in temperature as the water.",,no
+Physics,Heat Energy,Latent heat,hard,"A lead bullet at $27^\circ\text{C}$ hits a steel plate and just melts completely. All its kinetic energy heats the bullet. What was its speed? (For lead: melting point $327^\circ\text{C}$, specific heat capacity $130\text{ J kg}^{-1}\text{ K}^{-1}$, specific latent heat of fusion $25\,000\text{ J/kg}$)",279 m/s,358 m/s,253 m/s,224 m/s,,B,"For each kilogram:
+
+1. Warm the lead: $130 \times (327 - 27) = 39\,000\text{ J}$
+2. Melt it: $25\,000\text{ J}$
+3. Total: $64\,000\text{ J}$
+
+$\dfrac{1}{2}v^2 = 64\,000$, so $v = \sqrt{128\,000} = 358\text{ m/s}$
+
+Option 279 m/s forgets the latent heat. Option 253 m/s leaves out the $\dfrac{1}{2}$. Option 224 m/s forgets to warm the lead to its melting point.",,no

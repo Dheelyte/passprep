@@ -1,0 +1,96 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,easy,Which material is best for the core of an **electromagnet**?,Soft iron,Steel,Copper,Plastic,,A,"**Soft iron** becomes a strong magnet when the current flows and loses its magnetism as soon as the current stops.
+
+Option Steel stays magnetised after the current stops, so it can't be switched off. Option Copper and Option Plastic are not magnetic materials, so they don't make the magnet stronger.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,easy,What is the shape of the magnetic field lines around a long **straight wire** that carries a current?,Straight lines along the wire,Circles with the wire at their centre,Straight lines pointing away from the wire,Loops from one end of the wire to the other,,B,"Iron filings on a card around the wire form **circles**, with the wire at the centre.
+
+Option Straight lines along the wire is wrong because the field goes round the wire, not along it. Option Straight lines pointing away from the wire is the shape of the **electric** field of a charged wire. Option Loops from one end of the wire to the other is like the field of a bar magnet or a solenoid.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,easy,Which material is best for a **compass needle**?,Soft iron,Brass,Steel,Aluminium,,C,"A compass needle must be a **permanent** magnet. Steel is hard to magnetise, but it keeps its magnetism for a long time.
+
+Option Soft iron loses its magnetism easily. Option Brass and Option Aluminium can't be made into magnets.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,easy,What is the **angle of dip** at the Earth's magnetic poles?,$0^\circ$,$45^\circ$,$180^\circ$,$90^\circ$,,D,"At the magnetic poles, the Earth's field is **vertical**, so a dip needle points straight up and down. The angle from the horizontal is $90^\circ$.
+
+Option $0^\circ$ is the dip at the magnetic equator, where the field is horizontal. Option $45^\circ$ is found at some places between the equator and the poles. Option $180^\circ$ is not possible because the dip is never more than $90^\circ$.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,easy,A current flows through a long solenoid. What does the magnetic field **outside** it look like?,The field of a bar magnet,The field of a single straight wire,The field between two charged plates,The field of a single point charge,,A,"One end of the solenoid acts as a north pole and the other end as a south pole, just like a **bar magnet**.
+
+Option The field of a single straight wire is a set of circles. Option The field between two charged plates is an electric field of parallel lines. Option The field of a single point charge is an electric field that spreads out in all directions.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,easy,Which of these will **weaken** a permanent magnet?,Wrapping it in paper,Heating it until it is red-hot,Keeping it with soft-iron keepers,Dipping it in cold water,,B,"Strong heating makes the particles vibrate so much that their magnetic order is **destroyed**.
+
+Option Wrapping it in paper does not affect the magnetism. Option Keeping it with soft-iron keepers helps the magnet to stay strong. Option Dipping it in cold water does not disturb the order of the particles.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,easy,A compass needle does not point exactly to the true (geographic) north. What is the angle between the **magnetic north** and the **true north** called?,The angle of dip,The angle of incidence,The angle of declination,The angle of friction,,C,"The angle between the magnetic north and the true north is the **declination** (or variation) of the place.
+
+Option The angle of dip is the angle between the Earth's field and the **horizontal**. Option The angle of incidence is used for light rays. Option The angle of friction is used for a surface on which a body is about to slide.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,easy,How can a delicate instrument be protected from the field of a strong magnet near it?,Put it inside a box of wood,Put it inside a box of glass,Put it inside a plastic bag,Put it inside a box of soft iron,,D,"The magnetic field lines pass through the **soft iron** more easily than through the air. They go round the space inside the box, so the instrument is screened.
+
+Option Put it inside a box of wood, Option Put it inside a box of glass and Option Put it inside a plastic bag do not work because magnetic field lines pass straight through these materials.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,"At a certain place, the Earth's magnetic field is $5.0 \times 10^{-5}\text{ T}$ and the angle of dip is $60^\circ$. What is the **horizontal** component of the field?",$2.5 \times 10^{-5}\text{ T}$,$4.3 \times 10^{-5}\text{ T}$,$8.7 \times 10^{-5}\text{ T}$,$1.0 \times 10^{-4}\text{ T}$,,A,"The dip is measured from the horizontal, so use the cosine:
+
+$H = B\cos\theta = 5.0 \times 10^{-5} \times \cos 60^\circ = 2.5 \times 10^{-5}\text{ T}$
+
+Option $4.3 \times 10^{-5}\text{ T}$ uses the sine, which gives the **vertical** component. Option $8.7 \times 10^{-5}\text{ T}$ uses the tangent. Option $1.0 \times 10^{-4}\text{ T}$ divides by the cosine, but a component can't be larger than the whole field.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,"At a certain place, the Earth's field has a horizontal component of $3.0 \times 10^{-5}\text{ T}$ and a vertical component of $4.0 \times 10^{-5}\text{ T}$. What is the angle of dip?",$36.9^\circ$,$53.1^\circ$,$48.6^\circ$,$41.4^\circ$,,B,"$\tan\theta = \dfrac{V}{H} = \dfrac{4.0}{3.0} = 1.333$, so $\theta = 53.1^\circ$
+
+Option $36.9^\circ$ turns the fraction upside down, which gives the angle with the **vertical**. Option $48.6^\circ$ uses $\sin\theta = \dfrac{3}{4}$. Option $41.4^\circ$ uses $\cos\theta = \dfrac{3}{4}$. The total field, not a component, belongs in these two ratios.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,You look at one end of a solenoid and see that the current flows **anticlockwise**. What is this end?,A south pole,Not a pole at all,A north pole,A north pole and a south pole in turn,,C,"Curl the fingers of the right hand in the direction of the current. The thumb points out of the end, towards you. Field lines come **out** of a north pole.
+
+Option A south pole is what you see when the current is clockwise. Option Not a pole at all is wrong because each end of a solenoid is a pole. Option A north pole and a south pole in turn happens only with an alternating current.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,medium,"In an electric bell, the electromagnet pulls the hammer onto the gong. Why does the hammer then **spring back**?",The gong pushes it back with an equal charge,The electromagnet changes to a north pole,The battery is used up at each stroke,"Its movement opens the contact, so the current stops",,D,"When the hammer moves, the **contact opens** and breaks the circuit. The soft iron loses its magnetism, and the spring pulls the hammer back. The contact then closes again and the action repeats.
+
+Option The gong pushes it back with an equal charge is wrong because the bell does not work by charges. Option The electromagnet changes to a north pole is wrong because either pole attracts soft iron. Option The battery is used up at each stroke is wrong because the bell rings for a long time on one battery.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,"In a certain town, a compass points $4^\circ$ **west** of the true north. The compass bearing of a tower is $050^\circ$. What is its true bearing?",$046^\circ$,$054^\circ$,$050^\circ$,$042^\circ$,,A,"The compass measures from a line that is $4^\circ$ to the west of the true north. So every compass bearing is $4^\circ$ too **large**:
+
+$50^\circ - 4^\circ = 046^\circ$
+
+Option $054^\circ$ is right if the declination is to the **east**. Option $050^\circ$ does not make any correction. Option $042^\circ$ makes the correction twice.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,medium,"Two rods, P and Q, are put in turn into a solenoid. The table shows how many pins each rod holds.
+
+| Rod | Current on | Current off |
+|---|---|---|
+| P | 30 pins | 1 pin |
+| Q | 18 pins | 15 pins |
+
+Which rod should be used for a lifting magnet in a scrapyard, and why?","Q, because it keeps its magnetism","P, because it is a strong magnet only while the current flows","P, because it can never be magnetised","Q, because it holds more pins while the current flows",,B,"A lifting magnet must be **strong** when it is on and must **drop** its load when it is off. Rod P does both. It behaves like soft iron.
+
+Option Q, because it keeps its magnetism would never let go of the load. Rod Q behaves like steel. Option P, because it can never be magnetised is wrong because P holds 30 pins. Option Q, because it holds more pins while the current flows is wrong because Q holds only 18.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,medium,A steel bar XY is stroked many times from X to Y with the **north** pole of a magnet. The magnet is lifted high above the bar on the way back. What is produced?,A north pole at Y,No pole at X or Y,A south pole at Y,A north pole at both X and Y,,C,"The end where the stroking **finishes** gets the pole that is **opposite** to the stroking pole. The magnet leaves at Y with a north pole, so Y becomes a south pole and X a north pole.
+
+Option A north pole at Y gives Y the same pole as the magnet. Option No pole at X or Y is wrong because steel is magnetised by stroking. Option A north pole at both X and Y can't come from single touch in one direction.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,medium,What is the **best** way to remove all the magnetism from a steel bar without damaging it?,Leave it in a coil that carries direct current,Stroke it in one direction with a strong magnet,Keep it in a refrigerator,Draw it slowly out of a coil that carries alternating current,,D,"The alternating current reverses the magnetism many times each second. As the bar moves away, each reversal is **weaker** than the one before, until nothing is left.
+
+Option Leave it in a coil that carries direct current and Option Stroke it in one direction with a strong magnet are ways of **making** a magnet. Option Keep it in a refrigerator is wrong because cooling does not destroy magnetism.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,"At a point near a bar magnet, a compass needle does not point in any special direction, because the total horizontal field there is zero. The horizontal component of the Earth's field is $1.8 \times 10^{-5}\text{ T}$. What is the size of the magnet's own horizontal field at this point?",$1.8 \times 10^{-5}\text{ T}$,$3.6 \times 10^{-5}\text{ T}$,$0\text{ T}$,$0.9 \times 10^{-5}\text{ T}$,,A,"This is a **neutral point**. The field of the magnet is equal to the Earth's field and opposite to it, so they cancel:
+
+$1.8 \times 10^{-5} - 1.8 \times 10^{-5} = 0$
+
+Option $3.6 \times 10^{-5}\text{ T}$ is twice the Earth's field, so the two would not cancel. Option $0\text{ T}$ is the **total** field, not the magnet's own field. Option $0.9 \times 10^{-5}\text{ T}$ is only half of what is needed.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,medium,Which change makes an electromagnet **stronger**?,Changing the iron core to a copper one,Using more turns of wire in the same length,Reversing the direction of the current,Using a smaller current,,B,"The field of a coil grows with the current and with the **number of turns** in each centimetre.
+
+Option Changing the iron core to a copper one makes it much weaker because copper is not a magnetic material. Option Reversing the direction of the current only exchanges the two poles. Option Using a smaller current makes it weaker.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,medium,A vertical wire passes through a horizontal card. The current flows **upwards**. You look down at the card from above. In which direction does the magnetic field go round the wire?,Clockwise,Towards the wire from all sides,Anticlockwise,Away from the wire on all sides,,C,"Hold the wire with the **right hand**, with the thumb pointing up, along the current. Seen from above, the fingers curl anticlockwise.
+
+Option Clockwise is right for a current that flows **downwards**, or if the left hand is used. Option Towards the wire from all sides and Option Away from the wire on all sides are wrong because the field lines are circles round the wire.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,hard,"At a certain place, the horizontal component of the Earth's field is $1.5 \times 10^{-5}\text{ T}$ and the vertical component is $3.6 \times 10^{-5}\text{ T}$. What is the **total** field?",$5.1 \times 10^{-5}\text{ T}$,$2.1 \times 10^{-5}\text{ T}$,$3.3 \times 10^{-5}\text{ T}$,$3.9 \times 10^{-5}\text{ T}$,,D,"The two components are at **right angles**, so use Pythagoras:
+
+$B = \sqrt{H^2 + V^2} = \sqrt{1.5^2 + 3.6^2} \times 10^{-5} = \sqrt{15.21} \times 10^{-5} = 3.9 \times 10^{-5}\text{ T}$
+
+Option $5.1 \times 10^{-5}\text{ T}$ adds the components as if they had the same direction. Option $2.1 \times 10^{-5}\text{ T}$ subtracts them. Option $3.3 \times 10^{-5}\text{ T}$ subtracts the squares instead of adding them.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,hard,A boat must sail on a true bearing of $120^\circ$. The magnetic north there is $8^\circ$ **east** of the true north. What bearing must the compass show?,$112^\circ$,$128^\circ$,$120^\circ$,$104^\circ$,,A,"The compass measures from a line that is already $8^\circ$ to the east. So the compass bearing is $8^\circ$ **less** than the true bearing:
+
+$120^\circ - 8^\circ = 112^\circ$
+
+Option $128^\circ$ adds the declination, which is right when it is to the west. Option $120^\circ$ makes no correction. Option $104^\circ$ takes the declination away twice.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,hard,A bar magnet lies on a table with its **north pole pointing north**. Where are the two neutral points in the horizontal field?,"On the line of the magnet, beyond its two ends","On the east and west sides of the magnet, level with its middle",Exactly at its two poles,Directly above and below its middle,,B,"Beside the middle of the magnet, its own field goes from the north pole to the south pole, which is towards the **south**. The Earth's field points north. So the two can cancel on the east and west sides.
+
+Option On the line of the magnet, beyond its two ends is right when the north pole points **south**. With the north pole pointing north, both fields point north there and add up. Option Exactly at its two poles is wrong because the magnet's field is strongest there. Option Directly above and below its middle is wrong because these points are not on the table.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,hard,"At a certain place, the vertical component of the Earth's field is $\sqrt{3}$ times the horizontal component. What is the angle of dip?",$30^\circ$,$45^\circ$,$60^\circ$,$90^\circ$,,C,"$\tan\theta = \dfrac{V}{H} = \sqrt{3}$, so $\theta = 60^\circ$
+
+Option $30^\circ$ comes from $\tan\theta = \dfrac{H}{V}$. Option $45^\circ$ is right if the two components are equal. Option $90^\circ$ is right only if there is no horizontal component.",,no
+Physics,Magnetism and Electromagnetism,Magnetic fields,hard,"A horizontal wire runs from south to north, just **above** a compass needle. A strong current is switched on in the wire, flowing **north**. What does the north pole of the needle do?",It turns towards the east,It stays pointing north,It turns right round to the south,It turns towards the west,,D,"Hold the wire with the right hand, with the thumb pointing north. **Below** the wire, the fingers point to the west. So the field of the current pushes the north pole to the west.
+
+Option It turns towards the east is right if the needle is above the wire, or if the current flows south. Option It stays pointing north is wrong because the field of the current is across the needle. Option It turns right round to the south is wrong because the wire's field points west, not south.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,hard,"A steel bar in a solenoid becomes a stronger magnet as the current is increased. After a certain current, it does **not** become any stronger. Why?",All its tiny magnets already point the same way,Its atoms have all been used up,The steel has changed into copper,The solenoid has lost all its turns,,A,"A magnetic material is made of very many tiny magnets (domains). Magnetising the bar **lines them up**. When they all point the same way, the bar is saturated, and a larger current can't do more.
+
+Option Its atoms have all been used up is wrong because magnetising does not use up atoms. Option The steel has changed into copper is impossible because a current in a coil does not change one element into another. Option The solenoid has lost all its turns is wrong because the coil is not changed.",,no
+Physics,Magnetism and Electromagnetism,Magnets and magnetic materials,hard,"In a telephone earpiece, what makes the thin iron diaphragm **vibrate** and give out sound?",The speaker's breath travels along the wire,The changing current changes the pull of the electromagnet,The heat of the wire makes the iron expand,The iron becomes charged and is repelled,,B,"The current in the line changes in step with the voice. It makes the electromagnet pull the diaphragm **more and less strongly**, so the diaphragm moves in and out and gives out sound waves.
+
+Option The speaker's breath travels along the wire is wrong because only the electric signal travels along the wire. Option The heat of the wire makes the iron expand is wrong because heating is far too slow for sound. Option The iron becomes charged and is repelled is wrong because the earpiece works by magnetism, not by charges.",,no

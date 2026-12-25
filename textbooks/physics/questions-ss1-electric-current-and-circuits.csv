@@ -1,0 +1,129 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Current Electricity,Ohm's law and electric circuits,easy,A charge of 36 C flows through a lamp in 12 s. What is the current?,3 A,432 A,0.33 A,24 A,,A,"Current is the charge that flows each second:
+
+$I = \dfrac{Q}{t} = \dfrac{36}{12} = 3\text{ A}$
+
+Option 432 A multiplies instead of dividing. Option 0.33 A divides the time by the charge. Option 24 A subtracts 12 from 36.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,easy,How should an ammeter be connected to measure the current through a lamp?,In parallel with the lamp,In series with the lamp,Across the terminals of the battery,Between the lamp and the Earth,,B,"All the current that goes through the lamp must also go through the ammeter, so it is connected **in series**. Its resistance is very small, so it hardly changes the current.
+
+Option In parallel with the lamp is how a **voltmeter** is connected. Option Across the terminals of the battery would let a very large current through the ammeter and could damage it. Option Between the lamp and the Earth takes the current out of the circuit.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,easy,A 9 V battery is connected across a $45\ \Omega$ resistor. What current flows? Ignore the resistance of the battery.,5 A,405 A,0.2 A,36 A,,C,"Use Ohm's law, $V = IR$:
+
+$I = \dfrac{V}{R} = \dfrac{9}{45} = 0.2\text{ A}$
+
+Option 5 A divides the resistance by the voltage. Option 405 A multiplies them. Option 36 A subtracts 9 from 45.",,no
+Physics,Current Electricity,Electric cells,easy,A simple cell is made of a copper plate and a zinc plate in dilute sulphuric acid. Which part is the **negative** terminal?,The copper plate,The dilute acid,The bubbles of hydrogen,The zinc plate,,D,"The zinc slowly dissolves in the acid and leaves electrons behind on the plate. So the **zinc plate** is the negative terminal, and electrons flow from it through the wire to the copper.
+
+Option The copper plate is the positive terminal. Option The dilute acid is the electrolyte, which carries charge inside the cell. Option The bubbles of hydrogen form on the copper plate and make the cell work less well.",,no
+Physics,Current Electricity,Electrical energy and power,easy,An electric kettle takes a current of 8 A from a 240 V supply. What is its power?,1920 W,30 W,248 W,960 W,,A,"$P = IV = 8 \times 240 = 1920\text{ W}$
+
+Option 30 W divides the voltage by the current, which gives the resistance in ohms. Option 248 W adds the two numbers. Option 960 W puts in an extra $\dfrac{1}{2}$.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,easy,"Resistors of $4\ \Omega$, $6\ \Omega$ and $10\ \Omega$ are connected in **series**. What is their combined resistance?",$1.9\ \Omega$,$20\ \Omega$,$6.7\ \Omega$,$240\ \Omega$,,B,"In series, the current goes through every resistor, one after the other, so **add** the resistances:
+
+$R = 4 + 6 + 10 = 20\ \Omega$
+
+Option $1.9\ \Omega$ is the combined resistance in **parallel**. Option $6.7\ \Omega$ is the average of the three. Option $240\ \Omega$ multiplies them.",,no
+Physics,Current Electricity,Electrical energy and power,easy,What does a fuse do in an electric circuit?,It increases the current when the supply is weak,It stores charge for use when the supply goes off,It melts and breaks the circuit when the current is too large,It changes alternating current to direct current,,C,"A fuse is a short piece of wire that melts easily. If the current is larger than its rating, the wire gets hot, **melts** and breaks the circuit. This protects the appliance and the wiring.
+
+Option It increases the current when the supply is weak is wrong because a fuse cannot add energy to a circuit. Option It stores charge for use when the supply goes off is the job of a battery. Option It changes alternating current to direct current is the job of a rectifier.",,no
+Physics,Current Electricity,Electric cells,easy,Which device changes **heat** directly into electrical energy?,Dynamo,Electric motor,Dry cell,Thermocouple,,D,"A **thermocouple** is two different metals joined at their ends. When one junction is hotter than the other, a small current flows.
+
+Option Dynamo changes **mechanical** energy into electrical energy. Option Electric motor changes electrical energy into mechanical energy. Option Dry cell changes **chemical** energy into electrical energy.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,medium,A $6\ \Omega$ resistor and a $12\ \Omega$ resistor are connected in **parallel**. What is their combined resistance?,$4\ \Omega$,$18\ \Omega$,$9\ \Omega$,$0.25\ \Omega$,,A,"$\dfrac{1}{R} = \dfrac{1}{6} + \dfrac{1}{12} = \dfrac{2 + 1}{12} = \dfrac{3}{12} = \dfrac{1}{4}$
+
+So $R = 4\ \Omega$.
+
+Check: the combined resistance in parallel is always **less** than the smallest resistor.
+
+Option $18\ \Omega$ adds the resistances, which is right for series. Option $9\ \Omega$ is the average of the two. Option $0.25\ \Omega$ is $\dfrac{1}{R}$ and has not been turned upside down.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,medium,A $2\ \Omega$ resistor and a $4\ \Omega$ resistor are connected in series to a 12 V battery. The battery has no resistance of its own. What is the potential difference across the $4\ \Omega$ resistor?,4 V,8 V,12 V,2 V,,B,"1. Total resistance: $2 + 4 = 6\ \Omega$
+2. Current: $I = \dfrac{12}{6} = 2\text{ A}$
+3. Across the $4\ \Omega$ resistor: $V = IR = 2 \times 4 = 8\text{ V}$
+
+Option 4 V is the potential difference across the $2\ \Omega$ resistor. Option 12 V is the whole battery voltage, which is shared between the two resistors. Option 2 V is the value of the **current**, in amperes.",,no
+Physics,Current Electricity,Electrical energy and power,medium,A 1500 W pressing iron is used for 2 hours a day. Electricity costs ₦60 per kWh. What does it cost to use the iron for 10 days?,₦180,₦900,"₦1,800","₦1,800,000",,C,"1. Power: $1500\text{ W} = 1.5\text{ kW}$
+2. Energy in 10 days: $1.5 \times 2 \times 10 = 30\text{ kWh}$
+3. Cost: $30 \times 60$ = ₦1,800
+
+Option ₦180 is the cost for only one day. Option ₦900 uses 1 hour a day instead of 2. Option ₦1,800,000 forgets to change watts to kilowatts.",,no
+Physics,Current Electricity,Electric cells,medium,The current from a simple cell soon becomes weaker because of **polarization**. What causes polarization?,Impurities in the zinc plate set up tiny cells,The copper plate dissolves in the acid,The zinc plate becomes coated with copper,Bubbles of hydrogen collect on the copper plate,,D,"Hydrogen is formed at the **copper plate**. The layer of bubbles increases the resistance of the cell and sets up an e.m.f. in the opposite direction, so the current falls. A depolarizer, such as manganese dioxide, removes the hydrogen.
+
+Option Impurities in the zinc plate set up tiny cells is the cause of **local action**, which is a different defect. Option The copper plate dissolves in the acid is wrong because it is the zinc that dissolves. Option The zinc plate becomes coated with copper is wrong because there is no dissolved copper in this cell.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,medium,"The table shows the potential difference across a wire and the current through it. The temperature of the wire is constant.
+
+| Potential difference (V) | 2 | 4 | 6 |
+|---|---|---|---|
+| Current (A) | 0.25 | 0.50 | 0.75 |
+
+What current will flow when the potential difference is 10 V?",1.25 A,1.00 A,0.80 A,80 A,,A,"$\dfrac{V}{I}$ is the same for every pair, so the wire obeys Ohm's law:
+
+$R = \dfrac{2}{0.25} = 8\ \Omega$
+
+$I = \dfrac{V}{R} = \dfrac{10}{8} = 1.25\text{ A}$
+
+Option 1.00 A adds one more step of 0.25 A, but that gives the current at 8 V. Option 0.80 A divides the resistance by the voltage. Option 80 A multiplies the voltage by the resistance.",,no
+Physics,Current Electricity,Electrical energy and power,medium,"A car lamp is marked 12 V, 24 W. What is its resistance when it works normally?",$2\ \Omega$,$6\ \Omega$,$0.5\ \Omega$,$288\ \Omega$,,B,"Use $P = \dfrac{V^2}{R}$ and make $R$ the subject:
+
+$R = \dfrac{V^2}{P} = \dfrac{12^2}{24} = \dfrac{144}{24} = 6\ \Omega$
+
+Option $2\ \Omega$ is $P \div V$, which gives the **current**, 2 A. Option $0.5\ \Omega$ is $V \div P$ and forgets to square the voltage. Option $288\ \Omega$ multiplies the voltage by the power.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,medium,A current of 3 A reaches a junction and divides between a $4\ \Omega$ resistor and an $8\ \Omega$ resistor in parallel. What is the current through the $4\ \Omega$ resistor?,1 A,1.5 A,2 A,3 A,,C,"The potential difference across both resistors is the same, so the smaller resistor takes the **larger** current.
+
+- Combined resistance: $\dfrac{4 \times 8}{4 + 8} = \dfrac{8}{3}\ \Omega$
+- Potential difference: $3 \times \dfrac{8}{3} = 8\text{ V}$
+- Current in the $4\ \Omega$ resistor: $\dfrac{8}{4} = 2\text{ A}$
+
+Option 1 A is the current in the $8\ \Omega$ resistor. Option 1.5 A shares the current equally, but the resistors are not equal. Option 3 A is the total current.",,no
+Physics,Current Electricity,Electric cells,medium,A cell has an e.m.f. of 1.5 V. How much energy does it supply when it drives 40 C of charge round a circuit?,26.7 J,41.5 J,0.0375 J,60 J,,D,"The e.m.f. is the energy supplied to each **coulomb** of charge:
+
+$W = QE = 40 \times 1.5 = 60\text{ J}$
+
+Option 26.7 J divides the charge by the e.m.f. Option 41.5 J adds them. Option 0.0375 J divides the e.m.f. by the charge.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,medium,A graph of potential difference (vertical axis) against current (horizontal axis) is drawn for a metal wire at a constant temperature. What does the graph look like if the wire obeys Ohm's law?,A straight line through the origin,A horizontal straight line,A curve that gets steeper,A straight line that does not pass through the origin,,A,"Ohm's law says that the current is **directly proportional** to the potential difference. Doubling one doubles the other, and both are zero together. The graph is a straight line through the origin, and its gradient is the resistance.
+
+Option A horizontal straight line would mean that the potential difference never changes. Option A curve that gets steeper shows a resistance that increases, as in a filament lamp that gets hotter. Option A straight line that does not pass through the origin would mean that there is a potential difference even with no current.",,no
+Physics,Current Electricity,Electrical energy and power,medium,A current of 3 A flows through a $20\ \Omega$ coil for 2 minutes. How much heat is produced?,360 J,"21,600 J",7200 J,180 J,,B,"Change the time to seconds: $t = 2 \times 60 = 120\text{ s}$
+
+$H = I^2Rt = 3^2 \times 20 \times 120 = 21{,}600\text{ J}$
+
+Option 360 J leaves the time in minutes. Option 7200 J forgets to square the current. Option 180 J is $I^2R$, the heat produced in only one second.",,no
+Physics,Current Electricity,Electric cells,medium,"In a simple cell, the zinc plate is slowly eaten away even when the cell is not being used. How can this **local action** be reduced?",Add manganese dioxide to the acid,Use a larger copper plate,Coat the zinc plate with mercury,Use a stronger acid,,C,"Local action is caused by impurities in the zinc, such as iron and carbon. A thin coat of **mercury** (amalgamation) keeps the impurities away from the acid, but still lets the zinc work.
+
+Option Add manganese dioxide to the acid removes hydrogen, so it reduces **polarization**, not local action. Option Use a larger copper plate does not change the impurities in the zinc. Option Use a stronger acid would eat the zinc away faster.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,hard,A $6\ \Omega$ resistor and a $12\ \Omega$ resistor are in parallel. This pair is in series with a $3\ \Omega$ resistor and a 14 V battery of no resistance. What current does the battery supply?,0.67 A,3.5 A,4.67 A,2 A,,D,"1. Parallel pair: $\dfrac{1}{R} = \dfrac{1}{6} + \dfrac{1}{12} = \dfrac{1}{4}$, so $R = 4\ \Omega$
+2. Total resistance: $4 + 3 = 7\ \Omega$
+3. $I = \dfrac{14}{7} = 2\text{ A}$
+
+Option 0.67 A treats all three resistors as if they were in series ($21\ \Omega$). Option 3.5 A leaves out the $3\ \Omega$ resistor. Option 4.67 A leaves out the parallel pair.",,no
+Physics,Current Electricity,Electrical energy and power,hard,"Lamps marked 240 V, 60 W are connected in parallel to a 240 V supply through a 5 A fuse. What is the greatest number of lamps that can be on without blowing the fuse?",20 lamps,4 lamps,12 lamps,48 lamps,,A,"1. Current in one lamp: $I = \dfrac{P}{V} = \dfrac{60}{240} = 0.25\text{ A}$
+2. In parallel, the currents add up: $\dfrac{5}{0.25} = 20$ lamps
+
+Option 4 lamps divides 240 by 60. Option 12 lamps divides 60 by 5. Option 48 lamps divides 240 by 5.",,no
+Physics,Current Electricity,Electrical energy and power,hard,"A heater is marked 240 V, 1000 W. What power does it give when it is connected to a 120 V supply? Assume that its resistance does not change.",500 W,250 W,1000 W,2000 W,,B,"The resistance stays the same, and $P = \dfrac{V^2}{R}$. Halving the voltage makes the power $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$ as large:
+
+$P = \dfrac{1}{4} \times 1000 = 250\text{ W}$
+
+Check: $R = \dfrac{240^2}{1000} = 57.6\ \Omega$, and $\dfrac{120^2}{57.6} = 250\text{ W}$.
+
+Option 500 W halves the power, but forgets that the **current** is halved too. Option 1000 W is the power at 240 V only. Option 2000 W doubles the power, but a lower voltage gives less power.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,hard,A $10\ \Omega$ resistor and an unknown resistor $R$ are connected in series to a 12 V battery of no resistance. An ammeter in the circuit reads 0.5 A. What is the value of $R$?,$24\ \Omega$,$34\ \Omega$,$14\ \Omega$,$2\ \Omega$,,C,"1. Total resistance: $\dfrac{V}{I} = \dfrac{12}{0.5} = 24\ \Omega$
+2. In series, $R + 10 = 24$, so $R = 14\ \Omega$
+
+Option $24\ \Omega$ is the total resistance. Option $34\ \Omega$ adds the $10\ \Omega$ instead of subtracting it. Option $2\ \Omega$ subtracts 10 from the 12 **volts**.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,hard,A wire carries a current of 320 mA. How much time does it take for $6.0 \times 10^{18}$ electrons to pass a point in the wire? (Charge on one electron $= 1.6 \times 10^{-19}\text{ C}$),0.003 s,0.33 s,0.96 s,3 s,,D,"1. Total charge: $Q = 6.0 \times 10^{18} \times 1.6 \times 10^{-19} = 0.96\text{ C}$
+2. Current: $320\text{ mA} = 0.32\text{ A}$
+3. $t = \dfrac{Q}{I} = \dfrac{0.96}{0.32} = 3\text{ s}$
+
+Option 0.003 s forgets to change milliamperes to amperes. Option 0.33 s divides the current by the charge. Option 0.96 s is the value of the charge, in coulombs.",,no
+Physics,Current Electricity,Ohm's law and electric circuits,hard,Two $8\ \Omega$ resistors are in parallel. This pair is in series with a third $8\ \Omega$ resistor and a 24 V battery of no resistance. What is the potential difference across the **parallel pair**?,8 V,12 V,16 V,24 V,,A,"1. Parallel pair: $\dfrac{8}{2} = 4\ \Omega$
+2. Total resistance: $4 + 8 = 12\ \Omega$
+3. Current: $\dfrac{24}{12} = 2\text{ A}$
+4. Across the pair: $2 \times 4 = 8\text{ V}$
+
+Option 12 V shares the 24 V equally between the pair and the third resistor, but their resistances are $4\ \Omega$ and $8\ \Omega$. Option 16 V is the potential difference across the third resistor. Option 24 V is the whole battery voltage.",,no
+Physics,Current Electricity,Electrical energy and power,hard,"In a house, a 150 W refrigerator is plugged in all day, but its motor runs for only one-third of the time. Five 12 W lamps are on for 6 hours a day. How much energy do they use altogether in one day?",3.96 kWh,1.56 kWh,1.27 kWh,1.2 kWh,,B,"- Refrigerator: it runs for $\dfrac{1}{3} \times 24 = 8\text{ h}$, so it uses $150 \times 8 = 1200\text{ Wh}$
+- Lamps: $5 \times 12 \times 6 = 360\text{ Wh}$
+
+$\text{Total} = 1200 + 360 = 1560\text{ Wh} = 1.56\text{ kWh}$
+
+Option 3.96 kWh takes the refrigerator's motor to run for all 24 hours. Option 1.27 kWh counts only one lamp. Option 1.2 kWh leaves out the lamps.",,no

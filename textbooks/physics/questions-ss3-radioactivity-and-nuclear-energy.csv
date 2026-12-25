@@ -1,0 +1,124 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,Which radiation is stopped by a **sheet of paper**?,Alpha particles,Beta particles,Gamma rays,X-rays,,A,"**Alpha particles** are heavy and strongly charged. They lose their energy very quickly, so a sheet of paper or a few centimetres of air stops them.
+
+Option Beta particles pass through paper but are stopped by a few millimetres of aluminium. Option Gamma rays need thick lead or concrete. Option X-rays pass through paper easily.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,Which radiation is **not** bent by a magnetic field?,Alpha particles,Gamma rays,Beta particles,A beam of protons,,B,"Gamma rays are electromagnetic waves with **no charge**, so a magnetic field puts no force on them.
+
+Option Alpha particles and Option A beam of protons have a positive charge, and Option Beta particles have a negative charge, so all of these are bent.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,A radioactive substance has a half-life of 5 days. How much of an 80 g sample is left after **10 days**?,40 g,0 g,20 g,16 g,,C,"10 days is **2** half-lives:
+
+$80 \to 40 \to 20\text{ g}$
+
+Option 40 g is left after only one half-life. Option 0 g takes all of it as gone after two half-lives, but only half of what is **left** decays each time. Option 16 g divides 80 by 5.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,easy,Which process gives the **Sun** its energy?,Nuclear fission,The burning of coal,Radioactive decay of uranium,Nuclear fusion,,D,"In the very hot centre of the Sun, light hydrogen nuclei join to form helium. This is **fusion**, and it gives out a very large amount of energy.
+
+Option Nuclear fission is the splitting of heavy nuclei, as in a nuclear power station. Option The burning of coal needs oxygen and gives far too little energy. Option Radioactive decay of uranium gives heat inside the Earth, not in the Sun.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,What is an **alpha particle** made of?,Two protons and two neutrons,One fast electron,One proton and one electron,Four protons,,A,"An alpha particle is the nucleus of a helium atom, $^{4}_{2}\text{He}$. It has 2 protons and $4 - 2 = 2$ neutrons.
+
+Option One fast electron is a beta particle. Option One proton and one electron make a hydrogen atom. Option Four protons would have a charge of 4 units, but an alpha particle has a charge of 2 units.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,A sample of a radioactive substance is heated strongly. What happens to its **half-life**?,It becomes shorter,It does not change,It becomes longer,It becomes zero,,B,"Radioactive decay takes place in the **nucleus**. Heat, pressure and chemical changes don't affect the nucleus, so the half-life stays the same.
+
+Option It becomes shorter would mean that heat makes the decay faster. Option It becomes longer would mean that heat makes the decay slower. Option It becomes zero would mean that all the substance decays at once.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,easy,What is the **splitting** of a heavy nucleus into two smaller ones called?,Nuclear fusion,Ionisation,Nuclear fission,Evaporation,,C,"In **fission**, a heavy nucleus such as uranium-235 splits into two smaller nuclei. It gives out energy and some neutrons.
+
+Option Nuclear fusion is the joining of light nuclei. Option Ionisation is the removal of electrons from an atom. Option Evaporation is the change of a liquid into a vapour.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,easy,In which container should a school keep a source of **gamma rays**?,A glass bottle,A cardboard box,A plastic bag,A thick lead box,,D,"Gamma rays pass through most materials. **Thick lead** absorbs them best.
+
+Option A glass bottle, Option A cardboard box and Option A plastic bag let almost all the gamma rays through.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,"A nucleus of polonium, $^{210}_{84}\text{Po}$, gives out an **alpha** particle. How many **neutrons** does the new nucleus have?",124,126,122,125,,A,"An alpha particle, $^{4}_{2}\text{He}$, takes away 4 nucleons, and 2 of them are protons:
+
+- new nucleon number: $210 - 4 = 206$
+- new proton number: $84 - 2 = 82$
+- neutrons: $206 - 82 = 124$
+
+Option 126 is the number of neutrons **before** the decay. Option 122 takes away 4 neutrons, but an alpha particle has only 2. Option 125 is the number after a **beta** decay.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,"A nucleus of carbon-14, $^{14}_{6}\text{C}$, gives out a **beta** particle (an electron). Which nucleus is left?",$^{14}_{5}\text{B}$,$^{14}_{7}\text{N}$,$^{13}_{6}\text{C}$,$^{10}_{4}\text{Be}$,,B,"In beta decay, a neutron changes into a proton and an electron. The number of nucleons stays the same, and there is **one more** proton:
+
+- nucleon number: 14
+- proton number: $6 + 1 = 7$
+
+Option $^{14}_{5}\text{B}$ takes one from the proton number instead of adding one. Option $^{13}_{6}\text{C}$ takes one from the nucleon number. Option $^{10}_{4}\text{Be}$ is the result of an **alpha** decay.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,The count rate from a radioactive source falls from 640 to 80 counts per minute in 12 hours. What is the half-life?,6.0 hours,3.0 hours,4.0 hours,1.5 hours,,C,"$640 \to 320 \to 160 \to 80$ is **3** half-lives:
+
+$\dfrac{12}{3} = 4.0\text{ hours}$
+
+Option 6.0 hours halves the time. Option 3.0 hours counts 4 half-lives, because it counts the four numbers and not the three steps. Option 1.5 hours divides 12 by 8.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,Engineers put a radioactive tracer into an underground water pipe to find a leak. Why should the tracer have a **short** half-life?,So that it gives out no radiation,So that it moves through the pipe faster,So that the pipe can absorb it,So that it does not stay radioactive for long afterwards,,D,"The tracer must last only long enough to find the leak. With a **short** half-life, the radiation soon becomes very weak, so it does little harm to people and to the water.
+
+Option So that it gives out no radiation is wrong because a tracer must give out radiation to be detected. Option So that it moves through the pipe faster is wrong because it moves with the water. Option So that the pipe can absorb it is wrong because the half-life has nothing to do with this.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,The half-life of a radioactive gas is 30 s. What is its **decay constant**?,$0.0231\text{ s}^{-1}$,$0.0333\text{ s}^{-1}$,$20.7900\text{ s}^{-1}$,$0.0116\text{ s}^{-1}$,,A,"$\lambda = \dfrac{0.693}{T} = \dfrac{0.693}{30} = 0.0231\text{ s}^{-1}$
+
+Option $0.0333\text{ s}^{-1}$ uses 1 in place of 0.693. Option $20.7900\text{ s}^{-1}$ multiplies instead of dividing. Option $0.0116\text{ s}^{-1}$ divides by 2 again.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,medium,What is particle X in the reaction $^{27}_{13}\text{Al} + ^{1}_{0}\text{n} \to ^{24}_{11}\text{Na} + \text{X}$?,A proton,An alpha particle,A neutron,A beta particle,,B,"The numbers must balance on the two sides:
+
+- nucleon number of X: $27 + 1 - 24 = 4$
+- proton number of X: $13 + 0 - 11 = 2$
+
+So X is $^{4}_{2}\text{He}$, an **alpha particle**.
+
+Option A proton has the numbers 1 and 1. Option A neutron has the numbers 1 and 0. Option A beta particle has the numbers 0 and $-1$.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,medium,What makes a **chain reaction** possible in uranium-235?,Each fission gives out alpha particles that join nuclei together,The uranium atoms burn in oxygen,Each fission gives out neutrons that can split more nuclei,Uranium has a very short half-life,,C,"One neutron splits a nucleus, and this gives out 2 or 3 **new neutrons**. These can split other nuclei, and so on.
+
+Option Each fission gives out alpha particles that join nuclei together is wrong because it is neutrons that carry the reaction on. Option The uranium atoms burn in oxygen is wrong because burning is a chemical change, not a nuclear one. Option Uranium has a very short half-life is wrong because the half-life of uranium-235 is about 700 million years.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,medium,"In a nuclear reaction, the total mass falls by $2.0 \times 10^{-6}\text{ kg}$. How much energy is released? (Speed of light $= 3.0 \times 10^8\text{ m/s}$)",$6.0 \times 10^{2}\text{ J}$,$9.0 \times 10^{16}\text{ J}$,$9.0 \times 10^{10}\text{ J}$,$1.8 \times 10^{11}\text{ J}$,,D,"$E = mc^2 = 2.0 \times 10^{-6} \times (3.0 \times 10^8)^2 = 1.8 \times 10^{11}\text{ J}$
+
+Option $6.0 \times 10^{2}\text{ J}$ forgets to square the speed of light. Option $9.0 \times 10^{16}\text{ J}$ leaves out the mass. Option $9.0 \times 10^{10}\text{ J}$ uses $\dfrac{1}{2}mc^2$.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,medium,What do the **control rods** in a nuclear reactor do?,They absorb neutrons,They carry the heat away,They supply the uranium,They change heat into electricity,,A,"Control rods **absorb neutrons**. Pushing them in slows down the chain reaction, and pulling them out makes it faster.
+
+Option They carry the heat away is the work of the coolant. Option They supply the uranium is the work of the fuel rods. Option They change heat into electricity is done outside the reactor by turbines and generators.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,Alpha and beta particles pass between two charged plates. The beta particles bend sharply towards the **positive** plate. What do the alpha particles do?,They bend sharply towards the positive plate,They bend slightly towards the negative plate,They go straight on,They stop between the plates and fall,,B,"Alpha particles have a **positive** charge, so the negative plate attracts them. They are over 7000 times as heavy as beta particles, so their path bends much less.
+
+Option They bend sharply towards the positive plate is wrong because this plate repels them. Option They go straight on is true of gamma rays, which have no charge. Option They stop between the plates and fall is wrong because the field only turns them.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,medium,"A counter near a source reads 460 counts per minute. With the source far away, it reads 60 counts per minute, because of background radiation. What does it read near the source after **two half-lives** of the source?",100,115,160,260,,C,"1. Count rate from the source alone: $460 - 60 = 400$
+2. After two half-lives: $400 \to 200 \to 100$
+3. The background is still there: $100 + 60 = 160$
+
+Option 100 forgets to add the background again. Option 115 divides 460 by 4, as if the background also decayed. Option 260 is the reading after only one half-life.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,hard,"Thorium, $^{232}_{90}\text{Th}$, changes into lead, $^{208}_{82}\text{Pb}$, by a series of alpha and beta decays. How many **beta** particles are given out?",8,12,6,4,,D,"1. Only alpha decays change the nucleon number: $\dfrac{232 - 208}{4} = 6$ alpha particles
+2. These lower the proton number by $6 \times 2 = 12$, to $90 - 12 = 78$
+3. Each beta decay raises it by 1: $82 - 78 = 4$ beta particles
+
+Option 8 is just the difference $90 - 82$. Option 12 is the fall in proton number due to the alpha particles. Option 6 is the number of **alpha** particles.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,hard,"Carbon-14 has a half-life of 5730 years. In a sample of old wood, the carbon-14 has fallen to **one-eighth** of its value in living wood. How old is the wood?","17,190 years","11,460 years","22,920 years","45,840 years",,A,"$\dfrac{1}{8} = \left(\dfrac{1}{2}\right)^3$, so **3** half-lives have passed:
+
+$3 \times 5730 = 17\,190\text{ years}$
+
+Option 11,460 years counts only 2 half-lives, which leaves one-quarter. Option 22,920 years counts 4 half-lives. Option 45,840 years multiplies the half-life by 8.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,hard,A radioactive substance has a half-life of 7 days. What fraction of it has **decayed** after 28 days?,$\dfrac{1}{16}$,$\dfrac{15}{16}$,$\dfrac{1}{4}$,$\dfrac{3}{4}$,,B,"1. Number of half-lives: $\dfrac{28}{7} = 4$
+2. Fraction left: $\left(\dfrac{1}{2}\right)^4 = \dfrac{1}{16}$
+3. Fraction decayed: $1 - \dfrac{1}{16} = \dfrac{15}{16}$
+
+Option $\dfrac{1}{16}$ is the fraction that is **left**. Option $\dfrac{1}{4}$ takes 4 half-lives as one-quarter. Option $\dfrac{3}{4}$ is the fraction decayed after only 2 half-lives.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,hard,"The table shows the masses of the particles in the fusion reaction $^{2}_{1}\text{H} + ^{3}_{1}\text{H} \to ^{4}_{2}\text{He} + ^{1}_{0}\text{n}$.
+
+| Particle | Mass (u) |
+|---|---|
+| $^{2}_{1}\text{H}$ | 2.0141 |
+| $^{3}_{1}\text{H}$ | 3.0160 |
+| $^{4}_{2}\text{He}$ | 4.0026 |
+| $^{1}_{0}\text{n}$ | 1.0087 |
+
+How much energy is released? (A mass of 1 u gives 931 MeV)",956.6 MeV,35.0 MeV,17.5 MeV,3.5 MeV,,C,"1. Mass before: $2.0141 + 3.0160 = 5.0301\text{ u}$
+2. Mass after: $4.0026 + 1.0087 = 5.0113\text{ u}$
+3. Loss of mass: $5.0301 - 5.0113 = 0.0188\text{ u}$
+4. Energy: $0.0188 \times 931 = 17.5\text{ MeV}$
+
+Option 956.6 MeV leaves out the neutron. Option 35.0 MeV doubles the answer. Option 3.5 MeV divides by the 5 nucleons, which gives the energy for each nucleon.",,no
+Physics,Atomic and Nuclear Physics,Radioactivity,hard,Source P gives 800 counts per minute and has a half-life of 2 hours. Source Q gives 100 counts per minute and has a half-life of 4 hours. After how long do they give the **same** count rate?,6 hours,3 hours,9 hours,12 hours,,D,"Find the rates every 4 hours. In 4 hours, P is halved **twice** and Q is halved **once**:
+
+| Time | P | Q |
+|---|---|---|
+| 0 hours | 800 | 100 |
+| 4 hours | 200 | 50 |
+| 8 hours | 50 | 25 |
+| 12 hours | 12.5 | 12.5 |
+
+Option 6 hours is the time for P to fall to 100, but Q has also fallen by then. Option 3 hours has the number of half-lives in this fall. Option 9 hours uses 3 half-lives of 3 hours, the average of the two.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,hard,Why does nuclear **fusion** need a temperature of many millions of degrees?,"The nuclei repel each other, so they must move very fast to come close enough to join",The nuclei must first melt before they can join,The nuclei attract each other too strongly when they are cold,Hydrogen does not exist at a low temperature,,A,"All nuclei are **positive**, so they repel each other. Only at a very high temperature do they move fast enough to come within reach of the strong nuclear force, which joins them.
+
+Option The nuclei must first melt before they can join is wrong because melting is a change of whole solids, not of nuclei. Option The nuclei attract each other too strongly when they are cold is wrong because like charges repel at any temperature. Option Hydrogen does not exist at a low temperature is wrong because hydrogen is a gas at room temperature.",,no
+Physics,Atomic and Nuclear Physics,Nuclear reactions,hard,Each fission of a uranium-235 nucleus releases 200 MeV. How many fissions are needed every **second** to give a power of 32 MW? ($1\text{ eV} = 1.6 \times 10^{-19}\text{ J}$),$1.0 \times 10^{12}$,$1.0 \times 10^{18}$,$1.0 \times 10^{24}$,$2.0 \times 10^{20}$,,B,"1. Energy of one fission: $200 \times 10^6 \times 1.6 \times 10^{-19} = 3.2 \times 10^{-11}\text{ J}$
+2. Energy needed each second: $32 \times 10^6\text{ J}$
+3. $\dfrac{32 \times 10^6}{3.2 \times 10^{-11}} = 1.0 \times 10^{18}$
+
+Option $1.0 \times 10^{12}$ takes 32 MW as 32 W. Option $1.0 \times 10^{24}$ takes 200 MeV as 200 eV. Option $2.0 \times 10^{20}$ takes the energy of each fission as 1 MeV.",,no

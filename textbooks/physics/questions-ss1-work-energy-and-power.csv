@@ -1,0 +1,128 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Work Energy and Power,Work and power,easy,"In physics, in which of these is work being done on the object?",A porter lifts a bag onto a lorry,A guard stands still holding a heavy bag,A boy pushes a wall that does not move,A book rests on a shelf,,A,"Work is done when a force **moves** an object in the direction of the force. The porter's upward force moves the bag upwards, so work is done.
+
+Option A guard stands still holding a heavy bag: there is a force, but the bag does not move. Option A boy pushes a wall that does not move: there is a force, but no movement. Option A book rests on a shelf: the shelf pushes up on the book, but the book does not move.",,no
+Physics,Work Energy and Power,Work and power,easy,A horizontal force of 40 N pulls a crate 15 m along the floor in the direction of the force. How much work is done by the force?,2.67 J,600 J,55 J,300 J,,B,"$W = F \times s = 40 \times 15 = 600\text{ J}$
+
+Option 2.67 J divides the force by the distance. Option 55 J adds them. Option 300 J puts in an extra $\dfrac{1}{2}$, which belongs in the formula for kinetic energy.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,easy,"A child winds up the spring of a toy car. Before the car is released, what kind of energy does the wound-up spring store?",Kinetic energy,Gravitational potential energy,Elastic potential energy,Sound energy,,C,"A spring that is stretched, squeezed or wound up stores **elastic potential energy**. It can do work when it is released.
+
+Option Kinetic energy is the energy of a moving body, but the spring is not moving yet. Option Gravitational potential energy depends on height, not on winding. Option Sound energy may be given out when the car runs, but it is not stored in the spring.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,easy,A pot of mass 3 kg is on a shelf 2.5 m above the floor. What is its potential energy relative to the floor? (Take $g = 10\text{ m/s}^2$.),7.5 J,30 J,12 J,75 J,,D,"$\text{P.E.} = mgh = 3 \times 10 \times 2.5 = 75\text{ J}$
+
+Option 7.5 J leaves out $g$. Option 30 J is the weight, $mg$, not yet multiplied by the height. Option 12 J divides the weight by the height.",,no
+Physics,Work Energy and Power,Work and power,easy,A machine does 1800 J of work in 1 minute. What is its power?,30 W,1800 W,"108,000 W",0.033 W,,A,"Power is the work done each **second**, and 1 minute is 60 s:
+
+$P = \dfrac{W}{t} = \dfrac{1800}{60} = 30\text{ W}$
+
+Option 1800 W forgets to change the minute to seconds. Option 108,000 W multiplies by 60 instead of dividing. Option 0.033 W divides the time by the work.",,no
+Physics,Work Energy and Power,Energy sources and society,easy,Which of these is a **renewable** source of energy?,Coal,Wind,Petroleum,Natural gas,,B,"A renewable source is replaced as fast as we use it. The Sun keeps heating the air, so there will always be **wind**.
+
+Option Coal, Option Petroleum and Option Natural gas are fossil fuels. They took millions of years to form, so they are not replaced as we use them.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,easy,A ripe mango falls from a tree. What is the main energy change **before** it reaches the ground?,Kinetic energy to gravitational potential energy,Chemical energy to kinetic energy,Gravitational potential energy to kinetic energy,Kinetic energy to elastic potential energy,,C,"On the tree, the mango has **gravitational potential energy** because of its height. As it falls, it loses height and gains speed, so this energy changes to **kinetic energy**.
+
+Option Kinetic energy to gravitational potential energy happens when an object moves **upwards**. Option Chemical energy to kinetic energy happens when a fuel drives an engine. Option Kinetic energy to elastic potential energy happens when a moving object squeezes a spring.",,no
+Physics,Work Energy and Power,Work and power,easy,The kilowatt-hour (kWh) is a unit of which quantity?,Power,Force,Time,Energy,,D,"Energy = power × time, so kilowatt × hour gives a unit of **energy**. One kilowatt-hour is the energy used in one hour at a rate of one kilowatt.
+
+Option Power is measured in watts or kilowatts, without the hour. Option Force is measured in newtons. Option Time is measured in seconds or hours alone.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A car of mass 1200 kg moves at 54 km/h. What is its kinetic energy?,135 kJ,1750 kJ,270 kJ,9 kJ,,A,"1. Change the speed to m/s: $54 \times \dfrac{1000}{3600} = 15\text{ m/s}$
+2. $\text{K.E.} = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \times 1200 \times 15^2 = 135{,}000\text{ J} = 135\text{ kJ}$
+
+Option 1750 kJ leaves the speed in km/h. Option 270 kJ forgets the $\dfrac{1}{2}$. Option 9 kJ forgets to square the speed.",,no
+Physics,Work Energy and Power,Work and power,medium,A pump lifts 200 kg of water every minute from a well 12 m deep. What is its useful power? (Take $g = 10\text{ m/s}^2$.),"24,000 W",400 W,40 W,33.3 W,,B,"1. Work done in one minute: $W = mgh = 200 \times 10 \times 12 = 24{,}000\text{ J}$
+2. $P = \dfrac{W}{t} = \dfrac{24{,}000}{60} = 400\text{ W}$
+
+Option 24,000 W is the work done in one minute, not in one second. Option 40 W leaves out $g$. Option 33.3 W leaves out the depth of the well.",,no
+Physics,Work Energy and Power,Work and power,medium,A boat's engine gives a useful power of 6 kW when the boat moves at a steady 8 m/s. What is the total force resisting the motion of the boat?,"48,000 N",0.75 N,750 N,375 N,,C,"At a steady speed, the forward force equals the resisting force. Power = force × speed, so:
+
+$F = \dfrac{P}{v} = \dfrac{6000}{8} = 750\text{ N}$
+
+Option 48,000 N multiplies the power by the speed. Option 0.75 N forgets to change 6 kW to 6000 W. Option 375 N puts in an extra $\dfrac{1}{2}$.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,The speed of a lorry rises from 10 m/s to 30 m/s. How many times as large as before is its kinetic energy now?,3,6,4.5,9,,D,"$\text{K.E.} = \dfrac{1}{2}mv^2$, so the kinetic energy depends on the **square** of the speed. The speed becomes 3 times as large, so the kinetic energy becomes:
+
+$3^2 = 9$ times as large
+
+Option 3 forgets to square. Option 6 multiplies 3 by 2 instead of squaring it. Option 4.5 squares 3 and then halves it, but the $\dfrac{1}{2}$ is in both energies and cancels.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A stone is dropped from rest at the top of a tower 20 m high. What is its speed just before it hits the ground? Ignore air resistance. (Take $g = 10\text{ m/s}^2$.),20 m/s,400 m/s,14.1 m/s,200 m/s,,A,"All the potential energy at the top becomes kinetic energy at the bottom:
+
+$\dfrac{1}{2}mv^2 = mgh$, so $v = \sqrt{2gh}$
+
+$v = \sqrt{2 \times 10 \times 20} = \sqrt{400} = 20\text{ m/s}$
+
+The mass cancels, so you don't need to know it.
+
+Option 400 m/s forgets to take the square root. Option 14.1 m/s uses $\sqrt{gh}$ and loses the 2. Option 200 m/s is just $gh$.",,no
+Physics,Work Energy and Power,Energy sources and society,medium,Why is petroleum called a **non-renewable** source of energy?,It produces smoke when it burns,"It takes millions of years to form, so it is not replaced as we use it",It is found in only some countries,It must be refined before it is used,,B,"Petroleum formed from tiny sea plants and animals buried for **millions of years**. We use it much faster than new petroleum can form, so it will run out.
+
+Option It produces smoke when it burns is true, but it is about pollution. Burning wood also makes smoke, and trees can be planted again. Option It is found in only some countries is true, but it is about where it is, not how it is replaced. Option It must be refined before it is used is true, but it is about how it is processed.",,no
+Physics,Work Energy and Power,Work and power,medium,The force on a trolley is 20 N for the first 4 m. It then falls steadily to zero over the next 6 m. The force always acts in the direction of motion. What is the total work done?,200 J,80 J,140 J,60 J,,C,"The work done is the **area** under the force–distance graph:
+
+- First 4 m (rectangle): $20 \times 4 = 80\text{ J}$
+- Next 6 m (triangle): $\dfrac{1}{2} \times 20 \times 6 = 60\text{ J}$
+
+$\text{Total} = 80 + 60 = 140\text{ J}$
+
+Option 200 J takes the force as 20 N for all 10 m. Option 80 J counts only the rectangle. Option 60 J counts only the triangle.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A simple pendulum swings from side to side. Where is its **kinetic** energy greatest?,At its highest points,Halfway between its lowest and highest points,It is the same at every point,At its lowest point,,D,"At the **lowest point**, the bob has lost the most potential energy, so it has the most kinetic energy and moves fastest.
+
+Option At its highest points the bob stops for an instant, so its kinetic energy is zero. Option Halfway between its lowest and highest points the bob has some kinetic energy and some potential energy. Option It is the same at every point describes the **total** energy, not the kinetic energy.",,no
+Physics,Work Energy and Power,Work and power,medium,A man pushes a loaded wheelbarrow of mass 40 kg up a ramp 8 m long. The top of the ramp is 1.5 m above the ground. How much work is done **against gravity**? (Take $g = 10\text{ m/s}^2$.),600 J,3200 J,60 J,4800 J,,A,"Gravity acts vertically, so only the **vertical** height counts:
+
+$W = mgh = 40 \times 10 \times 1.5 = 600\text{ J}$
+
+Option 3200 J uses the length of the ramp, 8 m, as the height. Option 60 J leaves out $g$. Option 4800 J multiplies by both the height and the length.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A 2 kg stone falls from rest at a height of 30 m. What is its kinetic energy when it is 12 m above the ground? Ignore air resistance. (Take $g = 10\text{ m/s}^2$.),240 J,360 J,600 J,36 J,,B,"The kinetic energy gained equals the potential energy **lost**. The stone has fallen $30 - 12 = 18\text{ m}$:
+
+$\text{K.E.} = mgh = 2 \times 10 \times 18 = 360\text{ J}$
+
+Option 240 J uses 12 m, which gives the potential energy that is left. Option 600 J uses 30 m, which gives the total energy. Option 36 J leaves out $g$.",,no
+Physics,Work Energy and Power,Energy sources and society,medium,A family replaces a 60 W filament lamp with a 9 W LED lamp of the same brightness. The lamp is on for 5 hours a day. How much energy do they save in 30 days?,9 kWh,1.35 kWh,7.65 kWh,7650 kWh,,C,"1. Power saved: $60 - 9 = 51\text{ W} = 0.051\text{ kW}$
+2. Time: $5 \times 30 = 150\text{ h}$
+3. Energy saved: $0.051 \times 150 = 7.65\text{ kWh}$
+
+Option 9 kWh is the energy that the old lamp uses. Option 1.35 kWh is the energy that the new lamp uses. Option 7650 kWh forgets to change watts to kilowatts.",,no
+Physics,Work Energy and Power,Work and power,hard,The motor of a crane takes in 5 kW of electrical power. Only 80% of this is used to lift the load. How long does the crane take to lift 800 kg through 15 m at a steady speed? (Take $g = 10\text{ m/s}^2$.),24 s,19.2 s,3 s,30 s,,D,"1. Useful power: $80\%$ of $5000 = 4000\text{ W}$
+2. Work needed: $mgh = 800 \times 10 \times 15 = 120{,}000\text{ J}$
+3. $t = \dfrac{W}{P} = \dfrac{120{,}000}{4000} = 30\text{ s}$
+
+Option 24 s uses the full 5000 W and ignores the wasted power. Option 19.2 s takes 80% of the time instead of 80% of the power. Option 3 s leaves out $g$.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,A bullet of mass 20 g moving at 300 m/s enters a block of wood and stops after travelling 15 cm into it. What average force does the wood exert on the bullet?,6000 N,"12,000 N",20 N,135 N,,A,"The wood does work to remove all of the bullet's kinetic energy: $F \times s = \dfrac{1}{2}mv^2$
+
+1. $\text{K.E.} = \dfrac{1}{2} \times 0.02 \times 300^2 = 900\text{ J}$
+2. $F = \dfrac{900}{0.15} = 6000\text{ N}$
+
+Option 12,000 N forgets the $\dfrac{1}{2}$. Option 20 N forgets to square the speed. Option 135 N multiplies the energy by the distance instead of dividing.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,"A pendulum bob hangs on a string 1.0 m long. It is pulled aside until the string makes $60^\circ$ with the vertical, and then released. What is its speed at the lowest point? Ignore air resistance. (Take $g = 10\text{ m/s}^2$.)",4.5 m/s,3.2 m/s,1.6 m/s,10 m/s,,B,"1. Height of the bob above its lowest point: $h = 1.0 - 1.0\cos 60^\circ = 1.0 - 0.5 = 0.5\text{ m}$
+2. Potential energy lost = kinetic energy gained, so $v = \sqrt{2gh}$
+
+$v = \sqrt{2 \times 10 \times 0.5} = \sqrt{10} = 3.2\text{ m/s}$
+
+Option 4.5 m/s takes the height as the whole length of the string, 1.0 m. Option 1.6 m/s uses $\sin 60^\circ$ instead of $\cos 60^\circ$. Option 10 m/s forgets to take the square root.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,"A rubber ball is dropped from a height of 8 m. Every time it hits the floor, it loses 40% of its energy. How high does it rise after the **second** bounce? Ignore air resistance.",4.8 m,1.28 m,2.88 m,1.6 m,,C,"After each bounce, 60% of the energy is left. Height is proportional to potential energy, so 60% of the height is left too.
+
+- After the first bounce: $0.6 \times 8 = 4.8\text{ m}$
+- After the second bounce: $0.6 \times 4.8 = 2.88\text{ m}$
+
+Option 4.8 m is the height after only one bounce. Option 1.28 m keeps 40% each time instead of 60%. Option 1.6 m takes off $2 \times 40\% = 80\%$ of the first height, but the second loss is 40% of a **smaller** energy.",,no
+Physics,Work Energy and Power,Energy sources and society,hard,"At a small hydroelectric station, 3000 kg of water falls through 40 m every second. The generators change 75% of the energy of the falling water into electrical energy. What is the electrical power output? (Take $g = 10\text{ m/s}^2$.)",1200 kW,90 kW,1600 kW,900 kW,,D,"1. Energy lost by the water each second: $mgh = 3000 \times 10 \times 40 = 1{,}200{,}000\text{ J}$, so its power is 1200 kW.
+2. Electrical power: $75\%$ of $1200 = 900\text{ kW}$
+
+Option 1200 kW ignores the 25% that is wasted. Option 90 kW leaves out $g$. Option 1600 kW divides by 0.75 instead of multiplying, which gives more power out than in.",,no
+Physics,Work Energy and Power,Work and power,hard,A car of mass 1200 kg climbs a straight road at a steady 15 m/s. The road rises 1 m for every 20 m travelled along it. Friction and air resistance total 400 N. What useful power does the engine supply? (Take $g = 10\text{ m/s}^2$.),15 kW,9 kW,6 kW,186 kW,,A,"The engine does work against the resistance **and** against gravity. In one second, the car travels 15 m along the road.
+
+- Height gained in one second: $\dfrac{15}{20} = 0.75\text{ m}$
+- Work against gravity: $1200 \times 10 \times 0.75 = 9000\text{ J}$
+- Work against the resistance: $400 \times 15 = 6000\text{ J}$
+
+$\text{Power} = 9000 + 6000 = 15{,}000\text{ W} = 15\text{ kW}$
+
+Option 9 kW counts only gravity. Option 6 kW counts only the resistance. Option 186 kW multiplies the whole weight by 15 m/s, as if the car went straight up.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,"Two bodies, P of mass 4 kg and Q of mass 9 kg, have the **same** kinetic energy. What is the ratio of the speed of P to the speed of Q?",$9 : 4$,$3 : 2$,$2 : 3$,$4 : 9$,,B,"The kinetic energies are equal:
+
+$\dfrac{1}{2} \times 4 \times v_P^2 = \dfrac{1}{2} \times 9 \times v_Q^2$
+
+$\dfrac{v_P^2}{v_Q^2} = \dfrac{9}{4}$, so $\dfrac{v_P}{v_Q} = \dfrac{3}{2}$
+
+The lighter body moves faster.
+
+Option $9 : 4$ forgets to take the square root. Option $2 : 3$ makes the heavier body move faster. Option $4 : 9$ is the ratio of the masses.",,no

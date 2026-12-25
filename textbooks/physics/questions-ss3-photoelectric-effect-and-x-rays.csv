@@ -1,0 +1,114 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,easy,What is the **ground state** of an atom?,The state in which it has the least energy,The state in which it has lost an electron,The state in which it has the most energy,The state in which it touches the ground,,A,"An atom in its **ground state** has the lowest possible energy and is most stable. It must take in energy to reach a higher level.
+
+Option The state in which it has lost an electron describes an ionised atom. Option The state in which it has the most energy is wrong because an atom with extra energy is **excited**. Option The state in which it touches the ground is wrong because the name has nothing to do with the soil.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,easy,Ultraviolet light shines on a clean zinc plate. What comes out of the plate?,Protons,Electrons,Neutrons,Zinc nuclei,,B,"The light gives energy to **electrons** near the surface of the metal, and some of them escape. This is the photoelectric effect.
+
+Option Protons, Option Neutrons and Option Zinc nuclei are held in place far too strongly for light to remove them.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,easy,What is the energy of a photon of frequency $5.0 \times 10^{14}\text{ Hz}$? ($h = 6.6 \times 10^{-34}\text{ J s}$),$1.3 \times 10^{-48}\text{ J}$,$7.6 \times 10^{47}\text{ J}$,$3.3 \times 10^{-19}\text{ J}$,$9.9 \times 10^{-11}\text{ J}$,,C,"$E = hf = 6.6 \times 10^{-34} \times 5.0 \times 10^{14} = 3.3 \times 10^{-19}\text{ J}$
+
+Option $1.3 \times 10^{-48}\text{ J}$ divides $h$ by $f$. Option $7.6 \times 10^{47}\text{ J}$ divides $f$ by $h$. Option $9.9 \times 10^{-11}\text{ J}$ multiplies by the speed of light as well, which is needed only with the wavelength.",,no
+Physics,Atomic and Nuclear Physics,Thermionic emission and X-rays,easy,Why is the target in an X-ray tube made of **tungsten**?,It is the lightest metal,It is a good magnet,It is an insulator,It has a very high melting point,,D,"Most of the energy of the electrons changes into **heat** when they hit the target. Tungsten does not melt until about $3400^\circ\text{C}$.
+
+Option It is the lightest metal is wrong because tungsten is one of the densest metals. Option It is a good magnet is wrong because tungsten is not magnetic like iron. Option It is an insulator is wrong because the target must conduct the current.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,easy,What is 3 eV in joules? ($1\text{ eV} = 1.6 \times 10^{-19}\text{ J}$),$4.8 \times 10^{-19}\text{ J}$,$1.9 \times 10^{19}\text{ J}$,$5.3 \times 10^{-20}\text{ J}$,$1.6 \times 10^{-19}\text{ J}$,,A,"$3 \times 1.6 \times 10^{-19} = 4.8 \times 10^{-19}\text{ J}$
+
+Option $1.9 \times 10^{19}\text{ J}$ divides 3 by $1.6 \times 10^{-19}$. Option $5.3 \times 10^{-20}\text{ J}$ divides $1.6 \times 10^{-19}$ by 3. Option $1.6 \times 10^{-19}\text{ J}$ is only 1 eV.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,easy,What is the least energy needed to free an electron from the surface of a metal called?,The threshold frequency,The work function,The stopping potential,The kinetic energy,,B,"Each metal has its own **work function**, $W = hf_0$. A photon with less energy than this can't free an electron.
+
+Option The threshold frequency is the lowest **frequency** of light that can free an electron. Option The stopping potential is the voltage that just stops the fastest electrons. Option The kinetic energy is what the electron has left after it has escaped.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,easy,A scientist studies the **line spectrum** of the light from a hot gas. What can they find out?,The colour of the container,The mass of the container,Which elements are in the gas,The age of the scientist's lamp,,C,"The atoms of each element give out light of only certain wavelengths. So each element has its own set of lines, like a **fingerprint**.
+
+Option The colour of the container, Option The mass of the container and Option The age of the scientist's lamp do not affect the lines of the gas.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,easy,Which of these uses a **photocell**?,A mercury thermometer,A simple pendulum,A car battery,A street lamp that switches itself on at night,,D,"A photocell gives a current when light falls on it. When it gets dark, the current stops, and this switches on the **street lamp**.
+
+Option A mercury thermometer works by expansion. Option A simple pendulum works by gravity. Option A car battery works by a chemical change.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,medium,Photons of energy 5.0 eV fall on a metal whose work function is 2.3 eV. What is the greatest **kinetic energy** of the electrons that come out?,2.7 eV,7.3 eV,2.2 eV,2.3 eV,,A,"Part of the photon's energy frees the electron, and the rest becomes kinetic energy:
+
+$E = hf - W = 5.0 - 2.3 = 2.7\text{ eV}$
+
+Option 7.3 eV adds the work function instead of taking it away. Option 2.2 eV divides 5.0 by 2.3. Option 2.3 eV is the work function itself.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,medium,"Light of one colour frees electrons from a metal. The light is made **brighter**, but the colour stays the same. What changes?","The same number of electrons come out, with more energy","More electrons come out each second, with the same greatest energy","More electrons come out each second, with more energy",Nothing changes,,B,"Brighter light has **more photons** each second, so more electrons come out. The energy of each photon, $hf$, depends only on the colour, so the greatest energy of the electrons stays the same.
+
+Option The same number of electrons come out, with more energy is what happens if the frequency is raised and the number of photons is kept the same. Option More electrons come out each second, with more energy would need more photons and a higher frequency. Option Nothing changes is wrong because the current increases.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,medium,The work function of a metal is $3.3 \times 10^{-19}\text{ J}$. What is its **threshold frequency**? ($h = 6.6 \times 10^{-34}\text{ J s}$),$2.0 \times 10^{-15}\text{ Hz}$,$2.2 \times 10^{-52}\text{ Hz}$,$5.0 \times 10^{14}\text{ Hz}$,$1.0 \times 10^{15}\text{ Hz}$,,C,"$W = hf_0$, so
+
+$f_0 = \dfrac{W}{h} = \dfrac{3.3 \times 10^{-19}}{6.6 \times 10^{-34}} = 5.0 \times 10^{14}\text{ Hz}$
+
+Option $2.0 \times 10^{-15}\text{ Hz}$ turns the fraction upside down. Option $2.2 \times 10^{-52}\text{ Hz}$ multiplies the two numbers. Option $1.0 \times 10^{15}\text{ Hz}$ doubles the answer.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,medium,Dim **red** light frees no electrons from a certain metal. A student then uses very bright red light of the same colour. What happens?,"Electrons come out, because the total energy is now large",Electrons come out slowly at first and then faster,"Positive ions come out, because the light is too bright","Still no electrons come out, because each photon has too little energy",,D,"One electron takes the energy of **one photon**. If $hf$ is less than the work function, no photon can free an electron, however many photons there are.
+
+Option Electrons come out, because the total energy is now large would be true if light gave its energy smoothly, as an ordinary wave does. Experiments show that it does not. Option Electrons come out slowly at first and then faster is wrong because none come out. Option Positive ions come out, because the light is too bright is wrong because light does not remove the heavy ions.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,medium,"In a hydrogen atom, the energy of the first level is $-13.6\text{ eV}$ and that of the second level is $-3.4\text{ eV}$. An electron falls from the second level to the first. What is the energy of the photon?",10.2 eV,17.0 eV,4.0 eV,13.6 eV,,A,"The photon takes the **difference** between the two levels:
+
+$-3.4 - (-13.6) = 10.2\text{ eV}$
+
+Option 17.0 eV adds the two numbers. Option 4.0 eV divides 13.6 by 3.4. Option 13.6 eV is the energy needed to remove the electron from the atom completely.",,no
+Physics,Atomic and Nuclear Physics,Thermionic emission and X-rays,medium,The voltage across an X-ray tube is **increased**. What happens to the X-rays?,They have a longer wavelength and pass through matter less easily,They have a shorter wavelength and pass through matter more easily,They travel faster than before,They become negatively charged,,B,"The electrons hit the target with more energy, so the X-ray photons have more energy too. They have a higher frequency and a **shorter wavelength**. These are called hard X-rays.
+
+Option They have a longer wavelength and pass through matter less easily is what happens when the voltage is **lowered**. Option They travel faster than before is wrong because all X-rays travel at the speed of light. Option They become negatively charged is wrong because X-rays have no charge.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,medium,"An atom gives out a photon of energy $4.0 \times 10^{-19}\text{ J}$. What is the **wavelength** of the light? ($h = 6.6 \times 10^{-34}\text{ J s}$, $c = 3.0 \times 10^8\text{ m/s}$)",$1.65 \times 10^{-15}\text{ m}$,$2.02 \times 10^{6}\text{ m}$,$4.95 \times 10^{-7}\text{ m}$,$6.06 \times 10^{14}\text{ m}$,,C,"$E = \dfrac{hc}{\lambda}$, so
+
+$\lambda = \dfrac{hc}{E} = \dfrac{6.6 \times 10^{-34} \times 3.0 \times 10^8}{4.0 \times 10^{-19}} = 4.95 \times 10^{-7}\text{ m}$
+
+Option $1.65 \times 10^{-15}\text{ m}$ leaves out the speed of light. Option $2.02 \times 10^{6}\text{ m}$ turns the fraction upside down. Option $6.06 \times 10^{14}\text{ m}$ has the number for the **frequency** in hertz.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,medium,The spectrum of sunlight has many thin **dark lines** across it. What causes them?,The Sun has dark spots that give no light,Dust in the air blocks these colours,The prism absorbs these colours,Cooler gases round the Sun absorb light of these wavelengths,,D,"Atoms in the cooler outer gases **absorb** the same wavelengths that they give out when they are hot. So these wavelengths are weaker in the light that reaches us. This is an absorption spectrum.
+
+Option The Sun has dark spots that give no light is wrong because a dark spot weakens all the colours, not single lines. Option Dust in the air blocks these colours is wrong because dust weakens a wide range of colours. Option The prism absorbs these colours is wrong because clear glass lets all the visible colours through.",,no
+Physics,Atomic and Nuclear Physics,Thermionic emission and X-rays,medium,"In an X-ray tube, the current in the hot **filament** is increased, but the tube voltage stays the same. What is the effect?",More X-rays are produced each second,The X-rays have a shorter wavelength,The X-rays have a longer wavelength,No more X-rays are produced,,A,"A hotter filament gives out **more electrons** each second. More electrons hit the target, so the X-ray beam is more intense.
+
+Option The X-rays have a shorter wavelength needs a higher tube voltage. Option The X-rays have a longer wavelength needs a lower tube voltage. Option No more X-rays are produced is wrong because more electrons now hit the target.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,medium,The fastest electrons from a metal surface have a kinetic energy of $2.4 \times 10^{-19}\text{ J}$. What voltage just **stops** them? (Charge of electron $= 1.6 \times 10^{-19}\text{ C}$),0.7 V,1.5 V,2.4 V,3.0 V,,B,"The work done against the voltage equals the kinetic energy:
+
+$eV = E$, so $V = \dfrac{2.4 \times 10^{-19}}{1.6 \times 10^{-19}} = 1.5\text{ V}$
+
+Option 0.7 V turns the fraction upside down. Option 2.4 V forgets to divide by the charge. Option 3.0 V doubles the answer.",,no
+Physics,Atomic and Nuclear Physics,Thermionic emission and X-rays,medium,The voltage across an X-ray tube is 30 kV. What is the energy of each electron when it **hits** the target? (Charge of electron $= 1.6 \times 10^{-19}\text{ C}$),$4.8 \times 10^{-18}\text{ J}$,$1.9 \times 10^{23}\text{ J}$,$4.8 \times 10^{-15}\text{ J}$,$2.4 \times 10^{-15}\text{ J}$,,C,"$W = eV = 1.6 \times 10^{-19} \times 30\,000 = 4.8 \times 10^{-15}\text{ J}$
+
+Option $4.8 \times 10^{-18}\text{ J}$ takes 30 kV as 30 V. Option $1.9 \times 10^{23}\text{ J}$ divides the voltage by the charge. Option $2.4 \times 10^{-15}\text{ J}$ multiplies by an extra $\dfrac{1}{2}$.",,no
+Physics,Atomic and Nuclear Physics,Thermionic emission and X-rays,hard,"What is the **shortest** wavelength of the X-rays from a tube that works at 20 kV? ($h = 6.6 \times 10^{-34}\text{ J s}$, $c = 3.0 \times 10^8\text{ m/s}$, $e = 1.6 \times 10^{-19}\text{ C}$)",$6.2 \times 10^{-8}\text{ m}$,$1.2 \times 10^{-10}\text{ m}$,$2.1 \times 10^{-19}\text{ m}$,$6.2 \times 10^{-11}\text{ m}$,,D,"The wavelength is shortest when **all** the energy of one electron goes to one photon:
+
+$eV = \dfrac{hc}{\lambda}$
+
+$\lambda = \dfrac{hc}{eV} = \dfrac{6.6 \times 10^{-34} \times 3.0 \times 10^8}{1.6 \times 10^{-19} \times 20\,000} = 6.2 \times 10^{-11}\text{ m}$
+
+Option $6.2 \times 10^{-8}\text{ m}$ takes 20 kV as 20 V. Option $1.2 \times 10^{-10}\text{ m}$ gives only half the energy to the photon. Option $2.1 \times 10^{-19}\text{ m}$ leaves out the speed of light.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,hard,"Light of wavelength $2.5 \times 10^{-7}\text{ m}$ falls on a metal of work function 2.45 eV. What is the greatest kinetic energy of the electrons? ($h = 6.6 \times 10^{-34}\text{ J s}$, $c = 3.0 \times 10^8\text{ m/s}$, $1\text{ eV} = 1.6 \times 10^{-19}\text{ J}$)",2.50 eV,7.40 eV,4.95 eV,2.02 eV,,A,"1. Energy of a photon: $\dfrac{hc}{\lambda} = \dfrac{6.6 \times 10^{-34} \times 3.0 \times 10^8}{2.5 \times 10^{-7}} = 7.92 \times 10^{-19}\text{ J}$
+2. In eV: $\dfrac{7.92 \times 10^{-19}}{1.6 \times 10^{-19}} = 4.95\text{ eV}$
+3. Kinetic energy: $4.95 - 2.45 = 2.50\text{ eV}$
+
+Option 7.40 eV adds the work function. Option 4.95 eV is the energy of the photon. Option 2.02 eV divides 4.95 by 2.45.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,hard,The fastest electrons from a metal have a kinetic energy of $1.82 \times 10^{-19}\text{ J}$. What is their **speed**? (Mass of electron $= 9.1 \times 10^{-31}\text{ kg}$),$4.5 \times 10^{5}\text{ m/s}$,$6.3 \times 10^{5}\text{ m/s}$,$4.0 \times 10^{11}\text{ m/s}$,$2.0 \times 10^{11}\text{ m/s}$,,B,"$\dfrac{1}{2}mv^2 = E$, so
+
+$v = \sqrt{\dfrac{2E}{m}} = \sqrt{\dfrac{2 \times 1.82 \times 10^{-19}}{9.1 \times 10^{-31}}} = \sqrt{4.0 \times 10^{11}} = 6.3 \times 10^5\text{ m/s}$
+
+Option $4.5 \times 10^{5}\text{ m/s}$ leaves out the 2. Option $4.0 \times 10^{11}\text{ m/s}$ forgets the square root, and it is faster than light, which is impossible. Option $2.0 \times 10^{11}\text{ m/s}$ leaves out both the 2 and the square root.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,hard,"The electrons of many hydrogen atoms are in the **fourth** energy level. They fall to the first level, some directly and some in steps. How many different wavelengths of light can be given out?",3,4,6,12,,C,"Count every possible jump down:
+
+- from level 4: to 3, 2 or 1 (3 jumps)
+- from level 3: to 2 or 1 (2 jumps)
+- from level 2: to 1 (1 jump)
+
+Total: $3 + 2 + 1 = 6$
+
+Option 3 counts only the jumps that start from level 4. Option 4 counts the levels, not the jumps. Option 12 counts each jump twice, both up and down.",,no
+Physics,Atomic and Nuclear Physics,Photoelectric effect,hard,"The table shows the greatest kinetic energy of the electrons freed from a metal by light of two frequencies.
+
+| Frequency (Hz) | Greatest kinetic energy (eV) |
+|---|---|
+| $6.0 \times 10^{14}$ | 0.50 |
+| $9.0 \times 10^{14}$ | 1.74 |
+
+What value of **Planck's constant** do these results give? ($1\text{ eV} = 1.6 \times 10^{-19}\text{ J}$)",$1.3 \times 10^{-34}\text{ J s}$,$3.1 \times 10^{-34}\text{ J s}$,$4.1 \times 10^{-15}\text{ J s}$,$6.6 \times 10^{-34}\text{ J s}$,,D,"$E = hf - W$, and $W$ is the same both times. So $h$ is the change in $E$ divided by the change in $f$:
+
+$h = \dfrac{(1.74 - 0.50) \times 1.6 \times 10^{-19}}{(9.0 - 6.0) \times 10^{14}} = \dfrac{1.984 \times 10^{-19}}{3.0 \times 10^{14}} = 6.6 \times 10^{-34}\text{ J s}$
+
+Option $1.3 \times 10^{-34}\text{ J s}$ uses only the first row and forgets the work function. Option $3.1 \times 10^{-34}\text{ J s}$ does the same with the second row. Option $4.1 \times 10^{-15}\text{ J s}$ forgets to change eV to joules.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,hard,"A lamp gives out 30 W of red light of wavelength $6.6 \times 10^{-7}\text{ m}$. How many **photons** does it give out each second? ($h = 6.6 \times 10^{-34}\text{ J s}$, $c = 3.0 \times 10^8\text{ m/s}$)",$1.0 \times 10^{20}$,$3.0 \times 10^{28}$,$1.0 \times 10^{23}$,$9.0 \times 10^{-18}$,,A,"1. Energy of one photon: $\dfrac{hc}{\lambda} = \dfrac{6.6 \times 10^{-34} \times 3.0 \times 10^8}{6.6 \times 10^{-7}} = 3.0 \times 10^{-19}\text{ J}$
+2. Energy given out each second: 30 J
+3. $\dfrac{30}{3.0 \times 10^{-19}} = 1.0 \times 10^{20}$
+
+Option $3.0 \times 10^{28}$ leaves out the speed of light. Option $1.0 \times 10^{23}$ takes 30 W as 30 kW. Option $9.0 \times 10^{-18}$ multiplies 30 by the energy of one photon.",,no
+Physics,Atomic and Nuclear Physics,Energy levels and spectra,hard,"An atom needs 10 eV to go from its ground state to the next level, and 14 eV to lose an electron. A free electron of energy **12 eV** hits this atom. What can happen?","The atom loses an electron, and the free electron keeps 2 eV","The atom goes to the next level, and the free electron keeps 2 eV",The atom takes all 12 eV and stays between two levels,"Nothing, because the energy is not exactly 10 eV",,B,"The atom can take only the exact energy between two of its levels, 10 eV. A free electron can give **part** of its energy, so it keeps $12 - 10 = 2\text{ eV}$.
+
+Option The atom loses an electron, and the free electron keeps 2 eV is wrong because this needs 14 eV. Option The atom takes all 12 eV and stays between two levels is wrong because no level exists there. Option Nothing, because the energy is not exactly 10 eV is true of a **photon**, which must give all its energy or none.",,no

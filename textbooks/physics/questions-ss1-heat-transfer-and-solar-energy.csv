@@ -1,0 +1,102 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Heat Energy,Heat transfer,easy,How does heat from the Sun reach the Earth?,Radiation,Conduction,Convection,Evaporation,,A,"Most of the space between the Sun and the Earth is empty. **Radiation** is the only way heat can travel without a material to carry it.
+
+Option Conduction needs particles that pass energy to their neighbours. Option Convection needs a liquid or gas that can move. Option Evaporation is a liquid changing to vapour. It does not carry heat through empty space.",,no
+Physics,Heat Energy,Heat transfer,easy,Which of these is the best conductor of heat?,Glass,Copper,Water,Air,,B,"Metals are good conductors of heat, and **copper** is one of the best.
+
+Option Glass is a poor conductor. Option Water is also a poor conductor, like most liquids. Option Air is the poorest conductor of the four, which is why trapped air keeps us warm.",,no
+Physics,Heat Energy,Heat transfer,easy,In which way of transferring heat does the heated material itself move from one place to another?,Conduction,Radiation,Convection,Reflection,,C,"In **convection**, a heated liquid or gas becomes less dense and rises, taking its heat with it. Cooler fluid moves in to take its place.
+
+Option Conduction passes heat from particle to particle, but the particles stay in their places. Option Radiation carries heat by waves and needs no material. Option Reflection sends radiation back from a surface. It is not a way of heating.",,no
+Physics,Heat Energy,Heat transfer,easy,Four identical cans are filled with equal amounts of hot water and left in the same room. They differ only in their outer surfaces. Which can keeps its water hot for the longest time?,The dull black can,The can painted dark green,The can painted grey,The polished silver can,,D,"A **polished silver** surface is the poorest radiator of heat, so that can loses heat most slowly.
+
+Option The dull black can loses heat fastest, because dull black is the best radiator. Option The can painted dark green and Option The can painted grey both radiate better than a polished surface does.",,no
+Physics,Work Energy and Power,Solar energy,easy,A flat plate solar collector on a roof is used to heat water. What energy change takes place in it?,Solar energy to heat energy,Heat energy to solar energy,Solar energy to sound energy,Chemical energy to heat energy,,A,"The dark metal plate absorbs sunlight and gets hot. Water in the pipes carries the **heat** away for use.
+
+Option Heat energy to solar energy is the change written the wrong way round. Option Solar energy to sound energy is wrong because the collector is not made to give out sound. Option Chemical energy to heat energy happens when a fuel such as kerosene burns.",,no
+Physics,Heat Energy,Heat transfer,easy,Why are the handles of many cooking pots made of plastic or wood?,They are good conductors of heat,They are poor conductors of heat,They are good radiators of heat,They reflect all the heat from the fire,,B,"Plastic and wood are **poor conductors**, so little heat travels from the hot pot to your hand.
+
+Option They are good conductors of heat describes metals, which would burn your hand. Option They are good radiators of heat is not the reason, because the heat travels along the handle by conduction. Option They reflect all the heat from the fire is wrong because no handle does this.",,no
+Physics,Heat Energy,Heat transfer,easy,What is the purpose of the silvered walls in a vacuum flask?,To reduce heat transfer by conduction,To reduce heat loss by evaporation,To reduce heat transfer by radiation,To make the flask stronger,,C,"Shiny silver surfaces are poor radiators and reflect heat well, so they reduce **radiation**.
+
+Option To reduce heat transfer by conduction is done by the vacuum and the stopper. Option To reduce heat loss by evaporation is done by the stopper. Option To make the flask stronger is wrong because the silver is only a very thin coat.",,no
+Physics,Heat Energy,Heat transfer,easy,"On a hot afternoon at a beach in Lagos, a **sea breeze** is blowing. In which direction does the air near the ground move?",From the land to the sea,Straight up from the sea,Straight down onto the land,From the sea to the land,,D,"In the daytime the land gets hotter than the sea. Warm air over the land rises, and cooler air moves in **from the sea** to take its place.
+
+Option From the land to the sea is the land breeze, which blows at night. Option Straight up from the sea is wrong because the cooler air is over the sea, and cool air does not rise. Option Straight down onto the land is wrong because the air over the land is warm and rises.",,no
+Physics,Heat Energy,Heat transfer,medium,Why is the freezing compartment of many refrigerators placed at the **top**?,"Cold air is denser than warm air, so it sinks and cools the rest","Cold air is less dense than warm air, so it stays at the top",Heat travels only downwards by conduction,The top receives less radiation from the room,,A,"Air cooled at the top becomes **denser and sinks**. Warmer air rises to take its place and is cooled in turn. This convection current cools the whole refrigerator.
+
+Option Cold air is less dense than warm air, so it stays at the top has the densities the wrong way round. Option Heat travels only downwards by conduction is wrong because conduction works in every direction, and air conducts poorly. Option The top receives less radiation from the room is not the reason, because the cooling inside is done by moving air.",,no
+Physics,Heat Energy,Heat transfer,medium,"Four rods of the same length and thickness are heated at one end. A pin is fixed with wax at the same distance along each rod. The table shows the time taken for each pin to fall.
+
+| Rod | P | Q | R | S |
+|---|---|---|---|---|
+| Time (s) | 40 | 95 | 25 | 300 |
+
+Which rod is the best conductor of heat?",Rod P,Rod R,Rod Q,Rod S,,B,"The better the conductor, the sooner the wax melts and the pin falls. **Rod R** has the shortest time, 25 s.
+
+Option Rod P is the second best, at 40 s. Option Rod Q is slower, at 95 s. Option Rod S has the longest time, so it is the **worst** conductor.",,no
+Physics,Heat Energy,Heat transfer,medium,The Sun is $1.5 \times 10^{11}\text{ m}$ from the Earth. Its radiation travels at $3.0 \times 10^8\text{ m/s}$. How long does the radiation take to reach the Earth?,0.002 s,1000 s,500 s,5000 s,,C,"$t = \dfrac{\text{distance}}{\text{speed}} = \dfrac{1.5 \times 10^{11}}{3.0 \times 10^8} = 0.5 \times 10^3 = 500\text{ s}$
+
+This is a little over 8 minutes.
+
+Option 0.002 s divides the speed by the distance. Option 1000 s is the time to go there **and back**. Option 5000 s makes a mistake with the powers of 10: $0.5 \times 10^3$ is 500.",,no
+Physics,Work Energy and Power,Solar energy,medium,"Sunlight brings 800 W to each square metre of a solar collector. The area of the collector is $2\text{ m}^2$, and it changes 60% of this energy into useful heat. What useful power does it give?",1600 W,640 W,480 W,960 W,,D,"1. Power received: $800 \times 2 = 1600\text{ W}$
+2. Useful power: $\dfrac{60}{100} \times 1600 = 960\text{ W}$
+
+Option 1600 W is the power received, before any is lost. Option 640 W is the 40% that is **lost**. Option 480 W uses only $1\text{ m}^2$ of the collector.",,no
+Physics,Heat Energy,Heat transfer,medium,"On a cold harmattan morning, two thin shirts often keep a person warmer than one shirt that is as thick as both together. Why?",Air trapped between the shirts is a poor conductor,Two shirts produce more heat than one shirt,Air trapped between the shirts is a good conductor,Two shirts are heavier than one thick shirt,,A,"The layer of **air** between the shirts cannot move about much and conducts heat very poorly, so the body loses heat slowly.
+
+Option Two shirts produce more heat than one shirt is wrong because clothes do not produce heat. The body does. Option Air trapped between the shirts is a good conductor is wrong because a good conductor would carry heat away faster. Option Two shirts are heavier than one thick shirt does not explain it, because weight does not keep heat in.",,no
+Physics,Heat Energy,Heat transfer,medium,Why is the heating element of an electric kettle placed near the **bottom**?,"Water is a good conductor, so the heat passes down quickly",The heated water rises and cooler water sinks to be heated,"Cooler water is less dense, so it stays near the element",Heat can only be radiated upwards,,B,"Water near the element is heated, becomes less dense and **rises**. Cooler, denser water sinks and is heated in turn. This convection current heats all the water.
+
+Option Water is a good conductor, so the heat passes down quickly is wrong because water conducts poorly. Option Cooler water is less dense, so it stays near the element is wrong because cooler water is **denser**, which is why it sinks. Option Heat can only be radiated upwards is wrong because radiation goes in every direction.",,no
+Physics,Heat Energy,Heat transfer,medium,"At night, the breeze near the coast usually blows from the land to the sea. What is the reason?",The sea cools faster than the land,The land keeps its heat longer than the sea,The land cools faster than the sea,The sea stops giving out heat at night,,C,"After sunset the **land cools faster**, so the sea is warmer than the land. Warm air rises over the sea, and cooler air from the land moves out to replace it.
+
+Option The sea cools faster than the land has them the wrong way round. Option The land keeps its heat longer than the sea says the same wrong thing in other words. Option The sea stops giving out heat at night is wrong because the warm sea heats the air above it, and this makes the air rise.",,no
+Physics,Work Energy and Power,Solar energy,medium,A flat plate solar collector has a sheet of glass above its black metal plate. Which statement best explains what the glass does?,It keeps sunlight out so that the plate does not overheat,It focuses the sunlight onto one point of the plate,It conducts heat quickly from the plate to the air,It lets sunlight in and reduces heat loss from the plate,,D,"Sunlight passes through the glass to the plate. The glass also traps a layer of air, so **less heat is lost** upwards from the hot plate.
+
+Option It keeps sunlight out so that the plate does not overheat is wrong because the collector needs the sunlight. Option It focuses the sunlight onto one point of the plate is the job of a curved mirror in a **focusing** collector. Option It conducts heat quickly from the plate to the air is wrong because glass conducts poorly, and this would waste heat.",,no
+Physics,Heat Energy,Heat transfer,medium,A vacuum flask keeps hot tea hot. It also keeps cold zobo cold. Why can it do both?,It slows down heat flow both out of the flask and into it,It gives heat to hot drinks and takes heat from cold drinks,It lets heat pass in one direction only,It stores cold in its silvered walls,,A,"The flask reduces conduction, convection and radiation in **both** directions. Hot tea loses heat slowly, and cold zobo gains heat slowly.
+
+Option It gives heat to hot drinks and takes heat from cold drinks is wrong because the flask has no source of heat and no way to cool. Option It lets heat pass in one direction only is wrong because that would work for only one of the drinks. Option It stores cold in its silvered walls is wrong because ""cold"" is only a lack of heat and cannot be stored.",,no
+Physics,Work Energy and Power,Solar energy,medium,A small solar panel gives an electrical power of 5 W for 6 hours. How much electrical energy does it give?,30 J,"108,000 J",1800 J,"18,000 J",,B,"Change the time to seconds: $6 \times 60 \times 60 = 21{,}600\text{ s}$
+
+$E = Pt = 5 \times 21{,}600 = 108{,}000\text{ J}$
+
+Option 30 J leaves the time in hours. Option 1800 J changes the time to minutes, not seconds. Option 18,000 J is the energy for only one hour.",,no
+Physics,Heat Energy,Heat transfer,medium,Why do metals conduct heat much better than most other solids?,Their particles are free to move from place to place,They are always warmer than other solids,They have free electrons that carry energy quickly,They have air spaces between their particles,,C,"In every solid, heat is passed on by vibrating particles. Metals also have **free electrons**, which move quickly from the hot end and share their energy.
+
+Option Their particles are free to move from place to place describes a liquid or a gas. The atoms of a solid only vibrate in their places. Option They are always warmer than other solids is wrong because objects left in the same room reach the same temperature. Option They have air spaces between their particles is wrong because air would make them poor conductors.",,no
+Physics,Heat Energy,Heat transfer,hard,"Two metal cans are identical, but one is dull black and the other is polished. Both are filled with water at $90^\circ\text{C}$. Later the test is repeated with water at $5^\circ\text{C}$. The room is at $30^\circ\text{C}$ each time. What happens?",The water in the black can cools faster but warms more slowly,The water in the polished can cools faster and also warms faster,The water in both cans cools and warms at the same rate,The water in the black can cools faster and also warms faster,,D,"A dull black surface is the best **radiator** and also the best **absorber**.
+
+- Hot water: the black can gives out heat faster, so its water cools faster.
+- Cold water: the black can takes in heat from the room faster, so its water warms faster.
+
+Option The water in the black can cools faster but warms more slowly forgets that a good radiator is also a good absorber. Option The water in the polished can cools faster and also warms faster has the two cans the wrong way round. Option The water in both cans cools and warms at the same rate ignores the effect of the surface.",,no
+Physics,Work Energy and Power,Solar energy,hard,Sunlight brings 1000 W to each square metre of a solar water heater. The heater has an area of $1.5\text{ m}^2$ and an efficiency of 40%. How much useful heat does it give in 2 hours?,4.32 MJ,10.8 MJ,6.48 MJ,0.072 MJ,,A,"1. Power received: $1000 \times 1.5 = 1500\text{ W}$
+2. Useful power: $0.4 \times 1500 = 600\text{ W}$
+3. Time: $2 \times 3600 = 7200\text{ s}$
+4. Energy: $600 \times 7200 = 4{,}320{,}000\text{ J} = 4.32\text{ MJ}$
+
+Option 10.8 MJ is all the energy received and forgets the efficiency. Option 6.48 MJ is the 60% that is lost. Option 0.072 MJ changes 2 hours to 120 minutes and uses it as seconds.",,no
+Physics,Work Energy and Power,Solar energy,hard,"A clinic needs 1200 W of useful heat from a solar collector. Sunlight brings 800 W to each square metre, and the collector is 50% efficient. What area of collector is needed?",$1.5\text{ m}^2$,$3\text{ m}^2$,$0.75\text{ m}^2$,$6\text{ m}^2$,,B,"1. Useful power from each square metre: $\dfrac{50}{100} \times 800 = 400\text{ W}$
+2. Area: $\dfrac{1200}{400} = 3\text{ m}^2$
+
+Option $1.5\text{ m}^2$ leaves out the efficiency: $1200 \div 800$. Option $0.75\text{ m}^2$ halves the area instead of doubling it. Option $6\text{ m}^2$ allows for the efficiency twice.",,no
+Physics,Heat Energy,Heat transfer,hard,"The seal of a vacuum flask breaks, and air fills the space between its silvered walls. By which processes does heat now pass more easily between the walls?",Radiation only,Radiation and evaporation,Conduction and convection,Evaporation only,,C,"Conduction and convection both need a material. The vacuum stopped them, but air allows both.
+
+The walls are still silvered, so radiation is still small.
+
+Option Radiation only is wrong because the vacuum never stopped radiation. The silvering reduces it, and the silvering has not changed. Option Radiation and evaporation is wrong for the same reason, and no liquid evaporates between the walls. Option Evaporation only is wrong because the drink is inside the flask, not between its walls.",,no
+Physics,Heat Energy,Heat transfer,hard,"Ice floats at the **top** of a long test tube of water. The tube is heated gently at the **bottom**. What happens, and why?","The ice lasts a long time, because water is a poor conductor","The ice lasts a long time, because hot water stays at the bottom","The ice soon melts, because water is a good conductor","The ice soon melts, because hot water rises to it",,D,"Water heated at the bottom becomes less dense and **rises** to the ice. Convection carries the heat up quickly.
+
+Option The ice lasts a long time, because water is a poor conductor would be right if the ice were held at the bottom and the **top** were heated. Then there would be no convection down to the ice. Option The ice lasts a long time, because hot water stays at the bottom is wrong because hot water is less dense and rises. Option The ice soon melts, because water is a good conductor gives the wrong reason, since water conducts poorly.",,no
+Physics,Work Energy and Power,Solar energy,hard,The black plate of a solar collector is left in steady sunlight with no water flowing. Its temperature rises and then stays constant. Why does it stop rising?,It loses heat as fast as it absorbs energy from the Sun,It has stopped absorbing energy from the Sun,It has stopped losing heat to its surroundings,It has absorbed all the energy that the Sun can give,,A,"The hotter the plate gets, the faster it loses heat. At some temperature, the **heat lost each second equals the energy absorbed each second**. The plate then gains nothing overall, so its temperature is constant.
+
+Option It has stopped absorbing energy from the Sun is wrong because the sunlight is steady and the plate is still black. If it did stop, the plate would cool. Option It has stopped losing heat to its surroundings is wrong because then its temperature would go on rising. Option It has absorbed all the energy that the Sun can give is wrong because the Sun goes on giving energy.",,no
+Physics,Work Energy and Power,Solar energy,hard,A curved mirror of area $0.5\text{ m}^2$ faces sunlight that brings 800 W to each square metre. It focuses all this light onto a spot of area $0.002\text{ m}^2$. How much power does each square metre of the **spot** receive?,$800\text{ W/m}^2$,$2.0 \times 10^5\text{ W/m}^2$,$3.2\text{ W/m}^2$,$0.8\text{ W/m}^2$,,B,"1. Power collected by the mirror: $800 \times 0.5 = 400\text{ W}$
+2. This falls on $0.002\text{ m}^2$: $\dfrac{400}{0.002} = 2.0 \times 10^5\text{ W/m}^2$
+
+The light is made 250 times stronger, so the spot gets very hot.
+
+Option $800\text{ W/m}^2$ is the strength of the light before it is focused. Option $3.2\text{ W/m}^2$ makes the light 250 times **weaker**. Option $0.8\text{ W/m}^2$ multiplies 400 W by the area of the spot instead of dividing.",,no

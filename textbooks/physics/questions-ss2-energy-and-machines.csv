@@ -1,0 +1,130 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Physics,Work Energy and Power,Simple machines,easy,A machine lifts a load of 240 N with an effort of 60 N. What is its mechanical advantage?,4,0.25,180,300,,A,"$\text{M.A.} = \dfrac{\text{load}}{\text{effort}} = \dfrac{240}{60} = 4$
+
+Option 0.25 divides the wrong way round. Option 180 subtracts the effort from the load. Option 300 adds them.",,no
+Physics,Work Energy and Power,Simple machines,easy,The effort on a machine moves 3 m while the load moves 0.5 m. What is the velocity ratio?,1.5,6,0.17,2.5,,B,"$\text{V.R.} = \dfrac{\text{distance moved by effort}}{\text{distance moved by load}} = \dfrac{3}{0.5} = 6$
+
+Option 1.5 multiplies the distances. Option 0.17 divides the wrong way round. Option 2.5 subtracts them.",,no
+Physics,Work Energy and Power,Simple machines,easy,Which of these is a lever with the **load between** the effort and the pivot?,A pair of scissors,A pair of tongs,A wheelbarrow,A see-saw,,C,"In a **wheelbarrow**, the wheel is the pivot, the load is in the middle and the hands lift at the far end. This is a second-order lever.
+
+Option A pair of scissors has the pivot between the load and the effort, so it is a first-order lever. Option A pair of tongs has the **effort** in the middle, so it is a third-order lever. Option A see-saw has the pivot in the middle, like scissors.",,no
+Physics,Work Energy and Power,Simple machines,easy,Why is the efficiency of a real machine always **less than 100%**?,The load is always larger than the effort,The effort moves further than the load,The velocity ratio changes when the load changes,Some of the work is used against friction and to lift moving parts,,D,"Part of the work put in is wasted. It turns into heat because of **friction**, or lifts parts of the machine itself, so the useful work is always less than the work put in.
+
+Option The load is always larger than the effort is not always true, and it does not waste any work. Option The effort moves further than the load is true for many machines, but an ideal machine that does this would still be 100% efficient. Option The velocity ratio changes when the load changes is wrong because the velocity ratio depends only on how the machine is built.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,easy,A spring of force constant 400 N/m is stretched by 0.1 m. How much elastic potential energy does it store?,2 J,4 J,20 J,40 J,,A,"$E = \dfrac{1}{2}kx^2 = \dfrac{1}{2} \times 400 \times 0.1^2 = 2\text{ J}$
+
+Option 4 J leaves out the $\dfrac{1}{2}$. Option 20 J forgets to square the extension. Option 40 J has the number for the **force**, $kx = 40\text{ N}$.",,no
+Physics,Work Energy and Power,Simple machines,easy,A machine has a mechanical advantage of 3 and a velocity ratio of 5. What is its efficiency?,167%,60%,15%,40%,,B,"$\text{Efficiency} = \dfrac{\text{M.A.}}{\text{V.R.}} \times 100\% = \dfrac{3}{5} \times 100\% = 60\%$
+
+Option 167% divides the wrong way round, and no machine can be more than 100% efficient. Option 15% multiplies 3 by 5. Option 40% is the percentage of the work that is **wasted**.",,no
+Physics,Work Energy and Power,Work and power,easy,A porter carries a bag on the head and walks along a level floor at a steady speed. How much work does the porter's **upward** force do on the bag?,The weight of the bag × the distance walked,The mass of the bag × the distance walked,"None, because the bag does not move upwards",Half the weight of the bag × the distance walked,,C,"Work is done only by a force with a component **in the direction of motion**. The upward force is at right angles to the motion, so $W = Fs\cos 90^\circ = 0$.
+
+Option The weight of the bag × the distance walked would be right if the bag moved **upwards** by that distance. Option The mass of the bag × the distance walked is not work at all, because mass is not a force. Option Half the weight of the bag × the distance walked also forgets that the force and the motion are at right angles.",,no
+Physics,Work Energy and Power,Simple machines,easy,"In a wheel and axle, the wheel has a radius of 30 cm and the axle has a radius of 5 cm. What is the velocity ratio?",0.17,25,36,6,,D,"In one turn, the effort moves $2\pi R$ and the load moves $2\pi r$:
+
+$\text{V.R.} = \dfrac{R}{r} = \dfrac{30}{5} = 6$
+
+Option 0.17 divides the wrong way round. Option 25 subtracts the radii. Option 36 squares the ratio.",,no
+Physics,Work Energy and Power,Work and power,medium,"A child pulls a toy cart 20 m along level ground with a force of 25 N. The rope makes an angle of $37^\circ$ with the ground. How much work does the force do? ($\cos 37^\circ = 0.8$, $\sin 37^\circ = 0.6$)",400 J,500 J,300 J,625 J,,A,"Only the component along the ground does work:
+
+$W = Fs\cos\theta = 25 \times 20 \times 0.8 = 400\text{ J}$
+
+Option 500 J ignores the angle. Option 300 J uses $\sin 37^\circ$. Option 625 J divides by 0.8 instead of multiplying.",,no
+Physics,Work Energy and Power,Simple machines,medium,A block and tackle has 6 pulleys and is 75% efficient. What effort is needed to lift a load of 900 N?,150 N,200 N,112.5 N,675 N,,B,"1. V.R. = number of pulleys = 6
+2. M.A. = $75\% \times 6 = 4.5$
+3. Effort = $\dfrac{900}{4.5} = 200\text{ N}$
+
+Option 150 N ignores the friction and divides by 6. Option 112.5 N multiplies 150 N by 0.75, but a real machine needs **more** effort, not less. Option 675 N takes 75% of the load.",,no
+Physics,Work Energy and Power,Simple machines,medium,A screw jack has a pitch of 5 mm and an arm 35 cm long. What is its velocity ratio? (Take $\pi = \dfrac{22}{7}$),70,220,440,44,,C,"In one turn, the end of the arm moves $2\pi r$ and the load rises by one pitch. Change 35 cm to 350 mm:
+
+$\text{V.R.} = \dfrac{2\pi r}{p} = \dfrac{2 \times \frac{22}{7} \times 350}{5} = \dfrac{2200}{5} = 440$
+
+Option 70 leaves out $2\pi$. Option 220 leaves out the 2. Option 44 makes a mistake in changing cm to mm.",,no
+Physics,Work Energy and Power,Simple machines,medium,A box of weight 500 N is pushed up a plank 4 m long onto a platform 1 m high. The force along the plank is 200 N. What is the efficiency of the plank as a machine?,40%,160%,25%,62.5%,,D,"1. Useful work: $500 \times 1 = 500\text{ J}$
+2. Work put in: $200 \times 4 = 800\text{ J}$
+3. Efficiency: $\dfrac{500}{800} \times 100\% = 62.5\%$
+
+Option 40% is $\dfrac{200}{500}$, which leaves out the distances. Option 160% divides the wrong way round. Option 25% is $\dfrac{1}{4}$, which leaves out the forces.",,no
+Physics,Work Energy and Power,Simple machines,medium,"In a gear system, the driving wheel has 15 teeth and the driven wheel has 60 teeth. The driving wheel makes 80 turns every minute. How many turns does the driven wheel make every minute?",20 turns,320 turns,35 turns,80 turns,,A,"The teeth of the two wheels pass at the same rate:
+
+$15 \times 80 = 60 \times n$
+
+$n = \dfrac{1200}{60} = 20$ turns
+
+The larger wheel turns more slowly.
+
+Option 320 turns multiplies by 4 instead of dividing. Option 35 turns subtracts the 45 extra teeth from 80. Option 80 turns would need wheels with the same number of teeth.",,no
+Physics,Work Energy and Power,Simple machines,medium,The moving parts of a pulley system are oiled. The load is not changed. What happens to the mechanical advantage and the velocity ratio?,Both of them rise,The mechanical advantage rises and the velocity ratio stays the same,The mechanical advantage stays the same and the velocity ratio rises,Neither of them changes,,B,"Oil reduces **friction**, so a smaller effort lifts the same load, and $\text{M.A.} = \dfrac{\text{load}}{\text{effort}}$ rises. The velocity ratio depends only on how the machine is built, so it does not change.
+
+Option Both of them rise is wrong because friction does not affect the velocity ratio. Option The mechanical advantage stays the same and the velocity ratio rises has the two the wrong way round. Option Neither of them changes would need a machine that had no friction at the start.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A boy of mass 50 kg slides from rest down a **smooth** slide that is 1.8 m high. What is his speed at the bottom? (Take $g = 10\text{ m/s}^2$),36 m/s,18 m/s,6 m/s,4.2 m/s,,C,"The potential energy lost becomes kinetic energy:
+
+$mgh = \dfrac{1}{2}mv^2$
+
+$v = \sqrt{2gh} = \sqrt{2 \times 10 \times 1.8} = \sqrt{36} = 6\text{ m/s}$
+
+The mass cancels.
+
+Option 36 m/s forgets the square root. Option 18 m/s multiplies $g$ by $h$. Option 4.2 m/s leaves out the 2.",,no
+Physics,Work Energy and Power,Simple machines,medium,"A lever 2.4 m long is used to lift a stone of weight 1000 N. The pivot is 0.4 m from the stone, and the effort is at the other end. What effort is needed? Ignore the weight of the lever.",167 N,5000 N,400 N,200 N,,D,"The effort is $2.4 - 0.4 = 2.0\text{ m}$ from the pivot. Take moments about the pivot:
+
+$E \times 2.0 = 1000 \times 0.4$
+
+$E = 200\text{ N}$
+
+Option 167 N uses 2.4 m, the whole length of the lever. Option 5000 N divides the wrong way round. Option 400 N has the number for the moment of the stone, 400 N m.",,no
+Physics,Work Energy and Power,Simple machines,medium,"A smooth slope makes an angle of $30^\circ$ with the horizontal. What is its velocity ratio as a machine? ($\sin 30^\circ = 0.5$, $\cos 30^\circ = 0.866$)",2,0.5,1.15,30,,A,"The effort moves along the slope while the load rises vertically:
+
+$\text{V.R.} = \dfrac{\text{length of slope}}{\text{height}} = \dfrac{1}{\sin 30^\circ} = \dfrac{1}{0.5} = 2$
+
+Option 0.5 is $\sin 30^\circ$ itself. Option 1.15 uses the cosine. Option 30 is only the angle.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,medium,A stretched catapult stores 0.9 J of energy. It is used to fire a stone of mass 50 g. What is the speed of the stone if all the energy is given to it?,36 m/s,6 m/s,0.19 m/s,4.2 m/s,,B,"$\dfrac{1}{2}mv^2 = 0.9$
+
+$v^2 = \dfrac{2 \times 0.9}{0.050} = 36$, so $v = 6\text{ m/s}$
+
+Option 36 m/s forgets the square root. Option 0.19 m/s leaves the mass in grams. Option 4.2 m/s leaves out the 2.",,no
+Physics,Work Energy and Power,Work and power,medium,A machine that is 80% efficient raises a load of 120 kg through 4 m. How much work must be **put into** the machine? (Take $g = 10\text{ m/s}^2$),4800 J,3840 J,6000 J,5760 J,,C,"1. Useful work: $mgh = 120 \times 10 \times 4 = 4800\text{ J}$
+2. $\text{Work put in} = \dfrac{4800}{0.80} = 6000\text{ J}$
+
+Option 4800 J is only the useful work. Option 3840 J multiplies by 0.80, but the work put in must be **more** than the useful work. Option 5760 J adds 20% of 4800 J, but the 20% wasted is a part of the work **put in**.",,no
+Physics,Work Energy and Power,Simple machines,hard,A pulley system has a velocity ratio of 5. An effort of 100 N lifts a load of 350 N through 2 m. How much energy is **wasted**?,700 J,1000 J,500 J,300 J,,D,"1. The effort moves $5 \times 2 = 10\text{ m}$
+2. Work put in: $100 \times 10 = 1000\text{ J}$
+3. Useful work: $350 \times 2 = 700\text{ J}$
+4. Wasted: $1000 - 700 = 300\text{ J}$
+
+Option 700 J is the useful work. Option 1000 J is the work put in. Option 500 J subtracts the forces first and then multiplies by 2 m: $(350 - 100) \times 2$.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,A block of mass 2 kg slides from rest down a rough slope from a height of 5 m. It reaches the bottom at 8 m/s. How much energy was used against friction? (Take $g = 10\text{ m/s}^2$),36 J,64 J,100 J,164 J,,A,"1. Potential energy at the top: $2 \times 10 \times 5 = 100\text{ J}$
+2. Kinetic energy at the bottom: $\dfrac{1}{2} \times 2 \times 8^2 = 64\text{ J}$
+3. Used against friction: $100 - 64 = 36\text{ J}$
+
+Option 64 J is the kinetic energy at the bottom. Option 100 J is the potential energy at the top. Option 164 J adds the two.",,no
+Physics,Work Energy and Power,Simple machines,hard,A screw jack of pitch 4 mm and arm 28 cm has an efficiency of 25%. What effort lifts a load of 2200 N? (Take $\pi = \dfrac{22}{7}$),5 N,20 N,80 N,1.25 N,,B,"1. $\text{V.R.} = \dfrac{2\pi r}{p} = \dfrac{2 \times \frac{22}{7} \times 280}{4} = \dfrac{1760}{4} = 440$
+2. $\text{M.A.} = 25\% \times 440 = 110$
+3. $\text{Effort} = \dfrac{2200}{110} = 20\text{ N}$
+
+Option 5 N ignores the friction and divides by 440. Option 80 N allows for the 25% twice. Option 1.25 N multiplies 5 N by 0.25 instead of dividing.",,no
+Physics,Work Energy and Power,Simple machines,hard,"A pulley system with a velocity ratio of 4 lifts a load of 300 N. The lower block of pulleys weighs 40 N, and friction can be ignored. What is the effort?",75 N,115 N,85 N,65 N,,C,"The effort must lift the load **and** the lower block. The four parts of the rope share this weight equally:
+
+$E = \dfrac{300 + 40}{4} = 85\text{ N}$
+
+Option 75 N forgets the weight of the lower block. Option 115 N adds the whole 40 N to 75 N, but the rope shares this weight too. Option 65 N subtracts the 40 N from the load.",,no
+Physics,Work Energy and Power,Work and power,hard,A load of 1200 N must be raised through 6 m in 10 s. The machine that raises it is 60% efficient. What power must be supplied to the machine?,720 W,432 W,1008 W,1200 W,,D,"1. Useful power: $\dfrac{1200 \times 6}{10} = 720\text{ W}$
+2. Power supplied: $\dfrac{720}{0.60} = 1200\text{ W}$
+
+Option 720 W is only the useful power. Option 432 W multiplies by 0.60, but the power supplied must be more than the useful power. Option 1008 W adds 40% of 720 W, but the 40% wasted is a part of the power **supplied**.",,no
+Physics,Work Energy and Power,Kinetic and potential energy,hard,A toy gun has a spring of force constant 800 N/m. The spring is pushed in by 5 cm and fires a ball of mass 20 g straight up. How high does the ball rise above its starting point? (Take $g = 10\text{ m/s}^2$),5 m,10 m,100 m,0.5 m,,A,"The energy stored in the spring becomes potential energy:
+
+$\dfrac{1}{2}kx^2 = mgh$
+
+$\dfrac{1}{2} \times 800 \times 0.05^2 = 0.020 \times 10 \times h$
+
+$1 = 0.2h$, so $h = 5\text{ m}$
+
+Option 10 m leaves out the $\dfrac{1}{2}$. Option 100 m forgets to square the 0.05. Option 0.5 m uses 0.2 kg for the mass of the ball.",,no
+Physics,Work Energy and Power,Work and power,hard,The force on a body changes evenly from 0 N to 60 N as the body moves 4 m along a straight line in the direction of the force. How much work is done?,240 J,120 J,15 J,480 J,,B,"The force grows evenly, so use the **average** force:
+
+$W = \dfrac{0 + 60}{2} \times 4 = 30 \times 4 = 120\text{ J}$
+
+This is the area of the triangle under the force–distance graph.
+
+Option 240 J uses the largest force for the whole distance. Option 15 J divides 60 by 4. Option 480 J squares the distance and halves: $\dfrac{1}{2} \times 60 \times 4^2$.",,no
