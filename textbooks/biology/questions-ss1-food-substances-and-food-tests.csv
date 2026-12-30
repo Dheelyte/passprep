@@ -1,0 +1,88 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Nutrition,Food substances and balanced diet,easy,Which class of food is the body's **main source of energy**?,Vitamins,Carbohydrates,Mineral salts,Proteins,,B,"Yam, rice, garri and bread are rich in **carbohydrates**.
+
+Option Vitamins keep the body healthy but give no energy. Option Mineral salts give no energy. Option Proteins are used mainly for growth and repair.",,no
+Biology,Nutrition,Food substances and balanced diet,easy,Which of these foods is rich in **protein**?,Garri,Palm oil,Orange,Beans,,D,"**Beans**, fish, meat, eggs and milk are good sources of protein.
+
+Option Garri is mostly starch. Option Palm oil is mostly fat. Option Orange is rich in vitamin C and water.",,no
+Biology,Nutrition,Food substances and balanced diet,easy,Which disease is caused by a lack of **vitamin C**?,Rickets,Beri-beri,Scurvy,Goitre,,C,"**Scurvy** causes swollen, bleeding gums. Fresh fruits prevent it.
+
+Option Rickets is caused by a lack of vitamin D or calcium. Option Beri-beri is caused by a lack of vitamin B1. Option Goitre is caused by a lack of iodine.",,no
+Biology,Nutrition,Food substances and balanced diet,easy,Which mineral does the body need to make **haemoglobin**?,Iron,Iodine,Calcium,Fluorine,,A,"A lack of **iron** leads to anaemia. Liver, meat and green vegetables contain it.
+
+Option Iodine is needed to make the hormone thyroxine. Option Calcium is needed for bones and teeth. Option Fluorine hardens the teeth.",,no
+Biology,Nutrition,Food tests,easy,What colour does **iodine solution** turn when it is added to boiled yam?,Blue-black,Brick-red,Violet,Yellow-brown,,A,"Yam contains **starch**, which gives a blue-black colour with iodine.
+
+Option Brick-red is seen when Benedict's or Fehling's solution is heated with a reducing sugar. Option Violet is the colour given by proteins in the biuret test. Option Yellow-brown is the colour of iodine when there is no starch.",,no
+Biology,Nutrition,Food substances and balanced diet,easy,Which disease in children is caused by a serious lack of **protein**?,Scurvy,Night blindness,Kwashiorkor,Rickets,,C,"A child with **kwashiorkor** has a swollen belly and feet and grows poorly.
+
+Option Scurvy is caused by a lack of vitamin C. Option Night blindness is caused by a lack of vitamin A. Option Rickets is caused by a lack of vitamin D or calcium.",,no
+Biology,Nutrition,Food substances and balanced diet,easy,What is the use of **roughage** in the diet?,It gives the body energy,It builds new tissues,It helps food to move along the bowels,It hardens bones and teeth,,C,"**Roughage** is mostly cellulose, which humans cannot digest. It prevents constipation.
+
+Option It gives the body energy is wrong because humans cannot digest it. Option It builds new tissues is the work of proteins. Option It hardens bones and teeth is the work of calcium and phosphorus.",,no
+Biology,Nutrition,Food tests,easy,Which food substance is present if a food leaves a **translucent grease spot** on paper?,Starch,Fat or oil,Protein,Glucose,,B,"A grease spot lets light through and does **not dry up**, unlike a water spot.
+
+Option Starch is tested with iodine solution. Option Protein is tested with Millon's reagent or the biuret test. Option Glucose is tested with Benedict's solution.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,What are proteins broken down into before they are **absorbed**?,Fatty acids and glycerol,Amino acids,Glucose,Nucleotides,,B,"**Amino acids** are small enough to pass into the blood.
+
+Option Fatty acids and glycerol come from fats and oils. Option Glucose comes from carbohydrates. Option Nucleotides are the units of DNA and RNA.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,Which pair of substances is formed when **fats** are digested?,Glucose and fructose,Amino acids and glucose,Glucose and galactose,Fatty acids and glycerol,,D,"One molecule of fat gives **three fatty acids** and one glycerol.
+
+Option Glucose and fructose come from sucrose. Option Amino acids and glucose come from proteins and carbohydrates. Option Glucose and galactose come from lactose.",,no
+Biology,Nutrition,Food tests,medium,A food is warmed with **Benedict's solution** and an orange-red precipitate forms. What does the food contain?,Starch,A protein,A reducing sugar,A fat,,C,"**Glucose** and maltose are reducing sugars.
+
+Option Starch gives a blue-black colour with iodine. Option A protein gives a red colour with Millon's reagent. Option A fat gives a red colour with Sudan III.",,no
+Biology,Nutrition,Food tests,medium,"In the **biuret test**, which reagents are added to the food?","Sodium hydroxide, then copper (II) tetraoxosulphate (VI)","Dilute hydrochloric acid, then Benedict's solution","Iodine, then ethanol","Concentrated trioxonitrate (V) acid, then ammonia",,A,"A **violet** colour shows that protein is present.
+
+Option Dilute hydrochloric acid, then Benedict's solution is part of the test for a non-reducing sugar. Option Iodine, then ethanol is not a test for protein. Option Concentrated trioxonitrate (V) acid, then ammonia is the xanthoproteic test, another test for protein.",,no
+Biology,Nutrition,Food tests,medium,Why is sucrose boiled with **dilute acid** before testing it with Fehling's solution?,To change it into starch,To break it into reducing sugars,To make the solution alkaline,To kill bacteria in it,,B,"Sucrose is not a reducing sugar. The acid breaks it into **glucose and fructose**, which give a positive test.
+
+Option To change it into starch is wrong because acid breaks large molecules down. Option To make the solution alkaline is wrong because acid does the opposite, so it must be neutralised before the test. Option To kill bacteria in it is not the purpose of the acid.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,Why must young children eat more **protein** for their size than adults?,They do more work than adults do,They cannot digest carbohydrates well,They store protein for later use,They are growing and forming new tissues,,D,"**Protein** supplies the amino acids for building new cells.
+
+Option They do more work than adults do is wrong because energy for work comes mainly from carbohydrates and fats. Option They cannot digest carbohydrates well is wrong because children digest carbohydrates. Option They store protein for later use is wrong because the body cannot store extra protein.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,Which vitamin can be made in the **skin** in sunlight?,Vitamin A,Vitamin D,Vitamin C,Vitamin K,,B,"**Vitamin D** helps the body to absorb calcium and phosphorus for strong bones.
+
+Option Vitamin A comes from foods such as palm oil, liver and carrots. Option Vitamin C comes from fresh fruits and vegetables. Option Vitamin K comes from vegetables and from bacteria in the bowel.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,A person cannot see well in **dim light**. Which food would help most?,White rice,Table salt,Sugar,Palm oil,,D,"Red **palm oil** is rich in the substance the body changes to vitamin A. A lack of this vitamin causes night blindness.
+
+Option White rice contains mostly starch. Option Table salt supplies sodium and chlorine. Option Sugar supplies only energy.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,What is a **balanced diet**?,All the classes of food in the right amounts,Equal amounts of every class of food,Plenty of protein and nothing else,Any food that satisfies hunger,,A,"The **right amounts** depend on age, sex, work and state of health.
+
+Option Equal amounts of every class of food is wrong because the body needs far more carbohydrate than vitamins. Option Plenty of protein and nothing else leaves out the other classes. Option Any food that satisfies hunger may lack proteins, vitamins or minerals.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,"Swelling in the front of the neck, called **goitre**, is caused by a lack of",iron,iodine,calcium,vitamin K,,B,"The thyroid gland needs **iodine** to make its hormone. It swells when there is too little. Sea foods and iodised salt supply it.
+
+Option iron shortage causes anaemia. Option calcium shortage causes soft bones. Option vitamin K shortage causes slow clotting of blood.",,no
+Biology,Nutrition,Food substances and balanced diet,medium,1 g of carbohydrate gives 17 kJ of energy. How much energy does **250 g** of carbohydrate give?,"4,250 kJ",267 kJ,425 kJ,14.7 kJ,,A,"$250 \times 17 = 4250$ kJ.
+
+Option 267 kJ adds the numbers instead of multiplying. Option 425 kJ uses 25 g instead of 250 g. Option 14.7 kJ divides instead of multiplying.",,no
+Biology,Nutrition,Food tests,hard,"A student tested a food and got these results.
+
+| Test | Result |
+|---|---|
+| Iodine solution | Yellow-brown |
+| Benedict's solution, heated | Blue |
+| Millon's reagent, heated | Red |
+| Sudan III | Red |
+
+What does the food contain?",Starch and protein,Reducing sugar and fat,Starch and reducing sugar,Protein and fat,,D,"The **red** colour with Millon's reagent shows protein, and the red with Sudan III shows fat.
+
+Option Starch and protein is wrong because iodine did not turn blue-black. Option Reducing sugar and fat is wrong because Benedict's solution stayed blue. Option Starch and reducing sugar is wrong because both of those tests were negative.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,Why does **fat** make a better energy store than carbohydrate?,It dissolves easily in blood,It is digested much faster,It gives over twice as much energy per gram,It contains nitrogen,,C,"1 g of fat gives about **38 kJ**, while 1 g of carbohydrate gives about 17 kJ.
+
+Option It dissolves easily in blood is wrong because fats do not dissolve in water. Option It is digested much faster is wrong because fats take longer to digest. Option It contains nitrogen is wrong because fats contain only carbon, hydrogen and oxygen.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,How does **marasmus** differ from kwashiorkor?,The child has a swollen belly and feet,The child lacks both energy foods and protein,The child eats too much starchy food,The child lacks only vitamin D,,B,"A child with marasmus is very **thin and wasted**. In kwashiorkor the child gets starchy food but too little protein, and the body swells.
+
+Option The child has a swollen belly and feet describes kwashiorkor. Option The child eats too much starchy food is linked with kwashiorkor. Option The child lacks only vitamin D describes rickets.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,Which vitamins **dissolve in fat** and can be stored in the body?,"A, B, C and D",B and C,"C, D, E and K","A, D, E and K",,D,"**Vitamins B and C** dissolve in water, so they must be eaten often.
+
+Option A, B, C and D is wrong because B and C dissolve in water. Option B and C are the water-soluble vitamins. Option C, D, E and K is wrong because C dissolves in water.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,Rice is cooked and then kept boiling for a long time with vegetables. Which nutrient is most likely to be **destroyed**?,Starch,Iron,Vitamin C,Fat,,C,"**Vitamin C** is easily broken down by heat. It also dissolves in the cooking water.
+
+Option Starch is made easier to digest by cooking. Option Iron is an element and cannot be destroyed by heat. Option Fat is not destroyed at the boiling point of water.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,Which element is found in **proteins** but not in carbohydrates or fats?,Carbon,Hydrogen,Nitrogen,Oxygen,,C,"All three contain carbon, hydrogen and oxygen. Only proteins contain **nitrogen**, and many also contain sulphur.
+
+Option Carbon is found in all three. Option Hydrogen is found in all three. Option Oxygen is found in all three.",,no
+Biology,Nutrition,Food substances and balanced diet,hard,"A meal contains 100 g of carbohydrate, 20 g of protein and 10 g of fat. Using **17 kJ/g** for carbohydrate and protein and **38 kJ/g** for fat, what is its total energy?","2,420 kJ","2,210 kJ","2,040 kJ","2,080 kJ",,A,"$(100 + 20) \times 17 + 10 \times 38 = 2040 + 380 = 2420$ kJ.
+
+Option 2,210 kJ uses 17 kJ/g for the fat as well. Option 2,040 kJ leaves out the fat. Option 2,080 kJ leaves out the protein.",,no

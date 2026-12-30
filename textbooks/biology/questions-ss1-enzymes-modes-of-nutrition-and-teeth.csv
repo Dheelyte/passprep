@@ -1,0 +1,88 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Nutrition,Enzymes,easy,What kind of substance are all **digestive enzymes**?,Vitamins,Carbohydrates,Fats,Proteins,,D,"Enzymes are **protein** molecules that speed up reactions in living things.
+
+Option Vitamins are needed by some enzymes, but they are not enzymes. Option Carbohydrates are broken down by some enzymes. Option Fats are broken down by lipase.",,no
+Biology,Nutrition,Modes of nutrition,easy,How does a **mushroom** feed?,Parasitically,Saprophytically,By photosynthesis,By swallowing solid food,,B,"It takes its food from **dead** wood and leaves.
+
+Option Parasitically is wrong because a parasite feeds on a living host. Option By photosynthesis is wrong because a mushroom has no chlorophyll. Option By swallowing solid food is how most animals feed.",,no
+Biology,Nutrition,Modes of nutrition,easy,Which of these organisms is a **parasite**?,Earthworm,Goat,Toadstool,Tapeworm,,D,"The **tapeworm** lives in the intestine of its host and absorbs digested food.
+
+Option Earthworm lives freely in the soil and feeds on dead plant matter. Option Goat is a herbivore that feeds holozoically. Option Toadstool is a saprophyte.",,no
+Biology,Nutrition,Teeth and dental formulae,easy,Which teeth are used for **biting and cutting** food?,Incisors,Molars,Premolars,Canines,,A,"The **incisors** are chisel-shaped teeth at the front of the mouth.
+
+Option Molars are broad teeth used for grinding. Option Premolars are used for crushing and grinding. Option Canines are pointed teeth used for tearing.",,no
+Biology,Nutrition,Teeth and dental formulae,easy,How many **permanent teeth** does an adult human normally have?,20,28,42,32,,D,"There are 16 teeth in each jaw. The **milk teeth** number only 20.
+
+Option 20 is the number of milk teeth. Option 28 leaves out the four wisdom teeth. Option 42 is the number of teeth of a dog.",,no
+Biology,Nutrition,Teeth and dental formulae,easy,What is the **hardest** part of a tooth?,Dentine,Enamel,Pulp,Gum,,B,"**Enamel** covers the crown and protects the softer parts inside.
+
+Option Dentine lies under the enamel and is like bone. Option Pulp is soft and contains nerves and blood vessels. Option Gum is soft tissue around the tooth.",,no
+Biology,Nutrition,Enzymes,easy,Which enzyme digests **starch**?,Lipase,Pepsin,Amylase,Lactase,,C,"**Amylase**, such as ptyalin in saliva, changes starch to maltose.
+
+Option Lipase digests fats and oils. Option Pepsin digests proteins. Option Lactase digests lactose, the sugar in milk.",,no
+Biology,Nutrition,Modes of nutrition,easy,Which word describes organisms that **make their own food**?,Heterotrophs,Autotrophs,Parasites,Carnivores,,B,"Green plants and some bacteria are **autotrophs**.
+
+Option Heterotrophs depend on food made by other organisms. Option Parasites take food from a living host. Option Carnivores feed on the flesh of other animals.",,no
+Biology,Nutrition,Enzymes,medium,What happens to most human enzymes when they are **boiled**?,They are denatured and stop working,They work faster,They rest until they cool down,They change to amino acids,,A,"High temperature changes the **shape** of the enzyme for good, so it no longer fits its substrate.
+
+Option They work faster is wrong because this happens only up to about 40°C. Option They rest until they cool down describes the effect of cold, which does not destroy enzymes. Option They change to amino acids is wrong because boiling changes the shape but does not digest the enzyme.",,no
+Biology,Nutrition,Enzymes,medium,Enzymes are **specific**. What does this mean?,Each enzyme acts on only one kind of substance,Each enzyme can be used only once,Each enzyme works at any temperature,Each enzyme is found in only one species,,A,"For example, **lipase** acts on fats but not on starch.
+
+Option Each enzyme can be used only once is wrong because enzymes are not used up. Option Each enzyme works at any temperature is wrong because enzymes are easily affected by heat. Option Each enzyme is found in only one species is wrong because many species have the same kinds of enzymes.",,no
+Biology,Nutrition,Enzymes,medium,At about which temperature do **human enzymes** work best?,0°C,37°C,70°C,100°C,,B,"This is normal **body temperature**.
+
+Option 0°C is too cold, so enzymes are almost inactive. Option 70°C destroys most human enzymes. Option 100°C is the boiling point of water and destroys them.",,no
+Biology,Nutrition,Modes of nutrition,medium,"Why do **carnivorous plants**, such as sundew and bladderwort, trap insects?",To get carbon dioxide,To get chlorophyll,To get nitrogen,To get water,,C,"They grow in soils poor in **nitrates**. They still make their own sugars by photosynthesis.
+
+Option To get carbon dioxide is wrong because they take it from the air or water. Option To get chlorophyll is wrong because they make their own chlorophyll. Option To get water is wrong because water comes in through other parts of the plant.",,no
+Biology,Nutrition,Modes of nutrition,medium,What are the correct **steps** of holozoic nutrition?,"Digestion, ingestion, assimilation, absorption, egestion","Ingestion, absorption, digestion, egestion, assimilation","Ingestion, digestion, absorption, assimilation, egestion","Egestion, ingestion, digestion, assimilation, absorption",,C,"Food is taken in, broken down, passed into the blood, used by the cells, and the undigested part is **removed**.
+
+Option Digestion, ingestion, assimilation, absorption, egestion is wrong because food must be taken in first. Option Ingestion, absorption, digestion, egestion, assimilation is wrong because food must be digested before it is absorbed. Option Egestion, ingestion, digestion, assimilation, absorption is wrong because egestion comes last.",,no
+Biology,Nutrition,Modes of nutrition,medium,*Rhizobium* lives in the root nodules of cowpea. What kind of **relationship** is this?,Parasitism,Saprophytism,Commensalism,Mutualism,,D,"**Both** partners gain. The bacteria give the plant nitrogen compounds, and the plant gives them sugars.
+
+Option Parasitism harms one partner, but neither is harmed here. Option Saprophytism is feeding on dead matter. Option Commensalism helps one partner and does not affect the other.",,no
+Biology,Nutrition,Teeth and dental formulae,medium,Which teeth are **long and pointed** in dogs and lions?,Incisors,Canines,Premolars,Molars,,B,"**Canines** hold and tear the prey.
+
+Option Incisors are small in dogs and are used to scrape meat from bones. Option Premolars are used to slice and crush. Option Molars are used to crush bones.",,no
+Biology,Nutrition,Teeth and dental formulae,medium,Which part of a tooth contains **nerves and blood vessels**?,Enamel,Crown,Cement,Pulp cavity,,D,"The **pulp** brings food and oxygen to the living part of the tooth. We feel pain when decay reaches it.
+
+Option Enamel has no living cells. Option Crown is the part of the tooth above the gum. Option Cement holds the root in the jaw.",,no
+Biology,Nutrition,Teeth and dental formulae,medium,What causes **tooth decay**?,Acids from the stomach only,Too much calcium in the diet,Acids made by bacteria from sugary food,Brushing the teeth every day,,C,"The **acid** slowly dissolves the enamel. Brushing after meals removes the food and the bacteria.
+
+Option Acids from the stomach only is wrong because the acid is made in the mouth by bacteria. Option Too much calcium in the diet is wrong because calcium makes teeth stronger. Option Brushing the teeth every day helps to prevent decay.",,no
+Biology,Nutrition,Teeth and dental formulae,medium,"The dental formula of a human is $i\frac{2}{2}$, $c\frac{1}{1}$, $pm\frac{2}{2}$, $m\frac{3}{3}$. How many **premolars** are there in the whole mouth?",8,4,2,16,,A,"The formula shows **one side** of the mouth. There are $2 + 2 = 4$ premolars on one side, so $4 \times 2 = 8$ in all.
+
+Option 4 counts only one side of the mouth. Option 2 counts only one side of one jaw. Option 16 is the number of all the teeth on one side.",,no
+Biology,Nutrition,Modes of nutrition,medium,How do **chemosynthetic** bacteria get energy to make food?,By oxidising simple inorganic substances,By absorbing sunlight with chlorophyll,By digesting dead plants and animals,By living inside a host,,A,"For example, nitrifying bacteria oxidise **ammonia** to nitrites. They do not need light.
+
+Option By absorbing sunlight with chlorophyll describes photosynthesis. Option By digesting dead plants and animals describes saprophytes. Option By living inside a host describes parasites.",,no
+Biology,Nutrition,Teeth and dental formulae,hard,"The dental formula of a dog is $i\frac{3}{3}$, $c\frac{1}{1}$, $pm\frac{4}{4}$, $m\frac{2}{3}$. How many teeth does it have **in all**?",21,40,42,44,,C,"One side has $(3 + 1 + 4 + 2) + (3 + 1 + 4 + 3) = 10 + 11 = 21$ teeth. The whole mouth has $21 \times 2 = 42$.
+
+Option 21 counts only one side of the mouth. Option 40 uses the upper jaw figures for both jaws. Option 44 uses the lower jaw figures for both jaws.",,no
+Biology,Nutrition,Teeth and dental formulae,hard,"The dental formula of an animal is $i\frac{0}{3}$, $c\frac{0}{1}$, $pm\frac{3}{3}$, $m\frac{3}{3}$. How does this animal most likely feed?",It crops grass and grinds it,It tears flesh from its prey,It gnaws hard nuts,It eats both meat and plants,,A,"It has **no upper incisors or canines**, but many grinding teeth. This is the dental formula of a sheep, a herbivore.
+
+Option It tears flesh from its prey is wrong because it has no upper canines for tearing. Option It gnaws hard nuts is wrong because gnawing needs upper and lower incisors. Option It eats both meat and plants is wrong because an omnivore has all four kinds of teeth.",,no
+Biology,Nutrition,Enzymes,hard,"Equal amounts of starch and saliva were kept at different temperatures. The time taken for all the starch to disappear was:
+
+| Temperature (°C) | Time (min) |
+|---|---|
+| 10 | 25 |
+| 25 | 10 |
+| 37 | 3 |
+| 80 | Starch still present |
+
+At which temperature did the enzyme work **fastest**?",10°C,25°C,80°C,37°C,,D,"The starch disappeared in the **shortest time** at 37°C.
+
+Option 10°C is wrong because the reaction took the longest time there. Option 25°C is wrong because it took 10 minutes, longer than at 37°C. Option 80°C is wrong because the enzyme was destroyed and starch remained.",,no
+Biology,Nutrition,Enzymes,hard,In what way are enzymes **like** inorganic catalysts?,They are not affected by heat,They work equally well at any pH,They are not used up in the reaction,They act on every kind of substance,,C,"A **small amount** of enzyme can act on a large amount of substrate, again and again.
+
+Option They are not affected by heat is wrong because enzymes are destroyed by strong heat. Option They work equally well at any pH is wrong because each enzyme has a pH at which it works best. Option They act on every kind of substance is wrong because enzymes are specific.",,no
+Biology,Nutrition,Modes of nutrition,hard,**Mistletoe** (*Loranthus*) has green leaves but grows on cocoa and citrus trees. Why is it called a partial parasite?,It takes water and minerals from its host but makes its own food,It takes all its food from the host,It lives on dead branches only,It gives the host sugars in return for shelter,,A,"Its suckers grow into the **xylem** of the host. Its green leaves carry out photosynthesis.
+
+Option It takes all its food from the host describes a total parasite, such as dodder. Option It lives on dead branches only describes a saprophyte. Option It gives the host sugars in return for shelter would be mutualism, but mistletoe harms its host.",,no
+Biology,Nutrition,Enzymes,hard,Which statement about the effect of **pH** on enzymes is correct?,All enzymes work best at pH 7,"Pepsin works best in alkali, and trypsin in acid",pH has no effect on enzymes,"Pepsin works best in acid, and trypsin in alkali",,D,"**Pepsin** works in the acidic stomach. **Trypsin** works in the alkaline small intestine.
+
+Option All enzymes work best at pH 7 is wrong because some need acid or alkaline conditions. Option Pepsin works best in alkali, and trypsin in acid has the two swapped. Option pH has no effect on enzymes is wrong because the wrong pH slows or destroys an enzyme.",,no
+Biology,Nutrition,Teeth and dental formulae,hard,"Why can the teeth of a **sheep** keep growing, while those of a human cannot?",Sheep teeth have no pulp,The hole at the root stays wide open,Human teeth have no enamel,Sheep teeth are never worn down,,B,"A wide opening lets in plenty of **blood**, so the tooth grows as fast as chewing wears it down. In human teeth the opening becomes very narrow.
+
+Option Sheep teeth have no pulp is wrong because the pulp is needed for growth. Option Human teeth have no enamel is wrong because human teeth are covered with enamel. Option Sheep teeth are never worn down is wrong because grinding grass wears them down quickly.",,no

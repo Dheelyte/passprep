@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Industrialisation,Manufacturing and construction,easy,Which of these is a **manufacturing** activity?,Making soap from palm oil,Digging tin ore from the ground,Repairing a customer's phone,Catching fish in a river,,A,"A raw material is **changed** into a new product.
+
+Option Digging tin ore from the ground is mining. Option Repairing a customer's phone is a service. Option Catching fish in a river is primary production.",,no
+Economics,Industrialisation,Manufacturing and construction,easy,Which of these belongs to the **construction** industry?,Building a bridge,Weaving cloth,Catching fish,Selling shoes,,A,"Roads, houses and **dams** are also products of construction.
+
+Option Weaving cloth is manufacturing. Option Catching fish is primary production. Option Selling shoes is trade.",,no
+Economics,Industrialisation,Manufacturing and construction,easy,Which of these is a **heavy** industry?,Bread making,Iron and steel,Tailoring,Soap making,,B,"Its products are bulky, and it needs very **large** machines.
+
+Option Bread making is a light industry. Option Tailoring is a light industry. Option Soap making is a light industry.",,no
+Economics,Industrialisation,Manufacturing and construction,easy,Small craft work done **at home** with simple tools is a,heavy industry,public corporation,cottage industry,service industry,,C,"Mat making and **pottery** are examples.
+
+Option heavy industry uses large machines in big plants. Option public corporation is owned by the government. Option service industry does not make goods.",,no
+Economics,Industrialisation,Service industries,easy,Service industries belong to which **sector** of the economy?,Tertiary,Primary,Secondary,Extractive,,A,"They provide **services**, not goods.
+
+Option Primary takes raw materials from nature. Option Secondary makes goods from raw materials. Option Extractive is another name for primary.",,no
+Economics,Industrialisation,Service industries,easy,Which worker gives a **direct personal service**?,A barber,A cloth weaver,A miner,A welder in a car factory,,A,"The customer receives the service **in person** and pays for it.
+
+Option A cloth weaver makes goods. Option A miner extracts raw materials. Option A welder in a car factory makes goods.",,no
+Economics,Industrialisation,Service industries,easy,Which service protects a business against **losses from fire**?,Advertising,Insurance,Transport,Warehousing,,B,"The business pays a regular **premium**.
+
+Option Advertising tells buyers about goods. Option Transport moves goods and people. Option Warehousing stores goods.",,no
+Economics,Industrialisation,Service industries,easy,"Hotels, tour guides and national parks belong to which industry?",Construction,Mining,Tourism,Telecommunications,,C,"**Yankari** Game Reserve is one of Nigeria's attractions.
+
+Option Construction builds roads and houses. Option Mining extracts minerals. Option Telecommunications carries messages.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,What is **value added** in manufacturing?,The tax added to the price of the product,The value of output less the cost of bought-in materials,The total price paid by the final buyer,The cost of the raw materials alone,,B,"A baker who turns ₦300 of flour into ₦500 of bread **adds** ₦200.
+
+Option The tax added to the price of the product is value added tax. Option The total price paid by the final buyer includes the cost of materials. Option The cost of the raw materials alone is what is subtracted.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,Which is the **most serious** complaint of Nigerian manufacturers about their costs?,Unreliable electricity,Too many skilled engineers,Too many good roads,Too large a supply of cheap loans,,A,"Firms must run their own **generators**, which raises the cost of each unit.
+
+Option Too many skilled engineers is false. Option Too many good roads is false. Option Too large a supply of cheap loans is false.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,How does a strong **steel industry** help other industries?,It buys all the food grown by farmers,It removes the need for electricity,It stops other firms from hiring workers,"It supplies materials for machines, vehicles and buildings",,D,"This is a **forward linkage**.
+
+Option It buys all the food grown by farmers is false. Option It removes the need for electricity is wrong because steel making uses much power. Option It stops other firms from hiring workers is false.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,How does manufacturing help to **diversify** Nigeria's economy?,It makes the country depend only on oil,It turns all farmers into traders,It ends trade with other countries,It gives the country other goods to sell besides oil,,D,"The country then depends less on **one** source of income.
+
+Option It makes the country depend only on oil is the opposite. Option It turns all farmers into traders is false. Option It ends trade with other countries is false.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,Which industry's product is **used where it is made** and cannot be moved to the buyer?,Construction,Textiles,Food processing,Car assembly,,A,"A **road or house** stays on its site.
+
+Option Textiles are carried to markets. Option Food processing makes goods that are carried to markets. Option Car assembly makes goods that are carried to markets.",,no
+Economics,Industrialisation,Manufacturing and construction,medium,How does building a new **road** help a farming area?,Farmers no longer need to plant,The price of transport rises,Fewer traders can visit the area,Crops reach the market faster and at lower cost,,D,"Less food **spoils** on the way.
+
+Option Farmers no longer need to plant is false. Option The price of transport rises is the opposite. Option Fewer traders can visit the area is the opposite.",,no
+Economics,Industrialisation,Service industries,medium,"Banking, insurance, transport and warehousing are together called",primary industries,factors of production,public goods,aids to trade,,D,"They make buying and selling **easier**.
+
+Option primary industries extract raw materials. Option factors of production are land, labour, capital and the entrepreneur. Option public goods are goods such as street lights.",,no
+Economics,Industrialisation,Service industries,medium,"Which pair are both providers of **indirect services**, paid for by the public through taxes?",Barber and private tutor,Taxi driver and hairdresser,Police officer and soldier,Farmer and miner,,C,"The government **pays** them out of public revenue.
+
+Option Barber and private tutor are paid directly by customers. Option Taxi driver and hairdresser are paid directly by customers. Option Farmer and miner are primary producers.",,no
+Economics,Industrialisation,Service industries,medium,How has the growth of **mobile phones** helped small traders in Nigeria?,They no longer need any goods to sell,They can find buyers and receive payment easily,They must all move to the cities,They pay no costs at all,,B,"**Transfers** and online selling save time and transport.
+
+Option They no longer need any goods to sell is false. Option They must all move to the cities is false. Option They pay no costs at all is false.",,no
+Economics,Industrialisation,Service industries,medium,"Which of these is a feature of a **service**, compared with a good?",It can be packed in a carton,It can be touched and weighed,It cannot be stored for later sale,It can be resold by a shopkeeper,,C,"An **empty seat** on a bus that has left cannot be sold.
+
+Option It can be packed in a carton describes a good. Option It can be touched and weighed describes a good. Option It can be resold by a shopkeeper describes a good.",,no
+Economics,Industrialisation,Service industries,medium,A country's GDP is **₦240 trillion**. Agriculture produces **₦60 trillion** and industry **₦48 trillion**. What percentage comes from **services**?,45%,55%,25%,75%,,B,"Services = 240 − 60 − 48 = ₦132 trillion, and 132 ÷ 240 = **55%**.
+
+Option 45% is the share of agriculture and industry. Option 25% is the share of agriculture. Option 75% leaves out only agriculture.",,no
+Economics,Industrialisation,Manufacturing and construction,hard,"A factory's yearly output sells for **₦90 million**. It buys raw materials for **₦38 million**, power for **₦12 million** and pays wages of **₦20 million**. What is its **value added**?",₦40 million,₦20 million,₦52 million,₦50 million,,A,"90 − (38 + 12) = **₦40 million**. Wages are **part of** value added, not a bought-in material.
+
+Option ₦20 million also subtracts the wages. Option ₦52 million leaves out the cost of power. Option ₦50 million is the cost of materials and power.",,no
+Economics,Industrialisation,Manufacturing and construction,hard,A car plant in Nigeria imports **every part** and only fits them together. Why does it add little to national income?,Cars are not counted in national income,The workers are paid in cars,The plant does not use any labour,Most of the car's value is produced abroad,,D,"Making parts **locally** would keep more income in the country.
+
+Option Cars are not counted in national income is false. Option The workers are paid in cars is false. Option The plant does not use any labour is false, since workers fit the parts.",,no
+Economics,Industrialisation,Manufacturing and construction,hard,"In a recession, why is **construction** often one of the first industries to suffer?",Houses are bought every day like bread,People and governments put off large projects,Construction uses no labour,Buildings become free in a recession,,B,"Buildings are costly, and buyers often need **loans**.
+
+Option Houses are bought every day like bread is false. Option Construction uses no labour is false. Option Buildings become free in a recession is false.",,no
+Economics,Industrialisation,Manufacturing and construction,hard,"A country bans imported shoes to help local makers, but the quality of local shoes **does not improve**. What is the likely reason?",Local makers face too much competition,Imported shoes are now cheaper,Buyers have more shoes to choose from,Local makers face too little competition,,D,"Protection should be **limited in time** and tied to better performance.
+
+Option Local makers face too much competition is the opposite. Option Imported shoes are now cheaper is wrong because they are banned. Option Buyers have more shoes to choose from is wrong because they have fewer.",,no
+Economics,Industrialisation,Service industries,hard,"As countries become richer, the share of workers in **services** usually","falls to zero, as everyone returns to farming",stays equal to that of agriculture at all times,"rises, as machines replace labour on farms and in factories","falls, as rich people do not use services",,C,"Richer people also spend **more** on health, education and leisure.
+
+Option falls to zero, as everyone returns to farming is false. Option stays equal to that of agriculture at all times is false. Option falls, as rich people do not use services is false.",,no
+Economics,Industrialisation,Service industries,hard,Nigerian programmers work from Lagos for **firms in Canada**. How do their earnings appear in Nigeria's accounts?,As a visible export,As an invisible import,As a visible import,As an invisible export,,D,"A **service** is sold to people in another country.
+
+Option As a visible export is wrong because no goods are shipped. Option As an invisible import is wrong because Nigeria is the seller. Option As a visible import is wrong on both counts.",,no
+Economics,Industrialisation,Service industries,hard,"Why can a country not develop its **factories** well if its banks, transport and power supply are weak?",Services use up all the raw materials,Factories do not need any services,Industries depend on services to work well,Services are always run by factories,,C,"Loans, delivery of materials and **steady power** all affect the cost of production.
+
+Option Services use up all the raw materials is false. Option Factories do not need any services is the opposite of the truth. Option Services are always run by factories is false.",,no

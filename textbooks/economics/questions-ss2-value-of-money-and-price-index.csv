@@ -1,0 +1,87 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Money and Inflation,Demand for and supply of money,easy,Keeping money to pay for **daily needs** such as food and transport is the,speculative motive,transactions motive,precautionary motive,profit motive,,B,"People hold it to cover the time **between one payday and the next**.
+
+Option speculative motive is keeping money to gain from changes in the prices of bonds. Option precautionary motive is keeping money for emergencies. Option profit motive is the wish to make a profit.",,no
+Economics,Money and Inflation,Demand for and supply of money,easy,Keeping money in case of **sudden illness** or an accident is the,precautionary motive,transactions motive,speculative motive,export motive,,A,"It is money for **unexpected** needs.
+
+Option transactions motive is keeping money for daily needs. Option speculative motive is keeping money to gain from changes in the prices of bonds. Option export motive is not a motive for holding money.",,no
+Economics,Money and Inflation,Demand for and supply of money,easy,The three motives for holding money were put forward by,Thomas Malthus,Adam Smith,Karl Marx,J. M. Keynes,,D,"He called the desire to hold money **liquidity preference**.
+
+Option Thomas Malthus wrote about population. Option Adam Smith wrote *The Wealth of Nations*. Option Karl Marx wrote *Capital*.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,easy,The **value of money** means,the number printed on a note,what a given amount of money can buy,the cost of printing a note,the weight of the coins,,B,"It is also called the **purchasing power** of money.
+
+Option the number printed on a note is its face value. Option the cost of printing a note is very small. Option the weight of the coins is not its value.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,easy,"When the general level of prices **rises**, the value of money",rises,does not change,falls,becomes zero at once,,C,"The two move in **opposite** directions.
+
+Option rises is the opposite. Option does not change ignores the rise in prices. Option becomes zero at once is false.",,no
+Economics,Money and Inflation,Price index numbers,easy,"In a price index, the **base year** is given the value",0,100,"1,000",50,,B,"Other years are **compared** with it.
+
+Option 0 would make comparison impossible. Option 1,000 is not the usual value. Option 50 is not the usual value.",,no
+Economics,Money and Inflation,Price index numbers,easy,A packet of sugar cost **₦20** in the base year and costs **₦30** now. What is its **price index** now?,50,67,110,150,,D,"$\dfrac{30}{20} \times 100 =$ **150**, so the price has risen by 50%.
+
+Option 50 is only the percentage rise. Option 67 divides the old price by the new one. Option 110 adds the rise of ₦10 to 100.",,no
+Economics,Money and Inflation,Demand for and supply of money,easy,The **supply of money** in a country is made up of,currency in circulation and bank deposits,gold mines and oil wells,land and houses,imports and exports,,A,"Deposits can be spent by **transfer or cheque**.
+
+Option gold mines and oil wells are natural resources. Option land and houses are wealth but not money. Option imports and exports are part of foreign trade.",,no
+Economics,Money and Inflation,Demand for and supply of money,medium,What usually happens to the **transactions** demand for money when a person's income rises?,"It falls, because the person spends less","It becomes zero, because the person is rich",It does not change in any case,"It rises, because the person spends more",,D,"Larger **daily spending** needs more cash in hand.
+
+Option It falls, because the person spends less is wrong because people usually spend more. Option It becomes zero, because the person is rich is false. Option It does not change in any case ignores the effect of income.",,no
+Economics,Money and Inflation,Demand for and supply of money,medium,The **speculative** demand for money depends mainly on,the rate of interest,the size of the family,the date of payday,the fear of illness,,A,"When interest rates are **high**, people prefer to hold bonds instead of cash.
+
+Option the size of the family affects the other motives more. Option the date of payday affects the transactions motive. Option the fear of illness affects the precautionary motive.",,no
+Economics,Money and Inflation,Demand for and supply of money,medium,Which action by the Central Bank **increases** the supply of money?,Raising the cash reserve ratio,Raising the bank rate,Buying government securities from the public,Calling for special deposits,,C,"The bank pays with money that enters **circulation**.
+
+Option Raising the cash reserve ratio leaves banks with less to lend. Option Raising the bank rate discourages borrowing. Option Calling for special deposits takes cash away from banks.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,medium,"In the equation **MV = PT**, what does V stand for?",The value of imports,The volume of goods sold,The velocity of circulation of money,The value added tax,,C,"It is the average number of times each naira is **spent** in a year.
+
+Option The value of imports does not appear in the equation. Option The volume of goods sold is T, the volume of transactions. Option The value added tax does not appear in the equation.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,medium,"In a country, M = **₦200 million**, V = **5** and T = **50 million** transactions. What is the average price, P, using **MV = PT**?",₦20,₦0.80,₦4,"₦1,000",,A,"P = $\dfrac{200 \times 5}{50}$ = **₦20**.
+
+Option ₦0.80 divides M by V and T. Option ₦4 leaves out V. Option ₦1,000 is MV in millions of naira.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,medium,"According to the **quantity theory**, if V and T do not change, doubling the money supply will",halve the price level,double the price level,leave the price level unchanged,double the output of goods,,B,"P moves in **proportion** to M.
+
+Option halve the price level is the opposite. Option leave the price level unchanged is wrong because M affects P. Option double the output of goods is wrong because T does not change.",,no
+Economics,Money and Inflation,Price index numbers,medium,The price index rose from **150** in 2023 to **180** in 2024. By what percentage did prices rise?,20%,30%,80%,16.7%,,A,"$\dfrac{30}{150} \times 100 =$ **20%**.
+
+Option 30% gives the rise in points. Option 80% compares with the base year. Option 16.7% divides by the new index.",,no
+Economics,Money and Inflation,Price index numbers,medium,Why are **weights** used in a cost-of-living index?,Some goods are heavier to carry than others,All goods rise in price by the same amount,The index must always be above 100,People spend more on some goods than on others,,D,"A rise in the price of food **matters more** than a rise in the price of matches.
+
+Option Some goods are heavier to carry than others misreads the word ""weight"". Option All goods rise in price by the same amount would make weights unnecessary. Option The index must always be above 100 is false.",,no
+Economics,Money and Inflation,Price index numbers,medium,A family spends **60%** of its income on food and **40%** on other goods. The index for food is **140** and for other goods **110**. What is the **weighted** price index?,125,122,128,250,,C,"0.6 × 140 + 0.4 × 110 = 84 + 44 = **128**.
+
+Option 125 is the simple average. Option 122 swaps the weights. Option 250 adds the two indices.",,no
+Economics,Financial Institutions,Money and capital markets,medium,The market in which a company sells **new** shares for the first time is the,secondary market,money market,primary market,black market,,C,"It is also called the **new issue** market.
+
+Option secondary market is where existing shares are traded. Option money market is for short-term loans. Option black market is an illegal market.",,no
+Economics,Financial Institutions,Money and capital markets,medium,"In Nigeria, which body carries out the **clearing and settlement** of deals on the stock exchange?",NCC,NAICOM,NIPOST,CSCS,,D,"It is the Central Securities **Clearing System**.
+
+Option NCC regulates telephone companies. Option NAICOM regulates insurance companies. Option NIPOST is the postal service.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,hard,Prices rise by **25%**. By what percentage does the **value of money** fall?,20%,25%,80%,75%,,A,"₦100 now buys what $\dfrac{100}{1.25} =$ ₦80 bought before, a fall of **20%**.
+
+Option 25% assumes that the fall is equal to the rise in prices. Option 80% is the value left. Option 75% subtracts 25 from 100.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,hard,"The money supply grows by **32%** in a year in which output (T) grows by **10%**. If V does not change, by what percentage do prices rise, according to **MV = PT**?",22%,42%,20%,32%,,C,"P rises by a factor of $\dfrac{1.32}{1.10} = 1.2$, which is **20%**.
+
+Option 22% subtracts the two rates instead of dividing. Option 42% adds the two rates. Option 32% ignores the growth of output.",,no
+Economics,Money and Inflation,Price index numbers,hard,"Wages rose from **₦50,000 to ₦80,000** while the cost-of-living index rose from **100 to 125**. By what percentage did **real wages** rise?",60%,28%,35%,25%,,B,"Real wage = 80,000 ÷ 1.25 = ₦64,000, a rise of $\dfrac{14\,000}{50\,000} =$ **28%**.
+
+Option 60% is the rise in money wages. Option 35% subtracts 25% from 60%. Option 25% is the rise in the cost of living.",,no
+Economics,Money and Inflation,Price index numbers,hard,"Use the table.
+
+| Item | Weight | Price index |
+|---|---|---|
+| Food | 5 | 160 |
+| Housing | 3 | 120 |
+| Transport | 2 | 150 |
+
+What is the **weighted** index?",143,"1,460",146,430,,C,"(5 × 160 + 3 × 120 + 2 × 150) ÷ 10 = 1,460 ÷ 10 = **146**.
+
+Option 143 is the simple average. Option 1,460 forgets to divide by the total weight. Option 430 adds the three indices.",,no
+Economics,Money and Inflation,Price index numbers,hard,Why may a cost-of-living index be **misleading** if the same basket of goods is used for twenty years?,Prices never change over twenty years,People's spending habits change,The base year has no index,An index cannot go above 200,,B,"For example, families now spend on **phone data**, which was not in old baskets.
+
+Option Prices never change over twenty years is false. Option The base year has no index is false, since its index is 100. Option An index cannot go above 200 is false.",,no
+Economics,Money and Inflation,Demand for and supply of money,hard,"Interest rates on savings are **very low**, and people expect the prices of bonds to fall. What will they probably do?",Hold less money and more bonds,Hold more money and fewer bonds,Borrow money to buy bonds at once,Refuse to use money for daily needs,,B,"Little interest is **lost** by holding cash, and falling bond prices would bring a loss.
+
+Option Hold less money and more bonds is likely when bond prices are expected to rise. Option Borrow money to buy bonds at once would lead to a loss if prices fell. Option Refuse to use money for daily needs is false.",,no
+Economics,Money and Inflation,Value of money and the quantity theory,hard,"The money supply **doubles**, but prices rise by only 30%. Which could explain this under **MV = PT**?",Output fell and money was spent faster,Output and velocity did not change,The number of notes was counted twice,Output rose and money was spent more slowly,,D,"A higher **T** or a lower **V** weakens the effect of M on P.
+
+Option Output fell and money was spent faster would make prices rise by more than 100%. Option Output and velocity did not change would make prices double. Option The number of notes was counted twice is not an economic explanation.",,no

@@ -1,0 +1,83 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Ecological Management,Carbon and water cycles,easy,Which process **removes** carbon dioxide from the air?,Respiration,Photosynthesis,Burning of wood,Decay,,B,"Green plants use **carbon dioxide** to make sugar.
+
+Option Respiration adds carbon dioxide to the air. Option Burning of wood adds carbon dioxide to the air. Option Decay adds carbon dioxide to the air.",,no
+Biology,Ecological Management,Carbon and water cycles,easy,"In the water cycle, water changes from liquid to **vapour** by",condensation,evaporation,precipitation,filtration,,B,"The **sun** supplies the heat for this.
+
+Option condensation changes vapour back to liquid. Option precipitation is the falling of rain, hail or snow. Option filtration separates solids from liquids.",,no
+Biology,Ecological Management,Nitrogen cycle,easy,About what fraction of the air is **nitrogen**?,One-fifth,One-half,Four-fifths,One-tenth,,C,"**Nitrogen** makes up about 78% of the air, but most plants cannot use it as a gas.
+
+Option One-fifth is about the fraction of oxygen. Option One-half is too small. Option One-tenth is far too small.",,no
+Biology,Ecological Management,Nitrogen cycle,easy,Which bacteria live in the **root nodules** of legumes?,*Nitrobacter*,*Rhizobium*,*Nitrosomonas*,*Azotobacter*,,B,"They change nitrogen gas into compounds the plant can use. This is **nitrogen fixation**.
+
+Option *Nitrobacter* changes nitrites to nitrates in the soil. Option *Nitrosomonas* changes ammonia to nitrites in the soil. Option *Azotobacter* fixes nitrogen but lives free in the soil.",,no
+Biology,Ecological Management,Decomposition,easy,Which organisms bring about **decay**?,Green plants,Bacteria and fungi,Lions and hyenas,Grasshoppers,,B,"They feed on dead matter and return **minerals** to the soil.
+
+Option Green plants make food by photosynthesis. Option Lions and hyenas eat flesh but do not cause decay. Option Grasshoppers eat green leaves.",,no
+Biology,Ecological Management,Nitrogen cycle,easy,In which form do most plants take up **nitrogen** from the soil?,Nitrates,Nitrogen gas,Proteins,Urine,,A,"**Nitrates** dissolve in soil water and enter the root hairs.
+
+Option Nitrogen gas cannot be used directly by most plants. Option Proteins are too large to be absorbed. Option Urine must first be changed by bacteria.",,no
+Biology,Ecological Management,Carbon and water cycles,easy,Which of these is a **fossil fuel**?,Coal,Firewood,Charcoal,Cow dung,,A,"**Coal** was formed from plants that were buried millions of years ago.
+
+Option Firewood comes from trees that lived recently. Option Charcoal is made by heating wood. Option Cow dung is animal waste.",,no
+Biology,Ecological Management,Decomposition,easy,Which gas with the smell of **rotten eggs** may come from decaying meat or eggs?,Oxygen,Hydrogen sulphide,Carbon dioxide,Nitrogen,,B,"It turns paper dipped in lead ethanoate solution **black**.
+
+Option Oxygen has no smell. Option Carbon dioxide has no smell. Option Nitrogen has no smell.",,no
+Biology,Ecological Management,Carbon and water cycles,medium,How does carbon in a **leaf** become part of a goat?,The goat breathes it in from the leaf,It moves through the soil to the goat,Bacteria put it into the goat's blood,"The goat eats, digests and absorbs it",,D,"The carbon is in the **food substances** of the leaf.
+
+Option The goat breathes it in from the leaf is wrong because animals do not get their carbon by breathing in. Option It moves through the soil to the goat is wrong because the goat gets it by eating. Option Bacteria put it into the goat's blood is not how it gets in.",,no
+Biology,Ecological Management,Carbon and water cycles,medium,Which human activities have **raised** the level of carbon dioxide in the air?,Planting trees and cycling to work,Making compost and planting legumes,Drilling wells and building dams,Burning fuels and cutting down forests,,D,"Burning adds the gas, and fewer trees remove **less** of it.
+
+Option Planting trees and cycling to work help to lower it. Option Making compost and planting legumes are not the main causes. Option Drilling wells and building dams are not the main causes.",,no
+Biology,Ecological Management,Carbon and water cycles,medium,What is the **greenhouse effect**?,Gases in the air trap heat near the Earth,Green plants turn the air green,Glass houses take heat from the soil,The ozone layer lets in more cold air,,A,"**Carbon dioxide** and methane let sunlight in but slow down the loss of heat.
+
+Option Green plants turn the air green is not true. Option Glass houses take heat from the soil is not the meaning. Option The ozone layer lets in more cold air is wrong because the ozone layer absorbs ultraviolet rays.",,no
+Biology,Ecological Management,Nitrogen cycle,medium,How does **lightning** add nitrogen compounds to the soil?,It kills bacteria so that proteins are set free,It changes nitrates into nitrogen gas in the soil,It burns the roots of legumes and opens the nodules,"It makes nitrogen and oxygen combine, and rain washes the product down",,D,"The **oxides of nitrogen** dissolve in rain and form nitrates in the soil.
+
+Option It kills bacteria so that proteins are set free is not how it works. Option It changes nitrates into nitrogen gas in the soil is the work of denitrifying bacteria. Option It burns the roots of legumes and opens the nodules is not how it works.",,no
+Biology,Ecological Management,Nitrogen cycle,medium,Which bacteria **reduce** soil fertility by changing nitrates to nitrogen gas?,Nitrifying bacteria,Nitrogen-fixing bacteria,Denitrifying bacteria,Putrefying bacteria,,C,"They are most active in **waterlogged** soil, where there is little oxygen.
+
+Option Nitrifying bacteria make nitrates. Option Nitrogen-fixing bacteria add nitrogen compounds. Option Putrefying bacteria break proteins down to ammonia.",,no
+Biology,Ecological Management,Nitrogen cycle,medium,The change of **ammonia to nitrites and then to nitrates** is called,denitrification,nitrogen fixation,putrefaction,nitrification,,D,"***Nitrosomonas*** does the first step and ***Nitrobacter*** the second.
+
+Option denitrification changes nitrates to nitrogen gas. Option nitrogen fixation changes nitrogen gas to compounds. Option putrefaction is the breakdown of dead matter to give ammonia.",,no
+Biology,Ecological Management,Carbon and water cycles,medium,By which process do **plants** return a large amount of water vapour to the air?,Photosynthesis,Translocation,Transpiration,Germination,,C,"This is why the air over a **forest** is moist.
+
+Option Photosynthesis uses water. Option Translocation moves food inside the plant. Option Germination uses water.",,no
+Biology,Ecological Management,Decomposition,medium,Which conditions make dead leaves decay **fastest**?,"Warm, moist and airy","Cold, moist and airless","Hot, dry and airy","Cold, dry and airless",,A,"Decomposers need **warmth, water and oxygen** to work quickly.
+
+Option Cold, moist and airless slows decay. Option Hot, dry and airy is too dry. Option Cold, dry and airless is the slowest.",,no
+Biology,Ecological Management,Decomposition,medium,"Two vacuum flasks hold boiled beans. The beans in one were also rinsed in **bleach**. After four days, only the other flask is warm. Why?",Decomposers in it respire and give out heat,Boiled beans go on respiring,Bleach absorbs heat from the air,The flask makes its own heat,,A,"**Bleach** killed the microbes in the first flask.
+
+Option Boiled beans go on respiring is wrong because boiling killed the beans. Option Bleach absorbs heat from the air is not the reason. Option The flask makes its own heat is wrong because a flask only keeps heat in.",,no
+Biology,Ecological Management,Nitrogen cycle,medium,Why does the nitrogen in **animal urine** become useful to plants?,Plants drink the urine directly,Soil bacteria change it to nitrates,It turns to nitrogen gas in the leaves,It is already a protein,,B,"Urea is first changed to **ammonia** and then to nitrates.
+
+Option Plants drink the urine directly is wrong because urea must first be broken down. Option It turns to nitrogen gas in the leaves is wrong because plants cannot do this. Option It is already a protein is wrong because urea is not a protein.",,no
+Biology,Ecological Management,Carbon and water cycles,medium,Where does most of the energy that drives the **water cycle** come from?,The sun,The wind,The moon,Plants,,A,"It heats seas, lakes and land so that water **evaporates**.
+
+Option The wind is itself caused by the sun's heat. Option The moon causes tides, not evaporation. Option Plants release water vapour but do not supply the energy.",,no
+Biology,Ecological Management,Nitrogen cycle,hard,"The steps show part of the nitrogen cycle.
+
+**Plant protein → animal protein → P → nitrites → Q → plant protein**
+
+What are P and Q?","P is nitrates, Q is ammonia","P is nitrogen gas, Q is urea","P is starch, Q is ammonia","P is ammonia, Q is nitrates",,D,"Decay turns protein into **ammonia**. Nitrification then gives nitrites and finally **nitrates**, which plants absorb.
+
+Option P is nitrates, Q is ammonia is the wrong way round. Option P is nitrogen gas, Q is urea is wrong because nitrites are not made straight from nitrogen gas. Option P is starch, Q is ammonia is wrong because starch has no nitrogen.",,no
+Biology,Ecological Management,Nitrogen cycle,hard,"A farmer finds that crops grow poorly in a field that is **often flooded**, even after adding nitrates. What is the best explanation?",*Rhizobium* removes the nitrates from the soil,Nitrates cannot dissolve in water,Denitrifying bacteria use up the nitrates where oxygen is lacking,Flooding makes too much oxygen in the soil,,C,"Draining the field lets **air** into the soil and slows these bacteria down.
+
+Option *Rhizobium* removes the nitrates from the soil is wrong because it adds nitrogen compounds. Option Nitrates cannot dissolve in water is wrong because they dissolve easily. Option Flooding makes too much oxygen in the soil is wrong because water pushes the air out.",,no
+Biology,Ecological Management,Carbon and water cycles,hard,"If all **decomposers** died, what would finally happen to green plants?",They would grow faster with no decay,They would run short of carbon dioxide and minerals,They would get energy from dead bodies,They would have no light,,B,"Carbon and minerals would stay **locked up** in dead bodies.
+
+Option They would grow faster with no decay is wrong because they need recycled minerals. Option They would get energy from dead bodies is wrong because green plants do not feed this way. Option They would have no light is wrong because light comes from the sun.",,no
+Biology,Ecological Management,Carbon and water cycles,hard,"Carbon in **coal** may stay out of the air for millions of years, but carbon in grass returns in a year or two. What makes the difference?",Coal contains no carbon,Grass does not contain any carbon,Coal plants did not photosynthesise,The coal plants were buried before they could decay,,D,"Burning coal quickly **releases** carbon that was stored slowly.
+
+Option Coal contains no carbon is wrong because it is mostly carbon. Option Grass does not contain any carbon is wrong because all living things do. Option Coal plants did not photosynthesise is wrong because they were green plants.",,no
+Biology,Ecological Management,Decomposition,hard,Leaves in fine-mesh bags (which keep out animals) decay **more slowly** than leaves in coarse-mesh bags. What does this show?,Microbes cannot enter fine mesh,Decay needs large animals only,Small animals such as earthworms speed up decay,Light is needed for decay,,C,"They break the leaves into pieces, which gives microbes a **larger surface** to work on.
+
+Option Microbes cannot enter fine mesh is wrong because microbes are far smaller than the holes. Option Decay needs large animals only is wrong because the leaves in the fine mesh still decay. Option Light is needed for decay is wrong because decay goes on in the dark.",,no
+Biology,Ecological Management,Nitrogen cycle,hard,"Why does growing and **harvesting** maize every year lower the nitrogen in the soil, while a natural forest keeps its nitrogen?",Forest trees do not need nitrogen,Maize changes nitrogen into carbon,Forest soil has no denitrifying bacteria,The nitrogen leaves the farm in the crop,,D,"In a forest, dead leaves and animals **decay on the spot** and return it.
+
+Option Forest trees do not need nitrogen is wrong because all plants need it. Option Maize changes nitrogen into carbon is not possible. Option Forest soil has no denitrifying bacteria is not the reason.",,no
+Biology,Ecological Management,Carbon and water cycles,hard,The level of carbon dioxide in the air rose from **280** to **420** parts per million. What is the percentage increase?,33.3%,140%,50%,150%,,C,"Increase = $420 - 280 = 140$. Percentage = $\dfrac{140}{280} \times 100 = 50\%$.
+
+Option 33.3% divides by the new level. Option 140% gives the increase in parts per million. Option 150% gives the new level as a percentage of the old.",,no

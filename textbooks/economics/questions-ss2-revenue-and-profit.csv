@@ -1,0 +1,104 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Cost and Revenue,Revenue concepts,easy,A trader sells **60** mugs at **₦400** each. What is the **total revenue**?,₦460,"₦2,400",₦400,"₦24,000",,D,"Total revenue = price × quantity = 400 × 60 = **₦24,000**.
+
+Option ₦460 adds instead of multiplying. Option ₦2,400 has one zero too few. Option ₦400 is the average revenue.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,Total revenue divided by the **quantity sold** is,marginal revenue,total profit,average revenue,average cost,,C,"It is the same as the **price** of the good, if every unit is sold at one price.
+
+Option marginal revenue is the revenue from one more unit. Option total profit is total revenue minus total cost. Option average cost is total cost divided by output.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,The addition to total revenue from selling **one more unit** is,marginal revenue,average revenue,marginal cost,net revenue,,A,"It is the change in total revenue divided by the change in **quantity sold**.
+
+Option average revenue is total revenue divided by quantity. Option marginal cost is the cost of one more unit. Option net revenue is not the name for this change.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,"A firm's total revenue is **₦90,000** and its total cost is **₦65,000**. What is its **profit**?","₦155,000","₦90,000","₦25,000","₦65,000",,C,"Profit = total revenue − total cost = **₦25,000**.
+
+Option ₦155,000 adds the two. Option ₦90,000 ignores the cost. Option ₦65,000 is the total cost.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,A firm makes a **loss** when,total revenue is greater than total cost,total cost is greater than total revenue,total revenue equals total cost,price is greater than average cost,,B,"The loss is the **difference** between the two.
+
+Option total revenue is greater than total cost gives a profit. Option total revenue equals total cost is the break-even point. Option price is greater than average cost gives a profit.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,"At the **break-even point**, a firm makes",neither profit nor loss,its highest profit,its largest loss,no sales at all,,A,"Total revenue is exactly **equal** to total cost.
+
+Option its highest profit happens where marginal cost equals marginal revenue. Option its largest loss is wrong because there is no loss. Option no sales at all is wrong because the firm is selling goods.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,Total revenue rises from **₦900 to ₦950** when a tenth bag is sold. What is the **marginal revenue** of the tenth bag?,₦95,₦950,₦50,"₦1,850",,C,"950 − 900 = **₦50**.
+
+Option ₦95 is the average revenue. Option ₦950 is the total revenue. Option ₦1,850 adds the two totals.",,no
+Economics,Cost and Revenue,Revenue concepts,easy,"A firm earns **₦48,000** from selling **120** plates. What is its **average revenue**?",₦400,"₦47,880",₦40,"₦4,000",,A,"48,000 ÷ 120 = **₦400**.
+
+Option ₦47,880 subtracts instead of dividing. Option ₦40 has one zero too few. Option ₦4,000 has one zero too many.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,A firm makes its **greatest profit** at the output where,total revenue is highest,average cost is lowest,marginal revenue is zero,marginal cost equals marginal revenue,,D,"Marginal cost must also be **rising** at that point.
+
+Option total revenue is highest ignores cost. Option average cost is lowest ignores revenue. Option marginal revenue is zero is where total revenue is highest, not profit.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,"The table shows a firm's sales.
+
+| Quantity | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Price (₦) | 20 | 18 | 16 | 14 |
+
+What is the **marginal revenue** of the **third** unit?",₦16,₦48,₦2,₦12,,D,"Total revenue of 2 = ₦36 and of 3 = ₦48. Marginal revenue = **₦12**.
+
+Option ₦16 is the price, or average revenue, of 3 units. Option ₦48 is the total revenue of 3 units. Option ₦2 is the fall in price.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,A firm in perfect competition sells **every unit at the same price**. Its marginal revenue is therefore,equal to its average revenue,less than its average revenue,greater than its average revenue,always equal to zero,,A,"Each extra unit adds exactly the **market price**.
+
+Option less than its average revenue is true of a monopolist, who must cut the price to sell more. Option greater than its average revenue is wrong because each unit brings in only the price. Option always equal to zero is wrong because each unit is sold for money.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,Why is a **monopolist's** marginal revenue less than its price?,It pays more tax than other firms do,It can sell only one unit in each period,It must lower the price on all units to sell more,It never knows what its customers will pay,,C,"The gain from the extra unit is partly lost on the **other units**.
+
+Option It pays more tax than other firms do is not the reason. Option It can sell only one unit in each period is false. Option It never knows what its customers will pay is not the reason.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,"When **total revenue** is at its highest, marginal revenue is",zero,at its highest,equal to price,negative,,A,"One more unit then adds **nothing** to revenue.
+
+Option at its highest is wrong because marginal revenue has been falling. Option equal to price is true in perfect competition, where total revenue keeps rising. Option negative is the case once total revenue has begun to fall.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,A firm sells 200 units at **₦50** each. Its average total cost is **₦42**. What is its **profit**?,₦8,"₦10,000","₦1,600","₦8,400",,C,"Profit = (50 − 42) × 200 = **₦1,600**.
+
+Option ₦8 is the profit on one unit. Option ₦10,000 is the total revenue. Option ₦8,400 is the total cost.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,"A baker has fixed costs of **₦30,000** a week. Each cake costs **₦700** to make and sells for **₦1,200**. How many cakes must be sold to **break even**?",25,43,16,60,,D,"Each cake gives 1,200 − 700 = ₦500 towards fixed cost: 30,000 ÷ 500 = **60**.
+
+Option 25 divides the fixed cost by the selling price. Option 43 divides the fixed cost by the cost of a cake. Option 16 adds the price and the cost of a cake.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,"At the present output, marginal revenue is **₦80** and marginal cost is **₦60**. To increase its profit, the firm should",produce less,leave output unchanged,close down,produce more,,D,"Each extra unit adds **₦20** more to revenue than to cost.
+
+Option produce less would give up units that add to profit. Option leave output unchanged is right only when the two are equal. Option close down is wrong because extra output is adding to profit.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,What is **normal profit**?,The highest profit a firm can ever make,The least profit that keeps a firm in business,Any profit above total cost,The profit left after paying dividends,,B,"It is earned where total revenue **equals** total cost, since economists count it as a cost.
+
+Option The highest profit a firm can ever make describes maximum profit. Option Any profit above total cost describes abnormal (supernormal) profit. Option The profit left after paying dividends is retained profit.",,no
+Economics,Cost and Revenue,Revenue concepts,medium,Price is **above** average total cost. What kind of profit is the firm making?,Normal profit,Supernormal profit,No profit but a loss,Zero revenue,,B,"It is also called **abnormal** or economic profit.
+
+Option Normal profit is made when price equals average total cost. Option No profit but a loss happens when price is below average total cost. Option Zero revenue is wrong because goods are being sold.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,medium,"In the short run, a firm should **shut down** when the price is below its",average total cost,marginal revenue,average fixed cost,average variable cost,,D,"It cannot even cover the cost of **labour and materials**.
+
+Option average total cost is not enough, since it may still cover part of its fixed cost. Option marginal revenue is not a cost. Option average fixed cost must be paid whether or not it produces.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,"The table shows a firm's position.
+
+| Output | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Total revenue (₦) | 40 | 80 | 120 | 160 | 200 |
+| Total cost (₦) | 50 | 75 | 95 | 125 | 175 |
+
+At which output is **profit highest**?",5 units,4 units,3 units,2 units,,B,"Profits are −₦10, ₦5, ₦25, **₦35** and ₦25.
+
+Option 5 units gives the highest revenue, but a profit of only ₦25. Option 3 units gives a profit of only ₦25. Option 2 units gives a profit of only ₦5.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,Demand is $P = 100 - 2Q$. What is **total revenue** when 15 units are sold?,70,"1,050","1,500",970,,B,"P = 100 − 30 = 70, and 70 × 15 = **1,050**.
+
+Option 70 is the price. Option 1,500 uses a price of 100. Option 970 subtracts 30 from 1,000.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,A firm has $TR = 60Q$ and $TC = 400 + 20Q$. At what output does it **break even**?,5,20,10,40,,C,"60Q = 400 + 20Q, so 40Q = 400 and Q = **10**.
+
+Option 5 adds 60 and 20 before dividing. Option 20 divides 400 by 20. Option 40 is the gain on each unit.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,"A firm sells at a constant price of **₦25**. Its costs are:
+
+| Output | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|
+| Total cost (₦) | 180 | 200 | 225 | 255 |
+
+What is its **highest** profit?",₦70,₦75,₦300,₦25,,B,"Profits: ₦70, ₦75, **₦75** and ₦70. The marginal cost of the 12th unit (₦25) equals the price.
+
+Option ₦70 is the profit at 10 or 13 units. Option ₦300 is the total revenue at 12 units. Option ₦25 is the price.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,A shop **cuts its price** and total revenue falls. What must be true of demand for its goods?,It is price inelastic,It is price elastic,It has unit elasticity,It is perfectly elastic,,A,"The quantity sold rose by a smaller percentage than the **fall in price**.
+
+Option It is price elastic would make total revenue rise. Option It has unit elasticity would leave total revenue unchanged. Option It is perfectly elastic would bring in every buyer in the market.",,no
+Economics,Cost and Revenue,Revenue concepts,hard,"Marginal cost **equals** marginal revenue at two outputs: 20 units, where marginal cost is falling, and 90 units, where it is rising. Where is profit greatest?","At 90 units, since marginal cost is rising","At 20 units, since costs are falling","At both, since the two are equal at each","At neither, since they should never be equal",,A,"At 20 units, each further unit would still **add** more to revenue than to cost.
+
+Option At 20 units, since costs are falling is wrong because more output would add to profit. Option At both, since the two are equal at each ignores the need for marginal cost to be rising. Option At neither, since they should never be equal is false.",,no
+Economics,Cost and Revenue,Cost concepts,hard,"The table shows a firm's costs.
+
+| Output | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Total cost (₦) | 7 | 12 | 14 | 17 |
+
+If each unit sells for **₦10**, what is the **profit** at 3 units?",₦20,₦7,₦13,₦30,,C,"Revenue = 3 × 10 = ₦30, and 30 − 17 = **₦13**.
+
+Option ₦20 ignores the fixed cost of ₦7. Option ₦7 is the fixed cost. Option ₦30 is the total revenue.",,no

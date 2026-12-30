@@ -1,0 +1,85 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Public Finance,Government revenue and expenditure,easy,The study of how a government **raises and spends money** is called,public finance,private finance,foreign exchange,book-keeping,,A,"It also covers government **borrowing**.
+
+Option private finance is about individuals and firms. Option foreign exchange is about currencies. Option book-keeping is the recording of business transactions.",,no
+Economics,Public Finance,Principles and types of taxation,easy,A **compulsory payment** to the government by people and firms is a,gift,tax,loan,fee,,B,"It is paid without a **direct** service in return.
+
+Option gift is given freely. Option loan is repaid. Option fee is paid for a particular service.",,no
+Economics,Public Finance,Principles and types of taxation,easy,Which of these is a **direct** tax?,Value added tax,Import duty,Excise duty,Personal income tax,,D,"It is taken straight from a person's **income**.
+
+Option Value added tax is placed on goods and services. Option Import duty is placed on goods from abroad. Option Excise duty is placed on goods made in the country.",,no
+Economics,Public Finance,Principles and types of taxation,easy,Which of these is an **indirect** tax?,Company income tax,Personal income tax,Capital gains tax,Value added tax,,D,"It is added to the **price** of goods and services.
+
+Option Company income tax is a direct tax on profits. Option Personal income tax is a direct tax on incomes. Option Capital gains tax is a direct tax on gains from selling assets.",,no
+Economics,Public Finance,Principles and types of taxation,easy,A tax in which the **rate rises** as income rises is,progressive,proportional,regressive,indirect,,A,"Rich people pay a **larger share** of their income.
+
+Option proportional takes the same percentage from everyone. Option regressive takes a smaller percentage as income rises. Option indirect describes where the tax is placed, not how its rate changes.",,no
+Economics,Public Finance,Government revenue and expenditure,easy,Money spent on **building roads and hospitals** is,recurrent expenditure,private expenditure,capital expenditure,transfer income,,C,"It creates assets that **last** for many years.
+
+Option recurrent expenditure is repeated regularly, such as salaries. Option private expenditure is made by individuals and firms. Option transfer income is money received without work.",,no
+Economics,Public Finance,Government revenue and expenditure,easy,The payment of **civil servants' salaries** is an example of,capital expenditure,capital receipts,foreign aid,recurrent expenditure,,D,"It is made **again and again**, month after month.
+
+Option capital expenditure is spending on lasting projects. Option capital receipts are money coming in. Option foreign aid is help from other countries.",,no
+Economics,Public Finance,Principles and types of taxation,easy,A tax on goods **produced within** the country is called,import duty,excise duty,export duty,poll tax,,B,"It is often placed on **cigarettes and beer**.
+
+Option import duty is placed on goods from abroad. Option export duty is placed on goods sent abroad. Option poll tax is a fixed amount for each person.",,no
+Economics,Public Finance,Principles and types of taxation,medium,"""People should pay tax according to their **ability to pay**."" Which principle of taxation is this?",Equity,Convenience,Certainty,Economy,,A,"It is one of Adam Smith's **canons** of taxation.
+
+Option Convenience is about paying at a suitable time and place. Option Certainty is about knowing how much, when and how to pay. Option Economy is about keeping the cost of collection low.",,no
+Economics,Public Finance,Principles and types of taxation,medium,It costs ₦90 million to collect a tax that brings in ₦100 million. Which **principle** does this tax break?,Equity,Economy,Certainty,Convenience,,B,"The cost of **collection** should be small compared with the revenue.
+
+Option Equity is about ability to pay. Option Certainty is about knowing what to pay. Option Convenience is about a suitable time and place for payment.",,no
+Economics,Public Finance,Principles and types of taxation,medium,"Mr Sani earns **₦400,000** a month and pays tax at **15%**. What is his **disposable income**?","₦60,000","₦460,000","₦385,000","₦340,000",,D,"Tax = ₦60,000, so 400,000 − 60,000 = **₦340,000**.
+
+Option ₦60,000 is the tax paid. Option ₦460,000 adds the tax instead of subtracting it. Option ₦385,000 subtracts ₦15,000 instead of 15%.",,no
+Economics,Public Finance,Principles and types of taxation,medium,"The table shows incomes and the tax paid.
+
+| Income (₦) | 100,000 | 200,000 | 400,000 |
+|---|---|---|---|
+| Tax (₦) | 10,000 | 30,000 | 80,000 |
+
+What is the **tax rate** on the income of ₦200,000?",10%,15%,20%,30%,,B,"$\dfrac{30\,000}{200\,000} \times 100 =$ **15%**. The rates 10%, 15% and 20% show a **progressive** tax.
+
+Option 10% is the rate on ₦100,000. Option 20% is the rate on ₦400,000. Option 30% divides the tax by ₦100,000.",,no
+Economics,Public Finance,Principles and types of taxation,medium,"A flat **poll tax** of ₦2,000 for every adult, rich or poor, is regressive because",rich people pay more naira than poor people,the rate rises with a person's income,it takes a larger share of a poor person's income,nobody knows how much to pay,,C,"₦2,000 is 10% of ₦20,000 but only **1%** of ₦200,000.
+
+Option rich people pay more naira than poor people is false, since all pay the same amount. Option the rate rises with a person's income describes a progressive tax. Option nobody knows how much to pay is false, since the amount is fixed.",,no
+Economics,Public Finance,Incidence and effects of taxation,medium,The **incidence** of a tax refers to,how often it is collected,who finally bears its burden,how much it costs to collect,the date it became law,,B,"The person who **pays it to the government** may pass it on to others.
+
+Option how often it is collected is about timing. Option how much it costs to collect is about economy. Option the date it became law has nothing to do with incidence.",,no
+Economics,Public Finance,Incidence and effects of taxation,medium,"Demand for a drug is **perfectly inelastic**. If the government taxes it, who bears the tax?",The buyers bear all of it,The sellers bear all of it,It is shared equally by both,Nobody bears it,,A,"The seller can raise the price by the **full tax** without losing any sales.
+
+Option The sellers bear all of it is true when demand is perfectly elastic. Option It is shared equally by both needs demand and supply to be equally elastic. Option Nobody bears it is false, since the tax must be paid.",,no
+Economics,Public Finance,Incidence and effects of taxation,medium,How can higher **income tax** help to control demand-pull inflation?,It raises the cost of raw materials,It increases the number of banknotes,It leaves people with less money to spend,It makes people buy more imports,,C,"Lower **demand** eases the pressure on prices.
+
+Option It raises the cost of raw materials would push prices up. Option It increases the number of banknotes would push prices up. Option It makes people buy more imports is wrong because they have less to spend.",,no
+Economics,Public Finance,Incidence and effects of taxation,medium,Which is an **advantage** of indirect taxes?,They fall more heavily on the rich than on the poor,They always lower the prices of goods,They are hard to avoid when buying the taxed goods,They encourage people to earn more,,C,"The tax is **hidden** in the price.
+
+Option They fall more heavily on the rich than on the poor is usually false, since they tend to be regressive. Option They always lower the prices of goods is false, since they raise prices. Option They encourage people to earn more is not their effect.",,no
+Economics,Public Finance,Incidence and effects of taxation,medium,A very **high** rate of income tax may,discourage people from working harder,make every worker richer,raise the savings of workers,increase workers' disposable income,,A,"Extra effort then brings **little** extra take-home pay.
+
+Option make every worker richer is false. Option raise the savings of workers is wrong because they have less to save. Option increase workers' disposable income is wrong because tax reduces it.",,no
+Economics,Public Finance,Government revenue and expenditure,medium,Which is the **largest** source of revenue for Nigeria's federation account over most of the last forty years?,Driver's licences,Court fines,Tourism,Petroleum,,D,"It includes sales of crude oil, **royalties** and petroleum profits tax.
+
+Option Driver's licences bring in very little. Option Court fines bring in very little. Option Tourism brings in very little.",,no
+Economics,Public Finance,Principles and types of taxation,hard,"The first **₦200,000** of a salary is free of tax. The next **₦300,000** is taxed at **10%** and the rest at **20%**. How much tax is paid on a salary of **₦900,000**?","₦110,000","₦180,000","₦140,000","₦80,000",,A,"10% of 300,000 = ₦30,000, and 20% of 400,000 = ₦80,000. Total = **₦110,000**.
+
+Option ₦180,000 taxes the whole salary at 20%. Option ₦140,000 taxes everything above ₦200,000 at 20%. Option ₦80,000 leaves out the 10% band.",,no
+Economics,Public Finance,Incidence and effects of taxation,hard,"Before a tax of **₦10** a unit, a good sold at **₦50**. After the tax, the price is **₦57** and 2,000 units are sold. How much of the total tax do the **sellers** bear?","₦14,000","₦6,000","₦20,000","₦10,000",,B,"Buyers bear ₦7 a unit, and sellers bear 10 − 7 = ₦3: 3 × 2,000 = **₦6,000**.
+
+Option ₦14,000 is the part borne by the buyers. Option ₦20,000 is the whole tax. Option ₦10,000 shares the tax equally.",,no
+Economics,Public Finance,Government revenue and expenditure,hard,"A government's revenue is made up of company tax ₦240 billion, income tax ₦160 billion, VAT ₦150 billion, import duty ₦90 billion, excise duty ₦80 billion and rents ₦80 billion. What **percentage** of the total comes from **indirect** taxes?",40%,50%,10%,90%,,A,"Indirect taxes = 150 + 90 + 80 = ₦320 billion out of ₦800 billion: **40%**.
+
+Option 50% is the share of the direct taxes. Option 10% is the share of rents. Option 90% is the share of all taxes.",,no
+Economics,Public Finance,Incidence and effects of taxation,hard,"The more **inelastic** the demand for a good compared with its supply, the",larger the share of a tax that sellers bear,smaller the revenue the tax brings in,larger the share of a tax that buyers bear,greater the fall in the quantity sold,,C,"Buyers with few **alternatives** cannot easily escape the higher price.
+
+Option larger the share of a tax that sellers bear is true when supply is the more inelastic. Option smaller the revenue the tax brings in is wrong because sales hardly fall. Option greater the fall in the quantity sold is wrong because quantity changes little.",,no
+Economics,Public Finance,Principles and types of taxation,hard,"A trader sells a radio for **₦43,000**, a price that **includes VAT at 7.5%**. How much of this is VAT?","₦3,225","₦2,150","₦40,000","₦3,000",,D,"Price without VAT = 43,000 ÷ 1.075 = ₦40,000, so VAT = **₦3,000**.
+
+Option ₦3,225 takes 7.5% of the price that already includes VAT. Option ₦2,150 uses a rate of 5%. Option ₦40,000 is the price without VAT.",,no
+Economics,Public Finance,Incidence and effects of taxation,hard,"A country **doubles the import duty** on cars, but the revenue collected from the duty falls. What is the most likely reason?",More cars are imported at the higher price,The duty on each car has become smaller,Far fewer cars are imported legally,Buyers of cars do not notice the higher price,,C,"Demand for imported cars was elastic, or many buyers turned to **smuggled** cars.
+
+Option More cars are imported at the higher price would raise revenue. Option The duty on each car has become smaller is false, since it doubled. Option Buyers of cars do not notice the higher price would raise revenue.",,no
+Economics,Public Finance,Government revenue and expenditure,hard,Which spending by a poor country's government is most likely to raise its **future output**?,Ceremonies and state banquets,Interest on old debts,Fuel for officials' private trips,Power stations and technical schools,,D,"They improve **capital and skills**, which make other industries more productive.
+
+Option Ceremonies and state banquets are used up at once. Option Interest on old debts pays for past borrowing. Option Fuel for officials' private trips is waste.",,no

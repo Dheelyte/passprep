@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Nutrition,Photosynthesis,easy,Which gas do green plants **take in** for photosynthesis?,Oxygen,Nitrogen,Hydrogen,Carbon dioxide,,D,"Plants use **carbon dioxide and water** to make food, and give out oxygen.
+
+Option Oxygen is given out during photosynthesis. Option Nitrogen gas is not used in photosynthesis. Option Hydrogen comes from water, not from the air.",,no
+Biology,Nutrition,Photosynthesis,easy,In which part of a plant cell does photosynthesis take place?,Nucleus,Mitochondrion,Vacuole,Chloroplast,,D,"**Chloroplasts** contain chlorophyll, which absorbs light energy.
+
+Option Nucleus controls the activities of the cell. Option Mitochondrion is where aerobic respiration takes place. Option Vacuole stores cell sap.",,no
+Biology,Nutrition,Photosynthesis,easy,Which reagent is used to test a leaf for **starch**?,Benedict's solution,Iodine solution,Millon's reagent,Sudan III,,B,"**Iodine solution** turns blue-black where starch is present.
+
+Option Benedict's solution is used to test for reducing sugars. Option Millon's reagent is used to test for proteins. Option Sudan III is used to test for fats and oils.",,no
+Biology,Nutrition,Photosynthesis,easy,Which gas is **given out** as a by-product of photosynthesis?,Carbon dioxide,Nitrogen,Water vapour,Oxygen,,D,"The **oxygen** comes from the splitting of water. It relights a glowing splint.
+
+Option Carbon dioxide is a raw material of photosynthesis. Option Nitrogen is not produced by photosynthesis. Option Water vapour is lost by transpiration, not made by photosynthesis.",,no
+Biology,Nutrition,Photosynthesis,easy,Through which openings do gases **enter and leave** a leaf?,Stomata,Lenticels,Root hairs,Veins,,A,"Most **stomata** are on the lower surface. Each one is opened and closed by two guard cells.
+
+Option Lenticels are openings in the bark of woody stems. Option Root hairs absorb water and minerals from the soil. Option Veins carry water and food inside the leaf.",,no
+Biology,Nutrition,Mineral requirements of plants,easy,Which element do plants need to make **proteins**?,Nitrogen,Sodium,Boron,Iron,,A,"All amino acids and proteins contain **nitrogen**. Plants take it in mainly as nitrates.
+
+Option Sodium is not one of the major elements plants need. Option Boron is a trace element, needed in tiny amounts. Option Iron is needed to make chlorophyll.",,no
+Biology,Nutrition,Mineral requirements of plants,easy,Which of these is a **micro-element** (trace element) for plants?,Nitrogen,Potassium,Zinc,Phosphorus,,C,"Plants need **micro-elements** such as zinc, copper, boron and manganese in very small amounts.
+
+Option Nitrogen is needed in large amounts. Option Potassium is needed in large amounts. Option Phosphorus is needed in large amounts.",,no
+Biology,Nutrition,Photosynthesis,easy,In what form is most of the extra food **stored** in a leaf during the day?,Glycogen,Protein,Starch,Cellulose,,C,"Glucose is changed to **starch**, which does not dissolve in water and so stays in the cells.
+
+Option Glycogen is the storage carbohydrate of animals. Option Protein is made using nitrogen and is not the main store. Option Cellulose is used to build cell walls.",,no
+Biology,Nutrition,Photosynthesis,medium,Why is a plant kept in the **dark** for a day or two before an experiment on photosynthesis?,To make the leaves lose their chlorophyll,To remove the starch from its leaves,To help the leaves store more starch,To make the stomata open widely,,B,"This is called **destarching**. Any starch found later must have been made during the experiment.
+
+Option To make the leaves lose their chlorophyll is wrong because the leaves stay green for that short time. Option To help the leaves store more starch is the opposite of what happens. Option To make the stomata open widely is wrong because stomata usually close in the dark.",,no
+Biology,Nutrition,Photosynthesis,medium,"During the starch test, why is the leaf warmed in **ethanol**?",To kill the cells,To remove the chlorophyll,To change glucose to starch,To make the leaf blue-black,,B,"Without its green colour, the leaf shows the change in the **iodine** clearly. The ethanol is heated in a water bath because it catches fire easily.
+
+Option To kill the cells is done first, by dipping the leaf in boiling water. Option To change glucose to starch is wrong because ethanol does not do this. Option To make the leaf blue-black is done by iodine when starch is present.",,no
+Biology,Nutrition,Photosynthesis,medium,A **variegated** leaf (green and white) is tested for starch after a day in sunlight. What is the result?,Only the white parts turn blue-black,The whole leaf turns blue-black,Only the green parts turn blue-black,No part turns blue-black,,C,"The white parts have no **chlorophyll**, so they made no starch.
+
+Option Only the white parts turn blue-black is the opposite of what happens. Option The whole leaf turns blue-black is wrong because the white parts have no starch. Option No part turns blue-black is wrong because the green parts made starch in the light.",,no
+Biology,Nutrition,Photosynthesis,medium,"In an experiment, a leaf is enclosed in a flask containing **sodium hydroxide** solution. What is the solution for?",To absorb oxygen,To absorb carbon dioxide,To supply extra carbon dioxide,To remove the chlorophyll,,B,"The leaf then makes no starch, which shows that **carbon dioxide** is needed for photosynthesis.
+
+Option To absorb oxygen is done by alkaline pyrogallol, not by sodium hydroxide. Option To supply extra carbon dioxide is done with sodium hydrogentrioxocarbonate (IV). Option To remove the chlorophyll is done with hot ethanol.",,no
+Biology,Nutrition,Photosynthesis,medium,Which cells of a leaf contain the **most chloroplasts**?,Palisade mesophyll cells,Upper epidermal cells,Spongy mesophyll cells,Xylem cells,,A,"They lie just below the **upper epidermis**, where the light is strongest.
+
+Option Upper epidermal cells have no chloroplasts and let light pass through. Option Spongy mesophyll cells have fewer chloroplasts and many air spaces between them. Option Xylem cells carry water and have no chloroplasts.",,no
+Biology,Nutrition,Photosynthesis,medium,"How does a **broad, thin** leaf help photosynthesis?",It stops water from leaving the leaf,It traps more light and lets gases diffuse quickly,It stores much more starch for the plant,It keeps light away from the chloroplasts,,B,"A broad blade has a large **surface area**, and in a thin leaf gases have only a short way to travel.
+
+Option It stops water from leaving the leaf is the job of the cuticle, and a broad leaf actually loses more water. Option It stores much more starch for the plant is wrong because thin leaves store little. Option It keeps light away from the chloroplasts is the opposite of what is needed.",,no
+Biology,Nutrition,Mineral requirements of plants,medium,"A plant has stunted growth and small, **yellow leaves**. Which element is most likely missing?",Nitrogen,Phosphorus,Potassium,Boron,,A,"Without **nitrogen** the plant cannot make enough protein and chlorophyll.
+
+Option Phosphorus shortage causes poor root growth and purplish leaves. Option Potassium shortage makes the leaf edges turn brown. Option Boron is needed only in tiny amounts, and its lack mainly harms growing tips.",,no
+Biology,Nutrition,Mineral requirements of plants,medium,Which element is part of the **chlorophyll** molecule?,Iron,Calcium,Sulphur,Magnesium,,D,"A **magnesium** atom lies at the centre of each chlorophyll molecule. Without it, leaves turn yellow.
+
+Option Iron is needed for making chlorophyll but is not part of it. Option Calcium is used in cell walls. Option Sulphur is part of some proteins.",,no
+Biology,Nutrition,Mineral requirements of plants,medium,"In a water culture experiment, why is the jar covered with **black paper**?",To keep the roots warm,To stop water from evaporating,To stop algae from growing in the solution,To help the roots photosynthesise,,C,"Without light, **algae** cannot grow and use up the minerals.
+
+Option To keep the roots warm is not the purpose of the black paper. Option To stop water from evaporating is wrong because paper around the jar does not do this. Option To help the roots photosynthesise is wrong because roots have no chlorophyll and the paper keeps out light.",,no
+Biology,Nutrition,Mineral requirements of plants,medium,Why is **air** bubbled through the culture solution in a water culture experiment?,To give the roots carbon dioxide for photosynthesis,To supply nitrogen gas for making proteins,To give the roots oxygen for respiration,To make the minerals dissolve,,C,"Roots need energy from **respiration** to take in mineral salts by active transport.
+
+Option To give the roots carbon dioxide for photosynthesis is wrong because roots do not photosynthesise. Option To supply nitrogen gas for making proteins is wrong because most plants cannot use nitrogen gas. Option To make the minerals dissolve is wrong because they are already dissolved.",,no
+Biology,Nutrition,Photosynthesis,medium,What is the **source of energy** for photosynthesis?,Glucose,Soil minerals,Oxygen,Sunlight,,D,"**Chlorophyll** traps light energy, which is changed to chemical energy in food.
+
+Option Glucose is a product, and it stores the energy. Option Soil minerals are raw materials for growth, not a source of energy. Option Oxygen is a by-product.",,no
+Biology,Nutrition,Photosynthesis,hard,What happens to water during the **light stage** of photosynthesis?,It joins with carbon dioxide directly,It is split into hydrogen and oxygen,It is changed to starch,It is absorbed by the stomata,,B,"Light energy splits water. This is called **photolysis**. The hydrogen is used in the dark stage and the oxygen is given out.
+
+Option It joins with carbon dioxide directly is wrong because only the hydrogen from water is used to reduce carbon dioxide. Option It is changed to starch is wrong because starch is made from glucose. Option It is absorbed by the stomata is wrong because water is absorbed by the roots.",,no
+Biology,Nutrition,Photosynthesis,hard,Which statement about the **dark stage** of photosynthesis is correct?,It takes place only at night,It splits water to release oxygen,It uses ATP and hydrogen to reduce carbon dioxide,It takes place in the grana,,C,"This stage takes place in the **stroma**. It does not need light directly, but it uses the products of the light stage.
+
+Option It takes place only at night is a common mistake. It normally happens in the day, straight after the light stage. Option It splits water to release oxygen describes the light stage. Option It takes place in the grana is wrong because the light stage happens there.",,no
+Biology,Nutrition,Photosynthesis,hard,"In the equation $6CO_2 + 6H_2O \rightarrow C_6H_{12}O_6 + xO_2$, what is the value of $x$?",6,12,3,9,,A,"The left side has $12 + 6 = 18$ oxygen atoms. Glucose takes 6, which leaves 12, enough for $12 \div 2 = 6$ molecules of oxygen.
+
+Option 12 gives the number of oxygen atoms, not molecules. Option 3 divides the 12 atoms by 4 instead of 2. Option 9 forgets the 6 oxygen atoms in glucose.",,no
+Biology,Nutrition,Photosynthesis,hard,"A student counts the bubbles given off by a **water plant** as a lamp is moved closer. After a point, the rate stops rising. What is the best explanation?",The plant has stopped photosynthesising,The plant has used up all its chlorophyll,"Another factor, such as carbon dioxide, is now limiting",Light has no effect on photosynthesis,,C,"When there is plenty of light, the rate depends on whichever factor is in **shortest supply**.
+
+Option The plant has stopped photosynthesising is wrong because bubbles are still given off at a steady rate. Option The plant has used up all its chlorophyll is wrong because chlorophyll is not used up. Option Light has no effect on photosynthesis is wrong because the rate rose at first.",,no
+Biology,Nutrition,Photosynthesis,hard,Which **colours** of light are absorbed most by chlorophyll?,Red and blue,Green and yellow,Green only,Yellow and orange,,A,"Leaves look **green** because they reflect green light and absorb little of it.
+
+Option Green and yellow are absorbed least. Option Green only is reflected, which is why leaves look green. Option Yellow and orange are absorbed much less than red and blue.",,no
+Biology,Nutrition,Mineral requirements of plants,hard,"Seedlings in a **complete** solution grow well. Seedlings in distilled water grow well for a few days, then stop. Why do they grow at first?",Distilled water contains many minerals,Seedlings never need any minerals,They absorb minerals from the glass jar,They use minerals stored in the seed,,D,"The **cotyledons** or endosperm supply food and minerals until these run out.
+
+Option Distilled water contains many minerals is wrong because distilled water has none. Option Seedlings never need any minerals is wrong because their growth stops without them. Option They absorb minerals from the glass jar is not a real source of minerals.",,no
+Biology,Nutrition,Photosynthesis,hard,On a bright afternoon a leaf gives out oxygen. Late in the evening it gives out **no oxygen and no carbon dioxide**. What does this show?,Photosynthesis is going on but respiration has stopped,Respiration is going on but photosynthesis has stopped,Both processes have stopped,Photosynthesis and respiration are going on at the same rate,,D,"This is the **compensation point**. The carbon dioxide from respiration is all used in photosynthesis.
+
+Option Photosynthesis is going on but respiration has stopped is wrong because respiration never stops in living cells. Option Respiration is going on but photosynthesis has stopped is wrong because carbon dioxide would then be given out. Option Both processes have stopped is wrong because the leaf cells are still alive.",,no

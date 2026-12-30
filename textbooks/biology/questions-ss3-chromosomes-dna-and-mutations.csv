@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Genetics,Chromosomes and DNA,easy,Where are **chromosomes** found in a human cell?,In the cell membrane,In the vacuole,In the ribosomes,In the nucleus,,D,"They can be seen as threads when the cell is **dividing**.
+
+Option In the cell membrane controls what enters and leaves the cell. Option In the vacuole stores fluid. Option In the ribosomes are where proteins are made.",,no
+Biology,Genetics,Chromosomes and DNA,easy,How many pairs of **autosomes** (chromosomes that are not sex chromosomes) does a human body cell have?,22,23,46,44,,A,"The **23rd** pair is the sex chromosomes.
+
+Option 23 counts the sex chromosomes as well. Option 46 is the total number of single chromosomes. Option 44 is the number of single autosomes, not pairs.",,no
+Biology,Genetics,Chromosomes and DNA,easy,What are genes **made of**?,Starch,DNA,Cellulose,Fat,,B,"A gene is a short length of a **DNA** molecule.
+
+Option Starch is a food store in plants. Option Cellulose makes up plant cell walls. Option Fat is a food store.",,no
+Biology,Genetics,Chromosomes and DNA,easy,What is the **shape** of a DNA molecule?,A flat sheet,A double helix,A hollow ball,A closed cube,,B,"It looks like a **twisted ladder**.
+
+Option A flat sheet is not its shape. Option A hollow ball is not its shape. Option A closed cube is not its shape.",,no
+Biology,Genetics,Mutations,easy,What is a **mutation**?,A normal division of the cell,The joining of two gametes,A sudden change in a gene or chromosome,A disease caught from another person,,C,"It may be harmful, **harmless** or, rarely, useful.
+
+Option A normal division of the cell is mitosis or meiosis. Option The joining of two gametes is fertilisation. Option A disease caught from another person is an infection.",,no
+Biology,Genetics,Mutations,easy,Which of these can **cause** mutations?,Clean water,Vitamins in food,X-rays,Sound sleep,,C,"Radiation and some **chemicals** raise the rate of mutation.
+
+Option Clean water does not cause mutations. Option Vitamins in food do not cause mutations. Option Sound sleep does not cause mutations.",,no
+Biology,Genetics,Chromosomes and DNA,easy,Two **chromatids** of a chromosome are held together at the,centromere,nucleolus,locus,cell wall,,A,"They separate when the cell **divides**.
+
+Option nucleolus is a round body in the nucleus. Option locus is the position of a gene. Option cell wall is found round plant cells.",,no
+Biology,Genetics,Mutations,easy,Which condition results from an **extra chromosome 21**?,Malaria,Kwashiorkor,Down's syndrome,Tetanus,,C,"The person has **47** chromosomes instead of 46.
+
+Option Malaria is caused by a parasite. Option Kwashiorkor is caused by lack of protein. Option Tetanus is caused by a bacterium.",,no
+Biology,Genetics,Chromosomes and DNA,medium,"In DNA, which base always pairs with **adenine**?",Guanine,Thymine,Cytosine,Uracil,,B,"**Guanine** pairs with cytosine.
+
+Option Guanine pairs with cytosine. Option Cytosine pairs with guanine. Option Uracil is found in RNA, not in DNA.",,no
+Biology,Genetics,Chromosomes and DNA,medium,One strand of DNA has the bases **A T G C C A**. What are the bases on the other strand?,A T G C C A,G C A T T G,U A C G G U,T A C G G T,,D,"A pairs with **T**, and G pairs with **C**.
+
+Option A T G C C A copies the first strand. Option G C A T T G pairs A with G and C with T. Option U A C G G U uses uracil, which is found in RNA.",,no
+Biology,Genetics,Chromosomes and DNA,medium,What is the **main job** of a gene?,It supplies the cell with energy,It moves the chromosomes apart,It digests worn-out parts of the cell,It carries the instructions for making a protein,,D,"The **order of the bases** gives the order of the amino acids.
+
+Option It supplies the cell with energy is the work of the mitochondria. Option It moves the chromosomes apart is the work of the spindle. Option It digests worn-out parts of the cell is the work of lysosomes.",,no
+Biology,Genetics,Chromosomes and DNA,medium,**Three** bases code for one amino acid. How many bases code for a chain of **51** amino acids?,17,54,153,51,,C,"$51 \times 3 = 153$ bases.
+
+Option 17 divides by 3 instead of multiplying. Option 54 adds 3. Option 51 allows one base for each amino acid.",,no
+Biology,Genetics,Chromosomes and DNA,medium,What are **homologous** chromosomes?,Two chromosomes from the same parent,Two halves of one chromosome,Chromosomes of two different species,"A pair with the same genes, one from each parent",,D,"They may carry different **alleles** of these genes.
+
+Option Two chromosomes from the same parent is wrong because one comes from each parent. Option Two halves of one chromosome are chromatids. Option Chromosomes of two different species is not the meaning.",,no
+Biology,Genetics,Chromosomes and DNA,medium,What is **replication** of DNA?,The breaking down of DNA by enzymes,The making of protein from amino acids,The movement of DNA out of the cell,The making of an exact copy,,D,"The two strands separate, and each one is a **pattern** for a new strand. This happens before a cell divides.
+
+Option The breaking down of DNA by enzymes is digestion. Option The making of protein from amino acids is protein synthesis. Option The movement of DNA out of the cell is not replication.",,no
+Biology,Genetics,Chromosomes and DNA,medium,Which process gives rise to **new combinations** of genes when gametes are formed?,Crossing over in meiosis,Copying in mitosis,Growth of the zygote,Division of the cytoplasm,,A,"Matching chromosomes **exchange** pieces.
+
+Option Copying in mitosis gives identical cells. Option Growth of the zygote does not mix genes. Option Division of the cytoplasm does not mix genes.",,no
+Biology,Genetics,Mutations,medium,Which mutation can be **passed on** to the children?,One in a sperm or egg cell,One in a skin cell,One in a liver cell,One in a muscle cell,,A,"Changes in other body cells **die** with the person.
+
+Option One in a skin cell affects only that person. Option One in a liver cell affects only that person. Option One in a muscle cell affects only that person.",,no
+Biology,Genetics,Mutations,medium,**Sickle-cell** haemoglobin differs from normal haemoglobin in,the metal it contains,the number of its chains,one amino acid,all of its amino acids,,C,"A change in a **single base** of the gene causes it.
+
+Option the metal it contains is wrong because both contain iron. Option the number of its chains is wrong because both have four chains. Option all of its amino acids is wrong because only one kind is changed.",,no
+Biology,Genetics,Chromosomes and DNA,medium,How does a human **sperm** differ from a skin cell?,It has twice the number of chromosomes,It has half the number of chromosomes,It has no DNA,It has two nuclei,,B,"It has **23**. Fertilisation brings the number back to 46.
+
+Option It has twice the number of chromosomes is the wrong way round. Option It has no DNA is wrong because its nucleus is full of DNA. Option It has two nuclei is wrong because it has one.",,no
+Biology,Genetics,Mutations,medium,Plants with **extra sets** of chromosomes (polyploids) often have,no leaves at all,no DNA in their cells,smaller cells than normal,larger fruits and seeds,,D,"Modern bread **wheat** is an example. It has 42 chromosomes, while its wild ancestor had 14.
+
+Option no leaves at all is not true. Option no DNA in their cells is not possible. Option smaller cells than normal is wrong because their cells are usually larger.",,no
+Biology,Genetics,Chromosomes and DNA,hard,"In a piece of DNA, **30%** of the bases are adenine. What percentage are **guanine**?",30%,40%,70%,20%,,D,"Thymine is also 30%, so A + T = 60%. The other 40% is shared **equally** by G and C.
+
+Option 30% is the percentage of thymine. Option 40% is guanine and cytosine together. Option 70% takes 30 from 100.",,no
+Biology,Genetics,Mutations,hard,"During the formation of an egg, the two **X chromosomes** do not separate. What sex chromosomes may a child have if this egg (XX) is joined by a **Y** sperm?",XY,XO,XXY,XXX,,C,"Such a person is a male with **Klinefelter's** syndrome.
+
+Option XY is a normal male. Option XO comes from an egg with no X chromosome. Option XXX would need an X sperm.",,no
+Biology,Genetics,Mutations,hard,A change in **one base** of a gene sometimes has no effect on the protein. Why?,Proteins do not depend on genes,Several base triplets can code for the same amino acid,The base always changes back,Only two bases are needed for each amino acid,,B,"There are 64 triplets but only **20** amino acids.
+
+Option Proteins do not depend on genes is not true. Option The base always changes back is not true. Option Only two bases are needed for each amino acid is wrong because three are needed.",,no
+Biology,Genetics,Mutations,hard,The risk of having a child with **Down's syndrome** rises with the age of the mother. What goes wrong?,The baby gets too little oxygen at birth,Chromosome 21 fails to separate when the egg forms,The sperm loses all its chromosomes,The mother's blood mixes with the baby's,,B,"The egg then has **two** copies, and the sperm adds a third.
+
+Option The baby gets too little oxygen at birth is not the cause. Option The sperm loses all its chromosomes is not the cause. Option The mother's blood mixes with the baby's is not the cause.",,no
+Biology,Genetics,Chromosomes and DNA,hard,Which row is **correct** for an organism whose body cells have 20 chromosomes?,"Gamete 20, zygote 40, body cell after mitosis 20","Gamete 10, zygote 20, body cell after mitosis 10","Gamete 10, zygote 20, body cell after mitosis 20","Gamete 5, zygote 10, body cell after mitosis 20",,C,"**Meiosis** halves the number, and mitosis keeps it the same.
+
+Option Gamete 20, zygote 40, body cell after mitosis 20 is wrong because gametes have half the number. Option Gamete 10, zygote 20, body cell after mitosis 10 is wrong because mitosis does not halve the number. Option Gamete 5, zygote 10, body cell after mitosis 20 is wrong because half of 20 is 10.",,no
+Biology,Genetics,Mutations,hard,Workers who handle **radioactive** materials wear a badge that shows how much radiation they have received. Why does this matter even if they feel well?,Damage to genes may show only years later,Radiation always causes pain at once,Radiation makes them lose weight in an hour,The badge stops the radiation,,A,"It may lead to **cancer**, or to disorders in their children.
+
+Option Radiation always causes pain at once is not true. Option Radiation makes them lose weight in an hour is not true. Option The badge stops the radiation is wrong because it only records it.",,no
+Biology,Genetics,Chromosomes and DNA,hard,"A cell with **8** chromosomes divides by meiosis, and one of the new cells then divides by mitosis. How many chromosomes are in each cell at the end?",4,2,8,16,,A,"Meiosis: $8 \div 2 = 4$. **Mitosis** does not change this number.
+
+Option 2 halves the number twice. Option 8 forgets that meiosis halves the number. Option 16 doubles the number.",,no

@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Demand,Types of demand,easy,"Goods that are **used together**, such as cars and petrol, are in",joint demand,competitive demand,composite demand,exceptional demand,,A,"They are also called **complementary** goods.
+
+Option competitive demand is the demand for goods that can replace one another. Option composite demand is the demand for one good with several uses. Option exceptional demand is demand that does not follow the law of demand.",,no
+Economics,Demand,Types of demand,easy,Butter and margarine can **replace each other**. They are in,joint demand,competitive demand,derived demand,composite demand,,B,"Such goods are called **substitutes**.
+
+Option joint demand is the demand for goods used together. Option derived demand is the demand for something because of what it helps to make. Option composite demand is the demand for one good with several uses.",,no
+Economics,Demand,Types of demand,easy,The demand for bricklayers rises because people want **more houses**. This is,joint demand,derived demand,competitive demand,exceptional demand,,B,"Labour is wanted for the **goods it helps to produce**.
+
+Option joint demand is the demand for goods used together. Option competitive demand is the demand for goods that replace one another. Option exceptional demand is demand that does not follow the law of demand.",,no
+Economics,Demand,Movements and shifts of the demand curve,easy,A movement **along** a demand curve is caused by a change in,consumers' income,the taste of consumers,the size of the population,the price of the good itself,,D,"Other causes **shift** the whole curve.
+
+Option consumers' income shifts the curve. Option the taste of consumers shifts the curve. Option the size of the population shifts the curve.",,no
+Economics,Demand,Movements and shifts of the demand curve,easy,"When demand **increases**, the demand curve shifts",to the right,to the left,along itself,to the vertical axis,,A,"More is bought at **every price**.
+
+Option to the left shows a decrease in demand. Option along itself is a movement caused by a change in price. Option to the vertical axis would mean that nothing is bought.",,no
+Economics,Supply,Types of supply,easy,Beef and hides come from the **same animal**. They are in,joint supply,competitive supply,joint demand,derived demand,,A,"More beef means **more hides** as well.
+
+Option competitive supply means that producing more of one good leaves less for the other. Option joint demand is about goods used together. Option derived demand is about why something is wanted.",,no
+Economics,Supply,Movements and shifts of the supply curve,easy,"When supply **decreases**, the supply curve shifts",to the right,along itself,to the left,to a circle,,C,"Less is offered for sale at **every price**.
+
+Option to the right shows an increase in supply. Option along itself is a movement caused by a change in price. Option to a circle is meaningless.",,no
+Economics,Demand,Exceptional demand,easy,An **exceptional** (abnormal) demand curve usually slopes,upwards from left to right,downwards from left to right,straight along the quantity axis,in a circle,,A,"It shows more being bought as the **price rises**.
+
+Option downwards from left to right is the shape of a normal demand curve. Option straight along the quantity axis would mean a price of zero. Option in a circle is not a demand curve.",,no
+Economics,Demand,Movements and shifts of the demand curve,medium,"The price of rice **falls from ₦2,000 to ₦1,500** and people buy more. What has happened?",Demand has increased,Demand has decreased,The quantity demanded has increased,The demand curve has shifted right,,C,"This is a movement **down** the same demand curve.
+
+Option Demand has increased would mean a shift of the curve, caused by something other than price. Option Demand has decreased is wrong because more is bought. Option The demand curve has shifted right is wrong because only the price of rice changed.",,no
+Economics,Demand,Movements and shifts of the demand curve,medium,Which of these would **shift** the demand curve for umbrellas to the right?,A fall in the price of umbrellas,A rise in the price of umbrellas,The start of the rainy season,A long dry season,,C,"More umbrellas are wanted at the **same price**.
+
+Option A fall in the price of umbrellas causes a movement along the curve. Option A rise in the price of umbrellas causes a movement along the curve. Option A long dry season shifts the curve to the left.",,no
+Economics,Supply,Movements and shifts of the supply curve,medium,A new machine **cuts the cost** of making shoes. The supply curve of shoes,shifts to the right,shifts to the left,stays where it is,becomes the demand curve,,A,"Producers now offer more at **each price**.
+
+Option shifts to the left is the effect of a rise in costs. Option stays where it is is wrong because costs are a condition of supply. Option becomes the demand curve is meaningless.",,no
+Economics,Supply,Movements and shifts of the supply curve,medium,Farmers offer more beans because the **price of beans has gone up**. This is,an increase in supply,a decrease in supply,a change in demand,an increase in quantity supplied,,D,"It is a movement **up** the same supply curve.
+
+Option an increase in supply would need a change in something other than price. Option a decrease in supply is wrong because more is offered. Option a change in demand is about buyers, not farmers.",,no
+Economics,Demand,Types of demand,medium,"Wool is used for making **cloth, carpets and blankets**. The demand for wool is",composite,competitive,exceptional,joint,,A,"A good with **several uses** has a composite demand.
+
+Option competitive describes the demand for substitutes. Option exceptional describes demand that rises with price. Option joint describes the demand for goods used together.",,no
+Economics,Demand,Types of demand,medium,The price of **petrol** rises sharply. What is likely to happen to the demand for large cars?,"It rises, since cars replace petrol","It rises, since petrol is scarce",It stays the same in every case,"It falls, since cars need petrol",,D,"Cars and petrol are **complements**.
+
+Option It rises, since cars replace petrol treats the two as substitutes. Option It rises, since petrol is scarce is wrong because dearer petrol makes cars costlier to run. Option It stays the same in every case ignores the link between the two.",,no
+Economics,Demand,Types of demand,medium,"The price of **tea** rises. What is likely to happen to the demand for coffee, a substitute?",It decreases,It increases,It becomes zero,It does not change,,B,"Some tea drinkers **switch** to coffee.
+
+Option It decreases would be true if the two were complements. Option It becomes zero is wrong because coffee is now relatively cheaper. Option It does not change ignores the fact that they are substitutes.",,no
+Economics,Supply,Types of supply,medium,"A farmer can grow **maize or cassava** on the same land. If more maize is grown, less cassava is supplied. The two crops are in",joint supply,composite supply,joint demand,competitive supply,,D,"They compete for the **same resources**.
+
+Option joint supply means that they are produced together from one source. Option composite supply is supply from several sources to meet one want. Option joint demand is about goods used together by consumers.",,no
+Economics,Demand,Exceptional demand,medium,"Some rich people buy **more** of a gold watch when its price goes up, to show off their wealth. Such goods are called",Giffen goods,articles of ostentation,complementary goods,public goods,,B,"They are also called **Veblen** goods.
+
+Option Giffen goods are cheap staple foods bought by the poor. Option complementary goods are used together. Option public goods are provided for everybody.",,no
+Economics,Demand,Exceptional demand,medium,"People buy **more fuel today** although its price has risen, because they think it will rise again tomorrow. This exception to the law of demand is caused by",the desire to show off,the use of fuel with cars,expectation of future price changes,a fall in people's incomes,,C,"Buyers want to **avoid** paying even more later.
+
+Option the desire to show off applies to luxury goods. Option the use of fuel with cars is joint demand. Option a fall in people's incomes would reduce buying.",,no
+Economics,Supply,Movements and shifts of the supply curve,medium,The government **raises the tax** on cigarette producers. What happens in the cigarette market?,The supply curve shifts to the right,The demand curve shifts to the right,The supply curve shifts to the left,There is a movement down the supply curve,,C,"The tax **adds to costs**, so less is supplied at each price.
+
+Option The supply curve shifts to the right is the effect of a subsidy. Option The demand curve shifts to the right is wrong because buyers do not want more. Option There is a movement down the supply curve is caused by a fall in price.",,no
+Economics,Demand,Exceptional demand,hard,"A poor family spends most of its income on **garri**. When garri becomes dearer, the family gives up meat and buys **even more garri**. To this family, garri is a",Giffen good,luxury good,complementary good,free good,,A,"The rise in price makes the family so much **poorer** that it can no longer afford better food.
+
+Option luxury good is bought mostly by richer people. Option complementary good is used together with another good. Option free good has no price.",,no
+Economics,Demand,Movements and shifts of the demand curve,hard,Which pair of events **both** shift the demand curve for a normal good to the **right**?,A fall in the good's price and a rise in income,A fall in income and a fall in population,A rise in income and a rise in the price of a complement,A rise in income and a rise in the price of a substitute,,D,"Each makes people want more of the good at the **same price**.
+
+Option A fall in the good's price and a rise in income includes a change in the good's own price, which causes a movement. Option A fall in income and a fall in population both shift the curve to the left. Option A rise in income and a rise in the price of a complement pull in opposite directions.",,no
+Economics,Demand,Movements and shifts of the demand curve,hard,"Demand for sachet water is $Q = 80 - 2P$. After an advertising campaign it becomes $Q = 110 - 2P$. At a price of **₦20**, how many **more** sachets are demanded?",40,30,70,110,,B,"Before: 80 − 40 = 40. After: 110 − 40 = 70. Increase = **30**.
+
+Option 40 is the old quantity. Option 70 is the new quantity. Option 110 adds the two quantities.",,no
+Economics,Supply,Types of supply,hard,"The demand for **beef** rises, so more cattle are slaughtered. What is the likely effect on the market for **leather**, if demand for leather is unchanged?",Supply falls and the price rises,Demand rises and the price rises,Supply rises and the price falls,Nothing changes in the market,,C,"Hides are in **joint supply** with beef, so more beef brings more hides.
+
+Option Supply falls and the price rises treats the two as being in competitive supply. Option Demand rises and the price rises is wrong because demand for leather is unchanged. Option Nothing changes in the market ignores the link between beef and hides.",,no
+Economics,Supply,Movements and shifts of the supply curve,hard,"Above a certain wage, a worker decides to work **fewer hours** and enjoy more leisure. The worker's supply curve of labour is therefore",perfectly elastic,downward-sloping at all wages,horizontal at every wage,backward-bending,,D,"At high wages, the worker can reach the **target income** in less time.
+
+Option perfectly elastic would mean any number of hours at one wage. Option downward-sloping at all wages is wrong because hours rise with wages at first. Option horizontal at every wage is wrong because hours change with the wage.",,no
+Economics,Supply,Movements and shifts of the supply curve,hard,The supply curve of **land** in a town centre is nearly vertical. This means that,a higher price brings a great deal of extra land,land is supplied free of charge,landowners supply less land as its price rises,a higher price brings little or no extra land,,D,"The amount of land is **fixed**, so its supply is perfectly inelastic.
+
+Option a higher price brings a great deal of extra land describes an elastic supply. Option land is supplied free of charge is false. Option landowners supply less land as its price rises describes a backward-bending curve.",,no
+Economics,Demand,Types of demand,hard,"Bread is the main product made from flour. A new fashion for **noodles** makes people eat less bread. How is the baker's demand for ovens affected, and **why**?","It rises, because ovens and noodles are complements","It falls, because ovens are wanted for making bread","It rises, because bread and ovens are substitutes","It is unchanged, because ovens are capital goods",,B,"The demand for ovens is **derived** from the demand for bread.
+
+Option It rises, because ovens and noodles are complements is false, since noodles are not baked at home. Option It rises, because bread and ovens are substitutes is false. Option It is unchanged, because ovens are capital goods ignores the fact that demand for capital goods is derived.",,no

@@ -1,0 +1,91 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Cost and Revenue,Cost concepts,easy,Costs that **do not change** with the level of output are called,fixed costs,variable costs,marginal costs,prime costs,,A,"Examples are **rent** and the cost of machinery.
+
+Option variable costs rise and fall with output. Option marginal costs are the costs of one more unit. Option prime costs are another name for variable costs.",,no
+Economics,Cost and Revenue,Cost concepts,easy,Which of these is a **variable** cost to a bakery?,Flour,Rent of the building,Insurance of the oven,The manager's yearly salary,,A,"The more bread is baked, the more **flour** is needed.
+
+Option Rent of the building is fixed, whatever the output. Option Insurance of the oven is fixed, whatever the output. Option The manager's yearly salary is fixed, whatever the output.",,no
+Economics,Cost and Revenue,Cost concepts,easy,"A firm has fixed costs of **₦20,000** and variable costs of **₦35,000**. What is its **total cost**?","₦15,000","₦35,000","₦55,000","₦20,000",,C,"Total cost = fixed cost + variable cost = **₦55,000**.
+
+Option ₦15,000 subtracts instead of adding. Option ₦35,000 is only the variable cost. Option ₦20,000 is only the fixed cost.",,no
+Economics,Cost and Revenue,Cost concepts,easy,"It costs **₦12,000** to make 40 cushions. What is the **average cost** of a cushion?","₦480,000","₦11,960",₦30,₦300,,D,"12,000 ÷ 40 = **₦300**.
+
+Option ₦480,000 multiplies instead of dividing. Option ₦11,960 subtracts the number from the cost. Option ₦30 divides by 400.",,no
+Economics,Cost and Revenue,Cost concepts,easy,The extra cost of producing **one more unit** is the,average cost,fixed cost,marginal cost,sunk cost,,C,"It is the change in total cost divided by the change in **output**.
+
+Option average cost is total cost divided by output. Option fixed cost does not change with output. Option sunk cost has already been spent and cannot be recovered.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,easy,The period in which **at least one factor** of production is fixed is the,short run,long run,financial year,peak season,,A,"A firm may hire more workers but cannot quickly build a **new factory**.
+
+Option long run is a period in which all factors can be changed. Option financial year is a period used for accounts. Option peak season is a time of high demand.",,no
+Economics,Cost and Revenue,Economist's and accountant's views of cost,easy,"To an **economist**, the real cost of a thing is",only the money paid for it,the price of the cheapest brand,the tax paid on it,the next best alternative given up,,D,"This is called **opportunity cost**.
+
+Option only the money paid for it is the accountant's view. Option the price of the cheapest brand is not a measure of cost. Option the tax paid on it is only a part of its price.",,no
+Economics,Cost and Revenue,Economist's and accountant's views of cost,easy,"Payments that a firm makes to **outsiders**, such as wages and rent, are",implicit costs,explicit costs,social costs,opportunity costs only,,B,"They appear in the **accounts** of the firm.
+
+Option implicit costs are the costs of the owner's own resources. Option social costs fall on the whole of society. Option opportunity costs only is wrong because actual money is paid out.",,no
+Economics,Cost and Revenue,Cost concepts,medium,Total cost is **₦900** for 10 units and **₦960** for 11 units. What is the **marginal cost** of the 11th unit?,₦90,₦87,₦60,₦960,,C,"960 − 900 = **₦60**.
+
+Option ₦90 is the average cost of 10 units. Option ₦87 is about the average cost of 11 units. Option ₦960 is the total cost of 11 units.",,no
+Economics,Cost and Revenue,Cost concepts,medium,"A firm's total cost for 50 units is **₦8,000**, and its fixed cost is **₦3,000**. What is its **average variable cost**?",₦160,₦60,₦100,"₦5,000",,C,"Variable cost = 8,000 − 3,000 = ₦5,000, and 5,000 ÷ 50 = **₦100**.
+
+Option ₦160 is the average total cost. Option ₦60 is the average fixed cost. Option ₦5,000 is the total variable cost.",,no
+Economics,Cost and Revenue,Cost concepts,medium,"As output rises, **average fixed cost**",falls continuously,rises continuously,stays the same,falls and then rises,,A,"The same fixed cost is **spread** over more and more units.
+
+Option rises continuously is wrong because the fixed cost does not grow. Option stays the same is true of total fixed cost, not of the average. Option falls and then rises is the shape of average total cost.",,no
+Economics,Cost and Revenue,Cost concepts,medium,Where does the **marginal cost** curve cut the average cost curve?,At the highest point of average cost,At the lowest point of average cost,At the point where output is zero,At the lowest point of marginal cost,,B,"When marginal cost is **below** the average it pulls the average down, and when above it pushes it up.
+
+Option At the highest point of average cost is wrong because the average cost curve is U-shaped. Option At the point where output is zero is false. Option At the lowest point of marginal cost is reached earlier, at a smaller output.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,medium,A firm produces **nothing** for a month in the short run. Which costs must it still pay?,Variable costs,Marginal costs,No costs at all,Fixed costs,,D,"**Rent and insurance** are due even when output is zero.
+
+Option Variable costs are zero when nothing is produced. Option Marginal costs arise only when output changes. Option No costs at all is true only in the long run.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,medium,Why are there **no fixed costs** in the long run?,The firm no longer pays for its inputs,The government pays all the bills,Output is always zero in the long run,The firm can change all its inputs,,D,"It can move to a **larger or smaller** factory, or leave the industry.
+
+Option The firm no longer pays for its inputs is false. Option The government pays all the bills is false. Option Output is always zero in the long run is false.",,no
+Economics,Cost and Revenue,Economist's and accountant's views of cost,medium,"Ngozi runs a shop in **her own building** and could have rented it out for ₦400,000 a year. To an economist, this ₦400,000 is",an implicit cost of the shop,an explicit cost of the shop,part of the shop's sales revenue,not a cost of any kind,,A,"It is the income **given up** by using her own building.
+
+Option an explicit cost of the shop is wrong because no money is paid out. Option part of the shop's sales revenue is wrong because it was not earned by selling goods. Option not a cost of any kind is how an accountant might see it.",,no
+Economics,Cost and Revenue,Economist's and accountant's views of cost,medium,"In a year, a shop has sales of **₦5 million** and explicit costs of **₦3.5 million**. The owner gave up a job paying **₦1 million**. What is the **economic profit**?",₦0.5 million,₦1.5 million,₦2.5 million,₦4 million,,A,"5 − 3.5 − 1 = **₦0.5 million**. The accountant would report a profit of ₦1.5 million.
+
+Option ₦1.5 million is the accounting profit. Option ₦2.5 million adds the lost salary instead of subtracting it. Option ₦4 million leaves out the explicit costs.",,no
+Economics,Cost and Revenue,Cost concepts,medium,Why does the **short-run average cost** curve have a U-shape?,"The price of the product falls at first, and later it rises","Fixed cost falls at first, and then rises with every unit made",The firm changes the size of its factory again and again,"Costs fall at first, then rise as diminishing returns set in",,D,"Spreading fixed cost lowers the average **at first**. Later, extra workers add less and less output.
+
+Option The price of the product falls at first, and later it rises is about price, not cost. Option Fixed cost falls at first, and then rises with every unit made is wrong because total fixed cost does not change. Option The firm changes the size of its factory again and again is possible only in the long run.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,medium,What causes the **long-run** average cost of a growing firm to fall?,Diminishing returns,Economies of scale,Diseconomies of scale,A rise in wages,,B,"Large firms buy in **bulk** and use bigger machines.
+
+Option Diminishing returns are a short-run cause of rising costs. Option Diseconomies of scale make long-run average cost rise. Option A rise in wages raises costs.",,no
+Economics,Cost and Revenue,Cost concepts,medium,"The table shows a firm's costs.
+
+| Output | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Total cost (₦) | 50 | 80 | 100 | 130 | 180 |
+
+What is the **average fixed cost** at an output of **2** units?",₦50,₦20,₦25,₦100,,C,"Fixed cost is the total cost at zero output: ₦50. Then 50 ÷ 2 = **₦25**.
+
+Option ₦50 is the total fixed cost, or the average total cost at 2 units. Option ₦20 is the marginal cost of the second unit. Option ₦100 is the total cost of 2 units.",,no
+Economics,Cost and Revenue,Cost concepts,hard,"The table shows a firm's costs.
+
+| Output | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Total cost (₦) | 90 | 108 | 140 | 200 |
+
+At which output is **average cost lowest**?",3 units,2 units,4 units,5 units,,C,"Average costs are ₦45, ₦36, **₦35** and ₦40.
+
+Option 3 units gives an average of ₦36. Option 2 units gives the lowest total cost, but an average of ₦45. Option 5 units gives an average of ₦40.",,no
+Economics,Cost and Revenue,Cost concepts,hard,A firm's total cost is $C = 200 + 15Q$. What is its **average total cost** when it makes **40** units?,15,5,800,20,,D,"C = 200 + 600 = 800, and 800 ÷ 40 = **20**.
+
+Option 15 is the average variable cost. Option 5 is the average fixed cost. Option 800 is the total cost.",,no
+Economics,Cost and Revenue,Cost concepts,hard,"At 20 units of output, average total cost is **₦50** and average variable cost is **₦38**. What is the firm's **total fixed cost**?",₦12,₦240,₦760,"₦1,000",,B,"Average fixed cost = 50 − 38 = ₦12, and 12 × 20 = **₦240**.
+
+Option ₦12 is the average fixed cost. Option ₦760 is the total variable cost. Option ₦1,000 is the total cost.",,no
+Economics,Cost and Revenue,Cost concepts,hard,"A firm makes 10 units at an average cost of **₦30**. When it makes 11 units, the average cost falls to **₦29**. What is the **marginal cost** of the 11th unit?",₦1,₦19,₦29,₦30,,B,"Total costs: 10 × 30 = ₦300 and 11 × 29 = ₦319. Marginal cost = **₦19**.
+
+Option ₦1 is the fall in average cost. Option ₦29 is the new average cost. Option ₦30 is the old average cost.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,hard,"In the short run, a firm's price **does not cover its average total cost** but is above its average variable cost. What should the firm do?","Keep producing, since part of the fixed cost is covered","Close at once, since it is making a loss",Raise its fixed cost until it equals the price,Produce less until variable cost is zero,,A,"If it closed, it would lose **all** of its fixed cost.
+
+Option Close at once, since it is making a loss is wrong because closing would make the loss larger. Option Raise its fixed cost until it equals the price would increase the loss. Option Produce less until variable cost is zero is the same as closing.",,no
+Economics,Cost and Revenue,Economist's and accountant's views of cost,hard,A firm earns **zero economic profit**. Why do its owners stay in business?,They are making no money of any kind,They earn as much as in their next best alternative,They are not allowed to close the firm,They earn far more than in any other business,,B,"This is called **normal profit**, and it is counted as part of cost.
+
+Option They are making no money of any kind is wrong because all costs, including their own reward, are covered. Option They are not allowed to close the firm is false. Option They earn far more than in any other business would be a positive economic profit.",,no
+Economics,Cost and Revenue,Short-run and long-run costs,hard,"When a very large firm finds that its **long-run average cost is rising**, the most likely reason is",the spreading of fixed costs over more units,the buying of materials in bulk,difficulty in managing so large a business,the use of larger and faster machines,,C,"Poor communication and slow decisions are **diseconomies of scale**.
+
+Option the spreading of fixed costs over more units lowers average cost in the short run. Option the buying of materials in bulk is an economy of scale. Option the use of larger and faster machines is an economy of scale.",,no

@@ -1,0 +1,86 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Genetics,Heredity in medicine,easy,Which genotype has **sickle-cell disease**?,AA,SS,AS,AO,,B,"The red blood cells become **sickle-shaped** when oxygen is low.
+
+Option AA is normal. Option AS is a carrier and is usually healthy. Option AO is a genotype for blood group A, not for haemoglobin.",,no
+Biology,Genetics,Heredity in medicine,easy,**Albinism** is caused by lack of which pigment?,Haemoglobin,Chlorophyll,Bilirubin,Melanin,,D,"The person must protect the skin and eyes from strong **sunlight**.
+
+Option Haemoglobin is the red pigment in blood. Option Chlorophyll is found in green plants. Option Bilirubin is a yellow pigment in bile.",,no
+Biology,Genetics,Heredity in agriculture,easy,Choosing the **best** plants or animals as parents for the next generation is called,selective breeding,natural selection,crop rotation,vegetative propagation,,A,"It is also called **artificial selection**.
+
+Option natural selection is done by nature, not by people. Option crop rotation is planting different crops in turn. Option vegetative propagation is growing plants without seeds.",,no
+Biology,Genetics,Heredity in agriculture,easy,The mating of **closely related** animals is called,outbreeding,migration,grafting,inbreeding,,D,"It keeps good features in a herd, but **harmful** recessive genes may also show up.
+
+Option outbreeding is the mating of unrelated animals. Option migration is a journey to another area. Option grafting is joining parts of two plants.",,no
+Biology,Genetics,Biotechnology,easy,What is **biotechnology**?,The study of rocks with machines,The repair of computers in hospitals,The hunting of wild animals for food,The use of living things to make useful products,,D,"Making **bread, yoghurt** and insulin are examples.
+
+Option The study of rocks with machines is not about living things. Option The repair of computers in hospitals is not biotechnology. Option The hunting of wild animals for food is not biotechnology.",,no
+Biology,Genetics,Biotechnology,easy,Which product of biotechnology is used as a **fuel**?,Yoghurt,Insulin,Biogas,Penicillin,,C,"**Bacteria** make it from dung and plant waste. It is mostly methane.
+
+Option Yoghurt is a food made from milk. Option Insulin is used to treat diabetes. Option Penicillin is an antibiotic.",,no
+Biology,Genetics,Heredity in medicine,easy,Why should a couple do a **genotype test** before marriage?,To choose the sex of their children,To find out whether they have malaria,To know how tall their children will be,To know the risk of having an SS child,,D,"Two **AS** people can have children with sickle-cell disease.
+
+Option To choose the sex of their children is not what the test shows. Option To find out whether they have malaria needs a different blood test. Option To know how tall their children will be is not what the test shows.",,no
+Biology,Genetics,Heredity in agriculture,easy,What do farmers mean by a **hybrid**?,The offspring of two different varieties,A plant without any roots,A seed that has been boiled,A crop grown without manure,,A,"**Hybrid maize** often gives a high yield.
+
+Option A plant without any roots is not the meaning. Option A seed that has been boiled is not the meaning. Option A crop grown without manure is not the meaning.",,no
+Biology,Genetics,Heredity in medicine,medium,Both parents are **AS**. What is the chance that their next child will be **SS**?,25%,50%,75%,100%,,A,"AS × AS gives AA, AS, AS and **SS**: one in four.
+
+Option 50% is the chance of an AS child. Option 75% is the chance of a child who is not SS. Option 100% would need both parents to be SS.",,no
+Biology,Genetics,Heredity in medicine,medium,Which marriage can **never** produce a child with sickle-cell disease?,AS × AS,AA × SS,AS × SS,SS × SS,,B,"All their children are **AS**, because each gets an A from the AA parent.
+
+Option AS × AS gives a one in four chance of SS. Option AS × SS gives a one in two chance of SS. Option SS × SS gives only SS children.",,no
+Biology,Genetics,Heredity in agriculture,medium,What is the main **advantage** of outbreeding (cross-breeding)?,The offspring are often stronger than either parent,The offspring are all exactly like the parents,Harmful recessive genes show up more often,No parents are needed,,A,"This is called **hybrid vigour**.
+
+Option The offspring are all exactly like the parents is wrong because they vary. Option Harmful recessive genes show up more often is a danger of inbreeding. Option No parents are needed is not possible.",,no
+Biology,Genetics,Heredity in agriculture,medium,What is a **danger** of repeated inbreeding?,The offspring become a new species at once,Harmful recessive features appear more often,The number of chromosomes doubles,The offspring show too much variation,,B,"Related parents are more likely to carry the **same** recessive allele.
+
+Option The offspring become a new species at once is not true. Option The number of chromosomes doubles is not true. Option The offspring show too much variation is wrong because they show less.",,no
+Biology,Genetics,Biotechnology,medium,Human **insulin** for diabetics is now made by,bacteria that carry the human insulin gene,yeast that feeds on the blood of patients,plants that grow in very salty soil,boiling the leaves of a medicinal plant,,A,"This is an example of **genetic engineering**, using recombinant DNA.
+
+Option yeast that feeds on the blood of patients is not true. Option plants that grow in very salty soil is not the method. Option boiling the leaves of a medicinal plant is not the method.",,no
+Biology,Genetics,Biotechnology,medium,What is a **genetically modified** organism (GMO)?,One that has grown very old,One that is fed on chemicals,One whose DNA has been changed by scientists,One that has lost all its genes,,C,"A gene from **another species** may be added, for example for resistance to insects.
+
+Option One that has grown very old is not the meaning. Option One that is fed on chemicals is not the meaning. Option One that has lost all its genes is not possible.",,no
+Biology,Genetics,Biotechnology,medium,**DNA fingerprinting** is used in,measuring the pressure of the blood,finding out who was at the scene of a crime,counting the red blood cells,testing the soil for minerals,,B,"A little blood, **hair** or saliva is enough. It is also used to settle who a child's father is.
+
+Option measuring the pressure of the blood is done with a different instrument. Option counting the red blood cells is done with a microscope. Option testing the soil for minerals is a chemical test.",,no
+Biology,Genetics,Heredity in agriculture,medium,A farmer has one cow that gives **much milk** and another that **resists disease**. How can both features be brought together?,Feed both cows on the same grass,Cross the two lines and select the best calves,Keep the two cows in one shed,Give the milk of one to the other,,B,"The chosen calves are then bred for **several** generations.
+
+Option Feed both cows on the same grass does not change their genes. Option Keep the two cows in one shed does not change their genes. Option Give the milk of one to the other does not pass on genes.",,no
+Biology,Genetics,Heredity in medicine,medium,A woman is **Rh-negative** and her husband is **Rh-positive**. Why should the doctor know this before their baby is born?,She cannot have any children with him,Her blood group may change during birth,She may make antibodies that harm a later baby,The baby will be born with no red blood cells,,C,"An injection of anti-D given to her around the birth can **prevent** this.
+
+Option She cannot have any children with him is not true. Option Her blood group may change during birth is wrong because blood groups do not change. Option The baby will be born with no red blood cells is not possible.",,no
+Biology,Genetics,Biotechnology,medium,Which product is made with the help of **bacteria**?,Yoghurt,Palm oil,Table salt,Groundnut paste,,A,"The bacteria change the sugar in milk to **lactic acid**.
+
+Option Palm oil is pressed from the fruit. Option Table salt is got from sea water or rock. Option Groundnut paste is made by grinding.",,no
+Biology,Genetics,Heredity in agriculture,medium,Which list contains features that a **crop breeder** would select?,"Low yield, late ripening, weak stems","Many thorns, bitter taste, few seeds","High yield, early ripening, disease resistance","Slow growth, small fruits, short storage life",,C,"These help to give more food in a **shorter** time.
+
+Option Low yield, late ripening, weak stems are not wanted. Option Many thorns, bitter taste, few seeds are not wanted. Option Slow growth, small fruits, short storage life are not wanted.",,no
+Biology,Genetics,Heredity in medicine,hard,"A woman of genotype **AS** marries a man who is **SS**. They have 4 children. On average, how many would be expected to be **SS**?",1,4,3,2,,D,"AS × SS gives half AS and half **SS**: $\dfrac{1}{2} \times 4 = 2$. The actual number may differ, by chance.
+
+Option 1 uses the result for AS × AS. Option 4 takes all the children as SS. Option 3 uses three-quarters.",,no
+Biology,Genetics,Heredity in medicine,hard,Parents of **normal** skin colour have an albino child. A neighbour says that the mother must have broken a taboo. What is the correct explanation?,Only the mother carries the allele,The child lay in the sun too long,Both parents carry the recessive allele,The child caught it from another albino,,C,"Each child of such parents has a **one in four** chance of being an albino.
+
+Option Only the mother carries the allele is wrong because the child needs one from each parent. Option The child lay in the sun too long is wrong because albinism is present from birth. Option The child caught it from another albino is wrong because it is not an infection.",,no
+Biology,Genetics,Biotechnology,hard,In which order is a gene moved from a human cell into a **bacterium**?,"Grow the cells, cut out the gene, put it in the cell, join it to bacterial DNA","Join the gene to bacterial DNA, cut out the gene, grow the cells, put it in the cell","Cut out the gene, join it to bacterial DNA, put it in the cell, grow the cells","Put the gene in the cell, grow the cells, join it to bacterial DNA, cut out the gene",,C,"**Enzymes** are used to cut and to join the DNA.
+
+Option Grow the cells, cut out the gene, put it in the cell, join it to bacterial DNA is wrong because the gene must be cut and joined first. Option Join the gene to bacterial DNA, cut out the gene, grow the cells, put it in the cell is wrong because cutting comes first. Option Put the gene in the cell, grow the cells, join it to bacterial DNA, cut out the gene is nearly the reverse order.",,no
+Biology,Genetics,Biotechnology,hard,Some people fear **GM crops** with a gene for resistance to weedkillers. Which concern is based on sound biology?,Eating the crop will change a person's genes,The gene may spread to wild plants by pollen,Only GM crops contain genes,The crop will turn into an animal,,B,"The weeds would then become hard to **control**.
+
+Option Eating the crop will change a person's genes is wrong because DNA in food is digested. Option Only GM crops contain genes is wrong because all living things contain genes. Option The crop will turn into an animal is not possible.",,no
+Biology,Genetics,Heredity in agriculture,hard,"**Hybrid maize** seed gives a high yield, but farmers are advised not to save its grains for planting. Why?",The saved grains have no embryo and cannot germinate,"The next generation will vary, and many plants will yield less",The saved grains lose all their genes in storage,The next generation will all be exactly like the hybrid,,B,"The hybrids are **heterozygous**, so their good combination of genes breaks up.
+
+Option The saved grains have no embryo and cannot germinate is wrong because they can germinate. Option The saved grains lose all their genes in storage is not true. Option The next generation will all be exactly like the hybrid is wrong because they vary.",,no
+Biology,Genetics,Heredity in medicine,hard,**Gene therapy** in lung cells has helped a patient with an inherited lung disease. Can the patient's future children still inherit the disease?,"No, because all the patient's cells were changed","No, because genes in the lungs move to the sex cells","Yes, because the sex cells were not changed","Yes, because the disease is an infection",,C,"Only changes in **sperms or eggs** are passed on.
+
+Option No, because all the patient's cells were changed is wrong because only lung cells were treated. Option No, because genes in the lungs move to the sex cells is not possible. Option Yes, because the disease is an infection is wrong because it is inherited.",,no
+Biology,Genetics,Heredity in agriculture,hard,"A breeder crossed two cassava varieties.
+
+| Variety | Yield (t per hectare) | Resistance to mosaic disease |
+|---|---|---|
+| P | 25 | None |
+| Q | 9 | High |
+
+The offspring vary. Once the **best** plant is found, how should it be multiplied to keep all its good features?",From its seeds,By crossing it again with P,By crossing it again with Q,From stem cuttings,,D,"Cuttings have exactly the **same genes** as the parent plant.
+
+Option From its seeds is wrong because the seedlings would vary again. Option By crossing it again with P would mix its genes again. Option By crossing it again with Q would mix its genes again.",,no

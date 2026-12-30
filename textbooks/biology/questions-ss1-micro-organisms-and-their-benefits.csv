@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Micro-organisms and Health,Micro-organisms around us,easy,What are **micro-organisms**?,Any animals that cause disease,Small insects that live in the soil,Living things too small to be seen with the naked eye,Plants that have no leaves,,C,"We need a **microscope** to see them. Bacteria, many fungi, protozoa and viruses are studied as microbes.
+
+Option Any animals that cause disease is wrong because many microbes are harmless and some large animals cause disease. Option Small insects that live in the soil is wrong because insects can be seen without a microscope. Option Plants that have no leaves is wrong because microbes are not plants.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,easy,Where can micro-organisms be found?,Only in dirty water,Only inside the bodies of sick people,"In air, water, soil and our bodies",Only in soil,,C,"They live almost **everywhere**.
+
+Option Only in dirty water is wrong because they are also in clean-looking places. Option Only inside the bodies of sick people is wrong because healthy people carry many microbes. Option Only in soil is wrong because they are in many other places.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,easy,Growing micro-organisms in a prepared food in the laboratory is called,grafting,vaccination,staining,culturing,,D,"The food is called a **culture medium**. It is often agar jelly with nutrients.
+
+Option grafting is a way of joining plants. Option vaccination protects a person against a disease. Option staining is adding dye to make cells easier to see.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,easy,Which micro-organism is used to make **bread rise**?,Yeast,*Plasmodium*,*Rhizobium*,*Penicillium*,,A,"**Yeast** ferments sugar and gives off carbon dioxide.
+
+Option *Plasmodium* causes malaria. Option *Rhizobium* fixes nitrogen in root nodules. Option *Penicillium* is used to make penicillin.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,easy,Which drug is obtained from a **mould**?,Penicillin,Quinine,Aspirin,Insulin,,A,"**Penicillin** comes from *Penicillium* and kills many bacteria.
+
+Option Quinine comes from the bark of a tree. Option Aspirin is made from chemicals. Option Insulin is a hormone, not a product of a mould in nature.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,easy,Bacteria are used to turn milk into,palm wine,bread,vinegar,yoghurt,,D,"Lactic acid bacteria make the milk **sour and thick**.
+
+Option palm wine is made from the sap of palm trees. Option bread is made from flour. Option vinegar is made from alcohol.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,easy,What is a **colony** of bacteria?,A dish used to grow bacteria,A visible group grown from one cell,A single very large bacterium,A liquid food for bacteria,,B,"The cells are too small to see one by one, but **millions** together can be seen on agar.
+
+Option A dish used to grow bacteria is a petri dish. Option A single very large bacterium is wrong because a colony has very many cells. Option A liquid food for bacteria is called broth.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,easy,Which organisms turn dead leaves into **humus**?,Bacteria and fungi,Viruses,Mosses and ferns,Houseflies,,A,"They are **decomposers**.
+
+Option Viruses can multiply only inside living cells. Option Mosses and ferns make their own food. Option Houseflies may lay eggs in waste but are not the main decomposers.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,Why can **viruses** not be grown on ordinary nutrient agar?,They need sunlight to grow,They multiply only inside living cells,They are killed by water,They are too large for the dish,,B,"They are grown in **fertile eggs** or in cultures of living cells.
+
+Option They need sunlight to grow is wrong because they do not photosynthesise. Option They are killed by water is wrong because water does not kill them. Option They are too large for the dish is wrong because viruses are the smallest microbes.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,What is **agar** used for in a culture medium?,To make it set like jelly,To kill unwanted microbes,To give the bacteria oxygen,To stain the bacteria,,A,"**Agar** comes from seaweed. The food for the microbes is added to it.
+
+Option To kill unwanted microbes is wrong because agar does not kill microbes. Option To give the bacteria oxygen is wrong because agar does not supply oxygen. Option To stain the bacteria is done with dyes.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,"Six dishes of sterile agar were opened in different places, but one was **never opened**. What is the unopened dish for?",To grow the largest colony,To keep the other dishes cool,To keep some agar ready in case another dish breaks,"As a control, to show that the agar was sterile",,D,"If nothing grows in it, the microbes in the other dishes came from the **places tested**.
+
+Option To grow the largest colony is wrong because nothing should grow in it. Option To keep the other dishes cool is not its purpose. Option To keep some agar ready in case another dish breaks is not its purpose in the experiment.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,Why is a wire loop held in a **flame** before it is used to pick up bacteria?,To make the bacteria stick to it,To make it bend easily,To feed the bacteria with carbon,To kill any microbes already on it,,D,"This is **sterilising**. It keeps unwanted microbes out of the culture.
+
+Option To make the bacteria stick to it is not the reason. Option To make it bend easily is not the reason. Option To feed the bacteria with carbon is wrong because the loop gives no food.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,A bacterium shaped like a **rod** is called a,coccus,bacillus,spirillum,vibrio,,B,"Bacteria are grouped by shape. Rods are **bacilli**.
+
+Option coccus is round. Option spirillum is spiral. Option vibrio is curved like a comma.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,medium,Many microbes live on our skin and in our intestine **without harming us**. How do they help?,They digest the skin,They make all the food that the body needs to live,They leave little room or food for harmful microbes,They turn into white blood cells,,C,"These are our normal **microflora**. Some in the intestine also make vitamins.
+
+Option They digest the skin would be harmful. Option They make all the food that the body needs to live is wrong because we still have to eat. Option They turn into white blood cells is not possible.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,medium,How do micro-organisms help in **sewage treatment**?,They filter out stones and sand,They break down waste into harmless substances,They add oxygen to the waste,They make the waste more poisonous,,B,"**Bacteria** feed on the organic matter. The dried sludge can be used as fertiliser.
+
+Option They filter out stones and sand is done by screens and settling. Option They add oxygen to the waste is wrong because many of them use oxygen. Option They make the waste more poisonous is the opposite of what happens.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,medium,Fresh **palm sap** left in a pot becomes alcoholic after some time. Why?,The pot gives out alcohol,Wild yeast ferments the sugar in it,Sunlight changes water to alcohol,The sap absorbs alcohol from the air,,B,"The bubbles seen are **carbon dioxide**.
+
+Option The pot gives out alcohol is wrong because the pot has none. Option Sunlight changes water to alcohol is not possible. Option The sap absorbs alcohol from the air is wrong because air has no alcohol to give.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,medium,How does ***Rhizobium*** help a cowpea plant?,It protects the leaves from insects,It absorbs sunlight for the roots,It changes nitrogen gas into a form the plant can use,It breaks up the stem to form humus,,C,"The bacteria live in the **root nodules** and get sugar from the plant.
+
+Option It protects the leaves from insects is wrong because it lives in the roots. Option It absorbs sunlight for the roots is wrong because it does not photosynthesise. Option It breaks up the stem to form humus is the work of decomposers.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,medium,Which pair of product and **raw material** is correct?,Beer - palm sap,Cheese - milk,Vinegar - milk,Bread - sour milk,,B,"Bacteria **sour** the milk before the solid part is made into cheese.
+
+Option Beer - palm sap is wrong because beer is made from cereal grain. Option Vinegar - milk is wrong because vinegar is made from alcohol. Option Bread - sour milk is wrong because bread is made from flour.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,medium,Some bacteria can feed on **crude oil**. How could they be useful in Nigeria?,To make more crude oil,To mine coal,To make soap from sand,To clean up oil spills,,D,"They break the oil down into **harmless** substances such as carbon dioxide and water.
+
+Option To make more crude oil is wrong because they use up the oil. Option To mine coal is not what these bacteria do. Option To make soap from sand is not possible.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,hard,"Bacteria in warm milk divide every **30 minutes**. How many **hours** will it take 50 bacteria to become 1,600?",16,5,2.5,2,,C,"$1600 \div 50 = 32 = 2^5$, so there are 5 divisions. $5 \times \dfrac{1}{2} = 2.5$ hours.
+
+Option 16 takes 32 as the number of divisions. Option 5 gives the number of divisions, not the hours. Option 2 counts one division too few.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,hard,A bacterial population in a closed flask grows fast and then **stops growing**. Which is the best explanation?,Food runs short and wastes build up,The cells have become too large to divide,The cells have turned into viruses,The flask has become too light,,A,"This is the **stationary phase**. As many cells die as are formed.
+
+Option The cells have become too large to divide is wrong because their size does not keep increasing. Option The cells have turned into viruses is not possible. Option The flask has become too light has no effect on the bacteria.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,hard,"**0.1 cm³** of a sample that had been diluted **1,000 times** gave 45 colonies on agar. How many living bacteria were in 1 cm³ of the original sample?","45,000","4,500","450,000",450,,C,"0.1 cm³ gave 45, so 1 cm³ of the diluted sample has 450. Multiply by the dilution: $450 \times 1000 = 450000$.
+
+Option 45,000 forgets that only 0.1 cm³ was used. Option 4,500 uses a dilution of 10 instead of 1,000. Option 450 forgets the dilution.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,hard,A disc soaked in penicillin was placed on agar covered with bacteria. After two days there was a **clear ring** round the disc. What does the ring show?,The bacteria were attracted to the disc,The bacteria ate the agar round the disc,Penicillin is food for the bacteria,Penicillin spread out and stopped the bacteria from growing,,D,"The **wider** the clear ring, the more the bacteria are affected by the drug.
+
+Option The bacteria were attracted to the disc is wrong because no bacteria are seen near it. Option The bacteria ate the agar round the disc is wrong because the ring is clear of bacteria, not of agar. Option Penicillin is food for the bacteria is wrong because growth would then be thicker near the disc.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,hard,Why is it cheaper to make human **insulin** using bacteria than to take it from animals?,Bacteria with the human gene multiply fast in large tanks,Bacteria make insulin naturally in soil,Animals do not make any insulin,Bacteria need no food at all,,A,"The insulin gene is put into the bacteria by **genetic engineering**. The insulin is also the same as our own.
+
+Option Bacteria make insulin naturally in soil is wrong because they need the human gene. Option Animals do not make any insulin is wrong because pigs and cattle make it. Option Bacteria need no food at all is wrong because they must be fed.",,no
+Biology,Micro-organisms and Health,Micro-organisms around us,hard,Which test would show that a bacterium is an **obligate anaerobe**?,It grows only on the surface,It grows deep in the agar but not on the surface,It grows equally well everywhere,It does not grow anywhere,,B,"**Oxygen** at the surface stops it from growing.
+
+Option It grows only on the surface shows that it needs oxygen. Option It grows equally well everywhere shows that it can live with or without oxygen. Option It does not grow anywhere gives no information about oxygen.",,no
+Biology,Micro-organisms and Health,Benefits of micro-organisms,hard,Yeast can be grown as a source of protein (**single-cell protein**). Which is the best reason for doing this?,It makes much more protein in a day than the same mass of cattle,It tastes better than meat to most people,It contains no other food substances,It grows without any source of carbon,,A,"It also grows on **cheap wastes** and needs little space.
+
+Option It tastes better than meat to most people is wrong because taste is one of the problems. Option It contains no other food substances is wrong because it has vitamins too. Option It grows without any source of carbon is wrong because yeast must be fed.",,no

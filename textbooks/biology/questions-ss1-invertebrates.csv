@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Classification of Living Things,Invertebrates,easy,What is an **invertebrate**?,An animal without a mouth,An animal without blood,An animal without a backbone,An animal without legs,,C,"Worms, snails and insects are **invertebrates**.
+
+Option An animal without a mouth is wrong because most invertebrates have a mouth. Option An animal without blood is wrong because many invertebrates have blood. Option An animal without legs is wrong because insects and spiders have legs.",,no
+Biology,Classification of Living Things,Invertebrates,easy,How many **pairs of legs** does an insect have?,Two,Four,Five,Three,,D,"An insect has six legs, one pair on each segment of the **thorax**.
+
+Option Two is the number of pairs of limbs in most vertebrates. Option Four is the number in spiders and other arachnids. Option Five is the number of pairs of walking legs in a prawn or crab.",,no
+Biology,Classification of Living Things,Invertebrates,easy,Which of these animals is an **arachnid**?,Butterfly,Millipede,Crab,Scorpion,,D,"Spiders, **scorpions**, mites and ticks are arachnids. They have four pairs of walking legs.
+
+Option Butterfly is an insect. Option Millipede is a myriapod. Option Crab is a crustacean.",,no
+Biology,Classification of Living Things,Invertebrates,easy,To which phylum does the **earthworm** belong?,Annelida,Nematoda,Platyhelminthes,Mollusca,,A,"**Annelids** are worms whose bodies are divided into many ring-like segments.
+
+Option Nematoda contains roundworms, which have no segments. Option Platyhelminthes contains flatworms. Option Mollusca contains snails and oysters.",,no
+Biology,Classification of Living Things,Invertebrates,easy,The **snail** belongs to which phylum?,Arthropoda,Mollusca,Annelida,Echinodermata,,B,"**Molluscs** have a soft body without segments. Many have a shell.
+
+Option Arthropoda contains animals with jointed legs. Option Annelida contains segmented worms. Option Echinodermata contains starfish and sea urchins.",,no
+Biology,Classification of Living Things,Invertebrates,easy,Into which **three parts** is the body of an insect divided?,"Head, trunk and tail","Head, neck and trunk","Head, thorax and abdomen","Cephalothorax, abdomen and tail",,C,"The **head** has the eyes and antennae, the **thorax** the legs and wings, and the **abdomen** most of the internal organs.
+
+Option Head, trunk and tail describes a fish or a lizard. Option Head, neck and trunk describes a mammal or bird. Option Cephalothorax, abdomen and tail is wrong because insects have a separate head and thorax.",,no
+Biology,Classification of Living Things,Invertebrates,easy,What does ***Hydra*** use to catch its food?,Claws,False feet,Tentacles,Fangs,,C,"The **tentacles** have stinging cells that paralyse small animals.
+
+Option Claws are used by crabs and scorpions. Option False feet are used by *Amoeba*. Option Fangs are used by spiders.",,no
+Biology,Classification of Living Things,Invertebrates,easy,Which animal is a **flatworm**?,Tapeworm,Earthworm,*Ascaris*,Leech,,A,"The **tapeworm** has a flat, ribbon-like body and belongs to Platyhelminthes.
+
+Option Earthworm is a segmented worm. Option *Ascaris* is a roundworm. Option Leech is an annelid, like the earthworm.",,no
+Biology,Classification of Living Things,Invertebrates,medium,What is the **exoskeleton** of an arthropod mainly made of?,Bone,Cartilage,Cellulose,Chitin,,D,"**Chitin** makes a hard outer cover that protects the body and reduces water loss.
+
+Option Bone is found in the internal skeleton of vertebrates. Option Cartilage is found inside vertebrates. Option Cellulose is found in plant cell walls.",,no
+Biology,Classification of Living Things,Invertebrates,medium,Why must an insect **moult** as it grows?,Its legs wear out,It needs to change its colour,Its wings fall off,Its exoskeleton cannot stretch,,D,"The old hard cover is shed so that the body can get bigger. This is called **ecdysis**.
+
+Option Its legs wear out is not the reason for moulting. Option It needs to change its colour may happen after moulting, but is not the reason. Option Its wings fall off is not true of growing insects.",,no
+Biology,Classification of Living Things,Invertebrates,medium,How do **insects** take in oxygen?,Through gills under the body,Through spiracles that lead to tracheae,Through the moist skin,Through lungs in the thorax,,B,"Air enters by the **spiracles** and travels along the tracheae to the tissues.
+
+Option Through gills under the body is true of crustaceans. Option Through the moist skin is true of the earthworm. Option Through lungs in the thorax is true of mammals.",,no
+Biology,Classification of Living Things,Invertebrates,medium,Which animals pass through **complete metamorphosis**?,Cockroach and grasshopper,Butterfly and housefly,Spider and scorpion,Snail and earthworm,,B,"Their stages are egg, **larva**, **pupa** and adult.
+
+Option Cockroach and grasshopper have incomplete metamorphosis, with nymphs that look like small adults. Option Spider and scorpion are arachnids and have no larva and pupa stages. Option Snail and earthworm are not insects and have no pupa.",,no
+Biology,Classification of Living Things,Invertebrates,medium,How does a **millipede** differ from a centipede?,It has poison claws for killing prey,It has only three pairs of legs,It has wings on its thorax,It has two pairs of legs on most segments,,D,"A **centipede** has one pair on each segment. It also has poison claws, while a millipede is harmless.
+
+Option It has poison claws for killing prey describes the centipede. Option It has only three pairs of legs describes an insect. Option It has wings on its thorax describes many insects.",,no
+Biology,Classification of Living Things,Invertebrates,medium,Which kind of body **symmetry** does *Hydra* have?,Radial,Bilateral,Asymmetrical,Segmental,,A,"Its body can be cut along the long axis in **many directions** to give two equal halves.
+
+Option Bilateral bodies can be divided equally in only one direction. Option Asymmetrical bodies cannot be divided into equal halves. Option Segmental describes a body made of rings, not a kind of symmetry.",,no
+Biology,Classification of Living Things,Invertebrates,medium,In which way is a roundworm **more advanced** than a flatworm?,Its body is divided into segments,Its gut has two openings,It has a backbone,It has jointed legs,,B,"A roundworm has a mouth and an **anus**, so food moves one way. A flatworm's gut has only one opening.
+
+Option Its body is divided into segments describes annelids. Option It has a backbone is true only of vertebrates. Option It has jointed legs describes arthropods.",,no
+Biology,Classification of Living Things,Invertebrates,medium,What are the **chaetae** of an earthworm used for?,Taking in oxygen,Forming the cocoon,Detecting light,Gripping the soil during movement,,D,"**Chaetae** are stiff bristles that anchor part of the body while the rest moves forward.
+
+Option Taking in oxygen is done by the moist skin. Option Forming the cocoon is done by the clitellum. Option Detecting light is done by cells in the skin.",,no
+Biology,Classification of Living Things,Invertebrates,medium,"Which feature do prawns, spiders and butterflies all **share**?",One pair of antennae,Wings,Jointed appendages,Three body parts,,C,"They are all **arthropods**, a name that means jointed feet.
+
+Option One pair of antennae is wrong because spiders have none and prawns have two pairs. Option Wings are found only in insects. Option Three body parts is true only of insects.",,no
+Biology,Classification of Living Things,Invertebrates,medium,Which phylum contains only animals that live in the **sea** and have spiny skins and tube feet?,Mollusca,Echinodermata,Coelenterata,Porifera,,B,"Starfish and sea urchins are **echinoderms**. They move with tube feet.
+
+Option Mollusca includes some land animals, such as the garden snail. Option Coelenterata contains soft-bodied animals with stinging cells. Option Porifera contains the sponges, which do not move about.",,no
+Biology,Concept of Living Things,Levels of organisation,medium,The body of a **sponge** is best described as,a colony of cells without true tissues,a single cell with many nuclei,a body with organs and systems,a filament of identical cells,,A,"Sponge cells are **loosely arranged** and do not form tissues or organs.
+
+Option a single cell with many nuclei is wrong because a sponge has many cells. Option a body with organs and systems describes higher animals, such as the earthworm. Option a filament of identical cells describes *Spirogyra*.",,no
+Biology,Classification of Living Things,Invertebrates,hard,"An animal has a segmented body, a head joined to the thorax and **four pairs of walking legs**. Which animal could it be?",Cockroach,Prawn,Tick,Centipede,,C,"Four pairs of legs and a cephalothorax show that it is an **arachnid**.
+
+Option Cockroach has three pairs of legs and a separate head. Option Prawn has a cephalothorax, but five pairs of walking legs. Option Centipede has one pair of legs on each segment.",,no
+Biology,Classification of Living Things,Invertebrates,hard,What is one advantage of a **coelom** (true body cavity)?,The gut can move separately from the body wall,The animal can breathe without oxygen,The body wall becomes solid,The animal no longer needs a gut,,A,"The fluid-filled space also gives room for **larger organs** and helps to carry materials.
+
+Option The animal can breathe without oxygen is wrong because a coelom does not replace oxygen. Option The body wall becomes solid describes animals without a coelom. Option The animal no longer needs a gut is wrong because coelomate animals have a gut.",,no
+Biology,Classification of Living Things,Invertebrates,hard,Which row lists the animals from the **simplest** body organisation to the most complex?,"*Hydra*, sponge, earthworm, tapeworm","Sponge, *Hydra*, tapeworm, earthworm","Earthworm, tapeworm, *Hydra*, sponge","Tapeworm, *Hydra*, sponge, earthworm",,B,"The sponge has no tissues, *Hydra* has tissues, the tapeworm has organs, and the earthworm has a **coelom** and well-developed systems.
+
+Option *Hydra*, sponge, earthworm, tapeworm puts *Hydra* before the simpler sponge. Option Earthworm, tapeworm, *Hydra*, sponge runs from the most complex to the simplest. Option Tapeworm, *Hydra*, sponge, earthworm puts the tapeworm first, although it has organs.",,no
+Biology,Classification of Living Things,Invertebrates,hard,"Why is a **bat** not placed in the same group as a butterfly, although both have wings?",Their wings have different origins and structures,Bats fly only at night,Butterflies are much smaller than bats,Bats feed on different foods,,A,"Classification uses features with the **same origin**. A bat's wing is a changed forelimb with bones. A butterfly's wing is an outgrowth of the body wall.
+
+Option Bats fly only at night is about behaviour, which is not the main basis for grouping. Option Butterflies are much smaller than bats is about size, which is not used for grouping. Option Bats feed on different foods is about feeding, which is not the main basis for grouping.",,no
+Biology,Classification of Living Things,Invertebrates,hard,Two arthropods are compared. X has **two pairs** of antennae and gills. Y has **one pair** of antennae and tracheae. What are X and Y?,X is an insect and Y is a crustacean,X is a crustacean and Y is an insect,X is an arachnid and Y is an insect,X is a crustacean and Y is an arachnid,,B,"**Crustaceans**, such as the prawn, live mainly in water. **Insects** have one pair of antennae and breathe through tracheae.
+
+Option X is an insect and Y is a crustacean has the two swapped. Option X is an arachnid and Y is an insect is wrong because arachnids have no antennae. Option X is a crustacean and Y is an arachnid is wrong because Y has antennae.",,no
+Biology,Classification of Living Things,Invertebrates,hard,Which statement about the **external features** of a cockroach is correct?,Its legs are attached to the abdomen,Its spiracles are on its antennae,Its body is covered by a shell of calcium trioxocarbonate (IV),Its two pairs of wings are attached to the thorax,,D,"All the legs and wings of an insect are on the **thorax**.
+
+Option Its legs are attached to the abdomen is wrong because the legs are on the thorax. Option Its spiracles are on its antennae is wrong because spiracles are along the sides of the body. Option Its body is covered by a shell of calcium trioxocarbonate (IV) describes a snail. A cockroach is covered with chitin.",,no
+Biology,Classification of Living Things,Invertebrates,hard,Which insect pair is matched with its correct **economic importance**?,Honey bee: spreads malaria; mosquito: pollination,Weevil: makes honey; termite: spreads malaria,Honey bee: pollination; tsetse fly: spreads disease,Housefly: makes silk; silkworm: damages grain,,C,"Bees **pollinate** crops and make honey. The tsetse fly carries the parasite that causes sleeping sickness.
+
+Option Honey bee: spreads malaria; mosquito: pollination is wrong because malaria is spread by the *Anopheles* mosquito. Option Weevil: makes honey; termite: spreads malaria is wrong because weevils damage stored grain and termites damage wood. Option Housefly: makes silk; silkworm: damages grain is wrong because silk comes from the silkworm, and houseflies carry germs.",,no

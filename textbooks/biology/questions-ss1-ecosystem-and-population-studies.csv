@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Basic Ecological Concepts,Components of the ecosystem,easy,What is **ecology**?,The study of plants only,The study of cells,The study of inheritance,The study of living things and their surroundings,,D,"Ecology looks at how organisms affect **one another** and how they are affected by their environment.
+
+Option The study of plants only is botany. Option The study of cells is cytology. Option The study of inheritance is genetics.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,easy,The place where an organism naturally **lives** is its,niche,habitat,population,biome,,B,"For example, a pond is the **habitat** of a tilapia fish.
+
+Option niche is the part the organism plays in its surroundings. Option population is a group of organisms of the same kind. Option biome is a very large natural area with one main type of vegetation.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,easy,All the **tilapia** living in one pond make up a,community,biosphere,ecosystem,population,,D,"A **population** is made up of organisms of the same species living in one place.
+
+Option community includes all the different species in the pond. Option biosphere is every part of the Earth where life is found. Option ecosystem includes the non-living parts of the pond too.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,easy,Which of these is a **non-living** (abiotic) part of an ecosystem?,Grass,Bacteria,Light,Earthworm,,C,"**Abiotic** parts include light, water, air, temperature and soil minerals.
+
+Option Grass is living. Option Bacteria are living. Option Earthworm is living.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,easy,Which organisms are the **producers** in an ecosystem?,Lions,Mushrooms,Vultures,Green plants,,D,"**Producers** make food from simple substances, using the energy of sunlight.
+
+Option Lions are consumers. Option Mushrooms are decomposers. Option Vultures are consumers that feed on dead animals.",,no
+Biology,Basic Ecological Concepts,Population studies,easy,Which piece of equipment is a **square frame** thrown on the ground to sample plants?,Pooter,Quadrat,Plankton net,Rain gauge,,B,"The plants inside the **quadrat** are identified and counted.
+
+Option Pooter is used to suck up small insects. Option Plankton net is used to collect tiny organisms from water. Option Rain gauge measures rainfall.",,no
+Biology,Basic Ecological Concepts,Population studies,easy,Which instrument is used to catch **small insects** from tree bark or leaf litter?,Quadrat,Secchi disc,Pooter,Barometer,,C,"You suck through one tube, and the insect is drawn into the bottle of the **pooter** through the other.
+
+Option Quadrat is used to sample plants. Option Secchi disc is used to compare how cloudy water is. Option Barometer measures air pressure.",,no
+Biology,Basic Ecological Concepts,Population studies,easy,"What is a collection of **dried, pressed and labelled plants** called?",Aquarium,Vivarium,Herbarium,Wormery,,C,"The plants are pressed between sheets of absorbent paper and mounted on **stiff paper**.
+
+Option Aquarium is a tank for keeping water animals and plants. Option Vivarium is a container for keeping land animals. Option Wormery is a container for keeping earthworms.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,medium,What is the order of these levels from the **smallest to the largest**?,"Population, community, ecosystem, biosphere","Community, population, biosphere, ecosystem","Ecosystem, community, population, biosphere","Biosphere, ecosystem, community, population",,A,"Populations form a **community**. A community and its non-living surroundings form an ecosystem. All ecosystems form the biosphere.
+
+Option Community, population, biosphere, ecosystem is wrong because a community is made of populations. Option Ecosystem, community, population, biosphere is wrong because an ecosystem is larger than a community. Option Biosphere, ecosystem, community, population runs from the largest to the smallest.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,medium,Two insects live on the same plant. One eats the leaves and the other sucks sap from the stem. They have,the same habitat but different niches,the same niche but different habitats,the same habitat and the same niche,different habitats and different niches,,A,"A **niche** includes where an organism lives, what it eats and how it behaves.
+
+Option the same niche but different habitats is wrong because they live on the same plant. Option the same habitat and the same niche is wrong because they feed in different ways. Option different habitats and different niches is wrong because they share one habitat.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,medium,Which is a complete **ecosystem**?,All the frogs in a pond,All the plants and animals in a pond,"A pond with its plants, animals, water and mud",The water and mud of a pond,,C,"An ecosystem has both **living and non-living** parts.
+
+Option All the frogs in a pond is a population. Option All the plants and animals in a pond is a community, with no non-living part. Option The water and mud of a pond is only the non-living part.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,medium,What do **decomposers** do in an ecosystem?,Return minerals to the soil from dead matter,Make food using sunlight,Hunt and eat herbivores,Release oxygen into the air,,A,"Bacteria and fungi break down dead matter, so the **nutrients** can be used again by plants.
+
+Option Make food using sunlight is done by producers. Option Hunt and eat herbivores is done by predators. Option Release oxygen into the air is done by green plants.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,medium,Which parts of the Earth make up the **biosphere**?,"All the parts of land, water and air where life exists",The oceans and seas only,The air around the Earth only,The rocks deep inside the Earth,,A,"Life is found in parts of the **lithosphere**, the hydrosphere and the atmosphere.
+
+Option The oceans and seas only is wrong because life is also found on land and in air. Option The air around the Earth only is the atmosphere. Option The rocks deep inside the Earth is wrong because there is little or no life there.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,A quadrat was thrown 20 times. Guinea grass was found in **8** of the throws. What is the **percentage frequency** of guinea grass?,8%,250%,60%,40%,,D,"Percentage frequency = $\dfrac{8}{20} \times 100 = 40\%$.
+
+Option 8% gives the number of throws, not a percentage. Option 250% divides 20 by 8. Option 60% uses the throws that had no guinea grass.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,"In 10 throws of a 1 m² quadrat, a student counted 45 plants of one kind. What is the **density** of the plant, in plants per m²?",4.5,45,450,35,,A,"Average per quadrat = $45 \div 10 = 4.5$. Each quadrat is 1 m², so the density is 4.5 plants per m².
+
+Option 45 forgets to divide by the number of throws. Option 450 multiplies instead of dividing. Option 35 subtracts the number of throws.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,Why should a quadrat be thrown **at random**?,So that the plants are not damaged,So that the work is finished quickly,So that every plant in the area is counted,So that the sample is fair,,D,"If you **choose** the spots, you may pick places with too many or too few plants.
+
+Option So that the plants are not damaged is wrong because throwing does not protect the plants. Option So that the work is finished quickly is not the reason. Option So that every plant in the area is counted is wrong because a sample covers only part of the area.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,Which method is best for studying how plant types **change from a river bank to dry land**?,Sweep net,Capture and recapture,Tullgren funnel,Line transect,,D,"A tape is stretched across the area, and the plants touching it are recorded at **regular points**.
+
+Option Sweep net is used to catch insects. Option Capture and recapture is used for animals that move about. Option Tullgren funnel is used to collect small soil animals.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,"In a **Tullgren funnel**, soil is placed under a lighted bulb. Why do the small animals fall into the bottle below?",They are attracted by the bulb,They move away from the heat and light,They are pulled down by the alcohol,They are washed down by water,,B,"They crawl down through the wire gauze to escape the **heat, dryness and light**.
+
+Option They are attracted by the bulb is wrong because they move the other way. Option They are pulled down by the alcohol is wrong because the alcohol only kills and preserves them. Option They are washed down by water is wrong because no water is poured in.",,no
+Biology,Basic Ecological Concepts,Population studies,medium,Which change would make a population of rats in a village **increase**?,More cats and snakes,More births and less death,Less food in the houses,Rats moving to another village,,B,"A population also grows when more animals **move in** than move out.
+
+Option More cats and snakes would increase the number of deaths. Option Less food in the houses would cause deaths or make rats leave. Option Rats moving to another village would lower the number.",,no
+Biology,Basic Ecological Concepts,Population studies,hard,"Students caught, marked and released **40** grasshoppers. Next day they caught **50**, and **10** of these were marked. What is the best estimate of the population?",90,80,200,"2,000",,C,"Population = $\dfrac{\text{first catch} \times \text{second catch}}{\text{marked in second catch}} = \dfrac{40 \times 50}{10} = 200$.
+
+Option 90 adds the two catches. Option 80 adds the catches and takes away the marked ones. Option 2,000 forgets to divide by the number of marked ones.",,no
+Biology,Basic Ecological Concepts,Population studies,hard,The density of tridax on a field is **3 plants per m²**. The field measures 20 m by 50 m. About how many tridax plants are there?,"1,000","3,000",210,333,,B,"Area = $20 \times 50 = 1000$ m². Population = density × area = $3 \times 1000 = 3000$.
+
+Option 1,000 gives the area, not the number of plants. Option 210 adds the length and width instead of multiplying. Option 333 divides the area by the density.",,no
+Biology,Basic Ecological Concepts,Population studies,hard,"In the capture-recapture method, which event would make the estimate **too high**?",The marks rub off some of the animals,The marked animals are easier to catch again,The marked animals mix well with the others,No animals enter or leave the area,,A,"Fewer marked animals are then counted in the second catch. Dividing by a **smaller** number gives a larger answer.
+
+Option The marked animals are easier to catch again would make the estimate too low. Option The marked animals mix well with the others is what the method needs. Option No animals enter or leave the area is what the method needs.",,no
+Biology,Basic Ecological Concepts,Population studies,hard,Plants of one species are found in **thick groups** with bare spaces between them. Which reason best explains this pattern?,Each plant makes chemicals that stop others from growing near it,They spread by runners or suckers,The soil is the same everywhere and seeds fall by chance,The plants were set in rows by a farmer,,B,"New plants stay near the parent. This is a **clumped** distribution, which is very common in nature.
+
+Option Each plant makes chemicals that stop others from growing near it would space the plants evenly. Option The soil is the same everywhere and seeds fall by chance would give a random pattern. Option The plants were set in rows by a farmer would space the plants evenly.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,hard,"A sealed glass jar with water plants, snails and bacteria can stay alive for months in the light. What must **enter** the jar for this to continue?",Oxygen,Energy,Carbon dioxide,Minerals,,B,"Substances are **used again and again** inside the jar, but energy is lost as heat and must be replaced by light.
+
+Option Oxygen is made by the plants in the jar. Option Carbon dioxide is made by the snails and bacteria. Option Minerals are set free again by the bacteria.",,no
+Biology,Basic Ecological Concepts,Components of the ecosystem,hard,Why can many species live together in **one habitat** without driving each other out?,They occupy different niches,They all eat the same food,They never meet each other,They all belong to one population,,A,"They use different **food, space or feeding times**, so there is less competition.
+
+Option They all eat the same food would increase competition. Option They never meet each other is wrong because they share the habitat. Option They all belong to one population is wrong because a population has only one species.",,no
+Biology,Basic Ecological Concepts,Population studies,hard,A student wants to compare the number of **snails** in two gardens. Which plan is the fairest?,Use a larger quadrat in the bigger garden,Search one garden in the morning and one at noon,"Use the same quadrat, the same number of throws and the same time of day",Search only the wettest part of each garden,,C,"Only the **garden** should differ. Snails are more active when it is damp and cool, so the time matters.
+
+Option Use a larger quadrat in the bigger garden is wrong because the counts could not be compared directly. Option Search one garden in the morning and one at noon is wrong because the snails may be hiding at noon. Option Search only the wettest part of each garden is wrong because the sample would not show the whole garden.",,no

@@ -1,0 +1,85 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Supply,Elasticity of supply,easy,**Elasticity of supply** measures how much quantity supplied responds to a change in,consumers' income,price,the number of buyers,the taste of consumers,,B,"It is the % change in **quantity supplied** divided by the % change in price.
+
+Option consumers' income affects demand. Option the number of buyers affects demand. Option the taste of consumers affects demand.",,no
+Economics,Supply,Elasticity of supply,easy,"If quantity supplied does **not change at all** when price changes, supply is",perfectly elastic,unitary,fairly elastic,perfectly inelastic,,D,"The supply curve is a **vertical** line.
+
+Option perfectly elastic has a horizontal supply curve. Option unitary has equal percentage changes. Option fairly elastic has an elasticity greater than 1.",,no
+Economics,Demand,Income and cross elasticity of demand,easy,How demand for a good responds to a change in consumers' **earnings** is measured by,price elasticity of demand,income elasticity of demand,cross elasticity of demand,elasticity of supply,,B,"It is the % change in quantity demanded divided by the % change in **income**.
+
+Option price elasticity of demand is about the good's own price. Option cross elasticity of demand is about the price of another good. Option elasticity of supply is about sellers.",,no
+Economics,Demand,Income and cross elasticity of demand,easy,How demand for one good responds to a change in the **price of another good** is measured by,income elasticity of demand,cross elasticity of demand,price elasticity of demand,elasticity of supply,,B,"It shows whether two goods are **substitutes or complements**.
+
+Option income elasticity of demand is about consumers' income. Option price elasticity of demand is about the good's own price. Option elasticity of supply is about sellers.",,no
+Economics,Supply,Elasticity of supply,easy,Price rises by **20%** and quantity supplied rises by **30%**. What is the elasticity of supply?,0.67,10,1.5,50,,C,"30 ÷ 20 = **1.5**.
+
+Option 0.67 divides the wrong way round. Option 10 subtracts the percentages. Option 50 adds the percentages.",,no
+Economics,Supply,Elasticity of supply,easy,Elasticity of supply of **0.4** means that supply is,elastic,unitary,perfectly elastic,inelastic,,D,"The value is **less than 1**.
+
+Option elastic has a value greater than 1. Option unitary has a value of exactly 1. Option perfectly elastic has an infinite value.",,no
+Economics,Demand,Income and cross elasticity of demand,easy,"When income rises, people buy **less** of an inferior good. Its income elasticity is",positive,zero,negative,infinite,,C,"Income and demand move in **opposite** directions.
+
+Option positive is true of normal goods. Option zero would mean that income has no effect. Option infinite is not true of inferior goods.",,no
+Economics,Supply,Elasticity of supply,easy,Which product is likely to have the **most inelastic** supply in the short run?,Bread,Sachet water,Printed T-shirts,Cocoa,,D,"New cocoa trees take several **years** to bear fruit.
+
+Option Bread can be baked in a few hours. Option Sachet water can be produced quickly. Option Printed T-shirts can be produced quickly.",,no
+Economics,Supply,Elasticity of supply,medium,"At **₦100** a tuber, 240 tubers are supplied. At **₦120**, 300 are supplied. What is the elasticity of supply, using the old figures?",1.25,0.8,3,1.2,,A,"% change in quantity = 25%. % change in price = 20%. 25 ÷ 20 = **1.25**.
+
+Option 0.8 divides the wrong way round. Option 3 divides the change of 60 by the change of 20. Option 1.2 is the new price divided by the old.",,no
+Economics,Supply,Elasticity of supply,medium,"The elasticity of supply of eggs is **0.6**. If the price rises by **25%**, by what percentage will quantity supplied rise?",41.7%,25%,24.4%,15%,,D,"0.6 × 25% = **15%**.
+
+Option 41.7% divides 25 by 0.6. Option 25% assumes unitary elasticity. Option 24.4% subtracts 0.6 from 25.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,"A clerk's income rises from **₦100,000 to ₦125,000**, and purchases of meat rise from **8 kg to 12 kg** a month. What is the income elasticity of demand for meat?",2,0.5,1.5,4,,A,"% change in quantity = 50%. % change in income = 25%. 50 ÷ 25 = **2**.
+
+Option 0.5 divides the wrong way round. Option 1.5 is the new quantity divided by the old. Option 4 is the rise in kilograms.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,The price of Brand X tea rises from **₦500 to ₦600**. Sales of Brand Y tea rise from **200 to 250** packets. What is the cross elasticity of demand for Y with respect to the price of X?,0.8,0.5,1.25,1.2,,C,"% change in quantity of Y = 25%. % change in price of X = 20%. 25 ÷ 20 = **1.25**.
+
+Option 0.8 divides the wrong way round. Option 0.5 divides the change of 50 by the change of 100. Option 1.2 is the new price divided by the old.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,The cross elasticity of demand between two goods is **negative**. The goods are,substitutes,unrelated,complements,inferior,,C,"When one becomes dearer, people buy **less of both**.
+
+Option substitutes have a positive cross elasticity. Option unrelated have a cross elasticity of zero. Option inferior is about income, not about another good's price.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,Which pair of goods should have a **positive** cross elasticity of demand?,Beef and fish,Cars and petrol,Torches and batteries,Tea and sugar,,A,"If beef becomes dearer, people buy **more fish**.
+
+Option Cars and petrol are complements. Option Torches and batteries are complements. Option Tea and sugar are complements.",,no
+Economics,Supply,Elasticity of supply,medium,Which would make the supply of a good **more elastic**?,The firm is already using all its machines,The raw material is very scarce,Production takes many years,The good can be stored cheaply,,D,"**Stocks** can be sold quickly when the price rises.
+
+Option The firm is already using all its machines makes it hard to increase output. Option The raw material is very scarce makes it hard to increase output. Option Production takes many years makes it hard to increase output.",,no
+Economics,Supply,Elasticity of supply,medium,Why is supply usually **more elastic in the long run** than in the short run?,Buyers have more time to shop,Firms have time to build and hire more,Prices never change in the long run,Firms forget about prices in the long run,,B,"In the **long run**, all factors of production can be changed.
+
+Option Buyers have more time to shop is about demand. Option Prices never change in the long run is false. Option Firms forget about prices in the long run is false.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,"A family's income doubles, and it buys **the same amount of salt** as before. Its income elasticity of demand for salt is",zero,one,two,negative,,A,"Demand did not **respond** to income at all.
+
+Option one would mean that demand doubled too. Option two would mean that demand rose by twice the percentage. Option negative would mean that demand fell.",,no
+Economics,Supply,Elasticity of supply,medium,"The number of seats in a **stadium** is fixed at 60,000. The supply curve of seats is",horizontal,sloping gently upwards,sloping downwards,vertical,,D,"A higher ticket price cannot bring **more seats** on the day.
+
+Option horizontal shows perfectly elastic supply. Option sloping gently upwards shows that more seats could be supplied. Option sloping downwards shows that fewer seats would be supplied at a higher price.",,no
+Economics,Demand,Income and cross elasticity of demand,medium,Goods such as cars and foreign holidays usually have an **income elasticity greater than 1**. They are,inferior goods,necessities,luxury goods,free goods,,C,"Spending on them grows **faster** than income.
+
+Option inferior goods have a negative income elasticity. Option necessities have an income elasticity between 0 and 1. Option free goods have no price.",,no
+Economics,Supply,Elasticity of supply,hard,"Supply is $Q = 10P - 40$. What is the elasticity of supply when the price rises from **10 to 12**, using the first price and quantity?",0.6,1.67,10,1.33,,B,"Q rises from 60 to 80, which is 33.3%. Price rises by 20%. 33.3 ÷ 20 = **1.67**.
+
+Option 0.6 divides the wrong way round. Option 10 is the slope, not the elasticity. Option 1.33 is the new quantity divided by the old.",,no
+Economics,Supply,Elasticity of supply,hard,"Producers supply 500 tonnes of rice at the present price. The elasticity of supply is **0.8**, and the government wants **600 tonnes**. By what percentage must the **price rise**?",25%,16%,20%,12.5%,,A,"Supply must rise by 20%: 20 ÷ 0.8 = **25%**.
+
+Option 16% multiplies 20 by 0.8. Option 20% assumes unitary elasticity. Option 12.5% divides 100 by 8.",,no
+Economics,Demand,Income and cross elasticity of demand,hard,"The cross elasticity of demand for bus rides with respect to the price of **train** rides is **0.5**. If the train fare rises by **30%**, what happens to a demand of 4,000 bus rides?","It rises to 4,600","It rises to 5,200","It rises to 6,400","It rises to 4,150",,A,"0.5 × 30% = 15%, and 4,000 × 1.15 = **4,600**.
+
+Option It rises to 5,200 uses the whole 30%. Option It rises to 6,400 divides 30 by 0.5 to get 60%. Option It rises to 4,150 adds 150 rides instead of 15%.",,no
+Economics,Demand,Income and cross elasticity of demand,hard,"When incomes rose by 10%, sales of **second-hand clothes** fell by 5% and sales of new clothes rose by 15%. Which is correct?","Second-hand clothes are normal goods, and new clothes are inferior goods","Both are inferior goods, since their sales changed with income","Second-hand clothes are inferior goods, and new clothes are normal goods","Both are normal goods, since people buy both of them",,C,"Income elasticities are **−0.5** and **1.5**.
+
+Option Second-hand clothes are normal goods, and new clothes are inferior goods reverses the two. Option Both are inferior goods, since their sales changed with income is wrong because sales of new clothes rose. Option Both are normal goods, since people buy both of them is wrong because sales of second-hand clothes fell.",,no
+Economics,Supply,Elasticity of supply,hard,The demand for housing in a city **jumps**. Why do rents rise sharply at first and then rise more slowly over the years?,"Demand is inelastic at first, but people stop needing houses","Supply is elastic at first, but houses then fall down",Rents are fixed by law in every city,"Supply is inelastic at first, but new houses are built later",,D,"With time, supply becomes more **elastic**.
+
+Option Demand is inelastic at first, but people stop needing houses is false. Option Supply is elastic at first, but houses then fall down is false. Option Rents are fixed by law in every city is false.",,no
+Economics,Demand,Income and cross elasticity of demand,hard,"The owner of a **petrol station** learns that the cross elasticity between car prices and petrol sales is −0.6. If cars become **cheaper**, the owner should expect",lower petrol sales,higher petrol sales,no change in petrol sales,free petrol for car owners,,B,"Cars and petrol are **complements**, so cheaper cars mean more cars on the road.
+
+Option lower petrol sales would follow from dearer cars. Option no change in petrol sales would need a cross elasticity of zero. Option free petrol for car owners has nothing to do with elasticity.",,no
+Economics,Supply,Elasticity of supply,hard,"Use the table.
+
+| Price (₦) | 20 | 24 | 30 |
+|---|---|---|---|
+| Quantity supplied | 400 | 500 | 550 |
+
+What is the elasticity of supply when the price rises from **₦24 to ₦30**?",1.25,0.4,2.5,8.3,,B,"% change in quantity = 10%. % change in price = 25%. 10 ÷ 25 = **0.4**.
+
+Option 1.25 is the elasticity between ₦20 and ₦24. Option 2.5 divides the wrong way round. Option 8.3 divides the change of 50 by the change of 6.",,no

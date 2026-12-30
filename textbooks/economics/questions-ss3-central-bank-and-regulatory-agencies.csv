@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Financial Institutions,Regulatory agencies,easy,Which body **insures bank deposits** in Nigeria?,SEC,NNPC,NDIC,NIMASA,,C,"It is the Nigeria **Deposit Insurance** Corporation.
+
+Option SEC regulates the capital market. Option NNPC is the state oil company. Option NIMASA deals with shipping.",,no
+Economics,Financial Institutions,Regulatory agencies,easy,Which body regulates Nigeria's **capital market**?,SEC,NDIC,NAFDAC,INEC,,A,"It is the **Securities and Exchange** Commission.
+
+Option NDIC insures bank deposits. Option NAFDAC controls food and drugs. Option INEC conducts elections.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,In which year did the Central Bank of Nigeria **begin operations**?,1914,1959,1973,1999,,B,"It took over the issue of currency from the **West African Currency Board**.
+
+Option 1914 is the year of amalgamation. Option 1973 is when the naira was introduced. Option 1999 is when civilian rule returned.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,"Before Nigeria had a central bank, its currency was issued by the",World Bank,African Development Bank,Nigerian Stock Exchange,West African Currency Board,,D,"It served **Nigeria, Ghana, Sierra Leone and The Gambia**.
+
+Option World Bank lends to countries for development. Option African Development Bank was founded in 1964. Option Nigerian Stock Exchange dealt in shares.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,The lowest rate at which the Central Bank **lends to other banks** is the,exchange rate,bank rate,tax rate,birth rate,,B,"In Nigeria, the **Monetary Policy Rate** plays this part.
+
+Option exchange rate is the price of one currency in another. Option tax rate is set by the government. Option birth rate is about population.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,The buying and selling of government securities by the Central Bank is called,moral suasion,special deposits,open market operations,deficit financing,,C,"It changes the amount of **money** in circulation.
+
+Option moral suasion is an appeal to the banks. Option special deposits are extra sums that banks must keep with it. Option deficit financing is how a government pays for a budget gap.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,Who **owns** the Central Bank of Nigeria?,Commercial banks,Private shareholders,The federal government,The World Bank,,C,"It is not run to make a **profit**.
+
+Option Commercial banks are its customers. Option Private shareholders own commercial banks. Option The World Bank is an international body.",,no
+Economics,Financial Institutions,Regulatory agencies,easy,Which body regulates **insurance companies** in Nigeria?,NAFDAC,NAICOM,NCC,NUC,,B,"It is the **National Insurance Commission**.
+
+Option NAFDAC controls food and drugs. Option NCC regulates telephone companies. Option NUC regulates universities.",,no
+Economics,Financial Institutions,Regulatory agencies,medium,Why does the government **regulate** banks closely?,A failed bank can harm many savers and other banks,Banks are owned by foreign governments,Banks do not handle the public's money,Regulation lets banks lend without limit,,A,"Fear can spread and cause a **run** on healthy banks too.
+
+Option Banks are owned by foreign governments is false. Option Banks do not handle the public's money is false. Option Regulation lets banks lend without limit is the opposite.",,no
+Economics,Financial Institutions,Regulatory agencies,medium,How does **deposit insurance** help to prevent a rush to withdraw money?,Savers are not allowed to visit the bank,Savers know that they will get back at least part of it,Banks never fail when they are insured,Savers receive double what they put in,,B,"Each depositor is covered up to a **maximum** amount.
+
+Option Savers are not allowed to visit the bank is false. Option Banks never fail when they are insured is false. Option Savers receive double what they put in is false.",,no
+Economics,Financial Institutions,Regulatory agencies,medium,A company wants to sell **new shares** to the public in Nigeria. Whose approval does it need?,Nigeria Deposit Insurance Corporation,National Insurance Commission,Securities and Exchange Commission,Nigerian Communications Commission,,C,"The commission checks that the **prospectus** is honest and complete.
+
+Option Nigeria Deposit Insurance Corporation deals with bank deposits. Option National Insurance Commission deals with insurance firms. Option Nigerian Communications Commission deals with telecoms.",,no
+Economics,Financial Institutions,Regulatory agencies,medium,Why must companies on the stock exchange publish their **accounts**?,So that investors can judge how well they are doing,So that rivals can copy their products,So that they can avoid paying tax,So that the price of shares never changes,,A,"Decisions made with **full information** are safer.
+
+Option So that rivals can copy their products is not the reason. Option So that they can avoid paying tax is false. Option So that the price of shares never changes is false.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,"The Central Bank **asks** banks to lend more to farmers, without giving an order. Which instrument is this?",Moral suasion,Special directive,Cash reserve ratio,Bank rate,,A,"It depends on **persuasion**, not force.
+
+Option Special directive is an order that must be obeyed. Option Cash reserve ratio is a fixed share of deposits to be kept. Option Bank rate is an interest rate.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,Which action would the Central Bank take to **increase** lending in a recession?,Raise the bank rate,Sell government securities,Demand special deposits,Lower the cash reserve ratio,,D,"Banks can then lend out **more** of their deposits.
+
+Option Raise the bank rate makes borrowing dearer. Option Sell government securities takes money out of circulation. Option Demand special deposits leaves banks with less to lend.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,The Central Bank **sells** treasury bills to the public. What happens?,Bank deposits and lending rise,The government's debt disappears,Bank deposits and lending fall,The price of every good doubles,,C,"Buyers **pay out** money, which leaves circulation.
+
+Option Bank deposits and lending rise happens when it buys. Option The government's debt disappears is false. Option The price of every good doubles is false.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,"A bank holds deposits of **₦80 billion**, and the cash reserve ratio is raised from **20% to 30%**. How much **more** must it keep with the Central Bank?",₦24 billion,₦8 billion,₦16 billion,₦56 billion,,B,"30% − 20% = 10%, and 10% of ₦80 billion = **₦8 billion**.
+
+Option ₦24 billion is the whole of the new reserve. Option ₦16 billion is the old reserve. Option ₦56 billion is what is left after the new reserve.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,What does a central bank do when it acts as **lender of last resort**?,It lends to any person who has been refused a loan,It lends to a sound bank that is short of cash,It gives free money to all depositors,It lends to companies that make losses,,B,"This helps to keep trust in the **whole** banking system.
+
+Option It lends to any person who has been refused a loan is wrong because it does not serve individuals. Option It gives free money to all depositors is false. Option It lends to companies that make losses is not its duty.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,Which is a difference between the **Central Bank** and a commercial bank?,Only the Central Bank aims at making a profit,Only the Central Bank opens accounts for traders,Only the Central Bank has many rival banks in the country,Only the Central Bank issues the country's currency,,D,"Commercial banks serve **the public** and aim at profit.
+
+Option Only the Central Bank aims at making a profit reverses the two. Option Only the Central Bank opens accounts for traders reverses the two. Option Only the Central Bank has many rival banks in the country reverses the two.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,medium,The Central Bank keeps the country's **external reserves**. What are these mainly used for?,Paying the salaries of state teachers,Printing textbooks for schools,Insuring the deposits of savers,Paying for imports and supporting the naira,,D,"They are held mostly in **foreign currencies**.
+
+Option Paying the salaries of state teachers is done from state revenue. Option Printing textbooks for schools is not their purpose. Option Insuring the deposits of savers is the work of the NDIC.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,hard,"The Central Bank raises the bank rate, but commercial banks already hold **plenty of spare cash**. Why may the policy have little effect?",The banks must borrow twice as much,The bank rate applies only to foreign banks,The banks do not need to borrow from it,A higher rate always increases lending,,C,"It would do better to **raise the cash reserve ratio** or sell securities.
+
+Option The banks must borrow twice as much is false. Option The bank rate applies only to foreign banks is false. Option A higher rate always increases lending is false.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,hard,"The Central Bank buys securities worth **₦6 billion** from the public, who put the money in banks. The cash reserve ratio is **15%**. At most, by how much can **total deposits** rise?",₦34 billion,₦0.9 billion,₦5.1 billion,₦40 billion,,D,"Total deposits = 6 ÷ 0.15 = **₦40 billion**.
+
+Option ₦34 billion leaves out the first deposit. Option ₦0.9 billion multiplies by 15% instead of dividing. Option ₦5.1 billion is only the first round of lending.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,hard,Which **mix** of measures would reduce inflation most strongly?,Buy securities and raise the cash reserve ratio,Sell securities and raise the cash reserve ratio,Sell securities and lower the cash reserve ratio,Buy securities and lower the cash reserve ratio,,B,"Both leave banks with **less** to lend.
+
+Option Buy securities and raise the cash reserve ratio uses two measures that work against each other. Option Sell securities and lower the cash reserve ratio uses two measures that work against each other. Option Buy securities and lower the cash reserve ratio would make inflation worse.",,no
+Economics,Financial Institutions,Regulatory agencies,hard,The NDIC pays only **up to a fixed limit** for each depositor when a bank fails. Which reason best supports having a limit?,Large depositors will take care to choose sound banks,Small savers should lose all their money,The NDIC wants banks to fail,Large deposits are not real money,,A,"Full cover might make people and banks **careless**.
+
+Option Small savers should lose all their money is wrong because small savers are the ones covered. Option The NDIC wants banks to fail is false. Option Large deposits are not real money is false.",,no
+Economics,Financial Institutions,Regulatory agencies,hard,An app promises to **double** your money in 30 days and is not registered with SEC or CBN. What is the wisest conclusion?,"It is probably a fraud, so avoid it",It is safe because many people have joined,It is safe because the NDIC covers every app,It is safe because high returns mean low risk,,A,"Ponzi schemes pay early members with the money of **later** ones, then collapse.
+
+Option It is safe because many people have joined is wrong because Ponzi schemes attract many people. Option It is safe because the NDIC covers every app is false. Option It is safe because high returns mean low risk is the opposite of the truth.",,no
+Economics,Financial Institutions,Regulatory agencies,hard,The director of a company buys its shares just before **good results that only insiders know about** are announced. Why does SEC forbid this?,Directors may never own any shares,Good results must always be kept secret,It lowers the company's profit,It cheats investors who do not have the information,,D,"It is called **insider dealing**.
+
+Option Directors may never own any shares is false. Option Good results must always be kept secret is false. Option It lowers the company's profit is not the reason.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,hard,Why do many economists want a central bank to be **independent** of politicians?,Politicians always want lower spending,An independent bank can make the largest profit,Politicians may push it to print money before elections,It would then have no duty to the country,,C,"That could bring short-term popularity but later **inflation**.
+
+Option Politicians always want lower spending is false. Option An independent bank can make the largest profit is wrong because profit is not its aim. Option It would then have no duty to the country is false.",,no

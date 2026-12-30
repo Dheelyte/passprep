@@ -1,0 +1,85 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Genetics,Genetic terms and Mendel's laws,easy,What is **genetics**?,The study of insects,The study of the environment,The study of tissues,The study of heredity and variation,,D,"It explains why children **resemble** their parents and yet differ from them.
+
+Option The study of insects is entomology. Option The study of the environment is ecology. Option The study of tissues is histology.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,Who is known as the **father of genetics**?,Charles Darwin,Louis Pasteur,Gregor Mendel,Robert Hooke,,C,"He carried out breeding experiments with garden **peas**.
+
+Option Charles Darwin is known for natural selection. Option Louis Pasteur is known for his work on germs. Option Robert Hooke first described cells.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,The **genetic make-up** of an organism is its,genotype,phenotype,karyotype,habitat,,A,"It is written in letters, for example **Tt**.
+
+Option phenotype is what the organism looks like. Option karyotype is the full set of chromosomes as seen in a picture. Option habitat is the place where it lives.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,"An organism with **two different alleles** of a gene, such as Tt, is",homozygous,haploid,heterozygous,recessive,,C,"*Hetero-* means **different**.
+
+Option homozygous means having two alleles that are the same. Option haploid means having one set of chromosomes. Option recessive describes an allele that is hidden by another.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,An allele that shows its effect even when **only one copy** is present is,recessive,acquired,diploid,dominant,,D,"It is written with a **capital** letter.
+
+Option recessive shows its effect only when there are two copies. Option acquired describes a change gained during life. Option diploid describes a cell with two sets of chromosomes.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,Which plant did **Mendel** use in his experiments?,Maize,Hibiscus,Pawpaw,Garden pea,,D,"It grows quickly and has clear pairs of **contrasting** features, such as tall and dwarf.
+
+Option Maize was not his main plant. Option Hibiscus was not his plant. Option Pawpaw was not his plant.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,easy,What does **phenotype** mean?,The pair of genes for a feature,The place of a gene on a chromosome,The features of an organism that can be observed,The number of chromosomes in a cell,,C,"It results from the genes **and** the environment.
+
+Option The pair of genes for a feature is the genotype. Option The place of a gene on a chromosome is the locus. Option The number of chromosomes in a cell is not the phenotype.",,no
+Biology,Genetics,Genetic crosses,easy,Tall (T) is dominant to dwarf (t). What will all the offspring of **TT × tt** look like?,Dwarf,Tall,"Half tall, half dwarf",Medium in height,,B,"All of them are **Tt**.
+
+Option Dwarf is wrong because each plant has a T allele. Option Half tall, half dwarf is the result of Tt × tt. Option Medium in height is wrong because T is fully dominant.",,no
+Biology,Genetics,Genetic crosses,medium,"Two **Tt** pea plants are crossed (T = tall, t = dwarf). What fraction of the offspring is expected to be **dwarf**?",$\dfrac{3}{4}$,$\dfrac{1}{4}$,$\dfrac{1}{2}$,$\dfrac{1}{3}$,,B,"The offspring are TT, Tt, Tt and tt. Only **tt** is dwarf.
+
+Option $\dfrac{3}{4}$ is the fraction that is tall. Option $\dfrac{1}{2}$ is the fraction that is heterozygous. Option $\dfrac{1}{3}$ reads the ratio 3 : 1 as a fraction wrongly.",,no
+Biology,Genetics,Genetic crosses,medium,"A red-flowered plant **Rr** is crossed with a white-flowered plant **rr**. If 80 seeds grow, about how many plants should have **white** flowers?",20,60,80,40,,D,"Rr × rr gives half Rr (red) and half **rr** (white): $\dfrac{1}{2} \times 80 = 40$.
+
+Option 20 uses the 3 : 1 ratio. Option 60 uses the 3 : 1 ratio for red. Option 80 takes all the plants as white.",,no
+Biology,Genetics,Genetic crosses,medium,What is a **test cross**?,Crossing an organism with a homozygous dominant one,Crossing an organism with a homozygous recessive one,Crossing two organisms of different species,Crossing a plant with itself for many years,,B,"It shows whether an organism with the **dominant** feature is TT or Tt.
+
+Option Crossing an organism with a homozygous dominant one is wrong because all the young would show the dominant feature. Option Crossing two organisms of different species is not a test cross. Option Crossing a plant with itself for many years is selfing.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,medium,What does Mendel's **first law** (law of segregation) state?,The two alleles of a gene separate when gametes form,The two alleles of a gene mix and become one,Genes on one chromosome are always inherited together,Acquired features pass to the young,,A,"Each **gamete** gets only one allele of each pair.
+
+Option The two alleles of a gene mix and become one is wrong because alleles do not blend. Option Genes on one chromosome are always inherited together describes linkage. Option Acquired features pass to the young is Lamarck's idea.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,medium,Mendel's **second law** says that pairs of alleles are inherited,always in the same groups,only from the mother,in equal numbers of four,independently of one another,,D,"This is true for genes on **different** chromosomes.
+
+Option always in the same groups describes linkage. Option only from the mother is wrong because each parent gives half. Option in equal numbers of four is not what the law says.",,no
+Biology,Genetics,Genetic crosses,medium,Tall (T) is dominant to dwarf (t). Which cross always gives offspring of only **one phenotype**?,Homozygous tall × heterozygous tall,Heterozygous tall × heterozygous tall,Heterozygous tall × dwarf,Any two plants that are tall,,A,"This is TT × Tt. Every one of the young gets at least one **T**.
+
+Option Heterozygous tall × heterozygous tall gives tall and dwarf in the ratio 3 : 1. Option Heterozygous tall × dwarf gives tall and dwarf in the ratio 1 : 1. Option Any two plants that are tall is wrong because two heterozygous tall plants can have dwarf offspring.",,no
+Biology,Genetics,Genetic crosses,medium,What is the **genotypic** ratio of the offspring of Aa × Aa?,3 AA : 1 aa,1 AA : 1 Aa,1 AA : 2 Aa : 1 aa,All Aa,,C,"The **phenotypic** ratio is 3 : 1.
+
+Option 3 AA : 1 aa leaves out the heterozygotes. Option 1 AA : 1 Aa is the result of AA × Aa. Option All Aa is the result of AA × aa.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,medium,The **position** of a gene on a chromosome is its,gamete,centromere,locus,zygote,,C,"Alleles of the same gene are found at the same **locus** on a pair of chromosomes.
+
+Option gamete is a sex cell. Option centromere is the point where two chromatids join. Option zygote is a fertilised egg.",,no
+Biology,Genetics,Genetic terms and Mendel's laws,medium,Why did Mendel **remove the anthers** from some pea flowers before crossing them?,To make the flowers larger,To prevent self-pollination,To kill harmful insects,To make the seeds dormant,,B,"He then dusted the stigma with pollen from the plant he had **chosen**.
+
+Option To make the flowers larger is not the reason. Option To kill harmful insects is not the reason. Option To make the seeds dormant is not the reason.",,no
+Biology,Genetics,Genetic crosses,medium,Two **black** goats have a white kid. Black is dominant to white. What are the genotypes of the parents?,Both heterozygous (Bb),Both homozygous dominant (BB),"One homozygous dominant (BB), one heterozygous (Bb)",Both homozygous recessive (bb),,A,"The white kid is **bb**, so it got a b from each parent.
+
+Option Both homozygous dominant (BB) is wrong because they could have only black kids. Option One homozygous dominant (BB), one heterozygous (Bb) is wrong because they could have only black kids. Option Both homozygous recessive (bb) is wrong because both parents would be white.",,no
+Biology,Genetics,Genetic crosses,medium,"How many different kinds of **gametes** can an organism of genotype **AaBb** form, if the genes are on different chromosomes?",4,2,8,16,,A,"They are **AB, Ab, aB and ab**.
+
+Option 2 is the number for an organism that is Aa only. Option 8 is the number for three pairs of alleles, AaBbCc. Option 16 is the number of boxes in the square for AaBb × AaBb.",,no
+Biology,Genetics,Genetic crosses,hard,"In peas, round seed (R) is dominant to wrinkled (r), and yellow (Y) to green (y). Two **RrYy** plants are crossed. Out of 320 seeds, how many should be **wrinkled and green**?",60,20,80,180,,B,"The ratio is 9 : 3 : 3 : 1. Only 1 in 16 is **rryy**: $\dfrac{1}{16} \times 320 = 20$.
+
+Option 60 uses 3/16, the share that is wrinkled and yellow. Option 80 considers only one of the two features. Option 180 uses 9/16, the share that is round and yellow.",,no
+Biology,Genetics,Genetic crosses,hard,Two parents who are both carriers of albinism (**Aa**) have a child of **normal** skin colour. What is the chance that this child is a **carrier**?,$\dfrac{1}{2}$,$\dfrac{1}{4}$,$\dfrac{2}{3}$,$\dfrac{3}{4}$,,C,"The normal children are AA, Aa and Aa. Two of these **three** are carriers.
+
+Option $\dfrac{1}{2}$ counts the albino child as well. Option $\dfrac{1}{4}$ is the chance of an albino child. Option $\dfrac{3}{4}$ is the chance of a normal child.",,no
+Biology,Genetics,Genetic crosses,hard,"A tall plant of unknown genotype was crossed with a dwarf plant (tt). The results were:
+
+| Tall | Dwarf |
+|---|---|
+| 52 | 48 |
+
+What was the genotype of the tall parent?",Homozygous dominant (TT),Homozygous recessive (tt),It cannot be told from these results,Heterozygous (Tt),,D,"About **half** the offspring are dwarf, so the tall parent carried a t allele.
+
+Option Homozygous dominant (TT) is wrong because it would give tall plants only. Option Homozygous recessive (tt) is wrong because such a plant is dwarf. Option It cannot be told from these results is wrong because only one genotype fits.",,no
+Biology,Genetics,Genetic crosses,hard,The chance that a couple's child is an albino is **1/4**. What is the chance that their first **two** children are both albinos?,$\dfrac{1}{4}$,$\dfrac{1}{16}$,$\dfrac{1}{2}$,$\dfrac{1}{8}$,,B,"Each birth is separate: $\dfrac{1}{4} \times \dfrac{1}{4} = \dfrac{1}{16}$.
+
+Option $\dfrac{1}{4}$ is the chance for one child. Option $\dfrac{1}{2}$ adds the two chances. Option $\dfrac{1}{8}$ multiplies by 1/2 instead of 1/4.",,no
+Biology,Genetics,Genetic crosses,hard,"A couple have four children, and **all four** are girls. What is the chance that the next child is a boy?",One in two,Four in five,Certain,One in five,,A,"The sex of each child is decided **afresh** by the sperm.
+
+Option Four in five is wrong because earlier births do not affect the next. Option Certain is wrong because the child may be a girl. Option One in five is wrong because earlier births do not affect the next.",,no
+Biology,Genetics,Genetic crosses,hard,Mendel counted **705** purple-flowered and **224** white-flowered plants in the F2. Why is this not exactly 3 : 1?,Which gametes meet is a matter of chance,Some purple plants were really white,White flowers have fewer genes,The law of segregation does not hold for peas,,A,"The **larger** the number of plants, the closer the ratio comes to 3 : 1.
+
+Option Some purple plants were really white is not the reason. Option White flowers have fewer genes is not true. Option The law of segregation does not hold for peas is not true.",,no
+Biology,Genetics,Genetic crosses,hard,"In maize, purple grain (P) is dominant to yellow (p). A cob from the cross **Pp × Pp** has 360 grains. How many are expected to be **purple but not true-breeding**?",270,180,90,120,,B,"These grains are **Pp**, which are half of the total: $\dfrac{1}{2} \times 360 = 180$.
+
+Option 270 counts all the purple grains. Option 90 counts only the true-breeding purple grains. Option 120 divides the total by 3.",,no

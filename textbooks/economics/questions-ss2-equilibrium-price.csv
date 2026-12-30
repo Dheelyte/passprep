@@ -1,0 +1,100 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Price Determination,Equilibrium price and quantity,easy,The price at which quantity demanded **equals** quantity supplied is the,maximum price,equilibrium price,minimum price,reserve price,,B,"At this price, there is neither a **shortage** nor a surplus.
+
+Option maximum price is the highest price allowed by law. Option minimum price is the lowest price allowed by law. Option reserve price is the lowest price a seller will accept at an auction.",,no
+Economics,Price Determination,Equilibrium price and quantity,easy,"At a price **above** equilibrium, there is",a shortage,equilibrium,a surplus,no supply,,C,"Sellers offer **more** than buyers want.
+
+Option a shortage happens below the equilibrium price. Option equilibrium happens only at one price. Option no supply is false, since a high price attracts sellers.",,no
+Economics,Price Determination,Equilibrium price and quantity,easy,"At a price **below** equilibrium, there is",excess supply,no demand,excess demand,a fixed supply,,C,"Buyers want **more** than sellers offer, so the price tends to rise.
+
+Option excess supply happens above the equilibrium price. Option no demand is false, since a low price attracts buyers. Option a fixed supply is not what the term describes.",,no
+Economics,Price Determination,Equilibrium price and quantity,easy,"Use the table.
+
+| Price (₦) | 10 | 20 | 30 | 40 |
+|---|---|---|---|---|
+| Quantity demanded | 80 | 60 | 40 | 20 |
+| Quantity supplied | 20 | 60 | 90 | 120 |
+
+What is the **equilibrium price**?",₦20,₦10,₦30,₦60,,A,"At **₦20**, 60 units are demanded and 60 are supplied.
+
+Option ₦10 gives a shortage of 60. Option ₦30 gives a surplus of 50. Option ₦60 is the equilibrium quantity, not the price.",,no
+Economics,Price Determination,Effects of changes in demand and supply,easy,Demand for a good **increases** and supply does not change. The equilibrium price will,fall,rise,stay the same,become zero,,B,"The demand curve shifts to the **right** along the supply curve.
+
+Option fall is the effect of a decrease in demand. Option stay the same ignores the change in demand. Option become zero is false.",,no
+Economics,Price Determination,Effects of changes in demand and supply,easy,A good harvest **increases the supply** of tomatoes. Their price will usually,rise,stay the same,fall,double,,C,"More tomatoes are offered at **every price**.
+
+Option rise is the effect of a decrease in supply. Option stay the same ignores the change in supply. Option double is wrong because more supply lowers the price.",,no
+Economics,Price Determination,Equilibrium price and quantity,easy,"On a graph, equilibrium is found where",the demand curve meets the price axis,the supply curve meets the price axis,the two curves are furthest apart,the demand and supply curves cross,,D,"The point gives both the equilibrium **price and quantity**.
+
+Option the demand curve meets the price axis is where nothing is demanded. Option the supply curve meets the price axis is where nothing is supplied. Option the two curves are furthest apart is where the shortage or surplus is large.",,no
+Economics,Price Determination,Demand and supply equations,easy,Demand is $Q = 60 - 3P$. How many units are demanded at a price of **10**?,30,570,90,57,,A,"Q = 60 − 30 = **30**.
+
+Option 570 subtracts 3 before multiplying by 10. Option 90 adds instead of subtracting. Option 57 ignores the price.",,no
+Economics,Price Determination,Equilibrium price and quantity,medium,"Use the table.
+
+| Price (₦) | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|
+| Quantity demanded | 500 | 400 | 300 | 250 |
+| Quantity supplied | 100 | 200 | 300 | 400 |
+
+What is the **excess demand** at a price of **₦5**?",200 units,600 units,400 units,150 units,,C,"500 − 100 = **400**.
+
+Option 200 units is the excess demand at ₦6. Option 600 units adds demand and supply. Option 150 units is the excess supply at ₦8.",,no
+Economics,Price Determination,Demand and supply equations,medium,Demand is $Q_d = 40 - 2P$ and supply is $Q_s = 4P - 8$. What is the **equilibrium price**?,8,24,16,6,,A,"40 − 2P = 4P − 8, so 48 = 6P and P = **8**.
+
+Option 24 is the equilibrium quantity. Option 16 works out (40 − 8) ÷ 2, with two wrong signs. Option 6 is the number by which P is multiplied.",,no
+Economics,Price Determination,Demand and supply equations,medium,Demand is $Q_d = 100 - 5P$ and supply is $Q_s = 20 + 3P$. What is the **equilibrium quantity**?,10,50,80,60,,B,"100 − 5P = 20 + 3P, so P = 10 and Q = 100 − 50 = **50**.
+
+Option 10 is the equilibrium price. Option 80 is the difference between 100 and 20. Option 60 adds 100 and 20 and halves the result.",,no
+Economics,Price Determination,Demand and supply equations,medium,"In the market $Q_d = 30 - P$ and $Q_s = 15 + 2P$, the price is fixed at **3**. What is the **excess demand**?",27,21,5,6,,D,"$Q_d$ = 27 and $Q_s$ = 21: 27 − 21 = **6**.
+
+Option 27 is the quantity demanded. Option 21 is the quantity supplied. Option 5 is the equilibrium price.",,no
+Economics,Price Determination,Effects of changes in demand and supply,medium,**Incomes rise** and more people can afford refrigerators. What happens in the market?,Price and quantity both rise,Price rises and quantity falls,Price and quantity both fall,Price falls and quantity rises,,A,"The **demand** curve shifts to the right.
+
+Option Price rises and quantity falls is the effect of a decrease in supply. Option Price and quantity both fall is the effect of a decrease in demand. Option Price falls and quantity rises is the effect of an increase in supply.",,no
+Economics,Price Determination,Effects of changes in demand and supply,medium,**Drought** destroys much of the maize crop. What happens to the equilibrium price and quantity of maize?,Price and quantity both rise,Price falls and quantity rises,Price and quantity both fall,Price rises and quantity falls,,D,"The **supply** curve shifts to the left.
+
+Option Price and quantity both rise is the effect of an increase in demand. Option Price falls and quantity rises is the effect of an increase in supply. Option Price and quantity both fall is the effect of a decrease in demand.",,no
+Economics,Price Determination,Equilibrium price and quantity,medium,How does the market **remove a surplus** without any government action?,Sellers raise the price until the goods are bought,Buyers offer higher prices than before,Producers increase their output,Sellers cut the price until the goods are bought,,D,"As the price falls, buyers want more and sellers offer **less**.
+
+Option Sellers raise the price until the goods are bought would make the surplus larger. Option Buyers offer higher prices than before happens when there is a shortage. Option Producers increase their output would make the surplus larger.",,no
+Economics,Price Determination,Effects of changes in demand and supply,medium,The government gives **fertiliser at half price** to rice farmers. What is the likely effect on the rice market?,Price falls and quantity rises,Price rises and quantity falls,Price and quantity both rise,Price and quantity both fall,,A,"Lower costs shift the **supply** curve to the right.
+
+Option Price rises and quantity falls is the effect of a decrease in supply. Option Price and quantity both rise is the effect of an increase in demand. Option Price and quantity both fall is the effect of a decrease in demand.",,no
+Economics,Price Determination,Effects of changes in demand and supply,medium,A report says that a brand of **noodles** may cause illness. What happens to its equilibrium price and quantity?,Both rise,Price rises and quantity falls,Price falls and quantity rises,Both fall,,D,"People want less at every price, so **demand** shifts to the left.
+
+Option Both rise is the effect of an increase in demand. Option Price rises and quantity falls is the effect of a decrease in supply. Option Price falls and quantity rises is the effect of an increase in supply.",,no
+Economics,Price Determination,Demand and supply equations,medium,Supply is $Q_s = 6P - 12$. Below what price will producers offer **nothing**?,12,6,2,72,,C,"0 = 6P − 12, so P = **2**.
+
+Option 12 is the number subtracted. Option 6 is the number by which P is multiplied. Option 72 multiplies 6 by 12.",,no
+Economics,Price Determination,Equilibrium price and quantity,medium,"Use the table.
+
+| Price (₦) | 20 | 30 | 40 | 50 |
+|---|---|---|---|---|
+| Quantity demanded | 90 | 70 | 50 | 30 |
+| Quantity supplied | 10 | 30 | 50 | 70 |
+
+How much do **sellers receive** in all at the equilibrium?",₦50,"₦2,000","₦2,100","₦1,500",,B,"At ₦40, 50 units are sold: 40 × 50 = **₦2,000**.
+
+Option ₦50 is the equilibrium quantity. Option ₦2,100 uses the quantity demanded at ₦30. Option ₦1,500 uses the quantity demanded at ₦50.",,no
+Economics,Price Determination,Effects of changes in demand and supply,hard,Demand for a good **increases** and its supply **increases** at the same time. What can we be sure of?,"Price rises, but the quantity may rise or fall",Price and quantity both rise,Price and quantity both stay the same,"Quantity rises, but the price may rise or fall",,D,"Both changes raise quantity, but they push **price** in opposite directions.
+
+Option Price rises, but the quantity may rise or fall is wrong because both changes raise quantity. Option Price and quantity both rise is not certain, since supply may rise more than demand. Option Price and quantity both stay the same is false, since quantity must rise.",,no
+Economics,Price Determination,Effects of changes in demand and supply,hard,"The price of petrol rises, and **fewer taxis** are run at each fare. At the same time, more people leave their cars at home and take taxis. What is certain to happen?",Taxi fares fall,The number of rides rises,Taxi fares rise,The number of rides falls,,C,"**Less supply and more demand** both push the price up. The effect on quantity is uncertain.
+
+Option Taxi fares fall is the opposite of the effect of both changes. Option The number of rides rises is uncertain, since supply has fallen. Option The number of rides falls is uncertain, since demand has risen.",,no
+Economics,Price Determination,Demand and supply equations,hard,Demand is $Q_d = 120 - 4P$ and supply is $Q_s = 2P$. The government pays producers so that supply becomes $Q_s = 2P + 30$. By how much does the **equilibrium price fall**?,15,20,5,30,,C,"Before: 120 = 6P, so P = 20. After: 90 = 6P, so P = 15. The fall is **5**.
+
+Option 15 is the new price. Option 20 is the old price. Option 30 is the increase in supply at each price.",,no
+Economics,Price Determination,Demand and supply equations,hard,"Demand is $Q_d = 80 - 2P$. At the equilibrium price of **15**, supply is given by $Q_s = 5P - k$. What is the value of $k$?",50,25,75,5,,B,"At P = 15, demand is 50, so 75 − k = 50 and k = **25**.
+
+Option 50 is the equilibrium quantity. Option 75 is five times the price. Option 5 subtracts 75 from 80.",,no
+Economics,Price Determination,Demand and supply equations,hard,"Two points on a straight-line demand curve are **(price ₦10, quantity 70)** and **(price ₦20, quantity 40)**. How many units are demanded at **₦25**?",25,10,35,37,,A,"Quantity falls by 3 for each ₦1 rise: 40 − 3 × 5 = **25**.
+
+Option 10 takes away 30 for a rise of only ₦5. Option 35 takes away 1 for each ₦1 rise. Option 37 takes away 3 only once.",,no
+Economics,Price Determination,Demand and supply equations,hard,Demand is $Q_d = 60 - 2P$ and supply is $Q_s = 3P - 15$. A tax makes sellers offer **10 fewer** units at every price. What is the **new equilibrium price**?,15,17,13,26,,B,"New supply: 3P − 25. Then 60 − 2P = 3P − 25, so 85 = 5P and P = **17**.
+
+Option 15 is the old equilibrium price. Option 13 adds 10 units to supply instead of taking them away. Option 26 is the new equilibrium quantity.",,no
+Economics,Price Determination,Equilibrium price and quantity,hard,Why is an equilibrium price said to be **stable**?,The law does not allow it to change,Demand and supply can never change,Sellers and buyers fix it at a meeting,A move away from it sets up forces that bring it back,,D,"A shortage pushes the price **up**, and a surplus pushes it **down**.
+
+Option The law does not allow it to change confuses equilibrium with price control. Option Demand and supply can never change is false, since both can shift. Option Sellers and buyers fix it at a meeting is false.",,no

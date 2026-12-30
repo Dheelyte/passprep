@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,What is a **pest**?,Any insect found on a farm,A chemical used to kill insects,"An organism that harms crops, livestock or stored food",A plant grown for food,,C,"Insects, rodents, birds, snails and weeds can all be **pests**.
+
+Option Any insect found on a farm is wrong because bees and some others are helpful. Option A chemical used to kill insects is an insecticide. Option A plant grown for food is a crop.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,Which pest **bores into the stems** of maize?,Stem borer,Yam beetle,Cotton stainer,Weevil,,A,"The **larva** of a moth feeds inside the stem, so the plant is weak and may break.
+
+Option Yam beetle feeds on yam tubers. Option Cotton stainer feeds on the seeds of cotton. Option Weevil attacks stored grain.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,Which insect spreads **nagana** (animal trypanosomiasis) among cattle?,Tsetse fly,Housefly,Mosquito,Blackfly,,A,"The **tsetse fly** passes on the trypanosome when it sucks blood.
+
+Option Housefly spreads diseases such as cholera and dysentery. Option Mosquito spreads malaria. Option Blackfly spreads river blindness.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,An unwanted plant growing among crops is called a,pathogen,weed,legume,vector,,B,"**Weeds** compete with crops for water, minerals and light.
+
+Option pathogen is an organism that causes disease. Option legume is a plant such as cowpea. Option vector is an animal that carries a disease.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,Chemicals used to kill **weeds** are called,fungicides,insecticides,fertilisers,herbicides,,D,"Some **herbicides** kill only certain kinds of plants and do not harm the crop.
+
+Option fungicides kill fungi. Option insecticides kill insects. Option fertilisers feed plants.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,Which of these is an **external** parasite of cattle?,Liver fluke,Tick,Tapeworm,Trypanosome,,B,"**Ticks** hold on to the skin and suck blood. They can also pass on diseases.
+
+Option Liver fluke lives in the liver. Option Tapeworm lives in the intestine. Option Trypanosome lives in the blood.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,**Newcastle disease** is a serious disease of,cattle,poultry,yams,goats,,B,"It is caused by a **virus** and is prevented by vaccination.
+
+Option cattle are affected by diseases such as nagana. Option yams are plants and do not get this disease. Option goats are affected by other diseases.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,easy,Which method prevents a **viral** disease in farm animals?,Spraying herbicide,Feeding them with salt only,Dipping them in insecticide,Vaccination,,D,"A **vaccine** makes the body produce its own protection against the disease.
+
+Option Spraying herbicide kills weeds. Option Feeding them with salt only gives no protection against viruses. Option Dipping them in insecticide kills ticks and lice.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,**Cassava mosaic** disease is caused by,a fungus spread by wind,a bacterium in the soil,a worm in the roots,a virus spread by whiteflies,,D,"The leaves show **light and dark patches**, and the plant grows poorly.
+
+Option a fungus spread by wind causes diseases such as maize rust. Option a bacterium in the soil causes some kinds of wilt. Option a worm in the roots is a different kind of pest.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,**Rust** of maize and **blast** of rice are caused by,fungi,viruses,bacteria,insects,,A,"Their **spores** are carried by wind from plant to plant.
+
+Option viruses cause cassava mosaic and groundnut rosette. Option bacteria cause some wilts and soft rots. Option insects are pests or vectors, not the cause of these diseases.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,Which is an example of **biological control**?,Spraying the crop with insecticide,Picking snails off by hand,Using wasps that attack stem borers,Changing the planting date,,C,"A **natural enemy** of the pest is used instead of a chemical.
+
+Option Spraying the crop with insecticide is chemical control. Option Picking snails off by hand is physical control. Option Changing the planting date is cultural control.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,How does **crop rotation** control eelworms in yam plots?,The new crop eats the worms,The worms are burnt when the crop changes,The worms starve when yam is not planted,The soil becomes too salty for the worms,,C,"Many pests can live on only a **few kinds** of plant.
+
+Option The new crop eats the worms is wrong because crops do not eat worms. Option The worms are burnt when the crop changes is wrong because rotation does not use fire. Option The soil becomes too salty for the worms is wrong because rotation does not add salt.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,"Which **host** does a liver fluke need, apart from a sheep or cow?",A water snail,A tsetse fly,A pig,A mosquito,,A,"The young stages of the fluke multiply inside the **snail** before they leave it.
+
+Option A tsetse fly carries trypanosomes. Option A pig is the host of a kind of tapeworm. Option A mosquito carries the malaria parasite.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,What is the usual way to kill **ticks** on a herd of cattle?,Dip or spray the animals with a suitable chemical,Vaccinate the animals against ticks only,Give the animals more grass,Clip the hooves of the animals,,A,"The liquid reaches ticks all over the **skin**.
+
+Option Vaccinate the animals against ticks only is not the usual method on farms. Option Give the animals more grass does not kill ticks. Option Clip the hooves of the animals does not kill ticks.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,Why is **N'dama** cattle often kept in tsetse fly areas?,It kills tsetse flies,It can resist trypanosomiasis,It gives more milk than any other breed,It does not need water,,B,"This breed has a **natural tolerance** of the parasite.
+
+Option It kills tsetse flies is wrong because the flies still bite it. Option It gives more milk than any other breed is wrong because its milk yield is low. Option It does not need water is wrong because all cattle need water.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,A farmer pulls out and **burns** groundnut plants that have rosette disease. Why?,To add nitrogen to the soil,To stop the virus from spreading to healthy plants,To make the seeds ripen,To feed the aphids,,B,"**Aphids** carry the virus from sick plants to healthy ones.
+
+Option To add nitrogen to the soil is wrong because burning drives nitrogen off. Option To make the seeds ripen is wrong because the plants are destroyed. Option To feed the aphids is the opposite of the aim.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,Which harm do **weeds** cause apart from competing with crops?,They add too much oxygen to the soil,They fix nitrogen in all crops,They shelter pests and diseases,They stop erosion completely,,C,"When the crop is not there, the pests live on the **weeds**.
+
+Option They add too much oxygen to the soil is not a harm they cause. Option They fix nitrogen in all crops is wrong because this does not happen. Option They stop erosion completely would be a benefit, not a harm.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,Why should **new animals** be kept apart from the herd for some weeks?,To see if they are carrying a disease,To make them give more milk,To help them forget their old home,To make them eat less,,A,"This is called **quarantine**.
+
+Option To make them give more milk is not the reason. Option To help them forget their old home is not the reason. Option To make them eat less is not the reason.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,medium,Which insect feeds on cotton seeds and **stains the lint**?,*Glossina*,*Anopheles*,*Dysdercus*,*Musca*,,C,"It is called the **cotton stainer**. It also carries a fungus that colours the lint.
+
+Option *Glossina* is the tsetse fly. Option *Anopheles* is the mosquito that spreads malaria. Option *Musca* is the housefly.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,Why do some insecticides become **less effective** after many years of use?,The insects learn to avoid the farm,The insecticide turns into food for the crop,Resistant insects survive and breed,The insects become larger each year,,C,"The few insects that are not killed pass on their **resistance** to the next generation.
+
+Option The insects learn to avoid the farm is not the main reason. Option The insecticide turns into food for the crop is wrong because it does not. Option The insects become larger each year is wrong because size is not the cause.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,What is the main advantage of **biological** control over chemical control?,It kills every pest within a day,"It does not leave poison in food, soil and water",It never needs any planning,It works on all pests at once,,B,"It can also last for a long time, because the **natural enemy** keeps breeding.
+
+Option It kills every pest within a day is wrong because it works slowly. Option It never needs any planning is wrong because the enemy must be studied first. Option It works on all pests at once is wrong because an enemy usually attacks one or a few pests.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,Which risk must be checked **before** a foreign predator is brought in to control a pest?,It may add nitrogen to the soil,It may make the crop taste sweeter,It may eat the pest too quickly,It may attack helpful or native species,,D,"Without its own **natural enemies**, the predator may become a pest itself.
+
+Option It may add nitrogen to the soil is not a risk of this kind. Option It may make the crop taste sweeter is not a risk. Option It may eat the pest too quickly is what the farmer wants.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,Large numbers of male screw-worm flies are **made sterile and released**. How does this control the pest?,The sterile males kill the females,The sterile males eat the larvae,Females that mate with them lay eggs that do not hatch,The sterile males spread a poison,,C,"Fewer young are produced in each **generation**.
+
+Option The sterile males kill the females is wrong because they only mate with them. Option The sterile males eat the larvae is wrong because they do not. Option The sterile males spread a poison is wrong because no poison is used.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,Sheep drinking from a swampy pond become ill with **liver flukes**. Which action breaks the life cycle best?,Draining the swamp to remove the snails,Spraying the sheep for ticks,Planting trees round the pond,Clearing tsetse flies from the bush,,A,"Without the **snail**, the fluke's young stages cannot develop.
+
+Option Spraying the sheep for ticks is wrong because flukes live inside the body. Option Planting trees round the pond gives shade but leaves the snails. Option Clearing tsetse flies from the bush is wrong because these flies do not carry flukes.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,"A cereal crop is planted **two weeks earlier** than usual, and stem borer damage falls sharply. Why?",The larvae cannot see the plants,The moths move to another country,The early rain washes away the roots,The stems are already tough when the moths lay their eggs,,D,"This is a **cultural** method, which depends on knowing the life cycle of the pest.
+
+Option The larvae cannot see the plants is not the reason. Option The moths move to another country is not the reason. Option The early rain washes away the roots would harm the crop.",,no
+Biology,Biology and Agriculture,Pests and diseases of crops and livestock,hard,"Which row correctly matches the disease, its **cause** and its victim?","Cassava mosaic, bacterium, cassava","Newcastle disease, fungus, poultry","Maize rust, virus, maize","Coccidiosis, protozoan, poultry",,D,"The parasite attacks the **intestine** of the birds and is spread in their droppings.
+
+Option Cassava mosaic, bacterium, cassava is wrong because the cause is a virus. Option Newcastle disease, fungus, poultry is wrong because the cause is a virus. Option Maize rust, virus, maize is wrong because the cause is a fungus.",,no

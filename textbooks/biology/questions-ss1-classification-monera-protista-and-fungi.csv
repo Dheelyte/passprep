@@ -1,0 +1,84 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Classification of Living Things,Principles of classification,easy,What is the **smallest** unit of classification?,Genus,Family,Kingdom,Species,,D,"Members of a **species** are very alike and can mate to produce fertile young.
+
+Option Genus is a group of closely related species. Option Family is a group of related genera. Option Kingdom is the largest group.",,no
+Biology,Classification of Living Things,Principles of classification,easy,What is the scientific name of **human beings**?,*Homo sapiens*,*Zea mays*,*Loxodonta africana*,*Homo erectus*,,A,"The first word is the **genus** (*Homo*) and the second is the **species** (*sapiens*).
+
+Option *Zea mays* is the maize plant. Option *Loxodonta africana* is the African elephant. Option *Homo erectus* is an extinct relative of modern humans.",,no
+Biology,Classification of Living Things,Principles of classification,easy,How many **kingdoms** do most biologists use to group living things?,Five,Two,Three,Seven,,A,"They are **Monera, Protista, Fungi, Plantae and Animalia**.
+
+Option Two was the early system, with only plants and animals. Option Three leaves out two of the kingdoms. Option Seven is the usual number of levels from kingdom to species.",,no
+Biology,Classification of Living Things,Viruses and Monera,easy,To which kingdom do **bacteria** belong?,Protista,Fungi,Monera,Plantae,,C,"Bacteria are simple, single-celled organisms with no true nucleus, so they belong to **Monera**.
+
+Option Protista contains single-celled organisms that have a true nucleus. Option Fungi contains moulds, yeasts and mushrooms. Option Plantae contains many-celled green plants.",,no
+Biology,Classification of Living Things,Protista,easy,What does ***Amoeba*** use for movement?,Cilia,Pseudopodia,Flagella,Tentacles,,B,"*Amoeba* pushes out its cytoplasm to form **pseudopodia**, or false feet.
+
+Option Cilia are used by *Paramecium*. Option Flagella are used by *Euglena*. Option Tentacles are used by *Hydra* to catch food.",,no
+Biology,Classification of Living Things,Fungi,easy,What is the **cell wall** of most fungi made of?,Cellulose,Starch,Chitin,Keratin,,C,"**Chitin** is a tough material that contains nitrogen. It is also found in the outer covering of insects.
+
+Option Cellulose is the main material of plant cell walls. Option Starch is a food stored by plants. Option Keratin is found in hair, nails and feathers.",,no
+Biology,Classification of Living Things,Fungi,easy,What are the thread-like structures that make up the body of a **bread mould** called?,Hyphae,Rhizomes,Flagella,Veins,,A,"Many branching **hyphae** together form a network called the mycelium.
+
+Option Rhizomes are underground stems of plants such as ferns and ginger. Option Flagella are whip-like structures used for swimming. Option Veins are found in leaves and in animals.",,no
+Biology,Classification of Living Things,Viruses and Monera,easy,What are rod-shaped bacteria called?,Cocci,Bacilli,Spirochaetes,Vibrios,,B,"A single rod-shaped bacterium is a **bacillus**.
+
+Option Cocci are round bacteria. Option Spirochaetes are spiral bacteria. Option Vibrios are comma-shaped bacteria.",,no
+Biology,Classification of Living Things,Principles of classification,medium,"Which is the correct order of groups, from the **largest** to the smallest?","Kingdom, class, phylum, order, family, genus, species","Kingdom, phylum, order, class, family, genus, species","Species, genus, family, order, class, phylum, kingdom","Kingdom, phylum, class, order, family, genus, species",,D,"Going down the list, each group has **fewer** kinds of organisms, and they are more alike.
+
+Option Kingdom, class, phylum, order, family, genus, species puts class before phylum. Option Kingdom, phylum, order, class, family, genus, species puts order before class. Option Species, genus, family, order, class, phylum, kingdom runs from the smallest to the largest.",,no
+Biology,Classification of Living Things,Principles of classification,medium,Which part of a scientific name begins with a **capital letter**?,Only the species,Both the genus and the species,Neither the genus nor the species,Only the genus,,D,"In *Zea mays*, *Zea* is the **genus** and *mays* is the species. Both words are printed in italics.
+
+Option Only the species is wrong because the species always begins with a small letter. Option Both the genus and the species is wrong because the species begins with a small letter. Option Neither the genus nor the species is wrong because the genus needs a capital letter.",,no
+Biology,Classification of Living Things,Principles of classification,medium,Two animals belong to the same **family**. Which other group must they share?,Order,Genus,Species,Population,,A,"Animals in the same family are also in all the **larger** groups above it: order, class, phylum and kingdom.
+
+Option Genus is smaller than a family, so they may differ in genus. Option Species is the smallest group, so they may be different species. Option Population is a group living in one place, not a level of classification.",,no
+Biology,Classification of Living Things,Viruses and Monera,medium,Which feature makes bacteria **prokaryotes**?,They have a cell wall,They are made of one cell,Their genetic material is not inside a nucleus,They can cause diseases,,C,"A prokaryotic cell has no nuclear membrane. Its **chromosome** lies free in the cytoplasm.
+
+Option They have a cell wall is also true of plants and fungi, which are eukaryotes. Option They are made of one cell is also true of *Amoeba*, which is a eukaryote. Option They can cause diseases is also true of some fungi and protists.",,no
+Biology,Classification of Living Things,Viruses and Monera,medium,What is a **virus** made of?,A cell with a nucleus and a wall,Nucleic acid inside a protein coat,A cell without a true nucleus,Many cells joined in a thread,,B,"A virus has no cytoplasm, no membrane-bound organelles and no cell structure. It is just **DNA or RNA** in a coat.
+
+Option A cell with a nucleus and a wall describes a plant or fungal cell. Option A cell without a true nucleus describes a bacterium. Option Many cells joined in a thread describes an organism such as *Spirogyra*.",,no
+Biology,Classification of Living Things,Viruses and Monera,medium,How do **blue-green algae** (cyanobacteria) feed?,They feed on dead plants and animals,They make their food by photosynthesis,They swallow smaller organisms,They live as parasites in animals,,B,"They contain **chlorophyll**, but it is spread in the cytoplasm because they have no chloroplasts.
+
+Option They feed on dead plants and animals describes saprophytes. Option They swallow smaller organisms describes *Amoeba*. Option They live as parasites in animals is wrong because they can make their own food.",,no
+Biology,Classification of Living Things,Protista,medium,Which feature of ***Euglena*** is animal-like?,It has chloroplasts,It can make its own food,It has a nucleus,It has no cellulose cell wall,,D,"*Euglena* has a flexible **pellicle** instead of a cell wall. It also swims with a flagellum.
+
+Option It has chloroplasts is a plant-like feature. Option It can make its own food is a plant-like feature. Option It has a nucleus is true of both plant and animal cells.",,no
+Biology,Classification of Living Things,Protista,medium,Which of these protists is a **parasite**?,*Chlamydomonas*,*Paramecium*,*Plasmodium*,*Euglena*,,C,"***Plasmodium*** lives in human blood and liver cells and causes malaria.
+
+Option *Chlamydomonas* makes its own food by photosynthesis. Option *Paramecium* lives freely in water and feeds on bacteria. Option *Euglena* lives freely in ponds and can photosynthesise.",,no
+Biology,Classification of Living Things,Protista,medium,*Paramecium* moves by means of,a flagellum,false feet,bristles,cilia,,D,"Its body is covered with many short, hair-like **cilia** that beat together.
+
+Option a flagellum is used by *Euglena* and *Trypanosoma*. Option false feet are used by *Amoeba*. Option bristles help an earthworm to move.",,no
+Biology,Classification of Living Things,Fungi,medium,Why are fungi **not** classified as plants?,They have no chlorophyll,They have cell walls,They cannot move about,They produce spores,,A,"Without **chlorophyll**, fungi cannot make their own food. They live on dead matter or on other living things.
+
+Option They have cell walls is a feature that plants also have. Option They cannot move about is also true of plants. Option They produce spores is also true of mosses and ferns.",,no
+Biology,Classification of Living Things,Fungi,medium,Which fungus is made of **single cells**?,Yeast,*Rhizopus*,Mushroom,*Penicillium*,,A,"**Yeast** cells are oval and usually reproduce by budding.
+
+Option *Rhizopus* is a mould made of branching hyphae. Option Mushroom is made of many hyphae packed together. Option *Penicillium* is a mould made of hyphae.",,no
+Biology,Classification of Living Things,Viruses and Monera,hard,Why are viruses said to be on the **borderline** between living and non-living things?,They respire but do not feed,They move but do not reproduce,They reproduce only inside living cells,They have cells but no nucleus,,C,"Outside a cell a virus can form **crystals** and shows no life process. Inside a host cell it multiplies.
+
+Option They respire but do not feed is wrong because viruses do not respire. Option They move but do not reproduce is wrong because viruses do multiply inside cells. Option They have cells but no nucleus is wrong because viruses have no cell structure.",,no
+Biology,Classification of Living Things,Principles of classification,hard,What is the **main benefit** of scientific names over common names?,Each kind of organism has one name used worldwide,They are shorter and easier to say,They tell you where the organism lives,They never need to be changed,,A,"One plant may have many **common names** in different languages, but it has only one scientific name.
+
+Option They are shorter and easier to say is often not true. Option They tell you where the organism lives is true of only a few names. Option They never need to be changed is wrong because names change when new facts are found.",,no
+Biology,Classification of Living Things,Principles of classification,hard,"Use this key to identify an animal with **moist, bare skin**.
+
+1. Has hair: mammal. No hair: go to 2.
+2. Has feathers: bird. No feathers: go to 3.
+3. Has fins: fish. No fins: go to 4.
+4. Has dry scales: reptile. Has moist, bare skin: ?",Reptile,Amphibian,Fish,Mammal,,B,"Toads and frogs have **moist, bare skin** and no hair, feathers or fins.
+
+Option Reptile has dry scales. Option Fish has fins and is found at step 3. Option Mammal has hair and is found at step 1.",,no
+Biology,Classification of Living Things,Protista,hard,"A single-celled organism has a true nucleus, chloroplasts and a **cellulose cell wall**. Which is it most likely to be?",*Euglena*,*Chlamydomonas*,*Nostoc*,*Amoeba*,,B,"It is a **plant-like** protist. It swims with two flagella and makes its own food.
+
+Option *Euglena* has chloroplasts but no cell wall. Option *Nostoc* is a blue-green alga, with no true nucleus or chloroplasts. Option *Amoeba* has neither chloroplasts nor a cell wall.",,no
+Biology,Classification of Living Things,Fungi,hard,"In bread mould, which structure **grows down** into the bread and absorbs food?",Stolon,Sporangium,Rhizoid,Sporangiophore,,C,"**Rhizoids** give out enzymes, then take in the digested food. They also hold the mould in place.
+
+Option Stolon is the horizontal hypha that spreads over the surface. Option Sporangium is the case that holds the spores. Option Sporangiophore is the upright hypha that carries the sporangium.",,no
+Biology,Classification of Living Things,Fungi,hard,A mushroom is found growing on a dead log. Which term describes the way it **feeds**?,Parasitic,Autotrophic,Holozoic,Saprophytic,,D,"A **saprophyte** gives out enzymes that digest dead matter, then absorbs the products.
+
+Option Parasitic feeding is on a living host, but the log is dead. Option Autotrophic organisms make their own food. Option Holozoic feeding means taking in solid food and digesting it inside the body.",,no
+Biology,Classification of Living Things,Viruses and Monera,hard,"A bacterium divides into two every **20 minutes**. How many bacteria will there be after 2 hours, starting from one?",12,32,128,64,,D,"There are $120 \div 20 = 6$ divisions, so the number is $2^6 = 64$.
+
+Option 12 multiplies 2 by 6 instead of doubling 6 times. Option 32 counts only 5 divisions. Option 128 counts 7 divisions.",,no

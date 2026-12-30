@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,National Income,Circular flow of income,easy,The movement of money and goods between **households and firms** is the,balance of payments,terms of trade,circular flow of income,trade cycle,,C,"Firms pay **incomes** to households, who spend them on the firms' goods.
+
+Option balance of payments records dealings with other countries. Option terms of trade compare export and import prices. Option trade cycle is the rise and fall of business activity.",,no
+Economics,National Income,Circular flow of income,easy,"In the circular flow, **households** supply firms with",finished goods,factors of production,import licences,subsidies,,B,"In return, they receive **wages, rent, interest and profit**.
+
+Option finished goods are supplied by firms. Option import licences are given by the government. Option subsidies are paid by the government.",,no
+Economics,National Income,Circular flow of income,easy,Which of these is a **leakage** from the circular flow of income?,Investment,Exports,Government spending,Saving,,D,"**Taxes and imports** are the other two.
+
+Option Investment is an injection. Option Exports are an injection. Option Government spending is an injection.",,no
+Economics,National Income,Circular flow of income,easy,Which of these is an **injection** into the circular flow of income?,Saving,Taxation,Investment,Imports,,C,"**Exports and government spending** are the other two.
+
+Option Saving is a leakage. Option Taxation is a leakage. Option Imports are a leakage.",,no
+Economics,National Income,"Consumption, saving and investment",easy,The part of income that is **not spent** on goods and services is,consumption,saving,investment,taxation,,B,"Banks can lend it to **investors**.
+
+Option consumption is the part that is spent. Option investment is spending on capital goods. Option taxation is paid to the government.",,no
+Economics,National Income,"Consumption, saving and investment",easy,"In economics, which of these is **investment**?",Buying food for a family,Paying for a taxi ride,Keeping cash under a bed,Buying a new machine for a factory,,D,"It adds to the country's stock of **capital**.
+
+Option Buying food for a family is consumption. Option Paying for a taxi ride is consumption. Option Keeping cash under a bed is hoarding.",,no
+Economics,National Income,"Consumption, saving and investment",easy,"A family earns **₦200,000** and spends **₦160,000**. What is its **average propensity to consume**?",0.8,0.2,1.25,0.4,,A,"APC = $\dfrac{C}{Y} = \dfrac{160\,000}{200\,000} =$ **0.8**.
+
+Option 0.2 is the average propensity to save. Option 1.25 divides income by consumption. Option 0.4 is half of the right answer.",,no
+Economics,National Income,"Consumption, saving and investment",easy,The share of any **extra** income that is spent is the,average propensity to consume,marginal propensity to save,average propensity to save,marginal propensity to consume,,D,"MPC = $\dfrac{\Delta C}{\Delta Y}$.
+
+Option average propensity to consume is total consumption divided by total income. Option marginal propensity to save is the share of extra income that is saved. Option average propensity to save is total saving divided by total income.",,no
+Economics,National Income,"Consumption, saving and investment",medium,"Income rises from **₦50,000 to ₦70,000**, and consumption rises from **₦40,000 to ₦52,000**. What is the **marginal propensity to consume**?",0.4,0.6,0.74,0.8,,B,"MPC = $\dfrac{12\,000}{20\,000} =$ **0.6**.
+
+Option 0.4 is the marginal propensity to save. Option 0.74 is the average propensity to consume at the new income. Option 0.8 is the average propensity to consume at the old income.",,no
+Economics,National Income,Equilibrium income and the multiplier,medium,The marginal propensity to consume is **0.75**. What is the **multiplier**?,1.33,0.25,3,4,,D,"$K = \dfrac{1}{1 - 0.75} = \dfrac{1}{0.25} =$ **4**.
+
+Option 1.33 divides 1 by the MPC. Option 0.25 is the marginal propensity to save. Option 3 divides the MPC by the MPS.",,no
+Economics,National Income,Equilibrium income and the multiplier,medium,"The multiplier is **5**, and investment rises by **₦30 billion**. By how much does national income rise?",₦6 billion,₦150 billion,₦35 billion,₦120 billion,,B,"5 × 30 = **₦150 billion**.
+
+Option ₦6 billion divides instead of multiplying. Option ₦35 billion adds the two numbers. Option ₦120 billion leaves out the first round of spending.",,no
+Economics,National Income,"Consumption, saving and investment",medium,"Out of every extra **₦1,000** earned, Ngozi saves **₦350**. What is Ngozi's marginal propensity to **consume**?",0.65,0.35,1.35,0.54,,A,"MPS = 0.35, and MPC = 1 − 0.35 = **0.65**.
+
+Option 0.35 is the marginal propensity to save. Option 1.35 adds 0.35 to 1. Option 0.54 divides saving by consumption.",,no
+Economics,National Income,Equilibrium income and the multiplier,medium,"In a simple economy with only households and firms, national income is in **equilibrium** when",saving is zero,consumption equals saving,saving equals investment,investment is greater than saving,,C,"What **leaks out** is then equal to what is put in.
+
+Option saving is zero is not needed. Option consumption equals saving is not the condition. Option investment is greater than saving makes income rise.",,no
+Economics,National Income,Circular flow of income,medium,"If injections are **greater** than leakages, national income will",rise,fall,stay the same,become zero,,A,"Firms sell more than they planned and **increase** output.
+
+Option fall happens when leakages are greater. Option stay the same happens when the two are equal. Option become zero is false.",,no
+Economics,National Income,"Consumption, saving and investment",medium,How does a **higher rate of interest** usually affect investment?,"It rises, because loans cost less","It rises, because firms earn more profit","It does not change, because firms never borrow","It falls, because loans cost more",,D,"Fewer projects are then **profitable**.
+
+Option It rises, because loans cost less is wrong because loans become dearer. Option It rises, because firms earn more profit is wrong because their costs rise. Option It does not change, because firms never borrow is false.",,no
+Economics,National Income,"Consumption, saving and investment",medium,"As people become **richer**, their average propensity to consume usually",rises,falls,becomes greater than one,becomes equal to zero,,B,"They spend more in naira but a **smaller share** of their income.
+
+Option rises is the opposite. Option becomes greater than one would mean spending more than they earn. Option becomes equal to zero would mean spending nothing.",,no
+Economics,National Income,"Consumption, saving and investment",medium,"In a war, people are **uncertain** about the future. Why does private investment usually fall?",Businesses expect low profits and high risks,Businesses have too much peace and order,Interest rates have no effect on loans,Factories cost nothing to build,,A,"**Expectations** are an important influence on investment.
+
+Option Businesses have too much peace and order is false. Option Interest rates have no effect on loans is false. Option Factories cost nothing to build is false.",,no
+Economics,National Income,Circular flow of income,medium,How do **imports** affect the circular flow of income at home?,Money leaves the flow to pay foreign producers,Money enters the flow from foreign buyers,The flow is not affected at all,Households receive more income from local firms,,A,"It is a leakage unless **exports** bring money back.
+
+Option Money enters the flow from foreign buyers describes exports. Option The flow is not affected at all is false. Option Households receive more income from local firms is wrong because the money goes abroad.",,no
+Economics,National Income,Equilibrium income and the multiplier,medium,"The **higher** the marginal propensity to save, the",larger the multiplier,higher the marginal propensity to consume,faster the growth of consumption,smaller the multiplier,,D,"More of each round of income **leaks out**.
+
+Option larger the multiplier is the opposite. Option higher the marginal propensity to consume is wrong because the two add up to 1. Option faster the growth of consumption is wrong because less is spent.",,no
+Economics,National Income,Equilibrium income and the multiplier,hard,National income must rise by **₦600 billion** to reach full employment. The marginal propensity to consume is **0.8**. By how much must **investment** rise?,₦480 billion,₦120 billion,"₦3,000 billion",₦750 billion,,B,"Multiplier = 1 ÷ 0.2 = 5, and 600 ÷ 5 = **₦120 billion**.
+
+Option ₦480 billion multiplies by the MPC. Option ₦3,000 billion multiplies by 5 instead of dividing. Option ₦750 billion divides by the MPC.",,no
+Economics,National Income,Equilibrium income and the multiplier,hard,"In a simple economy, consumption is **C = 40 + 0.75Y** and investment is **I = 60** (₦ billion). What is the **equilibrium** national income?",₦400 billion,₦160 billion,₦100 billion,₦240 billion,,A,"Y = 40 + 0.75Y + 60, so 0.25Y = 100 and Y = **₦400 billion**.
+
+Option ₦160 billion leaves out investment. Option ₦100 billion adds 40 and 60 and stops. Option ₦240 billion leaves out the ₦40 billion.",,no
+Economics,National Income,"Consumption, saving and investment",hard,"When income is **₦100 billion**, saving is **₦10 billion**. When income is **₦180 billion**, saving is **₦30 billion**. What is the **multiplier**?",6,4,10,1.33,,B,"MPS = $\dfrac{20}{80} = 0.25$, so the multiplier is 1 ÷ 0.25 = **4**.
+
+Option 6 divides the new income by the new saving. Option 10 divides the old income by the old saving. Option 1.33 divides 1 by the MPC.",,no
+Economics,National Income,Equilibrium income and the multiplier,hard,"During a recession, every household tries to **save more** at the same time. What may happen?","Total income rises, so everyone becomes richer",Firms sell more goods and hire more workers,"Total income falls, so total saving may not rise",Investment must rise by the same amount at once,,C,"Economists call this the **paradox of thrift**.
+
+Option Total income rises, so everyone becomes richer is wrong because spending has fallen. Option Firms sell more goods and hire more workers is wrong because spending has fallen. Option Investment must rise by the same amount at once is false.",,no
+Economics,National Income,Equilibrium income and the multiplier,hard,Nigerians spend a large part of any extra income on **imported goods**. How does this affect the multiplier at home?,"It is larger, because imports are an injection","It is larger, because foreign firms earn more","It is smaller, because spending leaks abroad","It is not affected, because only saving matters",,C,"The extra income is then earned by **foreign** workers and firms.
+
+Option It is larger, because imports are an injection is wrong because imports are a leakage. Option It is larger, because foreign firms earn more is wrong because their income is not Nigeria's. Option It is not affected, because only saving matters ignores imports and taxes.",,no
+Economics,National Income,Circular flow of income,hard,"In an economy (₦ billion), saving is 90, taxes are 120, imports are 110, investment is 100, government spending is 140 and exports are 130. By how much do **injections exceed leakages**?",₦10 billion,₦370 billion,₦30 billion,₦50 billion,,D,"Injections = 100 + 140 + 130 = 370. Leakages = 90 + 120 + 110 = 320. Difference = **₦50 billion**.
+
+Option ₦10 billion compares only investment with saving. Option ₦370 billion is the total of injections. Option ₦30 billion leaves out exports and imports.",,no
+Economics,National Income,"Consumption, saving and investment",hard,A poor family has an average propensity to consume of **1.1**. How is this possible?,It saves a tenth of its income,It spends exactly what it earns,It borrows or uses past savings,It earns more than it spends,,C,"It spends ₦110 for every **₦100** it earns.
+
+Option It saves a tenth of its income would give an APC of 0.9. Option It spends exactly what it earns would give an APC of 1. Option It earns more than it spends would give an APC below 1.",,no

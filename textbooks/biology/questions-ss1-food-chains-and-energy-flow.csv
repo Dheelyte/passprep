@@ -1,0 +1,86 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,Which organism is always at the **start** of a food chain?,A herbivore,A green plant,A carnivore,A decomposer,,B,"**Producers** make the food that all the others depend on.
+
+Option A herbivore comes second. Option A carnivore comes after the herbivore. Option A decomposer acts on dead matter from every level.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,"In the food chain **grass → goat → lion**, what is the goat?",A producer,A secondary consumer,A decomposer,A primary consumer,,D,"It feeds directly on the **producer**.
+
+Option A producer is the grass. Option A secondary consumer is the lion. Option A decomposer is not shown in this chain.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,What do the **arrows** in a food chain show?,The size of each organism,The direction in which energy flows,The number of each organism,The time taken to feed,,B,"The arrow points from the organism that is **eaten** to the one that eats it.
+
+Option The size of each organism is not shown by arrows. Option The number of each organism is shown by a pyramid of numbers. Option The time taken to feed is not shown at all.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,Many food chains joined together in one habitat make a,food pyramid,food web,food chain,food vacuole,,B,"A **food web** is closer to real life because most animals eat more than one kind of food.
+
+Option food pyramid shows amounts at each level. Option food chain is a single line of feeding. Option food vacuole is found in *Amoeba*.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,easy,What is the main **source of energy** for almost all ecosystems?,The soil,The wind,Water,The sun,,D,"Green plants change **light energy** into chemical energy in food.
+
+Option The soil supplies minerals, not energy. Option The wind does not supply energy for making food. Option Water is a raw material for photosynthesis, not a source of energy.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,easy,In what form is most energy **lost** from a food chain?,Light,Sound,Electricity,Heat,,D,"**Heat** is released during respiration at every level.
+
+Option Light is taken in by plants, not lost by the chain. Option Sound is a very small part of the energy. Option Electricity is made by only a few animals.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,Which animal is a **scavenger**?,Vulture,Goat,Tick,Grasshopper,,A,"**Scavengers** feed on animals that are already dead.
+
+Option Goat is a herbivore. Option Tick is a parasite. Option Grasshopper is a herbivore.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,easy,Each feeding step in a food chain is called a,trophic level,niche,biome,succession,,A,"Producers are at **trophic level** 1.
+
+Option niche is the role of an organism in its habitat. Option biome is a very large natural area. Option succession is the gradual change of a community.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,medium,Which is a correct food chain in a **pond**?,Tadpole → algae → small fish → kingfisher,Algae → tadpole → small fish → kingfisher,Kingfisher → small fish → tadpole → algae,Algae → kingfisher → tadpole → small fish,,B,"It starts with a **producer**, and each organism is eaten by the next.
+
+Option Tadpole → algae → small fish → kingfisher is wrong because algae do not eat tadpoles. Option Kingfisher → small fish → tadpole → algae has the arrows the wrong way round. Option Algae → kingfisher → tadpole → small fish is wrong because tadpoles do not eat kingfishers.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,medium,"In the food chain **maize → grasshopper → toad → snake**, what will probably happen first if all the toads die?",The maize will increase,The snakes will increase,The grasshoppers will die out,The grasshoppers will increase,,D,"Nothing in this chain is left to eat them. The **snakes** will then have less food, and the maize will be damaged more.
+
+Option The maize will increase is wrong because more grasshoppers eat more maize. Option The snakes will increase is wrong because they lose their food. Option The grasshoppers will die out is wrong because their enemy has gone.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,medium,Why does a **food web** describe feeding better than a food chain?,A food web has no producers,A food web leaves out the carnivores,Most animals eat more than one kind of food,A food chain shows too many animals,,C,"A **food chain** shows only one of the possible paths of energy.
+
+Option A food web has no producers is wrong because every food web begins with producers. Option A food web leaves out the carnivores is wrong because it includes them. Option A food chain shows too many animals is wrong because it shows fewer animals.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,Why are there usually only **three to five** links in a food chain?,The animals at the top are too small to be eaten,Too little energy is left for another level,There are not enough species in the habitat,Plants make food only by day,,B,"Energy is lost as **heat**, in faeces and in urine at each step.
+
+Option The animals at the top are too small to be eaten is wrong because they are often large. Option There are not enough species in the habitat is not the main reason. Option Plants make food only by day does not limit the number of links.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,What does a **pyramid of numbers** show?,The number of organisms at each level of a food chain,The mass of organisms at each level,The energy at each level,The height of each organism,,A,"It is usually **widest at the bottom**, where the producers are.
+
+Option The mass of organisms at each level is shown by a pyramid of biomass. Option The energy at each level is shown by a pyramid of energy. Option The height of each organism is not shown by any ecological pyramid.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,"One **iroko tree** feeds thousands of caterpillars, which feed 20 birds. What is the shape of the pyramid of numbers?",Wide at the bottom and narrow at the top,Narrow at the bottom and wide at the top,"Narrow at the bottom, wide in the middle, narrow at the top",The same width at all levels,,C,"A **single tree** counts as one, however large it is.
+
+Option Wide at the bottom and narrow at the top is the usual shape, but here there is only one producer. Option Narrow at the bottom and wide at the top is wrong because there are only 20 birds. Option The same width at all levels is wrong because the numbers differ.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,Which ecological pyramid can **never** be upside down?,Pyramid of numbers,Pyramid of energy,Pyramid of biomass,Pyramid of parasites,,B,"Some **energy** is always lost between one level and the next.
+
+Option Pyramid of numbers can be inverted, for example when one tree feeds many insects. Option Pyramid of biomass can be inverted, for example in some lakes and seas. Option Pyramid of parasites is not one of the standard pyramids, and parasites often give an inverted shape.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,How does the **flow of energy** differ from the movement of nutrients in an ecosystem?,Nutrients flow one way but energy is used again,Both are used again and again,Energy flows one way but nutrients are used again,Neither returns to the producers,,C,"**Heat** that is lost cannot be used by plants to make food. Minerals go back to the soil and are taken up again.
+
+Option Nutrients flow one way but energy is used again is the wrong way round. Option Both are used again and again is wrong because energy is lost as heat. Option Neither returns to the producers is wrong because nutrients do return.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,medium,"Grass in a field stores **20,000 kJ** of energy. If only 10% passes to each next level, how much reaches the animals that **eat the grass**?",200 kJ,"2,000 kJ","18,000 kJ","10,000 kJ",,B,"$10\%$ of $20000 = \dfrac{10}{100} \times 20000 = 2000$ kJ.
+
+Option 200 kJ is the amount that reaches the second consumers. Option 18,000 kJ is the amount that is lost. Option 10,000 kJ takes half instead of one-tenth.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,medium,A person eats **beans** at noon and **chicken** in the evening. At which trophic levels does this person feed?,Levels 1 and 2,Level 3 only,Levels 2 and 3,Level 1 only,,C,"Eating a plant puts the person at level **2**. Eating a hen that fed on grain puts the person at level **3**.
+
+Option Levels 1 and 2 is wrong because level 1 is for producers. Option Level 3 only leaves out the beans. Option Level 1 only is wrong because humans do not make their own food.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,medium,What part do **decomposers** play in food chains?,They feed only on the top consumers,They trap light energy for the chain,They are eaten first by herbivores,They act on dead matter from every trophic level,,D,"Bacteria and fungi **break down** dead plants and animals, and also faeces.
+
+Option They feed only on the top consumers is wrong because they act on all dead matter. Option They trap light energy for the chain is done by producers. Option They are eaten first by herbivores is wrong because herbivores eat plants.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,hard,"Of **3,000 kJ** eaten by a cow, 2,000 kJ is lost in faeces and urine and 800 kJ is lost as heat. What percentage is **stored** in new tissue?",6.7%,33.3%,20%,93.3%,,A,"Stored = $3000 - 2000 - 800 = 200$ kJ. Percentage = $\dfrac{200}{3000} \times 100 \approx 6.7\%$.
+
+Option 33.3% forgets the energy lost as heat. Option 20% divides by the energy absorbed instead of the energy eaten. Option 93.3% gives the percentage that is lost.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,hard,Why can the same farmland feed **more people** on maize than on beef from cattle fed with the maize?,Maize has more protein than beef,Cattle cannot digest maize,Less energy is lost when the food chain is shorter,Beef has no energy in it,,C,"When cattle eat the maize first, most of its energy is lost as **heat, faeces and urine**.
+
+Option Maize has more protein than beef is wrong because beef has more protein. Option Cattle cannot digest maize is wrong because they can. Option Beef has no energy in it is wrong because beef contains energy.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,hard,"In the chain **grass → antelope → lion**, the grass holds 500,000 kJ. If 10% passes on at each step, how much energy reaches the **lions**?","50,000 kJ",500 kJ,"5,000 kJ","100,000 kJ",,C,"Antelopes get $10\%$ of 500,000 = 50,000 kJ. Lions get $10\%$ of that = 5,000 kJ.
+
+Option 50,000 kJ is the amount that reaches the antelopes. Option 500 kJ takes one step too many. Option 100,000 kJ takes 20% once instead of 10% twice.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,hard,"Study the food web.
+
+- Grass is eaten by grasshoppers, mice and zebras.
+- Grasshoppers are eaten by lizards.
+- Lizards and mice are eaten by snakes.
+- Snakes are eaten by hawks.
+
+At which trophic levels do the **snakes** feed?",3 and 4,2 and 3,4 only,3 only,,A,"Grass → mouse → **snake** puts the snake at level 3. Grass → grasshopper → lizard → **snake** puts it at level 4.
+
+Option 2 and 3 is wrong because snakes do not eat grass-eaters at level 1. Option 4 only leaves out the path through the mice. Option 3 only leaves out the path through the lizards.",,no
+Biology,Basic Ecological Concepts,Food chains and food webs,hard,"In the food web of grass, zebras, mice, snakes and lions, **zebras and mice both eat grass**. If a disease kills most of the zebras, what is likely to happen to the mice?",They increase because there is more grass,They decrease because there is less grass,They die of the same disease at once,"Nothing, because they are not in the same chain",,A,"The mice have less **competition** for food.
+
+Option They decrease because there is less grass is wrong because fewer zebras leave more grass. Option They die of the same disease at once is wrong because diseases do not always spread between species. Option Nothing, because they are not in the same chain is wrong because both chains share the grass.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,hard,A **pyramid of biomass** for a lake in winter is wider at the top than at the bottom. How can few algae support a greater mass of animals?,The animals make their own food in winter,The algae are larger than the animals,The animals give energy to the algae,The algae reproduce very fast and are quickly replaced,,D,"The pyramid shows the mass at **one moment**, not how much is made in a year.
+
+Option The animals make their own food in winter is wrong because animals cannot make food. Option The algae are larger than the animals is wrong because algae in lakes are tiny. Option The animals give energy to the algae is wrong because energy flows from producers to consumers.",,no
+Biology,Basic Ecological Concepts,Energy flow in the ecosystem,hard,Why is a pyramid of **biomass** often more useful than a pyramid of numbers?,It is easier to measure,It shows the energy lost at each level,It takes the size of the organisms into account,It leaves out the producers,,C,"In a pyramid of numbers, a grass plant and a mango tree each count as **one**.
+
+Option It is easier to measure is wrong because the organisms must be weighed or dried. Option It shows the energy lost at each level is shown by a pyramid of energy. Option It leaves out the producers is wrong because producers form the first level.",,no

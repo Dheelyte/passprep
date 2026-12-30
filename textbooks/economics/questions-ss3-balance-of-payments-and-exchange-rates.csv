@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,International Trade,Balance of payments,easy,A record of all **payments to and receipts from** other countries in a year is the,balance of payments,balance sheet,national budget,terms of trade,,A,"It covers goods, services and **movements of capital**.
+
+Option balance sheet shows what a business owns and owes. Option national budget shows the government's revenue and spending. Option terms of trade compare export and import prices.",,no
+Economics,International Trade,Balance of payments,easy,The difference between the values of **visible** exports and imports is the,balance of payments,terms of trade,balance of trade,rate of exchange,,C,"It covers **goods** only, not services.
+
+Option balance of payments covers goods, services and capital. Option terms of trade compare prices. Option rate of exchange is the price of a currency.",,no
+Economics,International Trade,Exchange rates and devaluation,easy,The price of one currency **in terms of another** is the,interest rate,inflation rate,exchange rate,tax rate,,C,"For example, the number of **naira for one dollar**.
+
+Option interest rate is the price of borrowing. Option inflation rate is the speed at which prices rise. Option tax rate is the share of income taken in tax.",,no
+Economics,International Trade,Exchange rates and devaluation,easy,"When the **government lowers** the official value of its currency, this is called",inflation,revaluation,deflation,devaluation,,D,"It is a **deliberate** decision.
+
+Option inflation is a rise in the general price level. Option revaluation raises the value of the currency. Option deflation is a fall in the general price level.",,no
+Economics,International Trade,Exchange rates and devaluation,easy,"When a currency loses value because of **demand and supply** in the market, this is called",revaluation,appreciation,privatisation,depreciation,,D,"No government order is **needed**.
+
+Option revaluation is an official rise in value. Option appreciation is a rise in value in the market. Option privatisation is the sale of state firms.",,no
+Economics,International Trade,Balance of payments,easy,"When a country's payments to other countries are **greater** than its receipts, it has a balance of payments",surplus,deficit,equilibrium,quota,,B,"It must **borrow** or use its reserves.
+
+Option surplus means that receipts are greater. Option equilibrium means that the two are equal. Option quota is a limit on quantity.",,no
+Economics,International Trade,Balance of payments,easy,Where in the balance of payments are **exports of goods** recorded?,Savings account,Capital account,Reserve account,Current account,,D,"Services such as **shipping and tourism** are recorded there too.
+
+Option Savings account is a kind of bank account. Option Capital account records loans and investments. Option Reserve account shows how the balance is settled.",,no
+Economics,International Trade,Balance of payments,easy,A **loan** received from another country is recorded in the,current account,capital account,savings account,trading account,,B,"The capital account also records foreign **investment**.
+
+Option current account records trade in goods and services. Option savings account is a kind of bank account. Option trading account belongs to a business.",,no
+Economics,International Trade,Balance of payments,medium,"A country's figures, in millions of dollars, are: visible exports 500, visible imports 620, invisible exports 180, invisible imports 110. What is its **current account balance**?",−120 million dollars,50 million dollars,−50 million dollars,70 million dollars,,C,"(500 + 180) − (620 + 110) = 680 − 730 = **−50 million dollars**.
+
+Option −120 million dollars is the balance of trade alone. Option 50 million dollars has the wrong sign. Option 70 million dollars is the balance on services alone.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,"The exchange rate is **₦1,500 to the dollar**. How much in naira will an importer need for goods worth **2,400 dollars**?","₦360,000","₦36,000,000","₦3,600,000","₦900,000",,C,"2,400 × 1,500 = **₦3,600,000**.
+
+Option ₦360,000 has one zero too few. Option ₦36,000,000 has one zero too many. Option ₦900,000 subtracts 1,500 from 2,400 and then multiplies by 1,000.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,A devaluation of the naira makes Nigeria's **exports**,cheaper to foreigners,dearer to foreigners,illegal to foreigners,free to foreigners,,A,"Each dollar now buys **more naira**.
+
+Option dearer to foreigners is the effect of a revaluation. Option illegal to foreigners is false. Option free to foreigners is false.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,"The rate changes from ₦1,000 to **₦1,500** for a dollar. What has happened to the naira?",It has lost value,It has gained value,It has kept the same value,It has replaced the dollar,,A,"**More** naira are now needed to buy one dollar.
+
+Option It has gained value is wrong because more naira are needed. Option It has kept the same value is wrong because the rate has changed. Option It has replaced the dollar is false.",,no
+Economics,International Trade,Balance of payments,medium,Which measure could help to **correct** a balance of payments deficit?,Removing all duties on luxury imports,Borrowing to buy foreign cars,Closing down export industries,Encouraging exports,,D,"More **foreign exchange** would come in.
+
+Option Removing all duties on luxury imports would increase imports. Option Borrowing to buy foreign cars would increase imports. Option Closing down export industries would reduce receipts.",,no
+Economics,International Trade,Balance of payments,medium,How may a country pay for a **short-term** deficit in its balance of payments?,By lowering the birth rate,By using its external reserves,By printing dollars at home,By paying foreigners in local taxes,,B,"It may also borrow from the **IMF**.
+
+Option By lowering the birth rate does not bring in foreign exchange. Option By printing dollars at home is impossible for other countries. Option By paying foreigners in local taxes is meaningless.",,no
+Economics,International Trade,Balance of payments,medium,Money sent home by **Nigerians working abroad** helps the balance of payments because it,increases payments to foreigners,reduces Nigeria's visible exports,brings in foreign exchange,is recorded as an import of goods,,C,"**Remittances** are a large source of dollars for Nigeria.
+
+Option increases payments to foreigners is wrong because the money comes in. Option reduces Nigeria's visible exports has no direct effect on them. Option is recorded as an import of goods is false.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,"More Nigerians want dollars to pay **school fees abroad**. If the market is free, the price of the dollar in naira will",fall,stay the same,become fixed,rise,,D,"Higher **demand** for dollars raises their price.
+
+Option fall needs lower demand or higher supply. Option stay the same ignores the higher demand. Option become fixed is about government control.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,Under which system does **demand and supply** alone decide the value of a currency?,Fixed exchange rate,Gold standard,Barter system,Floating exchange rate,,D,"The rate can change from **day to day**.
+
+Option Fixed exchange rate is set by the government. Option Gold standard ties the currency to gold. Option Barter system uses no currency.",,no
+Economics,International Trade,Balance of payments,medium,Which is a cause of Nigeria's balance of payments **problems**?,Too many kinds of exports,Heavy dependence on imported goods,Too little demand for foreign goods,Too few foreign debts,,B,"A fall in the price of **oil** then quickly brings a deficit.
+
+Option Too many kinds of exports is false. Option Too little demand for foreign goods is the opposite. Option Too few foreign debts is the opposite.",,no
+Economics,International Trade,Exchange rates and devaluation,medium,"A Nigerian exporter sells goods for **5,000 dollars**. How much **more** naira does the exporter receive if the rate moves from **₦1,400 to ₦1,600** for a dollar?","₦1,000,000","₦8,000,000","₦7,000,000","₦100,000",,A,"5,000 × (1,600 − 1,400) = **₦1,000,000**.
+
+Option ₦8,000,000 is the whole amount at the new rate. Option ₦7,000,000 is the whole amount at the old rate. Option ₦100,000 has one zero too few.",,no
+Economics,International Trade,Exchange rates and devaluation,hard,"The rate moves from **₦800** to **₦1,000** for a dollar. By what percentage has the **naira** lost value against the dollar?",25%,80%,20%,2%,,C,"₦1 was worth 1/800 dollar and is now worth 1/1,000 dollar: 1 − $\dfrac{800}{1000}$ = **20%**.
+
+Option 25% is the rise in the price of the dollar. Option 80% is the share of its value that remains. Option 2% misplaces the decimal point.",,no
+Economics,International Trade,Balance of payments,hard,"Use the figures (millions of dollars): exports of goods 900, imports of goods 750, services sold 100, services bought 320, foreign investment received 260, investment abroad 90. What is the **overall balance**?",100 million dollars,−70 million dollars,170 million dollars,240 million dollars,,A,"Current account = (900 + 100) − (750 + 320) = −70. Capital account = 260 − 90 = 170. Total = **100 million dollars**.
+
+Option −70 million dollars is the current account alone. Option 170 million dollars is the capital account alone. Option 240 million dollars adds 70 instead of subtracting it.",,no
+Economics,International Trade,Exchange rates and devaluation,hard,When is devaluation most likely to **improve** the balance of payments?,When demand for exports and imports is inelastic,When all other countries devalue at the same time,When prices at home rise by as much as the devaluation,When demand for exports and imports is elastic,,D,"Foreigners then buy **much more**, and people at home buy much less from abroad.
+
+Option When demand for exports and imports is inelastic means that quantities hardly change. Option When all other countries devalue at the same time cancels the effect. Option When prices at home rise by as much as the devaluation cancels the effect.",,no
+Economics,International Trade,Exchange rates and devaluation,hard,"Nigeria's oil is **priced in dollars**, and its output is limited. Why does a cheaper naira do little to raise the quantity of oil sold?",Foreign buyers must now pay in naira,Foreign buyers pay a much higher dollar price,Foreign buyers still pay the same dollar price,Oil is sold only inside Nigeria,,C,"The gain comes instead when the government changes its dollars into **more naira**.
+
+Option Foreign buyers must now pay in naira is false. Option Foreign buyers pay a much higher dollar price is false. Option Oil is sold only inside Nigeria is false.",,no
+Economics,International Trade,Exchange rates and devaluation,hard,"After a devaluation, the prices of **bread and fuel** in Nigeria rise. What best explains this?",Farmers in Nigeria have stopped growing wheat,Imported wheat and fuel cost more naira,Foreigners now buy most of Nigeria's bread,The dollar price of wheat has doubled,,B,"Devaluation can therefore cause **cost-push inflation**.
+
+Option Farmers in Nigeria have stopped growing wheat is not caused by devaluation. Option Foreigners now buy most of Nigeria's bread is false. Option The dollar price of wheat has doubled does not follow from a devaluation.",,no
+Economics,International Trade,Balance of payments,hard,Why is a deficit caused by importing **factory machines** less worrying than one caused by importing luxury goods?,Machines are never paid for in foreign currency,The machines can produce exports or replace imports later,Machines are not recorded in the balance of payments,Luxury goods are always produced at home,,B,"They help the country to **earn or save** foreign exchange.
+
+Option Machines are never paid for in foreign currency is false. Option Machines are not recorded in the balance of payments is false. Option Luxury goods are always produced at home is false.",,no
+Economics,International Trade,Balance of payments,hard,A country's balance of payments accounts must always **balance** in the end because,any deficit is matched by borrowing or use of reserves,no country is allowed to import more than it exports,exports of goods are always equal to imports of goods,deficits are cancelled by the World Bank each year,,A,"The **monetary movement** account shows how the gap was filled.
+
+Option no country is allowed to import more than it exports is false. Option exports of goods are always equal to imports of goods is false. Option deficits are cancelled by the World Bank each year is false.",,no

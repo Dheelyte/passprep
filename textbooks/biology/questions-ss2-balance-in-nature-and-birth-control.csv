@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Ecology of Populations,Balance in nature,easy,"If all the **snakes** in an area are killed, what will most likely happen to the rats?",Their number will decrease,Their number will increase,They will all die at once,They will turn into predators of cattle,,B,"The snakes no longer **eat** them.
+
+Option Their number will decrease is wrong because they have lost a predator. Option They will all die at once is wrong because snakes do not feed them. Option They will turn into predators of cattle is not possible.",,no
+Biology,Ecology of Populations,Balance in nature,easy,Which is an **abiotic** factor that can reduce a population?,Predation,Parasitism,Drought,Competition,,C,"**Abiotic** factors are the non-living ones.
+
+Option Predation is a biotic factor. Option Parasitism is a biotic factor. Option Competition is a biotic factor.",,no
+Biology,Reproduction,Birth control,easy,What is **birth control**?,Choosing the sex of a child,Making babies grow faster,Treating a sick baby,Planning the number and spacing of children,,D,"It is also called **family planning**.
+
+Option Choosing the sex of a child is not the meaning. Option Making babies grow faster is not the meaning. Option Treating a sick baby is child health care.",,no
+Biology,Reproduction,Birth control,easy,Which method also helps to protect against **HIV**?,Contraceptive pill,Condom,Loop (IUD),Vasectomy,,B,"It is a **barrier** that keeps the body fluids of the two people apart.
+
+Option Contraceptive pill does not stop germs. Option Loop (IUD) does not stop germs. Option Vasectomy does not stop germs.",,no
+Biology,Reproduction,Birth control,easy,The surgical cutting or tying of a **man's sperm ducts** is called,tubal ligation,circumcision,vasectomy,Caesarean section,,C,"**Sperms** can no longer leave the body, but hormones are still made.
+
+Option tubal ligation is done to a woman's oviducts. Option circumcision removes the foreskin only. Option Caesarean section is an operation to deliver a baby.",,no
+Biology,Ecology of Populations,Balance in nature,easy,"The number of deaths per 1,000 people in a year is the",mortality rate,birth rate,growth rate,fertility rate,,A,"It falls when **health care**, food and hygiene improve.
+
+Option birth rate is the number of births per 1,000 in a year. Option growth rate is the birth rate less the death rate. Option fertility rate is based on births to women of child-bearing age.",,no
+Biology,Reproduction,Birth control,easy,Which is a **benefit** of spacing births?,The mother will never fall ill again,The children will all be of the same sex,The father will no longer need to work,The mother has time to regain her strength,,D,"Each child also gets better **food and care**.
+
+Option The mother will never fall ill again is not true. Option The children will all be of the same sex is not true. Option The father will no longer need to work is not true.",,no
+Biology,Ecology of Populations,Balance in nature,easy,A count of all the people in a country is called a,quadrat,transect,census,vaccine,,C,"Governments use a **census** to plan schools, hospitals and roads.
+
+Option quadrat is a frame for counting plants. Option transect is a line across a habitat. Option vaccine protects against disease.",,no
+Biology,Ecology of Populations,Balance in nature,medium,Which is a **density-dependent** factor?,Competition for food,A bush fire,A flood,A storm,,A,"Its effect gets **stronger** as the population becomes more crowded.
+
+Option A bush fire kills whether the population is large or small. Option A flood kills whether the population is large or small. Option A storm kills whether the population is large or small.",,no
+Biology,Ecology of Populations,Balance in nature,medium,Graphs of predators and their prey rise and fall in turn. Why does the **predator** curve lag behind?,Predators are always younger than their prey,Prey eat the predators when they are many,Predators can live for years without any food at all,More predators can be reared only after the prey has increased,,D,"When the **prey** falls, the predators starve a little later.
+
+Option Predators are always younger than their prey is not the reason. Option Prey eat the predators when they are many is wrong because prey do not eat predators. Option Predators can live for years without any food at all is not true.",,no
+Biology,Ecology of Populations,Balance in nature,medium,Why do herds of plant eaters in the **savanna** become smaller in the dry season?,Their predators all go to sleep,They breed more in the dry season,"There is less grass, so some die or move away",The air holds less oxygen,,C,"The number rises again with the **rains**, when food returns.
+
+Option Their predators all go to sleep is not true. Option They breed more in the dry season is the opposite. Option The air holds less oxygen is not the reason.",,no
+Biology,Ecology of Populations,Balance in nature,medium,"A country has a birth rate of **38** per 1,000 and a death rate of **12** per 1,000. What is its natural rate of increase in **per cent**?",2.6%,26%,5%,3.8%,,A,"$38 - 12 = 26$ per 1,000, which is $\dfrac{26}{1000} \times 100 = 2.6\%$.
+
+Option 26% takes the figure per 1,000 as a percentage. Option 5% adds the two rates. Option 3.8% uses the birth rate only.",,no
+Biology,Reproduction,Birth control,medium,How do most contraceptive **pills** work?,They kill sperms in the vagina,Their hormones stop the release of an egg,They block the oviducts,They cause the ovaries to be removed,,B,"They contain hormones like **oestrogen and progesterone**.
+
+Option They kill sperms in the vagina is how spermicides work. Option They block the oviducts is the result of tubal ligation. Option They cause the ovaries to be removed is not true.",,no
+Biology,Reproduction,Birth control,medium,Which is a **natural** method of birth control?,Diaphragm,Loop (IUD),Injection,Rhythm method,,D,"The couple avoid intercourse near the time of **ovulation**.
+
+Option Diaphragm is a barrier device. Option Loop (IUD) is a device placed in the uterus. Option Injection uses hormones.",,no
+Biology,Reproduction,Birth control,medium,Why is the **rhythm method** not very reliable?,Sperms can live for a whole year,It stops the ovaries for ever,The day of ovulation can change from month to month,It needs a dangerous operation,,C,"Illness, stress and travel can **shift** the cycle.
+
+Option Sperms can live for a whole year is wrong because they live for only a few days. Option It stops the ovaries for ever is wrong because it does not affect them. Option It needs a dangerous operation is wrong because it needs none.",,no
+Biology,Reproduction,Birth control,medium,**Tubal ligation** prevents pregnancy because,the ovaries stop making eggs,the sperm and the egg cannot meet,the uterus is removed,the sperms are killed by a chemical,,B,"The **oviducts** (Fallopian tubes) are cut or tied.
+
+Option the ovaries stop making eggs is wrong because eggs are still released. Option the uterus is removed is wrong because it is not touched. Option the sperms are killed by a chemical describes a spermicide.",,no
+Biology,Ecology of Populations,Balance in nature,medium,What does **dynamic equilibrium** mean in a community?,Numbers stay exactly the same every day,Numbers rise and fall a little around a steady level,Numbers keep on rising for ever,All the species have equal numbers,,B,"Births and arrivals **balance** deaths and departures.
+
+Option Numbers stay exactly the same every day is wrong because there are small changes. Option Numbers keep on rising for ever is not possible in nature. Option All the species have equal numbers is wrong because prey outnumber predators.",,no
+Biology,Ecology of Populations,Balance in nature,medium,Why has the **human** population grown so fast in the last two hundred years?,People now have more children than ever before,People now live without needing much food,All the diseases that kill people have been wiped out,Better medicine and food have cut the death rate,,D,"More children now live to become **adults**.
+
+Option People now have more children than ever before is wrong because birth rates have mostly fallen. Option People now live without needing much food is not true. Option All the diseases that kill people have been wiped out is not true.",,no
+Biology,Ecology of Populations,Population size and overcrowding,medium,The population pyramid of a country has a **narrow base** and a wide top. Which problem is the country likely to face?,Too few schools for its many children,Too few workers to support many old people,Too many births for its hospitals,Too many young people leaving school to look for jobs,,B,"A narrow base means that **few children** are being born.
+
+Option Too few schools for its many children is a problem when the base is wide. Option Too many births for its hospitals is a problem when the base is wide. Option Too many young people leaving school to look for jobs is a problem when the base is wide.",,no
+Biology,Ecology of Populations,Balance in nature,hard,"In one year there were **5,000** live births in a district, and **350** of the babies died before the age of one. What is the infant mortality rate per 1,000?",70,7,35,14,,A,"Rate = $\dfrac{350}{5000} \times 1000 = 70$ per 1,000 live births.
+
+Option 7 gives the percentage. Option 35 divides 350 by 10. Option 14 divides the births by the deaths.",,no
+Biology,Ecology of Populations,Balance in nature,hard,Foreign fish are put into a lake to give people more food. A few years later many **native fish** have disappeared. What is the best explanation?,The native fish changed into the new kind,The lake had too much food for the native fish,The new fish ate or out-competed the native fish,The new fish took all the salt out of the water,,C,"They had few **natural enemies** in the lake, so their number rose quickly.
+
+Option The native fish changed into the new kind is not possible. Option The lake had too much food for the native fish is not harmful. Option The new fish took all the salt out of the water is not true.",,no
+Biology,Ecology of Populations,Balance in nature,hard,A farmer sprays an insecticide that kills both aphids and **ladybirds** (which eat aphids). Later there are more aphids than before. Why?,Aphids breed faster and their enemies are gone,Insecticide is food for aphids,Dead ladybirds turn into aphids,Ladybirds breed faster than aphids,,A,"This shows how spraying can upset the **balance** of nature.
+
+Option Insecticide is food for aphids is not true. Option Dead ladybirds turn into aphids is not possible. Option Ladybirds breed faster than aphids is wrong because aphids breed faster.",,no
+Biology,Ecology of Populations,Balance in nature,hard,"The population of a city grows by **5%** of its present size each year. It has **4 million** people now. Using this simple growth, how many **million** people will it have after 6 years?",5.2,4.2,1.2,24,,A,"Yearly increase = $0.05 \times 4 = 0.2$ million. After 6 years: $4 + 6 \times 0.2 = 5.2$ million.
+
+Option 4.2 adds the increase for one year only. Option 1.2 gives the increase only. Option 24 multiplies 4 by 6.",,no
+Biology,Reproduction,Birth control,hard,"After a **vasectomy**, a man still has a deep voice and facial hair. Why?",His sperms still reach the outside,His prostate gland makes the hormone,His voice and hair do not depend on hormones,His testes still release testosterone into the blood,,D,"Only the **sperm ducts** are cut. Hormones travel in the blood, not in the ducts.
+
+Option His sperms still reach the outside is wrong because the ducts are cut. Option His prostate gland makes the hormone is wrong because the testes make it. Option His voice and hair do not depend on hormones is wrong because testosterone brings them about.",,no
+Biology,Reproduction,Birth control,hard,Which method would suit a couple who want no children **now** but may want some **in three years**?,Vasectomy,Contraceptive implant or IUD,Tubal ligation,Removal of the uterus,,B,"Its effect ends when it is **removed** by a health worker.
+
+Option Vasectomy is very hard to reverse. Option Tubal ligation is very hard to reverse. Option Removal of the uterus cannot be reversed.",,no
+Biology,Ecology of Populations,Balance in nature,hard,"Two villages each have 1,000 people. Village X has 300 women aged 15 to 45, and village Y has 120. Both have the same **number of children per woman**. Which population will grow faster, and why?","Y, because it has more older people","Y, because fewer women means more food","Both equally, because the totals are the same","X, because more women can bear children",,D,"Births depend on the number of women of **child-bearing** age, not only on the total population.
+
+Option Y, because it has more older people is wrong because older people do not add births. Option Y, because fewer women means more food is not what controls the births here. Option Both equally, because the totals are the same ignores the ages of the people.",,no

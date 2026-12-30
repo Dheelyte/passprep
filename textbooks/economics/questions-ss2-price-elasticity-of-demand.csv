@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Demand,Price elasticity of demand,easy,**Price elasticity of demand** measures how much quantity demanded responds to a change in,the income of the consumer,the price of another good,the cost of production,the price of the good,,D,"It is the % change in quantity divided by the % change in **price**.
+
+Option the income of the consumer is measured by income elasticity. Option the price of another good is measured by cross elasticity. Option the cost of production affects supply, not this measure.",,no
+Economics,Demand,Price elasticity of demand,easy,"When a small change in price causes a **larger** percentage change in quantity demanded, demand is",inelastic,unitary,elastic,perfectly inelastic,,C,"Its elasticity is **greater than 1**.
+
+Option inelastic means that quantity changes by a smaller percentage. Option unitary means that the two percentages are equal. Option perfectly inelastic means that quantity does not change at all.",,no
+Economics,Demand,Price elasticity of demand,easy,Demand for **salt** changes very little when its price changes. Demand for salt is,perfectly elastic,elastic,unitary,inelastic,,D,"Salt is a **necessity** and takes up very little of a family's income.
+
+Option perfectly elastic means that any rise in price stops all buying. Option elastic means that quantity changes by a larger percentage than price. Option unitary means that the two percentages are equal.",,no
+Economics,Demand,Price elasticity of demand,easy,"If price elasticity of demand is exactly **1**, demand is",zero elastic,unitary,elastic,inelastic,,B,"The two **percentage changes** are equal.
+
+Option zero elastic has an elasticity of 0. Option elastic has an elasticity greater than 1. Option inelastic has an elasticity less than 1.",,no
+Economics,Demand,Price elasticity of demand,easy,The price of a good rises by **10%** and the quantity demanded falls by **30%**. What is the price elasticity of demand (ignoring the sign)?,3,0.33,20,300,,A,"30% ÷ 10% = **3**.
+
+Option 0.33 divides the wrong way round. Option 20 subtracts the percentages. Option 300 multiplies the percentages.",,no
+Economics,Demand,Price elasticity of demand,easy,The demand curve of a good with **perfectly inelastic** demand is,a horizontal line,a line sloping upwards,a vertical line,a circle,,C,"The same quantity is bought at **every price**.
+
+Option a horizontal line shows perfectly elastic demand. Option a line sloping upwards shows exceptional demand. Option a circle is not a demand curve.",,no
+Economics,Demand,Price elasticity of demand,easy,Which good is likely to have the **most elastic** demand?,One brand of soap among many,Drinking water,Insulin for a diabetic patient,Salt,,A,"Buyers can easily move to another **brand**.
+
+Option Drinking water is a necessity with no substitute. Option Insulin for a diabetic patient is a necessity with no close substitute. Option Salt is a cheap necessity.",,no
+Economics,Demand,Price elasticity of demand,easy,Goods that have **many close substitutes** usually have,elastic demand,inelastic demand,zero elastic demand,no demand,,A,"A small rise in price sends buyers to the **substitutes**.
+
+Option inelastic demand is usual for goods with few substitutes. Option zero elastic demand would mean that buyers never change. Option no demand is false.",,no
+Economics,Demand,Price elasticity of demand,medium,"The price of a loaf rises from **₦400 to ₦500** and weekly sales fall from **200 to 100**. What is the price elasticity of demand, using the old price and quantity?",0.5,1,2,4,,C,"% change in quantity = 50%. % change in price = 25%. 50 ÷ 25 = **2**.
+
+Option 0.5 divides the wrong way round. Option 1 divides the change of 100 by the change of 100. Option 4 uses a fall of 100% in quantity.",,no
+Economics,Demand,Price elasticity of demand,medium,"The price of a good rises from **₦50 to ₦70**, and the quantity bought falls from **20 kg to 16 kg**. What is the price elasticity of demand?",2,0.2,0.5,0.8,,C,"% change in quantity = 20%. % change in price = 40%. 20 ÷ 40 = **0.5**.
+
+Option 2 divides the wrong way round. Option 0.2 is the change in quantity divided by the change in price. Option 0.8 is the new quantity divided by the old.",,no
+Economics,Demand,Price elasticity of demand,medium,"Demand for a trader's oranges is **elastic**. To earn more revenue, the trader should",raise the price,lower the price,keep the price unchanged,sell fewer oranges,,B,"Quantity sold will rise by a **larger percentage** than the fall in price.
+
+Option raise the price would lose so many buyers that revenue falls. Option keep the price unchanged would not increase revenue. Option sell fewer oranges would not increase revenue when demand is elastic.",,no
+Economics,Demand,Price elasticity of demand,medium,The government wants to **raise revenue** from a tax on goods. It should tax goods whose demand is,inelastic,elastic,perfectly elastic,zero at every price,,A,"People keep on buying them even when the tax makes them **dearer**.
+
+Option elastic would lead people to stop buying. Option perfectly elastic would end all sales at the higher price. Option zero at every price would bring in nothing.",,no
+Economics,Demand,Price elasticity of demand,medium,"The price elasticity of demand for fuel is **0.2**. If the price rises by **15%**, by what percentage will the quantity demanded **fall**?",75%,3%,15%,0.3%,,B,"0.2 × 15% = **3%**.
+
+Option 75% divides 15 by 0.2. Option 15% assumes unitary elasticity. Option 0.3% puts the decimal point in the wrong place.",,no
+Economics,Demand,Price elasticity of demand,medium,A good has a price elasticity of demand of **2.5**. By what percentage must the price be cut to raise sales by **20%**?,8%,50%,12.5%,20%,,A,"20 ÷ 2.5 = **8%**.
+
+Option 50% multiplies 20 by 2.5. Option 12.5% divides 2.5 by 0.2. Option 20% assumes unitary elasticity.",,no
+Economics,Demand,Price elasticity of demand,medium,Why is demand usually **more elastic in the long run**?,Buyers forget the price of the good,Buyers have time to find substitutes,The good becomes a necessity over time,The supply of the good becomes fixed,,B,"For example, they may change to **solar power** when fuel stays dear.
+
+Option Buyers forget the price of the good is false. Option The good becomes a necessity over time would make demand less elastic. Option The supply of the good becomes fixed is about supply.",,no
+Economics,Demand,Price elasticity of demand,medium,"A good that takes a **very small part** of a person's income, such as matches, tends to have",elastic demand,perfectly elastic demand,exceptional demand,inelastic demand,,D,"A rise in its price is hardly **noticed**.
+
+Option elastic demand is more usual for goods that take a large part of income. Option perfectly elastic demand would mean that nobody buys after a small rise. Option exceptional demand would mean that more is bought at a higher price.",,no
+Economics,Demand,Price elasticity of demand,medium,Why is the demand for **cigarettes** inelastic?,Cigarettes have many other uses,Cigarettes take most of every family's income,Cigarettes are given out free,Smokers have formed a habit,,D,"**Addiction** makes it hard to buy less when the price rises.
+
+Option Cigarettes have many other uses would make demand more elastic. Option Cigarettes take most of every family's income would make demand more elastic. Option Cigarettes are given out free is false.",,no
+Economics,Demand,Price elasticity of demand,medium,"The price of a good rises, and the **total amount spent** on it does not change. Its price elasticity of demand is",equal to one,greater than one,less than one,equal to zero,,A,"The fall in quantity exactly **balances** the rise in price.
+
+Option greater than one would make total spending fall. Option less than one would make total spending rise. Option equal to zero would make total spending rise.",,no
+Economics,Demand,Price elasticity of demand,medium,"Compared with the demand for **food as a whole**, the demand for one kind of food, such as yam, is",less elastic,more elastic,equally elastic,perfectly inelastic,,B,"Rice or garri can replace yam, but nothing can replace **food**.
+
+Option less elastic is wrong because yam has close substitutes. Option equally elastic ignores the substitutes for yam. Option perfectly inelastic would mean that no substitutes exist.",,no
+Economics,Demand,Price elasticity of demand,hard,Demand is $Q = 100 - 5P$. What is the price elasticity of demand at a price of **8** (ignoring the sign)?,0.67,5,1.5,0.13,,A,"At P = 8, Q = 60. Elasticity = 5 × $\dfrac{8}{60}$ = **0.67**.
+
+Option 5 is the slope, not the elasticity. Option 1.5 divides the wrong way round. Option 0.13 forgets to multiply by 5.",,no
+Economics,Demand,Price elasticity of demand,hard,"A cinema sells 500 tickets a day at **₦2,000**. Elasticity of demand is **1.6**. If the price is cut by **10%**, what will be the **new daily revenue**?","₦1,000,000","₦900,000","₦1,044,000","₦1,160,000",,C,"Tickets rise by 16% to 580, and the price falls to ₦1,800: 580 × 1,800 = **₦1,044,000**.
+
+Option ₦1,000,000 is the old revenue. Option ₦900,000 forgets that more tickets are sold. Option ₦1,160,000 forgets that the price is lower.",,no
+Economics,Demand,Price elasticity of demand,hard,"When the price was **₦60**, 300 units were sold. A **20% cut** in price raised sales to **360**. What is the price elasticity of demand?",3,5,1.2,1,,D,"Quantity rose by $\dfrac{60}{300} = 20\%$, and 20 ÷ 20 = **1**.
+
+Option 3 divides 60 units by 20. Option 5 divides 300 by 60. Option 1.2 is the new quantity divided by the old.",,no
+Economics,Demand,Price elasticity of demand,hard,"Farmers have a **very good harvest**, yet their total income from yams falls. What does this suggest about the demand for yams?",It is price elastic,It is unitary,It is perfectly elastic,It is price inelastic,,D,"The larger supply pushed the price down by a **greater percentage** than the rise in quantity sold.
+
+Option It is price elastic would have raised their income. Option It is unitary would have left their income unchanged. Option It is perfectly elastic would have left the price unchanged and raised their income.",,no
+Economics,Demand,Price elasticity of demand,hard,"On a **straight-line** demand curve, elasticity is",the same at every point,always equal to one,different at every point,always equal to zero,,C,"It is high near the **price** axis and low near the **quantity** axis.
+
+Option the same at every point is wrong because only the slope is constant. Option always equal to one is true only at the mid-point. Option always equal to zero is true only of a vertical line.",,no
+Economics,Demand,Price elasticity of demand,hard,A bus company **raises its fares by 10%** and its total revenue goes up by 4%. What can be said about demand?,"It is elastic, since revenue changed","It is inelastic, since passengers fell by less than 10%","It is unitary, since both figures rose","It is perfectly elastic, since fares rose",,B,"Revenue rises with price only when elasticity is **below 1**.
+
+Option It is elastic, since revenue changed is wrong because revenue would have fallen. Option It is unitary, since both figures rose is wrong because revenue would not have changed. Option It is perfectly elastic, since fares rose is wrong because all passengers would have left.",,no
+Economics,Demand,Price elasticity of demand,hard,"The price elasticity of demand for a good is **0.4**, and 1,000 units are sold at **₦50**. The price goes up to **₦60**. How much is spent on the good now?","₦60,000","₦50,000","₦46,000","₦55,200",,D,"Price rose by 20%, so quantity falls by 8% to 920: 920 × 60 = **₦55,200**.
+
+Option ₦60,000 forgets that fewer units are sold. Option ₦50,000 is the old amount spent. Option ₦46,000 uses the old price.",,no

@@ -1,0 +1,98 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,The **satisfaction** a person gets from using a good is called,utility,demand,value added,revenue,,A,"The same good may give **different** satisfaction to different people.
+
+Option demand is willingness and ability to buy. Option value added is the increase in worth during production. Option revenue is money earned from sales.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,The extra satisfaction from **one more unit** of a good is,marginal utility,total utility,average utility,place utility,,A,"It is the **change** in total utility.
+
+Option total utility is the satisfaction from all the units. Option average utility is total utility divided by the number of units. Option place utility comes from moving goods to where they are wanted.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,"A thirsty man enjoys the first cup of water most, the second less and the third **even less**. This shows",increasing returns to scale,the law of supply,consumer surplus,diminishing marginal utility,,D,"Each extra cup adds **less** satisfaction than the one before.
+
+Option increasing returns to scale is about production. Option the law of supply is about sellers. Option consumer surplus is the gain from paying less than one would be willing to pay.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,Total utility from 3 oranges is **24** and from 4 oranges is **29**. What is the marginal utility of the **fourth** orange?,5,53,7.25,8,,A,"29 − 24 = **5**.
+
+Option 53 adds the two totals. Option 7.25 is the average utility of four oranges. Option 8 is the average utility of three oranges.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,Total utility is **highest** when marginal utility is,at its highest,zero,rising,negative,,B,"This is called the point of **saturation**.
+
+Option at its highest is wrong because total utility is still rising then. Option rising is wrong because total utility is still rising then. Option negative is wrong because total utility is already falling then.",,no
+Economics,Consumer Behaviour,Consumer surplus,easy,Tolu was willing to pay ₦500 for a pen but bought it for ₦350. The **₦150** difference is her,producer surplus,marginal cost,budget deficit,consumer surplus,,D,"It is the gain from paying **less** than one is willing to pay.
+
+Option producer surplus is the gain of the seller. Option marginal cost is the cost of one more unit. Option budget deficit is spending more than one's income.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,easy,A curve showing combinations of two goods that give a consumer **the same satisfaction** is,a demand curve,a production possibility curve,a supply curve,an indifference curve,,D,"The consumer does not mind **which** combination on it is chosen.
+
+Option a demand curve shows how much is bought at each price. Option a production possibility curve shows what a country can produce. Option a supply curve shows how much is offered at each price.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,easy,"Moving yams from Benue to Lagos, where they are more useful, creates",form utility,place utility,time utility,negative utility,,B,"**Transport** adds to the usefulness of goods.
+
+Option form utility comes from changing raw material into a finished good. Option time utility comes from storing goods until they are needed. Option negative utility is dissatisfaction.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,medium,A consumer of a **single** good is in equilibrium when,marginal utility is zero,total utility equals income,average utility is highest,marginal utility equals price,,D,"If marginal utility is **above** the price, it is worth buying more.
+
+Option marginal utility is zero is true only if the good is free. Option total utility equals income is not the condition. Option average utility is highest is not the condition.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,medium,A consumer of goods X and Y gets the most satisfaction when,$\dfrac{MU_X}{P_X} = \dfrac{MU_Y}{P_Y}$,$MU_X = MU_Y$ in every case,$P_X = P_Y$,$MU_X \times P_X = MU_Y \times P_Y$,,A,"The last naira spent on each good then gives the **same** satisfaction.
+
+Option $MU_X = MU_Y$ in every case ignores the prices of the goods. Option $P_X = P_Y$ is about prices only. Option $MU_X \times P_X = MU_Y \times P_Y$ multiplies by the prices instead of dividing.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,medium,"The marginal utilities of the first five biscuits are **12, 9, 6, 3 and 0**. What is the **total utility** of the first **three** biscuits?",30,6,9,27,,D,"12 + 9 + 6 = **27**.
+
+Option 30 is the total utility of all five. Option 6 is the marginal utility of the third biscuit. Option 9 is the average utility of the first three.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,medium,"Use the table.
+
+| Cups of tea | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Total utility | 10 | 18 | 24 | 27 | 27 | 24 |
+
+What is the **marginal utility** of the **sixth** cup?",0,−3,3,4,,B,"24 − 27 = **−3**: the sixth cup reduces satisfaction.
+
+Option 0 is the marginal utility of the fifth cup. Option 3 leaves out the minus sign. Option 4 is the average utility of six cups.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,medium,"The marginal utility of a mango, in naira, falls as more are eaten.
+
+| Mango | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Marginal utility (₦) | 200 | 160 | 120 | 80 | 40 |
+
+If a mango costs **₦80**, how many should the consumer buy?",4,3,5,2,,A,"The consumer buys until marginal utility equals price: the **fourth** mango is worth ₦80.
+
+Option 3 stops while a mango is still worth its price. Option 5 buys a mango worth only ₦40. Option 2 stops too early.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,medium,"$\dfrac{MU}{P}$ is **10** for bread and **6** for eggs. To gain more satisfaction from the same money, the consumer should buy",more eggs and less bread,less of both goods,more bread and fewer eggs,the same quantities as before,,C,"A naira spent on **bread** gives more satisfaction. As more bread is bought, its marginal utility falls.
+
+Option more eggs and less bread moves money to where it gives less satisfaction. Option less of both goods leaves money unspent. Option the same quantities as before is right only when the two ratios are equal.",,no
+Economics,Consumer Behaviour,Consumer surplus,medium,"A buyer would pay **₦300** for the first shirt, **₦250** for the second and **₦180** for the third. The price is **₦180** each, and three are bought. What is the **consumer surplus**?",₦730,₦190,₦540,₦120,,B,"120 + 70 + 0 = **₦190**.
+
+Option ₦730 is the total the buyer would have been willing to pay. Option ₦540 is the amount actually paid. Option ₦120 is the surplus on the first shirt only.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,medium,Which is a property of **indifference curves**?,Two of them can never cross,They slope upwards from left to right,They are all straight lines,Lower curves show greater satisfaction,,A,"Crossing would mean that one combination gives **two different** levels of satisfaction.
+
+Option They slope upwards from left to right is false. They slope downwards. Option They are all straight lines is false. They are usually curved inwards towards the origin. Option Lower curves show greater satisfaction is false. Higher curves do.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,medium,A **budget line** shows,the goods that give the consumer equal satisfaction,the amount of tax that the consumer has to pay,the quantity of goods supplied at each price,the combinations of two goods a consumer can just afford,,D,"It depends on the consumer's **income** and the prices of the goods.
+
+Option the goods that give the consumer equal satisfaction is what an indifference curve shows. Option the amount of tax that the consumer has to pay is not what it shows. Option the quantity of goods supplied at each price is what a supply curve shows.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,medium,How does diminishing marginal utility explain the **law of demand**?,"Extra units are worth more, so people pay a higher price for them","All units are worth the same, so price does not matter to buyers","Extra units cost more to make, so sellers raise the price","Extra units are worth less, so people buy more only if the price falls",,D,"This is why the demand curve slopes **downwards**.
+
+Option Extra units are worth more, so people pay a higher price for them is the opposite of the law. Option All units are worth the same, so price does not matter to buyers ignores the law. Option Extra units cost more to make, so sellers raise the price is about supply.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,medium,"A student has **₦3,000** to spend on pens at **₦150** and books at **₦500**. If only **pens** are bought, how many can the student afford?",6,20,10,26,,B,"3,000 ÷ 150 = **20**. This is where the budget line meets the pen axis.
+
+Option 6 is the number of books that could be bought. Option 10 spends only half of the money. Option 26 adds 20 pens and 6 books, which cannot both be afforded.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,hard,"The table shows marginal utilities. Each orange and each mango costs **₦100**, and the consumer has **₦500**.
+
+| Unit | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| MU of oranges | 50 | 40 | 30 | 20 |
+| MU of mangoes | 40 | 30 | 20 | 10 |
+
+How many **oranges** should be bought to get the most satisfaction?",2,4,3,5,,C,"3 oranges and 2 mangoes cost ₦500, and the last of each gives **30**.
+
+Option 2 leaves the third mango (20) in place of a third orange (30). Option 4 buys a fourth orange (20) in place of a second mango (30). Option 5 spends everything on oranges, of which only four are listed.",,no
+Economics,Consumer Behaviour,Consumer equilibrium,hard,"The marginal utility of rice is **60** and its price is **₦300**. If the price of beans is **₦200**, what must the marginal utility of **beans** be for the consumer to be in equilibrium?",60,90,40,"1,000",,C,"$\dfrac{60}{300} = \dfrac{MU}{200}$, so MU = **40**.
+
+Option 60 makes the marginal utilities equal and ignores the prices. Option 90 divides by the price of beans and multiplies by that of rice. Option 1,000 multiplies the two prices and divides by 60.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,hard,The total utility from $q$ units is $U = 20q - 2q^2$. What is the **marginal utility of the third unit**?,42,10,14,32,,B,"U(3) = 60 − 18 = 42 and U(2) = 40 − 8 = 32. Marginal utility = **10**.
+
+Option 42 is the total utility of three units. Option 14 is the average utility of three units. Option 32 is the total utility of two units.",,no
+Economics,Consumer Behaviour,Utility and diminishing marginal utility,hard,"Water is essential to life but cheap, while diamonds are not essential but **very dear**. Which idea explains this?","Price depends on total utility, and diamonds give more of it",Water has no utility at all to the people who use it,"Price depends on marginal utility, and water is plentiful",Diamonds are cheaper to find than water is,,C,"One more cup of water adds **little**, but one more diamond adds a lot because diamonds are scarce.
+
+Option Price depends on total utility, and diamonds give more of it is false, since water has the greater total utility. Option Water has no utility at all to the people who use it is false. Option Diamonds are cheaper to find than water is is false.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,hard,A consumer's income **doubles** while prices stay the same. What happens to the budget line?,"It moves inwards, parallel to the old one",It turns about one end and becomes steeper,"It moves outwards, parallel to the old one",It stays where it was,,C,"Twice as much of **either** good can now be bought, and the slope depends only on prices.
+
+Option It moves inwards, parallel to the old one is the effect of a fall in income. Option It turns about one end and becomes steeper is the effect of a change in one price. Option It stays where it was ignores the change in income.",,no
+Economics,Consumer Behaviour,Indifference curves and budget lines,hard,"On a diagram, a consumer is in **equilibrium** where the budget line",crosses the lowest indifference curve on the diagram,just touches the highest indifference curve it can reach,meets the vertical axis of the diagram,is furthest from every indifference curve,,B,"At this point the two have the **same slope**.
+
+Option crosses the lowest indifference curve on the diagram leaves room to reach a higher curve. Option meets the vertical axis of the diagram means that only one good is bought. Option is furthest from every indifference curve is not a point of equilibrium.",,no
+Economics,Consumer Behaviour,Consumer surplus,hard,The price of sachet water **falls**. What happens to the consumer surplus of people who buy it?,It decreases,It becomes zero,It increases,It does not change,,C,"The gap between what they would pay and what they **do** pay becomes wider.
+
+Option It decreases is the effect of a rise in price. Option It becomes zero would need a price equal to what each buyer is willing to pay. Option It does not change ignores the lower price.",,no

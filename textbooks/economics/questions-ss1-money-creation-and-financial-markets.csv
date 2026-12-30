@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Financial Institutions,Creation of money by banks,easy,Commercial banks **create money** mainly by,giving loans,printing notes,minting coins,digging for gold,,A,"A loan is paid into the borrower's account as a **new deposit**.
+
+Option printing notes is done for the Central Bank only. Option minting coins is done for the Central Bank only. Option digging for gold is not the work of banks.",,no
+Economics,Financial Institutions,Creation of money by banks,easy,The part of its deposits that a bank must keep in **cash or at the Central Bank** is the,bank loan,cash reserve,bank charge,share capital,,B,"It lets the bank pay customers who want their **money back**.
+
+Option bank loan is money lent to a customer. Option bank charge is a fee paid by a customer. Option share capital is money invested by the owners.",,no
+Economics,Financial Institutions,Money and capital markets,easy,The market for **short-term** loans is the,money market,capital market,labour market,commodity market,,A,"Loans in this market usually last **one year or less**.
+
+Option capital market is for medium- and long-term loans. Option labour market is for the services of workers. Option commodity market is for goods such as cocoa.",,no
+Economics,Financial Institutions,Money and capital markets,easy,The market for **long-term** funds is the,money market,foreign exchange market,capital market,retail market,,C,"Companies and governments use it to finance **big projects**.
+
+Option money market is for short-term loans. Option foreign exchange market is for currencies. Option retail market is for goods sold in small quantities.",,no
+Economics,Financial Institutions,Money and capital markets,easy,A place where people buy and sell **existing shares** is a,stock exchange,clearing house,warehouse,mortgage bank,,A,"In Nigeria, the main one is in **Lagos**.
+
+Option clearing house settles cheques between banks. Option warehouse is a building for storing goods. Option mortgage bank gives loans for houses.",,no
+Economics,Financial Institutions,Money and capital markets,easy,Which of these is traded in the **money market**?,Ordinary shares,Long-term government bonds,Treasury bills,Twenty-year debentures,,C,"They are short-term loans to the **government**, often for 91 days.
+
+Option Ordinary shares are traded in the capital market. Option Long-term government bonds are traded in the capital market. Option Twenty-year debentures are traded in the capital market.",,no
+Economics,Financial Institutions,Money and capital markets,easy,A person who buys and sells shares **for clients** on the stock exchange is a,retailer,bank cashier,auditor,stockbroker,,D,"The broker is paid a **commission**.
+
+Option retailer sells goods to consumers. Option bank cashier receives and pays out cash. Option auditor checks a company's accounts.",,no
+Economics,Financial Institutions,The Central Bank and monetary policy,easy,Who fixes the **cash reserve ratio** that banks in Nigeria must keep?,The stock exchange,The customers of each bank,The insurance companies,The Central Bank,,D,"It changes the ratio to control the **supply of money**.
+
+Option The stock exchange is a market for shares. Option The customers of each bank have no such power. Option The insurance companies have no such power.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,"A bank receives a deposit of **₦100,000**. The cash reserve ratio is **20%**. How much can it lend out?","₦20,000","₦80,000","₦100,000","₦120,000",,B,"It keeps 20% (₦20,000) and lends the other **₦80,000**.
+
+Option ₦20,000 is the amount kept in reserve. Option ₦100,000 leaves nothing in reserve. Option ₦120,000 adds the reserve to the deposit.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,"If the cash reserve ratio is **10%**, what is the **credit (deposit) multiplier**?",0.1,9,10,100,,C,"Multiplier = $\dfrac{1}{\text{reserve ratio}} = \dfrac{1}{0.1} =$ **10**.
+
+Option 0.1 is the reserve ratio written as a decimal. Option 9 subtracts the first deposit. Option 100 divides 10 by 0.1.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,"A new deposit of **₦50,000** is made. With a reserve ratio of **25%** and no cash leaving the banks, what is the **largest total** of deposits that can result?","₦200,000","₦150,000","₦62,500","₦37,500",,A,"Multiplier = 1 ÷ 0.25 = 4, and 4 × ₦50,000 = **₦200,000**.
+
+Option ₦150,000 is the new money created, without the first deposit. Option ₦62,500 adds 25% only once. Option ₦37,500 is only the first loan.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,What happens to banks' power to create money when the **cash reserve ratio is raised**?,"It rises, since they hold more cash",It is not affected at all,It doubles in every case,"It falls, since they can lend less",,D,"A larger part of each deposit must be **kept back**.
+
+Option It rises, since they hold more cash is wrong because the cash held cannot be lent. Option It is not affected at all is wrong because lending depends on the ratio. Option It doubles in every case is false.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,Which of these **limits** the creation of money by banks?,Customers paying by bank transfer,Many firms wanting to borrow,Customers keeping cash at home,People saving more in banks,,C,"This is called a **cash drain**: money outside the banks cannot support new loans.
+
+Option Customers paying by bank transfer keeps the money inside the banks. Option Many firms wanting to borrow helps banks to create money. Option People saving more in banks helps banks to create money.",,no
+Economics,Financial Institutions,Creation of money by banks,medium,Why can a bank **not lend out** all of its deposits?,Some customers will want cash at any time,It earns nothing when it makes a loan,It must give all deposits to the government,Lending is not allowed by law,,A,"It must also obey the **reserve ratio** set by the Central Bank.
+
+Option It earns nothing when it makes a loan is false, since it earns interest. Option It must give all deposits to the government is false. Option Lending is not allowed by law is false.",,no
+Economics,Financial Institutions,Money and capital markets,medium,Which of these would a company use to raise money for a **factory that will last 20 years**?,The money market,The foreign exchange market,The commodity market,The capital market,,D,"Long-term projects need **long-term** funds, such as shares and debentures.
+
+Option The money market gives loans that must be repaid too soon. Option The foreign exchange market is for changing currencies. Option The commodity market is for trading goods.",,no
+Economics,Financial Institutions,Money and capital markets,medium,How does the **stock exchange** help a person who owns shares?,The company must buy back the shares,The shares can be sold quickly for cash,The price of the shares can never fall,The dividend is fixed by the exchange,,B,"Without it, finding a **buyer** would be difficult.
+
+Option The company must buy back the shares is false. They are sold to other investors. Option The price of the shares can never fall is false, since share prices rise and fall. Option The dividend is fixed by the exchange is false, since the company decides it.",,no
+Economics,Financial Institutions,Money and capital markets,medium,Which institutions take part in the **money market**?,Commercial banks and discount houses,Building societies and stockbrokers,Issuing houses and the stock exchange,Mortgage banks and pension managers,,A,"The **Central Bank** also takes part in it.
+
+Option Building societies and stockbrokers belong mainly to the capital market. Option Issuing houses and the stock exchange belong to the capital market. Option Mortgage banks and pension managers deal mainly in long-term funds.",,no
+Economics,Financial Institutions,Money and capital markets,medium,A **bill of exchange** is,a share in a company listed on the stock exchange,a list of the prices of foreign currencies,a written order to pay a sum of money at a stated date,a receipt for goods paid for in cash,,C,"It is often used in trade, and may be **discounted** at a bank for cash.
+
+Option a share in a company listed on the stock exchange is a security of the capital market. Option a list of the prices of foreign currencies is an exchange rate table. Option a receipt for goods paid for in cash is only proof of payment.",,no
+Economics,Financial Institutions,Money and capital markets,medium,What is the difference between the **primary** and the **secondary** markets for shares?,"Food is sold in the first, and clothes in the second","Only governments buy in the first, and only banks in the second","New shares are sold in the first, and existing shares in the second","Loans are given in the first, and gifts in the second",,C,"A company gets money only when its shares are sold in the **primary** market.
+
+Option Food is sold in the first, and clothes in the second has nothing to do with shares. Option Only governments buy in the first, and only banks in the second is false. Option Loans are given in the first, and gifts in the second is false.",,no
+Economics,Financial Institutions,Creation of money by banks,hard,"A deposit of **₦400,000** is made in a banking system with a reserve ratio of **20%**. How much **new** money can the banks create, not counting the first deposit?","₦2,000,000","₦320,000","₦80,000","₦1,600,000",,D,"Total deposits = 400,000 ÷ 0.2 = ₦2,000,000. Taking away the first ₦400,000 leaves **₦1,600,000**.
+
+Option ₦2,000,000 includes the first deposit. Option ₦320,000 is only the first loan. Option ₦80,000 is the first reserve.",,no
+Economics,Financial Institutions,Creation of money by banks,hard,"Bank A receives ₦1,000 and lends out all it can. The borrower's payment is deposited in Bank B, which also lends out all it can. If the reserve ratio is **10%**, how much does **Bank B** lend?",₦900,₦800,₦810,₦90,,C,"Bank A lends 90% of 1,000 = ₦900. Bank B lends 90% of 900 = **₦810**.
+
+Option ₦900 is the loan made by Bank A. Option ₦800 takes away ₦100 twice. Option ₦90 is the reserve kept by Bank B.",,no
+Economics,Financial Institutions,Creation of money by banks,hard,The Central Bank raises the cash reserve ratio from **10% to 25%**. By how much does the largest total of deposits that ₦2 million of reserves can support **fall**?,₦8 million,₦12 million,₦0.3 million,₦20 million,,B,"Before: 2 ÷ 0.10 = ₦20 million. After: 2 ÷ 0.25 = ₦8 million. The fall is **₦12 million**.
+
+Option ₦8 million is the new total. Option ₦0.3 million takes 15% of the reserves. Option ₦20 million is the old total.",,no
+Economics,Financial Institutions,Money and capital markets,hard,"Kemi buys 1,000 shares at **₦12** each. A year later she receives a dividend of **₦1** a share and sells the shares at **₦14**. What is her total gain as a **percentage** of what she paid?",16.7%,25%,8.3%,21.4%,,B,"Gain = ₦2 + ₦1 = ₦3 a share: $\dfrac{3}{12} \times 100 =$ **25%**.
+
+Option 16.7% leaves out the dividend. Option 8.3% counts only the dividend. Option 21.4% divides by the selling price.",,no
+Economics,Financial Institutions,Creation of money by banks,hard,"Banks have plenty of cash, but in a deep recession they still create **little** new money. Why?",Banks are not allowed to lend in a recession,The reserve ratio is always 100% in a recession,Deposits cannot be used to make loans,Few people want or can be trusted with loans,,D,"Banks create money only when there are willing, reliable **borrowers**.
+
+Option Banks are not allowed to lend in a recession is false. Option The reserve ratio is always 100% in a recession is false. Option Deposits cannot be used to make loans is false.",,no
+Economics,Financial Institutions,Money and capital markets,hard,The government sells a **91-day treasury bill** with a face value of ₦100 for **₦97**. How does the buyer gain?,By receiving a share of the government's profit,By receiving ₦100 when the bill falls due,By using the bill to vote at company meetings,By receiving ₦97 again at the end of the period,,B,"The ₦3 **discount** is the buyer's reward for lending.
+
+Option By receiving a share of the government's profit is false, since a bill is not a share. Option By using the bill to vote at company meetings is false. Option By receiving ₦97 again at the end of the period would give no gain.",,no
+Economics,Financial Institutions,Money and capital markets,hard,A company's shares rise from ₦10 to ₦30 on the stock exchange. Does the company itself **receive** the extra ₦20 a share?,"Yes, the exchange pays it to the company","No, the gain goes to the shareholders","Yes, but only after tax is taken","No, the gain goes to the government",,B,"On the **secondary** market, investors buy from each other, not from the company.
+
+Option Yes, the exchange pays it to the company is false. Option Yes, but only after tax is taken is false. Option No, the gain goes to the government is false.",,no

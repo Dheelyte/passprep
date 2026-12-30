@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,National Income,National income concepts,easy,The value of all final goods and services produced **within a country** in a year is,net national product,gross domestic product,disposable income,balance of payments,,B,"It counts output made in the country by **citizens and foreigners** alike.
+
+Option net national product takes away depreciation and adds net income from abroad. Option disposable income is what people have left after tax. Option balance of payments records dealings with other countries.",,no
+Economics,National Income,National income concepts,easy,National income divided by **total population** is,personal income,per capita income,real income,gross income,,B,"It is the **average** income of a person in the country.
+
+Option personal income is what one individual receives. Option real income is income measured by what it can buy. Option gross income is income before deductions.",,no
+Economics,National Income,National income concepts,easy,Income left after **income tax** has been paid is called,disposable income,gross income,national income,transfer income,,A,"It can be **spent or saved**.
+
+Option gross income is income before tax. Option national income is the income of the whole country. Option transfer income is received without producing anything.",,no
+Economics,National Income,National income concepts,easy,The wearing out of **machines and buildings** through use is,inflation,depreciation,devaluation,investment,,B,"It is also called **capital consumption**.
+
+Option inflation is a rise in the general price level. Option devaluation is a cut in the value of a currency. Option investment adds to the stock of capital.",,no
+Economics,National Income,Measuring national income,easy,"Adding up **wages, rent, interest and profit** gives national income by the",income method,output method,expenditure method,census method,,A,"These are the rewards of the four **factors of production**.
+
+Option output method adds the value added by each industry. Option expenditure method adds spending on final goods. Option census method is not a way to measure national income.",,no
+Economics,National Income,Measuring national income,easy,Counting the same output **more than once** is called,depreciation,deflation,double taxation,double counting,,D,"It is avoided by adding only the **value added** at each stage.
+
+Option depreciation is the wearing out of capital. Option deflation is a fall in the general price level. Option double taxation is taxing the same income twice.",,no
+Economics,National Income,Uses of national income and standard of living,easy,The **quantity and quality** of goods and services people enjoy shows their,standard of living,cost of living,rate of exchange,birth rate,,A,"It includes food, housing, **health care** and education.
+
+Option cost of living is the money needed to buy what people normally use. Option rate of exchange is the price of one currency in another. Option birth rate is the number of births per 1,000 people.",,no
+Economics,National Income,Uses of national income and standard of living,easy,Which is a **use** of national income figures?,Finding the age of each citizen,Fixing the date of elections,Predicting the weather,Measuring the growth of the economy,,D,"They also help the government to **plan**.
+
+Option Finding the age of each citizen is done by a census. Option Fixing the date of elections is not one of their uses. Option Predicting the weather is not one of their uses.",,no
+Economics,National Income,National income concepts,medium,"GDP is **₦500 billion**, income from abroad is **₦20 billion** and income paid to foreigners is **₦45 billion**. What is **GNP**?",₦475 billion,₦525 billion,₦520 billion,₦565 billion,,A,"Net income from abroad = 20 − 45 = −25, and 500 − 25 = **₦475 billion**.
+
+Option ₦525 billion adds the ₦25 billion instead of subtracting it. Option ₦520 billion leaves out payments to foreigners. Option ₦565 billion adds both amounts.",,no
+Economics,National Income,National income concepts,medium,GNP is **₦840 billion** and depreciation is **₦60 billion**. What is the **net national product**?,₦900 billion,₦780 billion,₦840 billion,₦60 billion,,B,"NNP = GNP − depreciation = **₦780 billion**.
+
+Option ₦900 billion adds depreciation. Option ₦840 billion is the GNP. Option ₦60 billion is the depreciation.",,no
+Economics,National Income,National income concepts,medium,A country has a national income of **₦90 trillion** and **200 million** people. What is its **per capita income**?,"₦45,000","₦4,500,000","₦450,000","₦180,000",,C,"90,000,000,000,000 ÷ 200,000,000 = **₦450,000**.
+
+Option ₦45,000 has one zero too few. Option ₦4,500,000 has one zero too many. Option ₦180,000 multiplies 90 by 2 instead of dividing.",,no
+Economics,National Income,Measuring national income,medium,"In a closed economy with a government, consumption is **₦350 billion**, investment is **₦120 billion** and government spending is **₦160 billion**. What is the **GDP**?",₦470 billion,₦510 billion,₦630 billion,₦390 billion,,C,"C + I + G = 350 + 120 + 160 = **₦630 billion**.
+
+Option ₦470 billion leaves out government spending. Option ₦510 billion leaves out investment. Option ₦390 billion subtracts investment instead of adding it.",,no
+Economics,National Income,Measuring national income,medium,"A farmer sells cotton for **₦100**. A spinner turns it into yarn sold at **₦180**, a weaver makes cloth sold at **₦300**, and a tailor sells the dress for **₦500**. What is the **total value added**?","₦1,080",₦500,₦400,₦200,,B,"100 + 80 + 120 + 200 = **₦500**, which is the value of the final good.
+
+Option ₦1,080 counts the cotton, yarn and cloth more than once. Option ₦400 leaves out the farmer's value added. Option ₦200 is the tailor's value added.",,no
+Economics,National Income,Measuring national income,medium,Why are **pensions and gifts** left out of national income?,Nothing is produced in return for them,They are too small to be counted,They are paid only to foreigners,They are counted under exports,,A,"They are **transfer payments**: money is only moved from one person to another.
+
+Option They are too small to be counted is not the reason. Option They are paid only to foreigners is false. Option They are counted under exports is false.",,no
+Economics,National Income,Measuring national income,medium,Which of these makes national income **hard to measure** in Nigeria?,All traders keep full records,Many farmers eat what they grow,Everything is sold for money,There are too many trained statisticians,,B,"**Subsistence** output is not sold, so its value must be guessed.
+
+Option All traders keep full records would make it easier. Option Everything is sold for money would make it easier. Option There are too many trained statisticians is false.",,no
+Economics,National Income,Uses of national income and standard of living,medium,Why may **per capita income** give a false picture of how people live?,It hides how unequally income is shared,It is worked out for each person separately,It leaves out all the rich people,It is always equal to the lowest income,,A,"A few very rich people can **pull up** the average.
+
+Option It is worked out for each person separately is false, since it is an average. Option It leaves out all the rich people is false. Option It is always equal to the lowest income is false.",,no
+Economics,National Income,National income concepts,medium,**Real** national income differs from **nominal** national income because it,leaves out the income of the poor,includes only gold and silver,removes the effect of price changes,is measured only in dollars,,C,"It shows whether more **goods and services** were really produced.
+
+Option leaves out the income of the poor is false. Option includes only gold and silver is false. Option is measured only in dollars is false.",,no
+Economics,National Income,National income concepts,medium,What must be done to change NNP at **market prices** into NNP at **factor cost**?,Subtract indirect taxes and add subsidies,Add indirect taxes and subtract subsidies,Subtract depreciation,Add net income from abroad,,A,"Taxes raise market prices **above** what factors receive, and subsidies lower them.
+
+Option Add indirect taxes and subtract subsidies reverses both steps. Option Subtract depreciation changes gross into net. Option Add net income from abroad changes domestic into national.",,no
+Economics,National Income,Uses of national income and standard of living,medium,"If the **cost of living** rises and incomes do not, the standard of living will",rise,stay the same,be impossible to measure,fall,,D,"The same income buys **fewer** goods and services.
+
+Option rise is the opposite. Option stay the same would need incomes to rise as well. Option be impossible to measure is false.",,no
+Economics,National Income,Measuring national income,hard,"Use these figures (₦ billion): consumption 400, investment 150, government spending 180, exports 120, imports 90, net income from abroad −20, depreciation 40. What is the **net national product**?",₦760 billion,₦740 billion,₦700 billion,₦880 billion,,C,"GDP = 400 + 150 + 180 + (120 − 90) = 760. GNP = 740. NNP = 740 − 40 = **₦700 billion**.
+
+Option ₦760 billion is the GDP. Option ₦740 billion is the GNP. Option ₦880 billion adds imports instead of subtracting them, and then makes the other two adjustments.",,no
+Economics,National Income,National income concepts,hard,Nominal GDP rose from **₦200 billion to ₦264 billion** while the price index rose from **100 to 120**. By what percentage did **real** GDP rise?,32%,20%,12%,10%,,D,"Real GDP = $\dfrac{264}{120} \times 100 =$ ₦220 billion, a rise of $\dfrac{20}{200} =$ **10%**.
+
+Option 32% is the rise in nominal GDP. Option 20% is the rise in prices. Option 12% subtracts the rise in prices from the rise in nominal GDP.",,no
+Economics,National Income,Uses of national income and standard of living,hard,"A country's real national income grows by **5%** in a year, while its population grows by **5%**. If per capita income was ₦300,000, what is it now?","₦315,000","₦285,000","₦330,000","₦300,000",,D,"Income and population grew **at the same rate**, so the average did not change.
+
+Option ₦315,000 ignores the growth of population. Option ₦285,000 ignores the growth of income. Option ₦330,000 adds the two rates.",,no
+Economics,National Income,National income concepts,hard,NNP at market prices is **₦620 billion**. Indirect taxes are **₦70 billion** and subsidies **₦15 billion**. What is **national income** (NNP at factor cost)?,₦675 billion,₦535 billion,₦565 billion,₦550 billion,,C,"620 − 70 + 15 = **₦565 billion**.
+
+Option ₦675 billion adds the taxes and subtracts the subsidies. Option ₦535 billion subtracts both. Option ₦550 billion leaves out the subsidies.",,no
+Economics,National Income,Uses of national income and standard of living,hard,"Country A has a higher per capita income than Country B, yet its people have **shorter lives and less schooling**. What does this suggest?",Country B must have a higher national income,Country A has no rich people,Per capita income was never worked out,Income alone does not measure welfare,,D,"Health, education and the **sharing** of income matter too.
+
+Option Country B must have a higher national income does not follow from the facts. Option Country A has no rich people does not follow from the facts. Option Per capita income was never worked out contradicts the question.",,no
+Economics,National Income,National income concepts,hard,A French company makes tyres in **Lagos** and sends part of its profit to France. How is this profit treated in Nigeria's accounts?,It is in Nigeria's GNP but not in its GDP,It is in both Nigeria's GDP and its GNP,It is in Nigeria's GDP but not in its GNP,It is in neither of the two,,C,"GDP is about **where** goods are made. GNP is about **whose** resources make them.
+
+Option It is in Nigeria's GNP but not in its GDP reverses the two. Option It is in both Nigeria's GDP and its GNP is wrong because the profit belongs to foreigners. Option It is in neither of the two is wrong because the tyres are made in Nigeria.",,no
+Economics,National Income,Measuring national income,hard,Mrs Eze is paid to cook in a restaurant. She leaves to cook **unpaid at home**. What happens to measured national income?,"It rises, because she cooks for her family","It does not change, because cooking is still done","It falls, because she no longer eats","It falls, although cooking is still done",,D,"**Unpaid** housework is not counted in national income.
+
+Option It rises, because she cooks for her family is wrong because unpaid work is not counted. Option It does not change, because cooking is still done is wrong because paid work has ended. Option It falls, because she no longer eats is false.",,no

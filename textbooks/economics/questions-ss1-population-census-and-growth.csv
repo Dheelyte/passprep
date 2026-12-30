@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Population,Population census,easy,The official **counting of all the people** in a country at a given time is a,population density,market survey,population census,general election,,C,"It also collects facts such as **age, sex and occupation**.
+
+Option population density is the number of people per square kilometre. Option market survey collects facts about buyers and goods. Option general election is held to choose leaders.",,no
+Economics,Population,Population census,easy,A population census is **usually** held every,2 years,10 years,5 years,50 years,,B,"Regular counts make it possible to work out the **rate of growth**.
+
+Option 2 years would be far too costly. Option 5 years is more often than most countries manage. Option 50 years is too long, since the figures would be out of date.",,no
+Economics,Population,Population size and growth,easy,"The number of live births per 1,000 people in a year is the",birth rate,death rate,growth rate,dependency ratio,,A,"It is also called the **natality** rate.
+
+Option death rate is the number of deaths per 1,000 people in a year. Option growth rate takes births, deaths and migration into account. Option dependency ratio compares dependants with workers.",,no
+Economics,Population,Population size and growth,easy,The movement of people **out of** their own country to live in another is,emigration,immigration,urbanisation,importation,,A,"Emigration **reduces** a country's population.
+
+Option immigration is movement into a country. Option urbanisation is the growth of towns and cities. Option importation is the bringing in of goods.",,no
+Economics,Population,Population size and growth,easy,The movement of people from **villages to towns** is called,urban-rural migration,international migration,seasonal migration,rural-urban migration,,D,"Many young people move to look for **jobs** and better amenities.
+
+Option urban-rural migration is movement from towns to villages. Option international migration is movement from one country to another. Option seasonal migration is movement at certain times of the year.",,no
+Economics,Population,Population size and growth,easy,The number of people living in each **square kilometre** of land is the,population census,birth rate,optimum population,population density,,D,"Population density = total population ÷ **land area**.
+
+Option population census is the counting of the people. Option birth rate is the number of births per 1,000 people. Option optimum population is the size that gives the highest output per head.",,no
+Economics,Population,Population size and growth,easy,Which three things **directly** change the size of a country's population?,"Prices, incomes and taxes","Births, deaths and migration","Land, labour and capital","Imports, exports and savings",,B,"Births and immigration **add** people. Deaths and emigration take them away.
+
+Option Prices, incomes and taxes affect the economy but do not directly change the number of people. Option Land, labour and capital are factors of production. Option Imports, exports and savings are part of trade and finance.",,no
+Economics,Population,Population census,easy,Which is a **use** of census figures?,Fixing the daily price of crude oil,Forecasting the weather,Printing more banknotes,Planning schools and hospitals,,D,"The government must know **how many** people live in each place.
+
+Option Fixing the daily price of crude oil is decided by the world market. Option Forecasting the weather is the work of meteorologists. Option Printing more banknotes is the work of the Central Bank.",,no
+Economics,Population,Population census,medium,A census that counts **only the people present** in a place on census day is called,de facto,de jure,ad hoc,ex officio,,A,"*De facto* means ""**in fact**"": people are counted where they are found.
+
+Option de jure counts people by their usual place of residence, present or not. Option ad hoc means made for one special purpose. Option ex officio means by virtue of one's office.",,no
+Economics,Population,Population census,medium,"In a **de jure** census, a trader who is travelling on census day is",counted at the usual home,counted in the town being visited,left out of the count completely,"counted twice, at home and away",,A,"People are counted by **permanent residence**, even if they are away.
+
+Option counted in the town being visited is what happens in a de facto census. Option left out of the count completely would make the count wrong. Option counted twice, at home and away would make the count wrong.",,no
+Economics,Population,Population census,medium,Which is a **problem** of taking a census in Nigeria?,There are too few people to count,People have no homes or families,The law does not allow a census,Some areas are hard to reach,,D,"Lack of money, few trained **enumerators** and false figures are also problems.
+
+Option There are too few people to count is false. Option People have no homes or families is false. Option The law does not allow a census is false.",,no
+Economics,Population,Population census,medium,Why may some communities **inflate** their census figures?,To pay more tax to the government,To get more revenue and seats in parliament,To make the census cheaper to run,To help enumerators finish early,,B,"Money and **political seats** are partly shared according to population.
+
+Option To pay more tax to the government is wrong because nobody wants to pay more. Option To make the census cheaper to run is wrong because it does not cut the cost. Option To help enumerators finish early is not a reason.",,no
+Economics,Population,Population size and growth,medium,"A state has **6,000,000** people and a land area of **40,000 km²**. What is its population density?",15 people per square kilometre,240 people per square kilometre,150 people per square kilometre,"1,500 people per square kilometre",,C,"$\dfrac{6\,000\,000}{40\,000} =$ **150**.
+
+Option 15 people per square kilometre has one zero too few. Option 240 people per square kilometre multiplies 6 by 40 instead of dividing. Option 1,500 people per square kilometre has one zero too many.",,no
+Economics,Population,Population size and growth,medium,"In a year, a country has 900,000 births, 400,000 deaths, 60,000 immigrants and 110,000 emigrants. By how much does its population **grow**?","450,000","500,000","550,000","960,000",,A,"Natural increase = 500,000. Net migration = 60,000 − 110,000 = −50,000. Growth = **450,000**.
+
+Option 500,000 ignores migration. Option 550,000 adds the emigrants and subtracts the immigrants. Option 960,000 leaves out deaths and emigrants.",,no
+Economics,Population,Population size and growth,medium,"A country's birth rate is **38 per 1,000** and its death rate is **13 per 1,000**. What is its rate of **natural increase**?",25%,5.1%,2.5%,3.8%,,C,"38 − 13 = 25 per 1,000, which is **2.5%**.
+
+Option 25% forgets that the rates are per 1,000, not per 100. Option 5.1% adds the two rates. Option 3.8% is the birth rate only.",,no
+Economics,Population,Population size and growth,medium,Better **medical services** usually raise the rate of population growth because they,increase emigration,reduce the birth rate at once,reduce the supply of food,reduce the death rate,,D,"Fewer children die, and people live **longer**.
+
+Option increase emigration is wrong because health care does not push people away. Option reduce the birth rate at once is wrong because birth rates fall slowly, if at all. Option reduce the supply of food is false.",,no
+Economics,Population,Population size and growth,medium,Which is an **effect** of rural-urban migration on the **villages** people leave?,Overcrowded housing,Traffic jams,More pressure on city hospitals,Fewer young people to work on farms,,D,"Food **production** may fall as able-bodied youths leave.
+
+Option Overcrowded housing is a problem of the towns. Option Traffic jams are a problem of the towns. Option More pressure on city hospitals is a problem of the towns.",,no
+Economics,Population,Population size and growth,medium,Which policy would best **reduce** rural-urban migration?,Building more houses in the cities only,Closing down rural schools and clinics,Providing jobs and amenities in rural areas,Paying lower prices to farmers,,C,"People move mainly because villages lack **work, water, power and good schools**.
+
+Option Building more houses in the cities only would attract more people to the cities. Option Closing down rural schools and clinics would push more people out. Option Paying lower prices to farmers would make rural life harder.",,no
+Economics,Population,Population size and growth,medium,Which is an **advantage** of a large population?,Pressure on schools and hospitals,A large market for goods,Traffic congestion,High unemployment,,B,"It also provides a large **labour force**.
+
+Option Pressure on schools and hospitals is a disadvantage. Option Traffic congestion is a disadvantage. Option High unemployment is a disadvantage.",,no
+Economics,Population,Population size and growth,hard,"A country had 60 million people. In the next ten years, it had 25 million births, 9 million deaths, 3 million immigrants and 7 million emigrants. By what **percentage** did the population grow?",12%,26.7%,20%,16.7%,,C,"Growth = 25 − 9 + 3 − 7 = 12 million: $\dfrac{12}{60} \times 100 =$ **20%**.
+
+Option 12% gives the growth in millions as a percentage. Option 26.7% ignores migration. Option 16.7% divides by the new population.",,no
+Economics,Population,Population size and growth,hard,"The population density of a district is **250 people per km²**, and its land area is **1,600 km²**. If the population rises by 100,000, what is the **new** density?",62.5 people per square kilometre,312.5 people per square kilometre,350 people per square kilometre,250 people per square kilometre,,B,"Old population = 250 × 1,600 = 400,000. New density = 500,000 ÷ 1,600 = **312.5**.
+
+Option 62.5 people per square kilometre is only the increase in density. Option 350 people per square kilometre adds 100 to the old density. Option 250 people per square kilometre is the old density.",,no
+Economics,Population,Population size and growth,hard,"A town of **200,000** people grows by **10%** in one period and by **10%** again in the next. What is its population after the two periods?","240,000","220,000","204,000","242,000",,D,"200,000 × 1.1 = 220,000, and 220,000 × 1.1 = **242,000**.
+
+Option 240,000 adds 20% of the first figure, forgetting that the second 10% is taken on a larger number. Option 220,000 is the population after one period. Option 204,000 adds 1% twice.",,no
+Economics,Population,Population size and growth,hard,"A country's birth rate **falls**, yet its population still grows quickly. Which explains this best?",More people are leaving than entering the country,The death rate has fallen even faster,The death rate has risen above the birth rate,A census was not taken in that year,,B,"Growth depends on the **gap** between births and deaths, and on migration.
+
+Option More people are leaving than entering the country would slow the growth. Option The death rate has risen above the birth rate would make the population fall. Option A census was not taken in that year has no effect on real growth.",,no
+Economics,Population,Population census,hard,Why must a census be taken **everywhere at the same time**?,To make the enumerators' work last longer,To allow each state to choose its own total,To stop people from being counted twice or missed,To avoid the need to train the enumerators,,C,"People **move about**, so counting on different days would cause errors.
+
+Option To make the enumerators' work last longer is not a purpose. Option To allow each state to choose its own total would make the figures false. Option To avoid the need to train the enumerators is wrong because training is still needed.",,no
+Economics,Population,Population size and growth,hard,"Two states have the **same population**, but State X is twice as large in area as State Y. How do their densities compare?",X has half the density of Y,X has twice the density of Y,They have the same density,X has four times the density of Y,,A,"With the same population, twice the **area** means half as many people in each km².
+
+Option X has twice the density of Y reverses the relationship. Option They have the same density ignores the difference in area. Option X has four times the density of Y is wrong because density falls as area rises.",,no
+Economics,Population,Population census,hard,A planner wants to know how many **new primary schools** a state needs. Which census information is most useful?,Sex distribution,Occupational distribution,Age distribution,Total population only,,C,"The number of **young children** shows how many school places are needed.
+
+Option Sex distribution shows only the numbers of males and females. Option Occupational distribution shows the kinds of work people do. Option Total population only does not show how many are children.",,no

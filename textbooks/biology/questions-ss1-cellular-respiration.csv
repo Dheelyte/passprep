@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Cell Biology,Cellular respiration,easy,Which substance is the main food **broken down** in cell respiration?,Cellulose,Water,Oxygen,Glucose,,D,"**Glucose** is oxidised step by step to release energy.
+
+Option Cellulose is a building material of plant cell walls. Option Water is a product of aerobic respiration. Option Oxygen is used up, but it is not the food.",,no
+Biology,Cell Biology,Cellular respiration,easy,Which gas is **given out** in aerobic respiration?,Oxygen,Nitrogen,Carbon dioxide,Hydrogen,,C,"Glucose and oxygen form **carbon dioxide** and water, and energy is released.
+
+Option Oxygen is taken in. Option Nitrogen takes no part in respiration. Option Hydrogen gas is not given out.",,no
+Biology,Cell Biology,Cellular respiration,easy,What is respiration **without oxygen** called?,Aerobic respiration,Anaerobic respiration,Photosynthesis,Transpiration,,B,"The prefix *an-* means **without**.
+
+Option Aerobic respiration uses oxygen. Option Photosynthesis makes food and does not break it down. Option Transpiration is the loss of water vapour from leaves.",,no
+Biology,Cell Biology,Cellular respiration,easy,What does **yeast** produce when it respires without oxygen?,Ethanol and carbon dioxide,Lactic acid only,Oxygen and water,Glucose and water,,A,"This is called **alcoholic fermentation**. It is used in brewing and baking.
+
+Option Lactic acid only is produced by animal muscles. Option Oxygen and water are not the products of fermentation. Option Glucose and water is wrong because glucose is used up.",,no
+Biology,Cell Biology,Cellular respiration,easy,Which substance turns **milky** when carbon dioxide is passed through it?,Iodine solution,Distilled water,Millon's reagent,Lime water,,D,"**Lime water** is the usual test for carbon dioxide.
+
+Option Iodine solution is used to test for starch. Option Distilled water does not turn milky. Option Millon's reagent is used to test for protein.",,no
+Biology,Cell Biology,Cellular respiration,easy,In which form is energy **stored for immediate use** in a cell?,DNA,ATP,Cellulose,Haemoglobin,,B,"**ATP** (adenosine triphosphate) releases energy quickly when one phosphate group breaks off.
+
+Option DNA stores hereditary information. Option Cellulose is a building material. Option Haemoglobin carries oxygen in the blood.",,no
+Biology,Cell Biology,Cellular respiration,easy,In which organelle does most of **aerobic respiration** take place?,Chloroplast,Mitochondrion,Golgi apparatus,Nucleus,,B,"The first steps happen in the cytoplasm, and the rest in the **mitochondria**.
+
+Option Chloroplast is where photosynthesis takes place. Option Golgi apparatus packs materials. Option Nucleus controls the cell.",,no
+Biology,Cell Biology,Cellular respiration,easy,When do living things **respire**?,All the time,Only during the day,Only at night,Only when they are moving,,A,"Cells need **energy** every moment to stay alive.
+
+Option Only during the day is wrong because respiration does not need light. Option Only at night is a common mistake about plants. Option Only when they are moving is wrong because energy is also needed at rest.",,no
+Biology,Cell Biology,Cellular respiration,medium,What is the breakdown of glucose to **pyruvic acid** called?,Glycolysis,The Krebs cycle,Photolysis,Hydrolysis of starch,,A,"**Glycolysis** happens in the cytoplasm and does not need oxygen.
+
+Option The Krebs cycle comes after glycolysis and takes place in the mitochondria. Option Photolysis is the splitting of water in photosynthesis. Option Hydrolysis of starch makes sugar from starch.",,no
+Biology,Cell Biology,Cellular respiration,medium,Why do an athlete's leg muscles **ache** after a fast race?,They have stored too much oxygen,They have produced ethanol,They have stopped respiring,Lactic acid has collected in them,,D,"The blood could not bring oxygen fast enough, so the muscles respired **anaerobically**.
+
+Option They have stored too much oxygen is wrong because they were short of oxygen. Option They have produced ethanol is wrong because animal cells make lactic acid, not ethanol. Option They have stopped respiring is wrong because living cells always respire.",,no
+Biology,Cell Biology,Cellular respiration,medium,What is an **oxygen debt**?,The oxygen stored in the lungs,The oxygen lost by sweating,The extra oxygen needed to remove lactic acid,The oxygen made during exercise,,C,"This is why a person keeps **breathing fast** for some time after hard exercise.
+
+Option The oxygen stored in the lungs is not what the term means. Option The oxygen lost by sweating is wrong because oxygen is not lost in sweat. Option The oxygen made during exercise is wrong because the body does not make oxygen.",,no
+Biology,Cell Biology,Cellular respiration,medium,Why does aerobic respiration give **much more energy** than anaerobic respiration?,More glucose molecules are used,It happens at a higher temperature,Glucose is broken down completely,It does not need enzymes,,C,"In anaerobic respiration, much energy stays locked up in the **ethanol or lactic acid**.
+
+Option More glucose molecules are used is wrong because the comparison is for the same amount of glucose. Option It happens at a higher temperature is wrong because both take place at normal cell temperature. Option It does not need enzymes is wrong because both need enzymes.",,no
+Biology,Cell Biology,Cellular respiration,medium,Germinating seeds are placed in a **vacuum flask** with a thermometer. What will the thermometer show after a day?,A rise in temperature,A fall in temperature,No change at all,A rise only if there is light,,A,"The seeds respire quickly, and some of the energy is given out as **heat**.
+
+Option A fall in temperature is wrong because respiration releases heat. Option No change at all is what you would see with boiled seeds. Option A rise only if there is light is wrong because respiration does not need light.",,no
+Biology,Cell Biology,Cellular respiration,medium,"In the experiment with germinating seeds, why is a second flask set up with **boiled seeds**?",To make the live seeds germinate faster,"As a control, because dead seeds do not respire",To supply the live seeds with carbon dioxide,To keep the first flask warm,,B,"Any difference between the flasks must then be due to **living** seeds.
+
+Option To make the live seeds germinate faster is wrong because the flasks are separate. Option To supply the live seeds with carbon dioxide is wrong because dead seeds give out none. Option To keep the first flask warm is not the purpose of a control.",,no
+Biology,Cell Biology,Cellular respiration,medium,"In bread making, why does the dough **rise** after yeast is added?",Bubbles of carbon dioxide form in it,The flour absorbs oxygen,The yeast cells grow very large,The starch turns to protein,,A,"Yeast ferments the sugar in the dough. Baking then drives off the **ethanol**.
+
+Option The flour absorbs oxygen is wrong because the gas comes from the yeast. Option The yeast cells grow very large is wrong because the gas bubbles make the dough rise. Option The starch turns to protein is not possible.",,no
+Biology,Cell Biology,Cellular respiration,medium,Air is passed through **sodium hydroxide** solution before it reaches a jar holding a mouse. Why?,To remove oxygen from the air,To warm the air,To remove carbon dioxide from the air,To add water vapour to the air,,C,"Any carbon dioxide found **after** the jar must then have come from the mouse.
+
+Option To remove oxygen from the air would kill the mouse, and sodium hydroxide does not do this. Option To warm the air is not the purpose. Option To add water vapour to the air is not the purpose.",,no
+Biology,Cell Biology,Cellular respiration,medium,Which is a **similarity** between burning sugar and respiration?,Both need enzymes,Both release the energy all at once,Both take place at a high temperature,Both release energy and carbon dioxide,,D,"In both, the sugar is **oxidised**.
+
+Option Both need enzymes is wrong because burning needs no enzymes. Option Both release the energy all at once is wrong because respiration releases it in small steps. Option Both take place at a high temperature is wrong because respiration takes place at body temperature.",,no
+Biology,Cell Biology,Cellular respiration,medium,Which activity of the body does **not** use energy from respiration?,Diffusion of oxygen into the blood,Contraction of muscles,Building proteins from amino acids,Active transport of salts,,A,"**Diffusion** happens because of the movement of the particles themselves.
+
+Option Contraction of muscles uses ATP. Option Building proteins from amino acids uses ATP. Option Active transport of salts uses ATP.",,no
+Biology,Cell Biology,Cellular respiration,medium,How does **photosynthesis** differ from respiration?,Photosynthesis uses oxygen and respiration makes it,Photosynthesis happens in all cells and respiration only in green cells,Photosynthesis happens at night and respiration by day,Photosynthesis stores energy and respiration releases it,,D,"Photosynthesis **builds** glucose, and respiration breaks it down.
+
+Option Photosynthesis uses oxygen and respiration makes it is the wrong way round. Option Photosynthesis happens in all cells and respiration only in green cells is the wrong way round. Option Photosynthesis happens at night and respiration by day is wrong because photosynthesis needs light and respiration goes on all the time.",,no
+Biology,Cell Biology,Cellular respiration,hard,Germinating seeds took in 50 cm³ of oxygen and gave out 35 cm³ of carbon dioxide. What is their **respiratory quotient** (RQ)?,1.43,15,0.35,0.7,,D,"RQ = carbon dioxide given out ÷ oxygen taken in = $35 \div 50 = 0.7$.
+
+Option 1.43 divides oxygen by carbon dioxide. Option 15 subtracts the volumes. Option 0.35 divides 35 by 100.",,no
+Biology,Cell Biology,Cellular respiration,hard,The respiratory quotient (RQ) of an animal is found to be **1.0**. Which food is it mainly using?,Fat,Carbohydrate,Protein,Vitamins,,B,"For glucose, 6 molecules of oxygen are used for every 6 of carbon dioxide formed, so RQ = **1.0**.
+
+Option Fat gives an RQ of about 0.7. Option Protein gives an RQ of about 0.9. Option Vitamins are not used as an energy source.",,no
+Biology,Cell Biology,Cellular respiration,hard,In which order do these take place when glucose is **respired aerobically**?,"Krebs cycle, glycolysis, transfer of hydrogen to oxygen","Transfer of hydrogen to oxygen, glycolysis, Krebs cycle","Glycolysis, Krebs cycle, transfer of hydrogen to oxygen","Glycolysis, transfer of hydrogen to oxygen, Krebs cycle",,C,"Glycolysis makes pyruvic acid. This enters the **mitochondrion**, where hydrogen is removed and finally joins with oxygen to form water.
+
+Option Krebs cycle, glycolysis, transfer of hydrogen to oxygen is wrong because glycolysis comes first. Option Transfer of hydrogen to oxygen, glycolysis, Krebs cycle is wrong because joining hydrogen with oxygen is the last step. Option Glycolysis, transfer of hydrogen to oxygen, Krebs cycle is wrong because the Krebs cycle supplies most of the hydrogen.",,no
+Biology,Cell Biology,Cellular respiration,hard,"In school books, one glucose molecule gives **38 ATP** in aerobic respiration and **2 ATP** in anaerobic respiration. How many times more ATP does aerobic respiration give?",36,19,76,40,,B,"$38 \div 2 = 19$ times.
+
+Option 36 subtracts instead of dividing. Option 76 multiplies instead of dividing. Option 40 adds the two numbers.",,no
+Biology,Cell Biology,Cellular respiration,hard,A thin layer of **paraffin oil** is placed on top of a glucose and yeast mixture. What is it for?,To give the yeast more food,To absorb the carbon dioxide,To keep out oxygen,To kill the yeast,,C,"The yeast must then respire **anaerobically**. The water is boiled and cooled first to drive out dissolved air.
+
+Option To give the yeast more food is wrong because the yeast uses the glucose. Option To absorb the carbon dioxide is wrong because the gas must reach the lime water. Option To kill the yeast is wrong because living yeast is needed.",,no
+Biology,Cell Biology,Cellular respiration,hard,"A plant's roots stand in **waterlogged** soil for many days, and the plant dies. What is the best explanation?",The roots take in too much oxygen from the water,"The roots lack oxygen, and the ethanol they make poisons them",The roots cannot photosynthesise in water,The roots stop taking in carbon dioxide,,B,"Plant cells can respire anaerobically for only a **short time**.
+
+Option The roots take in too much oxygen from the water is wrong because waterlogged soil has very little oxygen. Option The roots cannot photosynthesise in water is wrong because roots do not photosynthesise at all. Option The roots stop taking in carbon dioxide is wrong because roots do not need to take it in.",,no
+Biology,Cell Biology,Cellular respiration,hard,About 40% of the energy in glucose goes into ATP. What happens to **most of the rest**?,It is stored as starch,It is destroyed,It is given out as light,It is given out as heat,,D,"Birds and mammals use this **heat** to keep their bodies warm.
+
+Option It is stored as starch is wrong because respiration breaks food down. Option It is destroyed is wrong because energy cannot be destroyed. Option It is given out as light is true of only a few organisms, such as fireflies.",,no

@@ -1,0 +1,99 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,An arrangement of facts or figures in **rows and columns** is a,pie chart,histogram,table,line graph,,C,"A **table** makes data easy to read and compare.
+
+Option pie chart is a circle divided into sectors. Option histogram is made of touching rectangles. Option line graph joins points with a line.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,A **circle divided into sectors** to show the parts of a whole is a,bar chart,pictogram,histogram,pie chart,,D,"Each sector's angle is **proportional** to the quantity it represents.
+
+Option bar chart uses separate bars of equal width. Option pictogram uses small pictures. Option histogram uses rectangles that touch.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,What do all the angles of a **pie chart** add up to?,100°,360°,180°,90°,,B,"A full circle has **360 degrees**.
+
+Option 100° confuses degrees with percentages, which add up to 100%. Option 180° is a half circle. Option 90° is a quarter circle.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,"Data shown by **small drawings** of the items, such as one bag for every 100 bags of rice, is a",pie chart,line graph,table,pictogram,,D,"A **key** tells the reader what each picture stands for.
+
+Option pie chart uses sectors of a circle. Option line graph uses points joined by a line. Option table uses rows and columns.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,"In a **bar chart**, the bars should",have different widths and touch one another,"have equal width, with gaps between them",all have the same length,be drawn inside a circle,,B,"The **length** of each bar shows the size of the quantity.
+
+Option have different widths and touch one another is not how a bar chart is drawn. Option all have the same length would show that every quantity is equal. Option be drawn inside a circle describes a pie chart.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,Which graph best shows how the price of rice has **changed over ten years**?,Line graph,Pie chart,Pictogram,Frequency table,,A,"A **line graph** shows continuous change over time.
+
+Option Pie chart shows shares of a whole at one time. Option Pictogram compares items but does not show a trend clearly. Option Frequency table shows how often values occur.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,"In a pictogram, one drawing of a basket stands for **50 baskets** of tomatoes. How many baskets do **7** drawings show?",350 baskets,57 baskets,300 baskets,750 baskets,,A,"7 × 50 = **350**.
+
+Option 57 baskets adds 7 and 50 instead of multiplying. Option 300 baskets multiplies 50 by 6. Option 750 baskets just writes 7 in front of 50.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",easy,"On a graph, the **horizontal** line is called the",y-axis,x-axis,origin,scale,,B,"The vertical line is the **y-axis**.
+
+Option y-axis is the vertical line. Option origin is the point where the two axes meet. Option scale tells what each length on an axis stands for.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,A country earns ₦90 billion from cocoa out of total exports of ₦360 billion. What **angle** represents cocoa on a pie chart?,25°,270°,45°,90°,,D,"Angle $= \dfrac{90}{360} \times 360° =$ **90°**.
+
+Option 25° is the percentage, not the angle. Option 270° is the angle for all the other exports. Option 45° is half of the correct angle.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,A state spends 25% of its budget on **education**. What is the angle of the education sector on a pie chart?,90°,25°,45°,250°,,A,"25% of 360° $= \dfrac{25}{100} \times 360° =$ **90°**.
+
+Option 25° uses the percentage as the angle. Option 45° takes 25% of 180°. Option 250° takes 25% of 1,000.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"On a pie chart of a family's spending of **₦180,000**, the sector for food has an angle of **140°**. How much is spent on food?","₦110,000","₦14,000","₦252,000","₦70,000",,D,"$\dfrac{140}{360} \times$ ₦180,000 = **₦70,000**.
+
+Option ₦110,000 is the amount spent on everything else. Option ₦14,000 multiplies 140 by 100. Option ₦252,000 treats 140 as a percentage.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"The table shows a firm's output.
+
+| Year | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|
+| Bags | 400 | 500 | 450 | 650 |
+
+What was the **total** output for the four years?","2,000 bags","1,350 bags",500 bags,250 bags,,A,"400 + 500 + 450 + 650 = **2,000**.
+
+Option 1,350 bags leaves out 2024. Option 500 bags is the average for a year. Option 250 bags is the rise from 2021 to 2024.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"Sales rose from **₦400,000** in one year to **₦500,000** in the next. What was the percentage increase?",20%,80%,25%,125%,,C,"$\dfrac{100\,000}{400\,000} \times 100 =$ **25%**.
+
+Option 20% divides by the new figure instead of the old one. Option 80% is the old figure as a percentage of the new one. Option 125% is the new figure as a percentage of the old one.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,How does a **histogram** differ from a bar chart?,It has a gap between every two bars,It is drawn as a circle with sectors,It uses pictures instead of rectangles,Its rectangles touch one another,,D,"A histogram shows a **frequency distribution**, so there are no gaps between the rectangles.
+
+Option It has a gap between every two bars describes a bar chart. Option It is drawn as a circle with sectors describes a pie chart. Option It uses pictures instead of rectangles describes a pictogram.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"Which chart is best for showing the number of **males and females** in each of four towns, stacked in **one bar** for each town?",Component bar chart,Simple bar chart,Multiple bar chart,Line graph,,A,"Each bar is divided into **parts**, and its full height shows the total.
+
+Option Simple bar chart shows only one quantity for each town. Option Multiple bar chart puts separate bars side by side. Option Line graph is used mainly to show change over time.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"A chart shows exports of cocoa from **three cities**, with a group of three bars side by side for **each year**. It is a",simple bar chart,component bar chart,pie chart,multiple bar chart,,D,"Bars placed **side by side** make it easy to compare the cities in each year.
+
+Option simple bar chart has only one bar for each year. Option component bar chart stacks the parts in one bar. Option pie chart has sectors, not bars.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,Why must a table have a **title** and show its **units**?,So that the figures become more accurate,So that the table looks longer,So that readers know what the figures mean,So that no source needs to be given,,C,"The number 50 means nothing until we know whether it is **bags, tonnes or naira**.
+
+Option So that the figures become more accurate is wrong because a title cannot correct the figures. Option So that the table looks longer is not a purpose of a table. Option So that no source needs to be given is wrong because the source should still be stated.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,"The marks of 20 students are grouped as follows.
+
+| Mark | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|
+| Frequency | 3 | 7 | ? | 4 |
+
+What is the **missing** frequency?",14,6,10,5,,B,"The frequencies add up to 20: 20 − (3 + 7 + 4) = **6**.
+
+Option 14 is the sum of the other frequencies. Option 10 forgets to take away the last frequency. Option 5 is 20 divided by the 4 marks, but the frequencies are not equal.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",medium,A line graph of **price against quantity demanded** slopes downwards from left to right. What does this show?,"As price rises, quantity demanded rises",Price has no effect on quantity demanded,"As price rises, quantity demanded falls",Quantity demanded is always zero,,C,"A downward slope means that the two variables move in **opposite** directions.
+
+Option As price rises, quantity demanded rises would give an upward slope. Option Price has no effect on quantity demanded would give a vertical line. Option Quantity demanded is always zero would lie along the price axis.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,"A pie chart shows how a council spent its money: health 120°, roads 90°, schools 105°, others the **rest**. If ₦27 million went on **roads**, how much went on **others**?",₦45 million,₦54 million,₦13.5 million,₦27 million,,C,"Others = 360° − 315° = 45°, which is half of the 90° for roads: **₦13.5 million**.
+
+Option ₦45 million uses the angle as the amount. Option ₦54 million doubles the amount for roads instead of halving it. Option ₦27 million is the amount spent on roads.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,"On a pie chart, the sector for **rent** is 72° and stands for ₦60,000. What is the **total** income?","₦240,000","₦12,000","₦432,000","₦300,000",,D,"$\dfrac{360}{72} = 5$, so the total is 5 × ₦60,000 = **₦300,000**.
+
+Option ₦240,000 is the income left after rent. Option ₦12,000 multiplies by 72/360 instead of 360/72. Option ₦432,000 multiplies 72 by ₦6,000.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,"A pie chart shows a farm's 1,800 kg of produce. Maize takes 80° and beans take 50°. How much **more** maize than beans is there?",400 kg,150 kg,250 kg,650 kg,,B,"The difference is 30°: $\dfrac{30}{360} \times 1800 =$ **150 kg**.
+
+Option 400 kg is the amount of maize. Option 250 kg is the amount of beans. Option 650 kg adds maize and beans.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,"Loans were given to farmers ₦8 million, miners ₦7 million, bakers ₦6 million, tailors ₦4 million, drivers ₦5 million and teachers ₦10 million. What percentage went to the **primary** sector?",20%,25%,37.5%,52.5%,,C,"Farmers and miners are primary: ₦15 million out of ₦40 million = **37.5%**.
+
+Option 20% counts farmers only. Option 25% is the share of bakers and tailors, the secondary sector. Option 52.5% wrongly counts bakers as primary.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,A bar chart uses a scale of **2 cm to 500 tonnes**. One bar is **9 cm** long. What quantity does it show?,"4,500 tonnes","2,250 tonnes","9,000 tonnes","2,500 tonnes",,B,"1 cm stands for 250 tonnes, so 9 cm stands for 9 × 250 = **2,250 tonnes**.
+
+Option 4,500 tonnes treats 1 cm as 500 tonnes. Option 9,000 tonnes treats 1 cm as 1,000 tonnes. Option 2,500 tonnes is the length of a 10 cm bar.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,"The table shows a school's students.
+
+| Class | Boys | Girls |
+|---|---|---|
+| SS1 | 60 | 40 |
+| SS2 | 45 | 55 |
+| SS3 | 35 | 65 |
+
+What percentage of **all** the students are **girls**, to the nearest whole number?",47%,65%,53%,40%,,C,"Girls = 40 + 55 + 65 = 160 out of 300: $\dfrac{160}{300} \times 100 \approx$ **53%**.
+
+Option 47% is the share of boys. Option 65% uses SS3 only. Option 40% uses SS1 only.",,no
+Economics,Tools of Economic Analysis,"Tables, graphs and charts",hard,Why is a **pie chart** a poor choice for showing a country's population for each year from 1990 to 2020?,"It shows shares of one total, not a trend",It can only be used for amounts of money,It cannot be drawn without a computer,It can show no more than two items at a time,,A,"A **line graph** would show the rise from year to year clearly.
+
+Option It can only be used for amounts of money is false, since it can show shares of any total. Option It cannot be drawn without a computer is false, since a compass and protractor are enough. Option It can show no more than two items at a time is false, since it can have several sectors.",,no

@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Biology,Cell Biology,Cell theory and forms of cells,easy,Who first used the word **cell** after looking at a thin slice of cork?,Robert Hooke,Theodor Schwann,Matthias Schleiden,Charles Darwin,,A,"In 1665 **Hooke** published drawings of the small boxes he saw in cork. He was looking at the walls of dead cells.
+
+Option Theodor Schwann showed later that animals are made of cells. Option Matthias Schleiden showed later that plants are made of cells. Option Charles Darwin is known for the theory of evolution.",,no
+Biology,Cell Biology,Cell structure and organelles,easy,Which part of a cell **controls** all its activities?,Nucleus,Vacuole,Cell wall,Cytoplasm,,A,"The **nucleus** contains the chromosomes, which carry the instructions of the cell.
+
+Option Vacuole stores cell sap. Option Cell wall supports and protects a plant cell. Option Cytoplasm is where many reactions take place, under the control of the nucleus.",,no
+Biology,Cell Biology,Cell structure and organelles,easy,Which organelle is known as the **power-house** of the cell?,Ribosome,Mitochondrion,Lysosome,Chloroplast,,B,"Energy is released from food by aerobic respiration in the **mitochondria**.
+
+Option Ribosome makes proteins. Option Lysosome contains digestive enzymes. Option Chloroplast makes food in green plant cells.",,no
+Biology,Cell Biology,Cell structure and organelles,easy,Where in the cell are **proteins** made?,Vacuoles,Centrioles,Lysosomes,Ribosomes,,D,"**Ribosomes** join amino acids to form proteins.
+
+Option Vacuoles store water, food and wastes. Option Centrioles take part in the division of animal cells. Option Lysosomes break substances down.",,no
+Biology,Cell Biology,Cell theory and forms of cells,easy,"Which organism exists as a single, **free-living** cell?",*Volvox*,*Paramecium*,*Spirogyra*,*Hydra*,,B,"One cell of ***Paramecium*** carries out all the life processes.
+
+Option *Volvox* is a colony of many cells. Option *Spirogyra* is a filament of cells. Option *Hydra* is made of many cells arranged in tissues.",,no
+Biology,Cell Biology,Cell theory and forms of cells,easy,***Volvox*** is an example of which form of living cells?,A filament,A colony,A tissue,A single cell,,B,"Many similar cells are joined to form a hollow ball, or **colony**.
+
+Option A filament is a thread of cells, as in *Spirogyra*. Option A tissue is a group of similar cells inside a larger organism. Option A single cell describes *Amoeba*.",,no
+Biology,Cell Biology,Cell structure and organelles,easy,Which structure lets some substances **into and out of** a cell but keeps others out?,Cell membrane,Cell wall,Nucleolus,Chromosome,,A,"The **cell membrane** is selectively permeable.
+
+Option Cell wall lets nearly all dissolved substances pass through. Option Nucleolus is found inside the nucleus. Option Chromosome carries hereditary information.",,no
+Biology,Cell Biology,Cell structure and organelles,easy,Which part of the microscope is the specimen slide **placed on**?,Eyepiece,Mirror,Nosepiece,Stage,,D,"The slide is clipped to the **stage**, over the hole that lets light through.
+
+Option Eyepiece is the lens you look through. Option Mirror sends light up through the specimen. Option Nosepiece holds the objective lenses.",,no
+Biology,Cell Biology,Cell theory and forms of cells,medium,Which statement is part of the **cell theory**?,All cells have a cell wall,All cells come from cells that already exist,All cells contain chloroplasts,Cells can form from non-living matter,,B,"The theory also says that all living things are made of cells, and that the cell is the **basic unit** of life.
+
+Option All cells have a cell wall is wrong because animal cells have none. Option All cells contain chloroplasts is true only of the green cells of plants and some protists. Option Cells can form from non-living matter is the opposite of what the theory says.",,no
+Biology,Cell Biology,Cell theory and forms of cells,medium,What did **Schleiden and Schwann** conclude in the 1830s?,Cells contain DNA,Only plants are made of cells,Plants and animals are all made of cells,Cells arise only from other cells,,C,"Schleiden studied **plants** and Schwann studied **animals**.
+
+Option Cells contain DNA was discovered much later. Option Only plants are made of cells is wrong because Schwann showed that animals are too. Option Cells arise only from other cells was stated by Virchow in 1855.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,Which structures are found in a **plant cell** but not in an animal cell?,Ribosomes and mitochondria,A nucleus and cytoplasm,A cell membrane and centrioles,Chloroplasts and a cell wall,,D,"A plant cell also has a **large central vacuole**.
+
+Option Ribosomes and mitochondria are found in both. Option A nucleus and cytoplasm are found in both. Option A cell membrane and centrioles is wrong because both have a membrane, and centrioles are found in animal cells.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,Which structures are found in **animal** cells but not in the cells of flowering plants?,Mitochondria,Golgi bodies,Centrioles,Ribosomes,,C,"**Centrioles** help to form the spindle when an animal cell divides.
+
+Option Mitochondria are found in both. Option Golgi bodies are found in both. Option Ribosomes are found in both.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,What is the function of the **Golgi apparatus**?,It releases energy from glucose,It absorbs light energy,It carries hereditary information,It packs materials and sends them out of the cell,,D,"It puts substances such as enzymes and hormones into small **vesicles**.
+
+Option It releases energy from glucose is done by the mitochondria. Option It absorbs light energy is done by the chloroplasts. Option It carries hereditary information is done by the chromosomes.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,Which organelle contains enzymes that **digest** worn-out parts of a cell?,Ribosome,Nucleolus,Lysosome,Chloroplast,,C,"**Lysosomes** break down worn-out organelles and some harmful bacteria.
+
+Option Ribosome builds proteins. Option Nucleolus helps to make ribosomes. Option Chloroplast carries out photosynthesis.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,Which cells would you expect to contain the **most mitochondria**?,Cells on the surface of the skin,Onion skin cells,Muscle cells,Mature red blood cells,,C,"**Muscle** cells need a great deal of energy for contraction.
+
+Option Cells on the surface of the skin are dead. Option Onion skin cells are not very active. Option Mature red blood cells have no mitochondria in mammals.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,A microscope has a ×10 eyepiece and a ×40 objective. What is its **total magnification**?,×400,×50,×4,×40,,A,"Multiply the two powers: $10 \times 40 = 400$.
+
+Option ×50 adds the powers instead of multiplying. Option ×4 divides 40 by 10. Option ×40 leaves out the eyepiece.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,Which stain is commonly put on **cheek cells** to make the nucleus easier to see?,Benedict's solution,Lime water,Methylene blue,Sudan III,,C,"The **nucleus** takes up more of the dye than the rest of the cell does.
+
+Option Benedict's solution is used to test for reducing sugars. Option Lime water is used to test for carbon dioxide. Option Sudan III is used to test for fats.",,no
+Biology,Cell Biology,Cell structure and organelles,medium,What is the work of the **endoplasmic reticulum**?,Controlling cell division,Digesting bacteria,Trapping sunlight,Transporting materials within the cell,,D,"It is a system of **membranes and channels** that runs through the cytoplasm.
+
+Option Controlling cell division is done by the nucleus. Option Digesting bacteria is done by the lysosomes. Option Trapping sunlight is done by the chloroplasts.",,no
+Biology,Concept of Living Things,Levels of organisation,medium,"Epidermis, xylem and phloem are examples of **plant**",cells,tissues,organs,systems,,B,"Each **tissue** does a particular job, such as protection or transport.
+
+Option cells are the units that make up a tissue. Option organs are made of several tissues, for example a leaf. Option systems are made of several organs.",,no
+Biology,Cell Biology,Cell structure and organelles,hard,"A cell has ribosomes, a cell wall and DNA that is **not enclosed** in a membrane. What kind of cell is it?",A leaf cell,A cheek cell,A yeast cell,A bacterial cell,,D,"A cell without a true nucleus is **prokaryotic**. Bacteria and blue-green algae have such cells.
+
+Option A leaf cell has a true nucleus and chloroplasts. Option A cheek cell has a true nucleus and no cell wall. Option A yeast cell has a cell wall, but also a true nucleus.",,no
+Biology,Cell Biology,Cell structure and organelles,hard,Which sequence shows how a protein is **made and sent out** of a gland cell?,"Golgi apparatus, ribosome, cell membrane, endoplasmic reticulum","Nucleus, mitochondrion, vacuole, cell membrane","Ribosome, endoplasmic reticulum, Golgi apparatus, cell membrane","Cell membrane, Golgi apparatus, endoplasmic reticulum, ribosome",,C,"The protein is built on a **ribosome**, carried by the endoplasmic reticulum, packed by the Golgi apparatus, and released at the membrane.
+
+Option Golgi apparatus, ribosome, cell membrane, endoplasmic reticulum is wrong because packing comes after the protein is made. Option Nucleus, mitochondrion, vacuole, cell membrane leaves out the ribosome, where proteins are made. Option Cell membrane, Golgi apparatus, endoplasmic reticulum, ribosome runs backwards.",,no
+Biology,Cell Biology,Cell structure and organelles,hard,A drawing of a cell is **60 mm** long. The real cell is **0.03 mm** long. What is the magnification of the drawing?,×1.8,"×2,000",×200,"×20,000",,B,"Magnification = size of drawing ÷ real size = $60 \div 0.03 = 2000$.
+
+Option ×1.8 multiplies 60 by 0.03. Option ×200 uses 0.3 mm for the real size. Option ×20,000 uses 0.003 mm for the real size.",,no
+Biology,Cell Biology,Cell theory and forms of cells,hard,Why is *Spirogyra* called a **filament** and not a tissue?,Each cell can live on its own,Its cells have no nucleus,Its cells do different jobs,It has only one cell,,A,"The cells are **alike and independent**. A piece that breaks off can grow into a new filament.
+
+Option Its cells have no nucleus is wrong because each cell has a nucleus. Option Its cells do different jobs is wrong because the cells are all alike. Option It has only one cell is wrong because a filament has many cells.",,no
+Biology,Cell Biology,Cell structure and organelles,hard,What would happen to a cell if its **nucleus** were removed?,It would divide much faster,It would change to a bacterium,It would live normally,It would soon die and could not divide,,D,"Without the nucleus, the cell has no **instructions** for making new proteins.
+
+Option It would divide much faster is wrong because the chromosomes needed for division are gone. Option It would change to a bacterium is wrong because a cell cannot change into another kind of organism. Option It would live normally is wrong because the cell can no longer replace its enzymes.",,no
+Biology,Cell Biology,Cell theory and forms of cells,hard,How does cell **specialisation** help a many-celled organism?,Each kind of cell does its own job better,Each cell can live on its own,All the cells become alike,The cells no longer need food,,A,"This is called **division of labour**. A nerve cell, for example, is long so that it can carry messages.
+
+Option Each cell can live on its own is wrong because specialised cells depend on one another. Option All the cells become alike is the opposite of specialisation. Option The cells no longer need food is wrong because every living cell needs food.",,no
+Biology,Cell Biology,Cell structure and organelles,hard,Why can **ribosomes** not be seen with a school light microscope?,They are found only in dead cells,They are too small for it to show clearly,They cannot be stained with any dye,They move too fast to be seen,,B,"A light microscope cannot separate points closer than about **200 nm**. Ribosomes are only about 20 nm wide, so an electron microscope is needed.
+
+Option They are found only in dead cells is wrong because they are found in all living cells. Option They cannot be stained with any dye is not the real limit, which is their size. Option They move too fast to be seen is wrong because the problem is their size.",,no

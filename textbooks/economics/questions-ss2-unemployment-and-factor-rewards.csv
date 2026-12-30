@@ -1,0 +1,79 @@
+subject,topic,subtopic,difficulty,question,option_a,option_b,option_c,option_d,option_e,correct,explanation,video_url,video_free
+Economics,Labour and Factor Rewards,Unemployment,easy,People who are able and willing to work but **cannot find jobs** are,unemployed,retired,self-employed,on strike,,A,"They are part of the **labour force**.
+
+Option retired have stopped working because of age. Option self-employed work for themselves. Option on strike have jobs but have stopped work for a time.",,no
+Economics,Labour and Factor Rewards,Unemployment,easy,Farm workers with no work in the **dry season** suffer from,cyclical unemployment,voluntary unemployment,structural unemployment,seasonal unemployment,,D,"Work returns when the **rains** begin.
+
+Option cyclical unemployment is caused by a general fall in demand. Option voluntary unemployment is a choice not to work. Option structural unemployment is caused by lasting changes in industry.",,no
+Economics,Labour and Factor Rewards,Unemployment,easy,A graduate who works only **two hours a day** but wants full-time work is,fully employed,underemployed,retired,voluntarily unemployed,,B,"The person's time and **skills** are not fully used.
+
+Option fully employed is wrong because the person wants more work. Option retired is wrong because the person still works. Option voluntarily unemployed is wrong because the person has some work and wants more.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",easy,"Mrs Bello lets out her shop for **₦400,000** a year. In economics, this payment is her",wage,interest,dividend,rent,,D,"She receives it for the use of **property** that she owns.
+
+Option wage is a payment for labour. Option interest is a payment for the use of money. Option dividend is a payment to shareholders.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",easy,Money left for the owner after **all the costs** of a business have been paid is,revenue,salary,profit,principal,,C,"It can be **negative**. The owner then makes a loss.
+
+Option revenue is all the money received from sales. Option salary is a fixed payment to a worker. Option principal is the sum of money borrowed.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",easy,"Uche borrows **₦50,000** for one year at **12%** interest. How much **interest** will Uche pay?","₦56,000",₦600,"₦6,000","₦44,000",,C,"12% of 50,000 = **₦6,000**.
+
+Option ₦56,000 is the loan and the interest together. Option ₦600 misplaces the decimal point. Option ₦44,000 subtracts the interest from the loan.",,no
+Economics,Labour and Factor Rewards,Unemployment,easy,Which is an **effect** of high unemployment on a country?,A higher standard of living,More crime and poverty,More tax paid by workers,Fewer dependants for each worker,,B,"Output is also **lost**, because people who could produce are idle.
+
+Option A higher standard of living is the opposite of what happens. Option More tax paid by workers is wrong because fewer people earn incomes. Option Fewer dependants for each worker is the opposite of what happens.",,no
+Economics,Labour and Factor Rewards,Unemployment,easy,Which policy can **reduce** unemployment?,Closing down factories,Banning self-employment,Importing goods made cheaply at home,Building new industries,,D,"Skills **training** and help for small businesses also create jobs.
+
+Option Closing down factories would put more people out of work. Option Banning self-employment would put more people out of work. Option Importing goods made cheaply at home would harm local jobs.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,"A country has a labour force of **50 million**, of whom **42 million** have jobs. What is its **unemployment rate**?",19%,16%,84%,8%,,B,"Unemployed = 8 million: $\dfrac{8}{50} \times 100 =$ **16%**.
+
+Option 19% divides by the number with jobs. Option 84% is the share of the labour force with jobs. Option 8% is the number unemployed in millions.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,Typists lose their jobs for good because **computers** have changed office work. This is,seasonal unemployment,frictional unemployment,voluntary unemployment,structural unemployment,,D,"When caused by new machines, it is also called **technological** unemployment.
+
+Option seasonal unemployment comes and goes with the time of the year. Option frictional unemployment is short and happens between jobs. Option voluntary unemployment is a choice not to work.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,"Amaka has left one job and will start another **next month**. For now, her unemployment is",cyclical,structural,frictional,seasonal,,C,"It is **short-term** and exists even in a healthy economy.
+
+Option cyclical is caused by a fall in total demand. Option structural is caused by lasting changes in industry. Option seasonal is caused by the time of the year.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,"In a recession, people buy less, and firms in **many industries** lay off workers. This is",cyclical unemployment,frictional unemployment,seasonal unemployment,voluntary unemployment,,A,"It is caused by a fall in **aggregate demand**.
+
+Option frictional unemployment is short and happens between jobs. Option seasonal unemployment affects only some trades at some times. Option voluntary unemployment is a choice not to work.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,Which policy is best for **structural** unemployment?,Retraining workers in new skills,Waiting for the next season,Raising the retirement age,Giving the old industry more holidays,,A,"The jobs lost will not return, so workers need **different skills**.
+
+Option Waiting for the next season suits seasonal unemployment. Option Raising the retirement age would keep more people in the labour force. Option Giving the old industry more holidays does not help.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,How can the **school system** help to reduce unemployment among young people?,By giving certificates without training,By teaching practical and business skills,By closing technical colleges,By making every student study the same subject,,B,"Young people can then find work or **employ themselves**.
+
+Option By giving certificates without training does not give skills. Option By closing technical colleges would reduce useful skills. Option By making every student study the same subject would not match the needs of employers.",,no
+Economics,Labour and Factor Rewards,Unemployment,medium,Which is an **advantage** of self-employment?,A fixed salary every month,Freedom to choose one's working hours,No risk of losing money,A pension paid by an employer,,B,"The owner also keeps the **profit**.
+
+Option A fixed salary every month is an advantage of paid employment. Option No risk of losing money is false, since the owner bears all the risk. Option A pension paid by an employer is an advantage of paid employment.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",medium,"In economics, **economic rent** is the",money paid each month for a house,interest paid on a bank loan,payment to a factor above its supply price,tax paid on land by its owner,,C,"The **supply price** (transfer earnings) is the least that keeps the factor in its present use.
+
+Option money paid each month for a house is commercial rent. Option interest paid on a bank loan is the reward for capital. Option tax paid on land by its owner is a payment to the government.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",medium,"A singer earns **₦900,000** a month. The best other job open to the singer pays **₦250,000**. What is the singer's **economic rent**?","₦650,000","₦250,000","₦1,150,000","₦900,000",,A,"Economic rent = present earnings − transfer earnings = 900,000 − 250,000 = **₦650,000**.
+
+Option ₦250,000 is the transfer earnings. Option ₦1,150,000 adds the two amounts. Option ₦900,000 is the whole of the earnings.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",medium,"According to **liquidity preference** theory, the rate of interest depends on",the quantity of land and labour,the number of banks in a town,the demand for and supply of money,the profits made by farmers,,C,"The theory was developed by J. M. **Keynes**.
+
+Option the quantity of land and labour does not enter the theory. Option the number of banks in a town is not what the theory says. Option the profits made by farmers is not what the theory says.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",medium,Which of these is **not** a reason for paying interest?,Lenders own the borrower's business,Lenders give up the use of their money,Lenders face the risk of not being repaid,Prices may rise before the loan is repaid,,A,"A lender is a **creditor**, not an owner.
+
+Option Lenders give up the use of their money is a good reason for interest. Option Lenders face the risk of not being repaid is a good reason for interest. Option Prices may rise before the loan is repaid is a good reason for interest.",,no
+Economics,Labour and Factor Rewards,Unemployment,hard,"A country has 80 million people of working age. **60%** are in the labour force, and **12%** of the labour force are unemployed. How many people are **employed**?",5.76 million,48 million,38.4 million,42.24 million,,D,"Labour force = 48 million. Employed = 88% of 48 = **42.24 million**.
+
+Option 5.76 million is the number unemployed. Option 48 million is the whole labour force. Option 38.4 million takes 12% of the whole population of working age from the labour force.",,no
+Economics,Labour and Factor Rewards,Unemployment,hard,"After a year of searching, many jobless people **stop looking** for work. What happens to the official unemployment rate, if nothing else changes?","It falls, although no jobs were created","It rises, because more people are idle","It stays the same, because nobody was employed","It becomes zero, because nobody is looking",,A,"People who are not seeking work are **not counted** in the labour force.
+
+Option It rises, because more people are idle is wrong because they leave the count of the unemployed. Option It stays the same, because nobody was employed ignores the change in the labour force. Option It becomes zero, because nobody is looking is wrong because others are still looking.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",hard,"The supply of a certain piece of land is **perfectly inelastic**, and it has only one use. Its whole earnings are therefore",transfer earnings,interest,economic rent,wages of management,,C,"It has no other use, so its **transfer earnings** are zero.
+
+Option transfer earnings is wrong because the land has no other use. Option interest is the reward for capital. Option wages of management is a reward for labour.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",hard,A saver earns **14%** interest a year while prices rise by **18%**. What is the approximate **real** rate of interest?,4%,32%,14%,−4%,,D,"Real rate = 14 − 18 = **−4%**. The saver's money buys less at the end of the year.
+
+Option 4% takes the rates in the wrong order. Option 32% adds the two rates. Option 14% is the money (nominal) rate.",,no
+Economics,Labour and Factor Rewards,"Rent, interest and profit",hard,"Why may profit be **negative**, while wages, rent and interest are not?",Profit is fixed by contract before work starts,Profit is what is left after the others are paid,"Profit is paid first, before wages and rent",Profit is a gift from the government,,B,"The entrepreneur is a **residual** claimant and bears any loss.
+
+Option Profit is fixed by contract before work starts is true of wages, rent and interest. Option Profit is paid first, before wages and rent is false, since it comes last. Option Profit is a gift from the government is false.",,no
+Economics,Labour and Factor Rewards,Unemployment,hard,The government spends more on **road building** during a recession. How does this reduce unemployment beyond the road workers themselves?,"The workers spend their pay, creating jobs in other trades",The roads replace the need for other kinds of work,The workers leave the labour force when paid,The spending causes other firms to close down,,A,"This is the **multiplier** effect.
+
+Option The roads replace the need for other kinds of work is false. Option The workers leave the labour force when paid is false. Option The spending causes other firms to close down is not the usual effect in a recession.",,no
+Economics,Labour and Factor Rewards,Unemployment,hard,Which statement about **full employment** is correct?,Not a single person is without a job,Everyone in the population is working,All workers earn the same wage,Some people will still be between jobs,,D,"**Frictional** unemployment exists even when there are enough jobs.
+
+Option Not a single person is without a job is wrong because of people changing jobs. Option Everyone in the population is working is wrong because children and the aged do not work. Option All workers earn the same wage has nothing to do with full employment.",,no
